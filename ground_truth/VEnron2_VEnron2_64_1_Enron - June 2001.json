@@ -1,0 +1,202 @@
+{
+    "Dominion Transmission - Daily Deals": [
+        {
+            "Day": "2001-06-01",
+            "Vol.": 2047,
+            "Price": 3.92,
+            "Total": "=ROUND((B7*C7),2)"
+        },
+        {
+            "Day": "=A7+1",
+            "Vol.": 2047,
+            "Price": 3.92,
+            "Total": "=ROUND((B8*C8),2)"
+        },
+        {
+            "Day": "=A8+1",
+            "Vol.": 2047,
+            "Price": 3.92,
+            "Total": "=ROUND((B9*C9),2)"
+        },
+        {
+            "Day": "=A9+1",
+            "Vol.": 2047,
+            "Price": 3.92,
+            "Total": "=ROUND((B10*C10),2)"
+        },
+        {
+            "Day": "=A10+1",
+            "Vol.": 2047,
+            "Price": 4.18,
+            "Total": "=ROUND((B11*C11),2)"
+        },
+        {
+            "Day": "=A11+1",
+            "Vol.": 2047,
+            "Price": 4.11,
+            "Total": "=ROUND((B12*C12),2)"
+        },
+        {
+            "Day": "=A12+1",
+            "Vol.": 0,
+            "Price": 0,
+            "Total": "=ROUND((B13*C13),2)"
+        },
+        {
+            "Day": "=A13+1",
+            "Vol.": 0,
+            "Price": 0,
+            "Total": "=ROUND((B14*C14),2)"
+        },
+        {
+            "Day": "=A14+1",
+            "Vol.": 0,
+            "Price": 0,
+            "Total": "=ROUND((B15*C15),2)"
+        },
+        {
+            "Day": "=A15+1",
+            "Vol.": 0,
+            "Price": 0,
+            "Total": "=ROUND((B16*C16),2)"
+        },
+        {
+            "Day": "=A16+1",
+            "Vol.": 0,
+            "Price": 0,
+            "Total": "=ROUND((B17*C17),2)"
+        },
+        {
+            "Day": "=A17+1",
+            "Vol.": 0,
+            "Price": 0,
+            "Total": "=ROUND((B18*C18),2)"
+        },
+        {
+            "Day": "=A18+1",
+            "Vol.": 0,
+            "Price": 0,
+            "Total": "=ROUND((B19*C19),2)"
+        },
+        {
+            "Day": "=A19+1",
+            "Vol.": 0,
+            "Price": 0,
+            "Total": "=ROUND((B20*C20),2)"
+        },
+        {
+            "Day": "=A20+1",
+            "Vol.": 0,
+            "Price": 0,
+            "Total": "=ROUND((B21*C21),2)"
+        },
+        {
+            "Day": "=A21+1",
+            "Vol.": 0,
+            "Price": 0,
+            "Total": "=ROUND((B22*C22),2)"
+        },
+        {
+            "Day": "=A22+1",
+            "Vol.": 0,
+            "Price": 0,
+            "Total": "=ROUND((B23*C23),2)"
+        },
+        {
+            "Day": "=A23+1",
+            "Vol.": 0,
+            "Price": 0,
+            "Total": "=ROUND((B24*C24),2)"
+        },
+        {
+            "Day": "=A24+1",
+            "Vol.": 0,
+            "Price": 0,
+            "Total": "=ROUND((B25*C25),2)"
+        },
+        {
+            "Day": "=A25+1",
+            "Vol.": 0,
+            "Price": 0,
+            "Total": "=ROUND((B26*C26),2)"
+        },
+        {
+            "Day": "=A26+1",
+            "Vol.": 0,
+            "Price": 0,
+            "Total": "=ROUND((B27*C27),2)"
+        },
+        {
+            "Day": "=A27+1",
+            "Vol.": 0,
+            "Price": 0,
+            "Total": "=ROUND((B28*C28),2)"
+        },
+        {
+            "Day": "=A28+1",
+            "Vol.": 0,
+            "Price": 0,
+            "Total": "=ROUND((B29*C29),2)"
+        },
+        {
+            "Day": "=A29+1",
+            "Vol.": 0,
+            "Price": 0,
+            "Total": "=ROUND((B30*C30),2)"
+        },
+        {
+            "Day": "=A30+1",
+            "Vol.": 0,
+            "Price": 0,
+            "Total": "=ROUND((B31*C31),2)"
+        },
+        {
+            "Day": "=A31+1",
+            "Vol.": 0,
+            "Price": 0,
+            "Total": "=ROUND((B32*C32),2)"
+        },
+        {
+            "Day": "=A32+1",
+            "Vol.": 0,
+            "Price": 0,
+            "Total": "=ROUND((B33*C33),2)"
+        },
+        {
+            "Day": "=A33+1",
+            "Vol.": 0,
+            "Price": 0,
+            "Total": "=ROUND((B34*C34),2)"
+        },
+        {
+            "Day": "=A34+1",
+            "Vol.": 0,
+            "Price": 0,
+            "Total": "=ROUND((B35*C35),2)"
+        },
+        {
+            "Day": "=A35+1",
+            "Vol.": 0,
+            "Price": 0,
+            "Total": "=ROUND((B36*C36),2)"
+        },
+        {
+            "Day": null,
+            "Vol.": 0,
+            "Price": null,
+            "Total": "=ROUND((B37*C37),2)"
+        },
+        {
+            "Day": null,
+            "Vol.": "=SUM(B7:B37)",
+            "Price": null,
+            "Total": "=SUM(D7:D37)"
+        }
+    ],
+    "Total Purchase Amount:": [
+        {
+            "Item": "Total Purchase Amount",
+            "Value": "=+D38"
+        }
+    ]
+}

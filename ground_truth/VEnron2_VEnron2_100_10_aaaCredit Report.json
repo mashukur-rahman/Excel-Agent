@@ -1,0 +1,104 @@
+{
+    "PENDING CREDIT ITEMS": [
+        {
+            "Counterparty": "KUKUI Inc.",
+            "Deal\nNumber": "QX3628.1/2/3/4",
+            "Deal Type": "F",
+            "Comm": "NG",
+            "Contact/Action Needed": "Brant Reves"
+        },
+        {
+            "Counterparty": "McGrann Paper Corporation",
+            "Deal\nNumber": "QX3273.1",
+            "Deal Type": "P",
+            "Comm": "NWSP",
+            "Contact/Action Needed": "Aparna Rajaram"
+        },
+        {
+            "Counterparty": "Northland Energy Trading, LLC",
+            "Deal\nNumber": "QX3809.1/2/3/4",
+            "Deal Type": "F",
+            "Comm": "HO",
+            "Contact/Action Needed": "Brant Reves"
+        },
+        {
+            "Counterparty": "Ultramar Inc.",
+            "Deal\nNumber": "QX3577.1\nQX3387.1",
+            "Deal Type": "F",
+            "Comm": "NG",
+            "Contact/Action Needed": "Darren Vanek"
+        }
+    ],
+    "REBOOK ITEMS": [
+        {
+            "Counterparty": "AEP Energy Services, Ltd.",
+            "Deal\nNumber": "QX1552.1\nQX2233.1\nQX3126.1",
+            "Deal Type": "F",
+            "Comm": "NG",
+            "Rebook To--": "AEP Energy Services, Inc."
+        },
+        {
+            "Counterparty": "Coral Energy Resources, LP",
+            "Deal\nNumber": "QX1946.1",
+            "Deal Type": "F",
+            "Comm": "NG",
+            "Rebook To--": "Coral Energy Holding, LP"
+        },
+        {
+            "Counterparty": "Hess Energy, Inc.",
+            "Deal\nNumber": "QX3484.1",
+            "Deal Type": "F",
+            "Comm": "61NY",
+            "Rebook To--": "Hess Energy Trading Company LLC"
+        },
+        {
+            "Counterparty": "Public Service Electric and Gas",
+            "Deal\nNumber": "QX2173.1",
+            "Deal Type": "F",
+            "Comm": "NG",
+            "Rebook To--": "PSEG Energy Resources and Trade"
+        },
+        {
+            "Counterparty": "Reliant Energy Trading and Marketing",
+            "Deal\nNumber": "QX3204.1",
+            "Deal Type": "F",
+            "Comm": "NG",
+            "Rebook To--": "Reliant Energy Services, Inc."
+        },
+        {
+            "Counterparty": "Southern Gas Company Inc.",
+            "Deal\nNumber": "QX3154.1",
+            "Deal Type": "F",
+            "Comm": "NG",
+            "Rebook To--": "Mirant Americas Energy Marketing"
+        },
+        {
+            "Counterparty": "Tenaska Energy Holdings, LLC",
+            "Deal\nNumber": "QX3320.1",
+            "Deal Type": "F",
+            "Comm": "NG",
+            "Rebook To--": "Tenaska Marketing Ventures"
+        },
+        {
+            "Counterparty": "Tenaska, Inc.",
+            "Deal\nNumber": "QX3306.1",
+            "Deal Type": "P",
+            "Comm": "NG",
+            "Rebook To--": "Tenaska Marketing Ventures"
+        },
+        {
+            "Counterparty": "Texas Petrochemicals LP",
+            "Deal\nNumber": "QX3157.1",
+            "Deal Type": "F",
+            "Comm": "NG",
+            "Rebook To--": "EnergyUSA-TPC Corp."
+        },
+        {
+            "Counterparty": "TransCanada Energy Financial Products",
+            "Deal\nNumber": "QX3602.1",
+            "Deal Type": "F",
+            "Comm": "NG",
+            "Rebook To--": "TransCanada Energy Financial Products\n(w/ECC)"
+        }
+    ]
+}
