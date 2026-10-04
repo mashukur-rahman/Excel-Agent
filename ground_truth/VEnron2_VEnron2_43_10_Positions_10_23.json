@@ -1,0 +1,788 @@
+{
+    "SPECIALREPORT -1": [
+        {
+            "CP NAME": "AEP Energy Services, Inc.",
+            "PRODUCT": "US Gas Swap      Nymex                   Apr-Oct02       USD/MM",
+            "BUY VOLUME": 596000,
+            "SELL VOLUME": 854000,
+            "NET VOLUME": -258000
+        },
+        {
+            "CP NAME": "AEP Energy Services, Inc.",
+            "PRODUCT": "US Gas Swap      Nymex                   Dec01           USD/MM",
+            "BUY VOLUME": 1237500,
+            "SELL VOLUME": 637500,
+            "NET VOLUME": 600000
+        },
+        {
+            "CP NAME": "AEP Energy Services, Inc.",
+            "PRODUCT": "US Gas Swap      Nymex                   Dec01           USD/MM-L",
+            "BUY VOLUME": 1100,
+            "SELL VOLUME": 500,
+            "NET VOLUME": 600
+        },
+        {
+            "CP NAME": "AEP Energy Services, Inc.",
+            "PRODUCT": "US Gas Swap      Nymex                   Feb02           USD/MM",
+            "BUY VOLUME": 185000,
+            "SELL VOLUME": 100000,
+            "NET VOLUME": 85000
+        },
+        {
+            "CP NAME": "AEP Energy Services, Inc.",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan-Dec02       USD/MM",
+            "BUY VOLUME": 407500,
+            "SELL VOLUME": 512500,
+            "NET VOLUME": -105000
+        },
+        {
+            "CP NAME": "AEP Energy Services, Inc.",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan-Dec03       USD/MM",
+            "BUY VOLUME": 215000,
+            "SELL VOLUME": 123000,
+            "NET VOLUME": 92000
+        },
+        {
+            "CP NAME": "AEP Energy Services, Inc.",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan02           USD/MM",
+            "BUY VOLUME": 502500,
+            "SELL VOLUME": 662500,
+            "NET VOLUME": -160000
+        },
+        {
+            "CP NAME": "AEP Energy Services, Inc.",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan02           USD/MM-L",
+            "BUY VOLUME": 0,
+            "SELL VOLUME": 350,
+            "NET VOLUME": -350
+        },
+        {
+            "CP NAME": "AEP Energy Services, Inc.",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01           USD/MM",
+            "BUY VOLUME": 4705000,
+            "SELL VOLUME": 4420000,
+            "NET VOLUME": 285000
+        },
+        {
+            "CP NAME": "AEP Energy Services, Inc.",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01           USD/MM-L",
+            "BUY VOLUME": 1150,
+            "SELL VOLUME": 1650,
+            "NET VOLUME": -500
+        },
+        {
+            "CP NAME": "AEP Energy Services, Inc.",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01-Mar02     USD/MM",
+            "BUY VOLUME": 1770000,
+            "SELL VOLUME": 952500,
+            "NET VOLUME": 817500
+        },
+        {
+            "CP NAME": "Aquila Risk Management Corporation",
+            "PRODUCT": "US Gas Swap      Nymex                   Apr-Oct02       USD/MM",
+            "BUY VOLUME": 123000,
+            "SELL VOLUME": 284500,
+            "NET VOLUME": -161500
+        },
+        {
+            "CP NAME": "Aquila Risk Management Corporation",
+            "PRODUCT": "US Gas Swap      Nymex                   Dec01           USD/MM",
+            "BUY VOLUME": 1075000,
+            "SELL VOLUME": 192500,
+            "NET VOLUME": 882500
+        },
+        {
+            "CP NAME": "Aquila Risk Management Corporation",
+            "PRODUCT": "US Gas Swap      Nymex                   Dec01           USD/MM-L",
+            "BUY VOLUME": 2970,
+            "SELL VOLUME": 2450,
+            "NET VOLUME": 520
+        },
+        {
+            "CP NAME": "Aquila Risk Management Corporation",
+            "PRODUCT": "US Gas Swap      Nymex                   Feb02           USD/MM",
+            "BUY VOLUME": 72500,
+            "SELL VOLUME": 115000,
+            "NET VOLUME": -42500
+        },
+        {
+            "CP NAME": "Aquila Risk Management Corporation",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan-Dec02       USD/MM",
+            "BUY VOLUME": 222000,
+            "SELL VOLUME": 219500,
+            "NET VOLUME": 2500
+        },
+        {
+            "CP NAME": "Aquila Risk Management Corporation",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan-Dec03       USD/MM",
+            "BUY VOLUME": 10000,
+            "SELL VOLUME": 7500,
+            "NET VOLUME": 2500
+        },
+        {
+            "CP NAME": "Aquila Risk Management Corporation",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan02           USD/MM",
+            "BUY VOLUME": 222500,
+            "SELL VOLUME": 445000,
+            "NET VOLUME": -222500
+        },
+        {
+            "CP NAME": "Aquila Risk Management Corporation",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan02           USD/MM-L",
+            "BUY VOLUME": 480,
+            "SELL VOLUME": 950,
+            "NET VOLUME": -470
+        },
+        {
+            "CP NAME": "Aquila Risk Management Corporation",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01           USD/MM",
+            "BUY VOLUME": 5737500,
+            "SELL VOLUME": 5032500,
+            "NET VOLUME": 705000
+        },
+        {
+            "CP NAME": "Aquila Risk Management Corporation",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01           USD/MM-L",
+            "BUY VOLUME": 3410,
+            "SELL VOLUME": 5360,
+            "NET VOLUME": -1950
+        },
+        {
+            "CP NAME": "Aquila Risk Management Corporation",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01-Mar02     USD/MM",
+            "BUY VOLUME": 320000,
+            "SELL VOLUME": 250000,
+            "NET VOLUME": 70000
+        },
+        {
+            "CP NAME": "Aquila Risk Management Corporation",
+            "PRODUCT": "US Gas Swap      Nymex Lot-Volume        Nov01           USD/MM-L",
+            "BUY VOLUME": 514,
+            "SELL VOLUME": 272,
+            "NET VOLUME": 242
+        },
+        {
+            "CP NAME": "Duke Energy Trading and Marketing, L.L.C.",
+            "PRODUCT": "US Gas Swap      Nymex                   Apr-Oct02       USD/MM",
+            "BUY VOLUME": 160000,
+            "SELL VOLUME": 110500,
+            "NET VOLUME": 49500
+        },
+        {
+            "CP NAME": "Duke Energy Trading and Marketing, L.L.C.",
+            "PRODUCT": "US Gas Swap      Nymex                   Dec01           USD/MM",
+            "BUY VOLUME": 390000,
+            "SELL VOLUME": 172500,
+            "NET VOLUME": 217500
+        },
+        {
+            "CP NAME": "Duke Energy Trading and Marketing, L.L.C.",
+            "PRODUCT": "US Gas Swap      Nymex                   Dec01           USD/MM-L",
+            "BUY VOLUME": 550,
+            "SELL VOLUME": 200,
+            "NET VOLUME": 350
+        },
+        {
+            "CP NAME": "Duke Energy Trading and Marketing, L.L.C.",
+            "PRODUCT": "US Gas Swap      Nymex                   Feb02           USD/MM",
+            "BUY VOLUME": 35000,
+            "SELL VOLUME": 82500,
+            "NET VOLUME": -47500
+        },
+        {
+            "CP NAME": "Duke Energy Trading and Marketing, L.L.C.",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan-Dec02       USD/MM",
+            "BUY VOLUME": 738500,
+            "SELL VOLUME": 372500,
+            "NET VOLUME": 366000
+        },
+        {
+            "CP NAME": "Duke Energy Trading and Marketing, L.L.C.",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan-Dec03       USD/MM",
+            "BUY VOLUME": 50000,
+            "SELL VOLUME": 30000,
+            "NET VOLUME": 20000
+        },
+        {
+            "CP NAME": "Duke Energy Trading and Marketing, L.L.C.",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan02           USD/MM",
+            "BUY VOLUME": 147500,
+            "SELL VOLUME": 55000,
+            "NET VOLUME": 92500
+        },
+        {
+            "CP NAME": "Duke Energy Trading and Marketing, L.L.C.",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan02           USD/MM-L",
+            "BUY VOLUME": 0,
+            "SELL VOLUME": 150,
+            "NET VOLUME": -150
+        },
+        {
+            "CP NAME": "Duke Energy Trading and Marketing, L.L.C.",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01           USD/MM",
+            "BUY VOLUME": 2100000,
+            "SELL VOLUME": 2168000,
+            "NET VOLUME": -68000
+        },
+        {
+            "CP NAME": "Duke Energy Trading and Marketing, L.L.C.",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01           USD/MM-L",
+            "BUY VOLUME": 420,
+            "SELL VOLUME": 400,
+            "NET VOLUME": 20
+        },
+        {
+            "CP NAME": "Duke Energy Trading and Marketing, L.L.C.",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01-Mar02     USD/MM",
+            "BUY VOLUME": 597500,
+            "SELL VOLUME": 570000,
+            "NET VOLUME": 27500
+        },
+        {
+            "CP NAME": "Duke Energy Trading and Marketing, L.L.C.",
+            "PRODUCT": "US Gas Swap      Nymex Lot-Volume        Nov01           USD/MM-L",
+            "BUY VOLUME": 18,
+            "SELL VOLUME": 0,
+            "NET VOLUME": 18
+        },
+        {
+            "CP NAME": "Dynegy Marketing and Trade",
+            "PRODUCT": "US Gas Daily     Nymex Lot-Volume        Nov01-Mar02     USD/MM-L",
+            "BUY VOLUME": 13,
+            "SELL VOLUME": 4,
+            "NET VOLUME": 9
+        },
+        {
+            "CP NAME": "Dynegy Marketing and Trade",
+            "PRODUCT": "US Gas Swap      Nymex                   Apr-Oct02       USD/MM",
+            "BUY VOLUME": 434500,
+            "SELL VOLUME": 383000,
+            "NET VOLUME": 51500
+        },
+        {
+            "CP NAME": "Dynegy Marketing and Trade",
+            "PRODUCT": "US Gas Swap      Nymex                   Dec01           USD/MM",
+            "BUY VOLUME": 357500,
+            "SELL VOLUME": 235000,
+            "NET VOLUME": 122500
+        },
+        {
+            "CP NAME": "Dynegy Marketing and Trade",
+            "PRODUCT": "US Gas Swap      Nymex                   Feb02           USD/MM",
+            "BUY VOLUME": 165000,
+            "SELL VOLUME": 97500,
+            "NET VOLUME": 67500
+        },
+        {
+            "CP NAME": "Dynegy Marketing and Trade",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan-Dec02       USD/MM",
+            "BUY VOLUME": 253500,
+            "SELL VOLUME": 237500,
+            "NET VOLUME": 16000
+        },
+        {
+            "CP NAME": "Dynegy Marketing and Trade",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan-Dec03       USD/MM",
+            "BUY VOLUME": 62000,
+            "SELL VOLUME": 54000,
+            "NET VOLUME": 8000
+        },
+        {
+            "CP NAME": "Dynegy Marketing and Trade",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan02           USD/MM",
+            "BUY VOLUME": 285000,
+            "SELL VOLUME": 177500,
+            "NET VOLUME": 107500
+        },
+        {
+            "CP NAME": "Dynegy Marketing and Trade",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01           USD/MM",
+            "BUY VOLUME": 2635000,
+            "SELL VOLUME": 2575000,
+            "NET VOLUME": 60000
+        },
+        {
+            "CP NAME": "Dynegy Marketing and Trade",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01           USD/MM-L",
+            "BUY VOLUME": 800,
+            "SELL VOLUME": 1200,
+            "NET VOLUME": -400
+        },
+        {
+            "CP NAME": "Dynegy Marketing and Trade",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01-Mar02     USD/MM",
+            "BUY VOLUME": 867500,
+            "SELL VOLUME": 802500,
+            "NET VOLUME": 65000
+        },
+        {
+            "CP NAME": "Dynegy Marketing and Trade",
+            "PRODUCT": "US Gas Swap      Nymex Lot-Volume        Nov01           USD/MM-L",
+            "BUY VOLUME": 10,
+            "SELL VOLUME": 28,
+            "NET VOLUME": -18
+        },
+        {
+            "CP NAME": "El Paso Merchant Energy, L.P.",
+            "PRODUCT": "US Gas Swap      Nymex                   Apr-Oct02       USD/MM",
+            "BUY VOLUME": 15000,
+            "SELL VOLUME": 182500,
+            "NET VOLUME": -167500
+        },
+        {
+            "CP NAME": "El Paso Merchant Energy, L.P.",
+            "PRODUCT": "US Gas Swap      Nymex                   Dec01           USD/MM",
+            "BUY VOLUME": 250000,
+            "SELL VOLUME": 230000,
+            "NET VOLUME": 20000
+        },
+        {
+            "CP NAME": "El Paso Merchant Energy, L.P.",
+            "PRODUCT": "US Gas Swap      Nymex                   Dec01           USD/MM-L",
+            "BUY VOLUME": 200,
+            "SELL VOLUME": 650,
+            "NET VOLUME": -450
+        },
+        {
+            "CP NAME": "El Paso Merchant Energy, L.P.",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan-Dec02       USD/MM",
+            "BUY VOLUME": 257500,
+            "SELL VOLUME": 328500,
+            "NET VOLUME": -71000
+        },
+        {
+            "CP NAME": "El Paso Merchant Energy, L.P.",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan-Dec03       USD/MM",
+            "BUY VOLUME": 294000,
+            "SELL VOLUME": 64000,
+            "NET VOLUME": 230000
+        },
+        {
+            "CP NAME": "El Paso Merchant Energy, L.P.",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan02           USD/MM",
+            "BUY VOLUME": 70000,
+            "SELL VOLUME": 0,
+            "NET VOLUME": 70000
+        },
+        {
+            "CP NAME": "El Paso Merchant Energy, L.P.",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan02           USD/MM-L",
+            "BUY VOLUME": 200,
+            "SELL VOLUME": 0,
+            "NET VOLUME": 200
+        },
+        {
+            "CP NAME": "El Paso Merchant Energy, L.P.",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01           USD/MM",
+            "BUY VOLUME": 1050000,
+            "SELL VOLUME": 1950000,
+            "NET VOLUME": -900000
+        },
+        {
+            "CP NAME": "El Paso Merchant Energy, L.P.",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01           USD/MM-L",
+            "BUY VOLUME": 1500,
+            "SELL VOLUME": 200,
+            "NET VOLUME": 1300
+        },
+        {
+            "CP NAME": "El Paso Merchant Energy, L.P.",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01-Mar02     USD/MM",
+            "BUY VOLUME": 445000,
+            "SELL VOLUME": 225000,
+            "NET VOLUME": 220000
+        },
+        {
+            "CP NAME": "Entergy-Koch Trading, LP",
+            "PRODUCT": "US Gas Swap      Nymex                   Apr-Oct02       USD/MM",
+            "BUY VOLUME": 140500,
+            "SELL VOLUME": 127500,
+            "NET VOLUME": 13000
+        },
+        {
+            "CP NAME": "Entergy-Koch Trading, LP",
+            "PRODUCT": "US Gas Swap      Nymex                   Dec01           USD/MM",
+            "BUY VOLUME": 215000,
+            "SELL VOLUME": 277500,
+            "NET VOLUME": -62500
+        },
+        {
+            "CP NAME": "Entergy-Koch Trading, LP",
+            "PRODUCT": "US Gas Swap      Nymex                   Dec01           USD/MM-L",
+            "BUY VOLUME": 3700,
+            "SELL VOLUME": 3990,
+            "NET VOLUME": -290
+        },
+        {
+            "CP NAME": "Entergy-Koch Trading, LP",
+            "PRODUCT": "US Gas Swap      Nymex                   Feb02           USD/MM",
+            "BUY VOLUME": 45000,
+            "SELL VOLUME": 30000,
+            "NET VOLUME": 15000
+        },
+        {
+            "CP NAME": "Entergy-Koch Trading, LP",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan-Dec02       USD/MM",
+            "BUY VOLUME": 34500,
+            "SELL VOLUME": 88000,
+            "NET VOLUME": -53500
+        },
+        {
+            "CP NAME": "Entergy-Koch Trading, LP",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan-Dec03       USD/MM",
+            "BUY VOLUME": 15000,
+            "SELL VOLUME": 70500,
+            "NET VOLUME": -55500
+        },
+        {
+            "CP NAME": "Entergy-Koch Trading, LP",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan02           USD/MM",
+            "BUY VOLUME": 242500,
+            "SELL VOLUME": 55000,
+            "NET VOLUME": 187500
+        },
+        {
+            "CP NAME": "Entergy-Koch Trading, LP",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan02           USD/MM-L",
+            "BUY VOLUME": 600,
+            "SELL VOLUME": 1320,
+            "NET VOLUME": -720
+        },
+        {
+            "CP NAME": "Entergy-Koch Trading, LP",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01           USD/MM",
+            "BUY VOLUME": 3082500,
+            "SELL VOLUME": 3270000,
+            "NET VOLUME": -187500
+        },
+        {
+            "CP NAME": "Entergy-Koch Trading, LP",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01           USD/MM-L",
+            "BUY VOLUME": 6260,
+            "SELL VOLUME": 4950,
+            "NET VOLUME": 1310
+        },
+        {
+            "CP NAME": "Entergy-Koch Trading, LP",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01-Mar02     USD/MM",
+            "BUY VOLUME": 350000,
+            "SELL VOLUME": 452500,
+            "NET VOLUME": -102500
+        },
+        {
+            "CP NAME": "Entergy-Koch Trading, LP",
+            "PRODUCT": "US Gas Swap      Nymex Lot-Volume        Nov01           USD/MM-L",
+            "BUY VOLUME": 0,
+            "SELL VOLUME": 35,
+            "NET VOLUME": -35
+        },
+        {
+            "CP NAME": "Mirant Americas Energy Marketing, L.P.",
+            "PRODUCT": "US Gas Swap      Nymex                   Apr-Oct02       USD/MM",
+            "BUY VOLUME": 20000,
+            "SELL VOLUME": 10000,
+            "NET VOLUME": 10000
+        },
+        {
+            "CP NAME": "Mirant Americas Energy Marketing, L.P.",
+            "PRODUCT": "US Gas Swap      Nymex                   Dec01           USD/MM",
+            "BUY VOLUME": 255000,
+            "SELL VOLUME": 101500,
+            "NET VOLUME": 153500
+        },
+        {
+            "CP NAME": "Mirant Americas Energy Marketing, L.P.",
+            "PRODUCT": "US Gas Swap      Nymex                   Dec01           USD/MM-L",
+            "BUY VOLUME": 1000,
+            "SELL VOLUME": 1280,
+            "NET VOLUME": -280
+        },
+        {
+            "CP NAME": "Mirant Americas Energy Marketing, L.P.",
+            "PRODUCT": "US Gas Swap      Nymex                   Feb02           USD/MM",
+            "BUY VOLUME": 0,
+            "SELL VOLUME": 60000,
+            "NET VOLUME": -60000
+        },
+        {
+            "CP NAME": "Mirant Americas Energy Marketing, L.P.",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan-Dec02       USD/MM",
+            "BUY VOLUME": 80000,
+            "SELL VOLUME": 76000,
+            "NET VOLUME": 4000
+        },
+        {
+            "CP NAME": "Mirant Americas Energy Marketing, L.P.",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan-Dec03       USD/MM",
+            "BUY VOLUME": 30000,
+            "SELL VOLUME": 10000,
+            "NET VOLUME": 20000
+        },
+        {
+            "CP NAME": "Mirant Americas Energy Marketing, L.P.",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan02           USD/MM",
+            "BUY VOLUME": 35000,
+            "SELL VOLUME": 60000,
+            "NET VOLUME": -25000
+        },
+        {
+            "CP NAME": "Mirant Americas Energy Marketing, L.P.",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan02           USD/MM-L",
+            "BUY VOLUME": 0,
+            "SELL VOLUME": 300,
+            "NET VOLUME": -300
+        },
+        {
+            "CP NAME": "Mirant Americas Energy Marketing, L.P.",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01           USD/MM",
+            "BUY VOLUME": 945000,
+            "SELL VOLUME": 917500,
+            "NET VOLUME": 27500
+        },
+        {
+            "CP NAME": "Mirant Americas Energy Marketing, L.P.",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01           USD/MM-L",
+            "BUY VOLUME": 3090,
+            "SELL VOLUME": 2490,
+            "NET VOLUME": 600
+        },
+        {
+            "CP NAME": "Mirant Americas Energy Marketing, L.P.",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01-Mar02     USD/MM",
+            "BUY VOLUME": 62500,
+            "SELL VOLUME": 65000,
+            "NET VOLUME": -2500
+        },
+        {
+            "CP NAME": "Mirant Americas Energy Marketing, L.P.",
+            "PRODUCT": "US Gas Swap      Nymex Lot-Volume        Nov01           USD/MM-L",
+            "BUY VOLUME": 10,
+            "SELL VOLUME": 0,
+            "NET VOLUME": 10
+        },
+        {
+            "CP NAME": "Reliant Energy Services, Inc.",
+            "PRODUCT": "US Gas Swap      Nymex                   Apr-Oct02       USD/MM",
+            "BUY VOLUME": 111500,
+            "SELL VOLUME": 67500,
+            "NET VOLUME": 44000
+        },
+        {
+            "CP NAME": "Reliant Energy Services, Inc.",
+            "PRODUCT": "US Gas Swap      Nymex                   Dec01           USD/MM",
+            "BUY VOLUME": 222500,
+            "SELL VOLUME": 166970,
+            "NET VOLUME": 55530
+        },
+        {
+            "CP NAME": "Reliant Energy Services, Inc.",
+            "PRODUCT": "US Gas Swap      Nymex                   Dec01           USD/MM-L",
+            "BUY VOLUME": 0,
+            "SELL VOLUME": 100,
+            "NET VOLUME": -100
+        },
+        {
+            "CP NAME": "Reliant Energy Services, Inc.",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan-Dec02       USD/MM",
+            "BUY VOLUME": 220000,
+            "SELL VOLUME": 201000,
+            "NET VOLUME": 19000
+        },
+        {
+            "CP NAME": "Reliant Energy Services, Inc.",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan-Dec03       USD/MM",
+            "BUY VOLUME": 15000,
+            "SELL VOLUME": 22500,
+            "NET VOLUME": -7500
+        },
+        {
+            "CP NAME": "Reliant Energy Services, Inc.",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan02           USD/MM",
+            "BUY VOLUME": 70000,
+            "SELL VOLUME": 35000,
+            "NET VOLUME": 35000
+        },
+        {
+            "CP NAME": "Reliant Energy Services, Inc.",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01           USD/MM",
+            "BUY VOLUME": 1782500,
+            "SELL VOLUME": 1685000,
+            "NET VOLUME": 97500
+        },
+        {
+            "CP NAME": "Reliant Energy Services, Inc.",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01           USD/MM-L",
+            "BUY VOLUME": 100,
+            "SELL VOLUME": 100,
+            "NET VOLUME": 0
+        },
+        {
+            "CP NAME": "Reliant Energy Services, Inc.",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01-Mar02     USD/MM",
+            "BUY VOLUME": 357500,
+            "SELL VOLUME": 300000,
+            "NET VOLUME": 57500
+        },
+        {
+            "CP NAME": "Sempra Energy Trading Corp.",
+            "PRODUCT": "US Gas Swap      Nymex                   Apr-Oct02       USD/MM",
+            "BUY VOLUME": 354000,
+            "SELL VOLUME": 362500,
+            "NET VOLUME": -8500
+        },
+        {
+            "CP NAME": "Sempra Energy Trading Corp.",
+            "PRODUCT": "US Gas Swap      Nymex                   Dec01           USD/MM",
+            "BUY VOLUME": 800000,
+            "SELL VOLUME": 450000,
+            "NET VOLUME": 350000
+        },
+        {
+            "CP NAME": "Sempra Energy Trading Corp.",
+            "PRODUCT": "US Gas Swap      Nymex                   Dec01           USD/MM-L",
+            "BUY VOLUME": 1060,
+            "SELL VOLUME": 730,
+            "NET VOLUME": 330
+        },
+        {
+            "CP NAME": "Sempra Energy Trading Corp.",
+            "PRODUCT": "US Gas Swap      Nymex                   Feb02           USD/MM",
+            "BUY VOLUME": 187500,
+            "SELL VOLUME": 115000,
+            "NET VOLUME": 72500
+        },
+        {
+            "CP NAME": "Sempra Energy Trading Corp.",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan-Dec02       USD/MM",
+            "BUY VOLUME": 465000,
+            "SELL VOLUME": 500500,
+            "NET VOLUME": -35500
+        },
+        {
+            "CP NAME": "Sempra Energy Trading Corp.",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan-Dec03       USD/MM",
+            "BUY VOLUME": 120000,
+            "SELL VOLUME": 104500,
+            "NET VOLUME": 15500
+        },
+        {
+            "CP NAME": "Sempra Energy Trading Corp.",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan02           USD/MM",
+            "BUY VOLUME": 417500,
+            "SELL VOLUME": 332500,
+            "NET VOLUME": 85000
+        },
+        {
+            "CP NAME": "Sempra Energy Trading Corp.",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan02           USD/MM-L",
+            "BUY VOLUME": 600,
+            "SELL VOLUME": 130,
+            "NET VOLUME": 470
+        },
+        {
+            "CP NAME": "Sempra Energy Trading Corp.",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01           USD/MM",
+            "BUY VOLUME": 7587500,
+            "SELL VOLUME": 7948500,
+            "NET VOLUME": -361000
+        },
+        {
+            "CP NAME": "Sempra Energy Trading Corp.",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01           USD/MM-L",
+            "BUY VOLUME": 2130,
+            "SELL VOLUME": 1080,
+            "NET VOLUME": 1050
+        },
+        {
+            "CP NAME": "Sempra Energy Trading Corp.",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01-Mar02     USD/MM",
+            "BUY VOLUME": 1382500,
+            "SELL VOLUME": 1332500,
+            "NET VOLUME": 50000
+        },
+        {
+            "CP NAME": "Sempra Energy Trading Corp.",
+            "PRODUCT": "US Gas Swap      Nymex Lot-Volume        Nov01           USD/MM-L",
+            "BUY VOLUME": 0,
+            "SELL VOLUME": 8,
+            "NET VOLUME": -8
+        },
+        {
+            "CP NAME": "Sempra Energy Trading Corp.",
+            "PRODUCT": "US Gas Swap      Nymex PEN               Nov01           USD/MM-L",
+            "BUY VOLUME": 0,
+            "SELL VOLUME": 150,
+            "NET VOLUME": -150
+        },
+        {
+            "CP NAME": "Williams Energy Marketing & Trading Company",
+            "PRODUCT": "US Gas Swap      Nymex                   Apr-Oct02       USD/MM",
+            "BUY VOLUME": 52500,
+            "SELL VOLUME": 20000,
+            "NET VOLUME": 32500
+        },
+        {
+            "CP NAME": "Williams Energy Marketing & Trading Company",
+            "PRODUCT": "US Gas Swap      Nymex                   Dec01           USD/MM",
+            "BUY VOLUME": 85000,
+            "SELL VOLUME": 110000,
+            "NET VOLUME": -25000
+        },
+        {
+            "CP NAME": "Williams Energy Marketing & Trading Company",
+            "PRODUCT": "US Gas Swap      Nymex                   Dec01           USD/MM-L",
+            "BUY VOLUME": 400,
+            "SELL VOLUME": 0,
+            "NET VOLUME": 400
+        },
+        {
+            "CP NAME": "Williams Energy Marketing & Trading Company",
+            "PRODUCT": "US Gas Swap      Nymex                   Feb02           USD/MM",
+            "BUY VOLUME": 10000,
+            "SELL VOLUME": 0,
+            "NET VOLUME": 10000
+        },
+        {
+            "CP NAME": "Williams Energy Marketing & Trading Company",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan-Dec02       USD/MM",
+            "BUY VOLUME": 160000,
+            "SELL VOLUME": 89500,
+            "NET VOLUME": 70500
+        },
+        {
+            "CP NAME": "Williams Energy Marketing & Trading Company",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan-Dec03       USD/MM",
+            "BUY VOLUME": 59500,
+            "SELL VOLUME": 77500,
+            "NET VOLUME": -18000
+        },
+        {
+            "CP NAME": "Williams Energy Marketing & Trading Company",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan02           USD/MM",
+            "BUY VOLUME": 0,
+            "SELL VOLUME": 15000,
+            "NET VOLUME": -15000
+        },
+        {
+            "CP NAME": "Williams Energy Marketing & Trading Company",
+            "PRODUCT": "US Gas Swap      Nymex                   Jan02           USD/MM-L",
+            "BUY VOLUME": 0,
+            "SELL VOLUME": 400,
+            "NET VOLUME": -400
+        },
+        {
+            "CP NAME": "Williams Energy Marketing & Trading Company",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01           USD/MM",
+            "BUY VOLUME": 592500,
+            "SELL VOLUME": 345000,
+            "NET VOLUME": 247500
+        },
+        {
+            "CP NAME": "Williams Energy Marketing & Trading Company",
+            "PRODUCT": "US Gas Swap      Nymex                   Nov01-Mar02     USD/MM",
+            "BUY VOLUME": 202500,
+            "SELL VOLUME": 250000,
+            "NET VOLUME": -47500
+        }
+    ]
+}

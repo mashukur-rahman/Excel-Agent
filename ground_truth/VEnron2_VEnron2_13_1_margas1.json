@@ -1,0 +1,283 @@
+{
+    "Sheet1": [
+        {
+            "": "2002-03-01",
+            "": "x",
+            "Purchased": 25000,
+            "Sold": null,
+            "price": 2.55,
+            "Total": "=IF(D5=0,-1*(C5*E5),D5*E5)",
+            "paid": 111600
+        },
+        {
+            "": "2002-03-02",
+            "": "x",
+            "Purchased": 15000,
+            "Sold": null,
+            "price": 2.48,
+            "Total": "=IF(D6=0,-1*(C6*E6),D6*E6)",
+            "paid": "x"
+        },
+        {
+            "": "2002-03-03",
+            "": "x",
+            "Purchased": 15000,
+            "Sold": null,
+            "price": 2.48,
+            "Total": "=IF(D7=0,-1*(C7*E7),D7*E7)",
+            "paid": "x"
+        },
+        {
+            "": "2002-03-04",
+            "": "x",
+            "Purchased": 15000,
+            "Sold": null,
+            "price": 2.48,
+            "Total": "=IF(D8=0,-1*(C8*E8),D8*E8)",
+            "paid": "x"
+        },
+        {
+            "": "2002-03-05",
+            "": "x",
+            "Purchased": 15000,
+            "Sold": null,
+            "price": 2.56,
+            "Total": "=IF(D9=0,-1*(C9*E9),D9*E9)",
+            "paid": 187500
+        },
+        {
+            "": "2002-03-06",
+            "": null,
+            "Purchased": null,
+            "Sold": null,
+            "price": null,
+            "Total": "=IF(D10=0,-1*(C10*E10),D10*E10)",
+            "paid": null
+        },
+        {
+            "": "2002-03-07",
+            "": null,
+            "Purchased": null,
+            "Sold": -20000,
+            "price": 2.31,
+            "Total": "=IF(D11=0,-1*(C11*E11),-1*(D11*E11))",
+            "paid": null
+        },
+        {
+            "": "2002-03-08",
+            "": null,
+            "Purchased": 20000,
+            "Sold": null,
+            "price": 2.6,
+            "Total": "=IF(D12=0,-1*(C12*E12),D12*E12)",
+            "paid": null
+        },
+        {
+            "": "2002-03-09",
+            "": null,
+            "Purchased": 20000,
+            "Sold": null,
+            "price": 2.715,
+            "Total": "=IF(D13=0,-1*(C13*E13),D13*E13)",
+            "paid": null
+        },
+        {
+            "": "2002-03-10",
+            "": null,
+            "Purchased": 20000,
+            "Sold": null,
+            "price": 2.715,
+            "Total": "=IF(D14=0,-1*(C14*E14),D14*E14)",
+            "paid": null
+        },
+        {
+            "": "2002-03-11",
+            "": null,
+            "Purchased": 20000,
+            "Sold": null,
+            "price": 2.715,
+            "Total": "=IF(D15=0,-1*(C15*E15),D15*E15)",
+            "paid": 128450
+        },
+        {
+            "": "2002-03-12",
+            "": null,
+            "Purchased": 20000,
+            "Sold": null,
+            "price": 2.82,
+            "Total": "=IF(D16=0,-1*(C16*E16),D16*E16)",
+            "paid": null
+        },
+        {
+            "": "2002-03-13",
+            "": null,
+            "Purchased": null,
+            "Sold": null,
+            "price": null,
+            "Total": null,
+            "paid": null
+        },
+        {
+            "": "2002-03-14",
+            "": null,
+            "Purchased": null,
+            "Sold": null,
+            "price": null,
+            "Total": null,
+            "paid": null
+        },
+        {
+            "": "2002-03-15",
+            "": null,
+            "Purchased": null,
+            "Sold": null,
+            "price": null,
+            "Total": null,
+            "paid": null
+        },
+        {
+            "": "2002-03-16",
+            "": null,
+            "Purchased": null,
+            "Sold": null,
+            "price": null,
+            "Total": null,
+            "paid": null
+        },
+        {
+            "": "2002-03-17",
+            "": null,
+            "Purchased": null,
+            "Sold": null,
+            "price": null,
+            "Total": null,
+            "paid": null
+        },
+        {
+            "": "2002-03-18",
+            "": null,
+            "Purchased": null,
+            "Sold": null,
+            "price": null,
+            "Total": null,
+            "paid": null
+        },
+        {
+            "": "2002-03-19",
+            "": null,
+            "Purchased": null,
+            "Sold": null,
+            "price": null,
+            "Total": null,
+            "paid": null
+        },
+        {
+            "": "2002-03-20",
+            "": null,
+            "Purchased": null,
+            "Sold": null,
+            "price": null,
+            "Total": null,
+            "paid": null
+        },
+        {
+            "": "2002-03-21",
+            "": null,
+            "Purchased": null,
+            "Sold": null,
+            "price": null,
+            "Total": null,
+            "paid": null
+        },
+        {
+            "": "2002-03-22",
+            "": null,
+            "Purchased": null,
+            "Sold": null,
+            "price": null,
+            "Total": null,
+            "paid": null
+        },
+        {
+            "": "2002-03-23",
+            "": null,
+            "Purchased": null,
+            "Sold": null,
+            "price": null,
+            "Total": null,
+            "paid": null
+        },
+        {
+            "": "2002-03-24",
+            "": null,
+            "Purchased": null,
+            "Sold": null,
+            "price": null,
+            "Total": null,
+            "paid": null
+        },
+        {
+            "": "2002-03-25",
+            "": null,
+            "Purchased": null,
+            "Sold": null,
+            "price": null,
+            "Total": null,
+            "paid": null
+        },
+        {
+            "": "2002-03-26",
+            "": null,
+            "Purchased": null,
+            "Sold": null,
+            "price": null,
+            "Total": null,
+            "paid": null
+        },
+        {
+            "": "2002-03-27",
+            "": null,
+            "Purchased": null,
+            "Sold": null,
+            "price": null,
+            "Total": null,
+            "paid": null
+        },
+        {
+            "": "2002-03-28",
+            "": null,
+            "Purchased": null,
+            "Sold": null,
+            "price": null,
+            "Total": null,
+            "paid": null
+        },
+        {
+            "": "2002-03-29",
+            "": null,
+            "Purchased": null,
+            "Sold": null,
+            "price": null,
+            "Total": null,
+            "paid": null
+        },
+        {
+            "": "2002-03-30",
+            "": null,
+            "Purchased": null,
+            "Sold": null,
+            "price": null,
+            "Total": null,
+            "paid": null
+        },
+        {
+            "": "2002-03-31",
+            "": null,
+            "Purchased": null,
+            "Sold": null,
+            "price": null,
+            "Total": null,
+            "paid": null
+        }
+    ]
+}

@@ -1,0 +1,200 @@
+{
+    "EOL Deals (5/1/2001 - 5/9/2001)": [
+        {
+            "Desk": "EPMI Long Term California",
+            "Total MWH": 655600,
+            "Total Deals": 32
+        },
+        {
+            "Desk": "EPMI Long Term Northwest",
+            "Total MWH": 491200,
+            "Total Deals": 25
+        },
+        {
+            "Desk": "EPMI Long Term Southwest",
+            "Total MWH": 1109075,
+            "Total Deals": 78
+        },
+        {
+            "Desk": "EPMI Short Term California",
+            "Total MWH": 539680,
+            "Total Deals": 483
+        },
+        {
+            "Desk": "EPMI Short Term Northwest",
+            "Total MWH": 128872,
+            "Total Deals": 220
+        },
+        {
+            "Desk": "EPMI Short Term Southwest",
+            "Total MWH": 405744,
+            "Total Deals": 416
+        },
+        {
+            "Desk": "Grand Total",
+            "Total MWH": 3330171,
+            "Total Deals": 1254
+        }
+    ],
+    "EnPower Deals (5/1/2001 - 5/9/2001)": [
+        {
+            "Desk": "EPMI Long Term California",
+            "Total MWH": 980725,
+            "Total Deals": 25
+        },
+        {
+            "Desk": "EPMI Long Term Northwest",
+            "Total MWH": 5595675,
+            "Total Deals": 105
+        },
+        {
+            "Desk": "EPMI Long Term Southwest",
+            "Total MWH": 2365900,
+            "Total Deals": 57
+        },
+        {
+            "Desk": "EPMI Short Term California",
+            "Total MWH": 518262,
+            "Total Deals": 228
+        },
+        {
+            "Desk": "EPMI Short Term Northwest",
+            "Total MWH": 169072,
+            "Total Deals": 116
+        },
+        {
+            "Desk": "EPMI Short Term Southwest",
+            "Total MWH": 593600,
+            "Total Deals": 185
+        },
+        {
+            "Desk": "Grand Total",
+            "Total MWH": 10223234,
+            "Total Deals": 716
+        }
+    ],
+    "EOL Deals (5/9/2001 - 5/9/2001)": [
+        {
+            "Desk": "EPMI Long Term California",
+            "Total MWH": 112000,
+            "Total Deals": 5
+        },
+        {
+            "Desk": "EPMI Long Term Northwest",
+            "Total MWH": 35600,
+            "Total Deals": 4
+        },
+        {
+            "Desk": "EPMI Long Term Southwest",
+            "Total MWH": 304825,
+            "Total Deals": 11
+        },
+        {
+            "Desk": "EPMI Short Term California",
+            "Total MWH": 135800,
+            "Total Deals": 69
+        },
+        {
+            "Desk": "EPMI Short Term Northwest",
+            "Total MWH": 5712,
+            "Total Deals": 15
+        },
+        {
+            "Desk": "EPMI Short Term Southwest",
+            "Total MWH": 45880,
+            "Total Deals": 46
+        },
+        {
+            "Desk": "Grand Total",
+            "Total MWH": 639817,
+            "Total Deals": 150
+        }
+    ],
+    "EnPower Deals (5/9/2001 - 5/9/2001)": [
+        {
+            "Desk": "EPMI Long Term California",
+            "Total MWH": 185000,
+            "Total Deals": 4
+        },
+        {
+            "Desk": "EPMI Long Term Northwest",
+            "Total MWH": 2005675,
+            "Total Deals": 41
+        },
+        {
+            "Desk": "EPMI Long Term Southwest",
+            "Total MWH": 142000,
+            "Total Deals": 8
+        },
+        {
+            "Desk": "EPMI Short Term California",
+            "Total MWH": 154200,
+            "Total Deals": 26
+        },
+        {
+            "Desk": "EPMI Short Term Northwest",
+            "Total MWH": 23400,
+            "Total Deals": 11
+        },
+        {
+            "Desk": "EPMI Short Term Southwest",
+            "Total MWH": 112400,
+            "Total Deals": 34
+        },
+        {
+            "Desk": "Grand Total",
+            "Total MWH": 2622675,
+            "Total Deals": 124
+        }
+    ],
+    "ICE VOLUMES (5/9/2001 - 5/9/2001)": [
+        {
+            "Delivery Point": "Mid-Columbia (Jun-01)",
+            "Total MWH": 10400,
+            "EPMI MWH": 0,
+            "Price": 340
+        },
+        {
+            "Delivery Point": "NP-15 (Bal. Month)",
+            "Total MWH": 6800,
+            "EPMI MWH": 0,
+            "Price": 305
+        },
+        {
+            "Delivery Point": "Palo Verde (Next Day)",
+            "Total MWH": 1600,
+            "EPMI MWH": 0,
+            "Price": 537.5
+        },
+        {
+            "Delivery Point": "Palo Verde (Jun-01)",
+            "Total MWH": 10400,
+            "EPMI MWH": 10400,
+            "Price": 360
+        },
+        {
+            "Delivery Point": "SP-15 (Next Day)",
+            "Total MWH": 2400,
+            "EPMI MWH": 0,
+            "Price": 530
+        },
+        {
+            "Delivery Point": "SP-15 (Bal. Month)",
+            "Total MWH": 6800,
+            "EPMI MWH": 0,
+            "Price": 285
+        },
+        {
+            "Delivery Point": "SP-15 (Next Day Off Peak)",
+            "Total MWH": 200,
+            "EPMI MWH": 0,
+            "Price": 150
+        },
+        {
+            "Delivery Point": "Grand Total",
+            "Total MWH": 38600,
+            "EPMI MWH": 10400,
+            "Price": null
+        }
+    ]
+}

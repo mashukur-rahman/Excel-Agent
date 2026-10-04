@@ -1,0 +1,202 @@
+{
+    "Interstate Pipeline Capacity to California Report": [
+        {
+            "Pipeline/Project": "Transwestern Pipeline Co. Red Rocks Expansion",
+            "Date: Announced (A) Filed (F)": "03/29/01 (F)",
+            "Docket No.": "CP01-115",
+            "Capacity (Mmcf/d)": 150,
+            "Del. Pt.": "Topock, Calpine & Needles",
+            "Estimated Costs (Millions)": 93.3,
+            "Contract Status (Mmcf/d)": 106.7,
+            "Projected In-Service Date": "2002-06-01",
+            "Status/Comments": "Accepted 7/16 Order on 7/19/01.  Filed Affirmative Statement on 7/27/01."
+        },
+        {
+            "Pipeline/Project": "Transwestern Pipeline Co. Sun Devil Expansion",
+            "Date: Announced (A) Filed (F)": "08/08/01 (A)",
+            "Docket No.": "N/A",
+            "Capacity (Mmcf/d)": 780,
+            "Del. Pt.": "Phoenix & CA",
+            "Estimated Costs (Millions)": null,
+            "Contract Status (Mmcf/d)": null,
+            "Projected In-Service Date": "2004-01-01",
+            "Status/Comments": "TW received bids for more than 1.3 Bcf/d of capacity.  Press release issued 9/11/01"
+        },
+        {
+            "Pipeline/Project": "El Paso Line No. 2000",
+            "Date: Announced (A) Filed (F)": "07/31/00 (F)",
+            "Docket No.": "CP00-422-000",
+            "Capacity (Mmcf/d)": 230,
+            "Del. Pt.": "Ehrenberg",
+            "Estimated Costs (Millions)": 153.1,
+            "Contract Status (Mmcf/d)": "None",
+            "Projected In-Service Date": "2001-08-01",
+            "Status/Comments": "Certificate Issued 5/7/01.  On 7/19/01 received approval to clean line."
+        },
+        {
+            "Pipeline/Project": null,
+            "Date: Announced (A) Filed (F)": "03/15/01 (F)",
+            "Docket No.": "CP00-422-001",
+            "Capacity (Mmcf/d)": null,
+            "Del. Pt.": null,
+            "Estimated Costs (Millions)": null,
+            "Contract Status (Mmcf/d)": null,
+            "Projected In-Service Date": null,
+            "Status/Comments": null
+        },
+        {
+            "Pipeline/Project": "PG&E GT NW 2002 Expansion",
+            "Date: Announced (A) Filed (F)": "04/02/0l  (F)",
+            "Docket No.": "CP01-141",
+            "Capacity (Mmcf/d)": 211,
+            "Del. Pt.": "Malin",
+            "Estimated Costs (Millions)": 122,
+            "Contract Status (Mmcf/d)": 200,
+            "Projected In-Service Date": "Ph. I Nov-01; Ph. II Sum. 02",
+            "Status/Comments": "On 10/24/01 FERC agenda.  Rehearing granted--shipper disputes rolled-in rates"
+        },
+        {
+            "Pipeline/Project": "Questar - Southern Trails",
+            "Date: Announced (A) Filed (F)": "01/19/99 (F)",
+            "Docket No.": "CP99-163-000",
+            "Capacity (Mmcf/d)": "East Zone 87.5",
+            "Del. Pt.": "Topock",
+            "Estimated Costs (Millions)": 155,
+            "Contract Status (Mmcf/d)": null,
+            "Projected In-Service Date": "2001-12-01",
+            "Status/Comments": "Received Commission Order 7/28/00.  Updated Env. Plan filed on 7/2/01."
+        },
+        {
+            "Pipeline/Project": null,
+            "Date: Announced (A) Filed (F)": null,
+            "Docket No.": "CP99-163-001",
+            "Capacity (Mmcf/d)": "West Zone 120",
+            "Del. Pt.": null,
+            "Estimated Costs (Millions)": null,
+            "Contract Status (Mmcf/d)": null,
+            "Projected In-Service Date": "2002-07-01",
+            "Status/Comments": null
+        },
+        {
+            "Pipeline/Project": "Kern River 2002",
+            "Date: Announced (A) Filed (F)": "11/15/00 (F)",
+            "Docket No.": "CP01-31-000",
+            "Capacity (Mmcf/d)": 124,
+            "Del. Pt.": "Wheeler Ridge",
+            "Estimated Costs (Millions)": 80,
+            "Contract Status (Mmcf/d)": null,
+            "Projected In-Service Date": "2002-05-01",
+            "Status/Comments": "10/10/01 Notice of Constr. Commencement issued.  On 10/24/01 FERC agenda, Rehearing request by Cust. Group on take-away capacity issue."
+        },
+        {
+            "Pipeline/Project": null,
+            "Date: Announced (A) Filed (F)": "05/11/00 (F)",
+            "Docket No.": "CP01-31-001",
+            "Capacity (Mmcf/d)": null,
+            "Del. Pt.": null,
+            "Estimated Costs (Millions)": null,
+            "Contract Status (Mmcf/d)": null,
+            "Projected In-Service Date": null,
+            "Status/Comments": null
+        },
+        {
+            "Pipeline/Project": "North Baja Pipeline",
+            "Date: Announced (A) Filed (F)": "11/1/00 (F)",
+            "Docket No.": "CP01-22",
+            "Capacity (Mmcf/d)": 500,
+            "Del. Pt.": "Ehrenberg to Ogilby, MX",
+            "Estimated Costs (Millions)": 213,
+            "Contract Status (Mmcf/d)": null,
+            "Projected In-Service Date": "2002-09-01",
+            "Status/Comments": "Shipers filed protest of appl. Amendment to inc. HP and use heavier pipeline stock."
+        },
+        {
+            "Pipeline/Project": "Otay Mesa Gen. Co.",
+            "Date: Announced (A) Filed (F)": "4/6/01 (F)",
+            "Docket No.": "CP01-145",
+            "Capacity (Mmcf/d)": 110,
+            "Del. Pt.": "MX/CA Border",
+            "Estimated Costs (Millions)": "N/A",
+            "Contract Status (Mmcf/d)": null,
+            "Projected In-Service Date": "2002-09-01",
+            "Status/Comments": "FERC issued a Presidential Permit to import gas."
+        },
+        {
+            "Pipeline/Project": "Kern River High Dessert Lateral",
+            "Date: Announced (A) Filed (F)": "7/18/01(F)",
+            "Docket No.": "CP01-405",
+            "Capacity (Mmcf/d)": 282,
+            "Del. Pt.": "Victorville",
+            "Estimated Costs (Millions)": 28.9,
+            "Contract Status (Mmcf/d)": 282,
+            "Projected In-Service Date": "2002-09-01",
+            "Status/Comments": "Kern filed an answer to SWG protest arguing that SWG has not filed its alt. proposal."
+        },
+        {
+            "Pipeline/Project": "Kern River 2003 Expansion",
+            "Date: Announced (A) Filed (F)": "08/01/01 (F)",
+            "Docket No.": "CP01-422",
+            "Capacity (Mmcf/d)": 885,
+            "Del. Pt.": "CA Border",
+            "Estimated Costs (Millions)": "1.26 Billion",
+            "Contract Status (Mmcf/d)": 885,
+            "Projected In-Service Date": "2003-05-01",
+            "Status/Comments": "Joint Notice of Intent to prepare an EIS was issued."
+        },
+        {
+            "Pipeline/Project": "Kern River--Kramer Junction Interconnect",
+            "Date: Announced (A) Filed (F)": "6/15/01 (A)",
+            "Docket No.": "N/A",
+            "Capacity (Mmcf/d)": 500,
+            "Del. Pt.": "Kramer Junc.",
+            "Estimated Costs (Millions)": "N/A",
+            "Contract Status (Mmcf/d)": null,
+            "Projected In-Service Date": "2001-12-01",
+            "Status/Comments": "New meter station if 2002 -2003 expansion shippers move to Kramer Junction Del. Point from Wheeler Ridge."
+        },
+        {
+            "Pipeline/Project": "Kinder-Morgan/ Calpine-Sonoran Pipeline",
+            "Date: Announced (A) Filed (F)": "05/03/01 (A)",
+            "Docket No.": "N/A",
+            "Capacity (Mmcf/d)": "Ph. I  750; Ph II 1000",
+            "Del. Pt.": "Needles",
+            "Estimated Costs (Millions)": "Ph. I  $624; Ph. II  $1.1 billion",
+            "Contract Status (Mmcf/d)": "Ph. I   400; Ph. II  500",
+            "Projected In-Service Date": "Summer 2003; Yet TBD",
+            "Status/Comments": "Open season ended June 1.  Rec'd requests for 1 Bcf in Ph. I and l.5 Bcf in Ph. II."
+        },
+        {
+            "Pipeline/Project": "El Paso  Line 2000 Power-up Expansion",
+            "Date: Announced (A) Filed (F)": "07/09/01(A)",
+            "Docket No.": "N/A",
+            "Capacity (Mmcf/d)": 320,
+            "Del. Pt.": "Ehrenberg",
+            "Estimated Costs (Millions)": "N/A",
+            "Contract Status (Mmcf/d)": "N/A",
+            "Projected In-Service Date": "Mid-2003",
+            "Status/Comments": "Open Season ends Aug. 2."
+        },
+        {
+            "Pipeline/Project": "PG&E GT NW 2003 Expansion",
+            "Date: Announced (A) Filed (F)": "05/07/01 (A)",
+            "Docket No.": "N/A",
+            "Capacity (Mmcf/d)": "300-500",
+            "Del. Pt.": "Malin",
+            "Estimated Costs (Millions)": null,
+            "Contract Status (Mmcf/d)": "N/A",
+            "Projected In-Service Date": "2003-11-01",
+            "Status/Comments": "Open Season ended June 19, 2001.  Rec'd binding agreements for 250MMcf/d."
+        },
+        {
+            "Pipeline/Project": "CIG - Ruby Pipeline",
+            "Date: Announced (A) Filed (F)": "11/19/98 (A)",
+            "Docket No.": "N/A",
+            "Capacity (Mmcf/d)": 750,
+            "Del. Pt.": "Northern Ca. & Wild Goose Storage.",
+            "Estimated Costs (Millions)": "N/A",
+            "Contract Status (Mmcf/d)": null,
+            "Projected In-Service Date": "Late-03",
+            "Status/Comments": "Extended open season ended June 22."
+        }
+    ]
+}

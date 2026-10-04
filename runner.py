@@ -9,7 +9,7 @@ spec = importlib.util.spec_from_file_location(
 agent = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(agent)
 
-src = Path("data/VEnron2_VEnron2_8_1_Book2.xlsx")
+src = Path("data\VEnron2_VEnron2_15_10_STOR9791.xlsx")
 state = agent.run_agent(str(src.resolve()))
 
 out = Path("agent_output") / f"{src.stem}.json"
