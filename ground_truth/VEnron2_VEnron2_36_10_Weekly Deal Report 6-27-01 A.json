@@ -103,7 +103,7 @@
             "Status/ Follow-up": null,
             "Date of Last Contact": null,
             "Completion Date": "Week Total",
-            "Value": "=SUM(M6:M11)"
+            "Value": 225488
         },
         {
             "Deal Type": "Pending:",
@@ -2528,7 +2528,7 @@
             "Prob.(%)": 0.05,
             "Deal Description": "We buy ATM call Zone A or Buy fixed price swap Zone A",
             "Term": "Jun/Jul/Aug",
-            "Size": "160",
+            "Size": 160,
             "Price": "mkt",
             "Status/ Follow-up": "left price on 5/8/01 to Diane Seitz",
             "Date of Last Contact": "2001-05-08",
@@ -2668,7 +2668,7 @@
             "Status/ Follow-up": "Montana Power no longer interested (income from exclusivity agreement retained) -- In process of identifying potential customers/talking to equipment brokers.",
             "Date of Last Contact": null,
             "Completion Date": "Q3",
-            "Value": "=1500000/2"
+            "Value": 750000
         },
         {
             "Deal Type": "Development",
@@ -2849,36 +2849,6 @@
             "Date of Last Contact": null,
             "Completion Date": "Q4",
             "Value": 5000000
-        },
-        {
-            "Deal Type": "*Transacted by the cash desk",
-            "Commercial Lead": null,
-            "Customer": null,
-            "Region": null,
-            "Prob.(%)": null,
-            "Deal Description": null,
-            "Term": null,
-            "Size": null,
-            "Price": null,
-            "Status/ Follow-up": null,
-            "Date of Last Contact": null,
-            "Completion Date": null,
-            "Value": null
-        },
-        {
-            "Deal Type": "~Values listed as estimated gross margin",
-            "Commercial Lead": null,
-            "Customer": null,
-            "Region": null,
-            "Prob.(%)": null,
-            "Deal Description": null,
-            "Term": null,
-            "Size": null,
-            "Price": null,
-            "Status/ Follow-up": null,
-            "Date of Last Contact": null,
-            "Completion Date": null,
-            "Value": null
         }
     ]
 }

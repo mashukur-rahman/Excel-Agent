@@ -1,196 +1,196 @@
 {
-    "Sheet1": [
+    "Supplier: John Hodge - Enron- 713-853-7": [
         {
             "Day": "2001-06-01",
             "Vol.": 2047,
             "Price": 3.92,
-            "Total": "=ROUND((B7*C7),2)"
+            "Total": 8024.24
         },
         {
-            "Day": "=A7+1",
+            "Day": "2001-06-02",
             "Vol.": 2047,
             "Price": 3.92,
-            "Total": "=ROUND((B8*C8),2)"
+            "Total": 8024.24
         },
         {
-            "Day": "=A8+1",
+            "Day": "2001-06-03",
             "Vol.": 2047,
             "Price": 3.92,
-            "Total": "=ROUND((B9*C9),2)"
+            "Total": 8024.24
         },
         {
-            "Day": "=A9+1",
+            "Day": "2001-06-04",
             "Vol.": 2047,
             "Price": 3.92,
-            "Total": "=ROUND((B10*C10),2)"
+            "Total": 8024.24
         },
         {
-            "Day": "=A10+1",
+            "Day": "2001-06-05",
             "Vol.": 2047,
             "Price": 4.18,
-            "Total": "=ROUND((B11*C11),2)"
+            "Total": 8556.46
         },
         {
-            "Day": "=A11+1",
+            "Day": "2001-06-06",
             "Vol.": 2047,
             "Price": 4.11,
-            "Total": "=ROUND((B12*C12),2)"
+            "Total": 8413.17
         },
         {
-            "Day": "=A12+1",
+            "Day": "2001-06-07",
             "Vol.": 0,
             "Price": 0,
-            "Total": "=ROUND((B13*C13),2)"
+            "Total": 0
         },
         {
-            "Day": "=A13+1",
+            "Day": "2001-06-08",
             "Vol.": 0,
             "Price": 0,
-            "Total": "=ROUND((B14*C14),2)"
+            "Total": 0
         },
         {
-            "Day": "=A14+1",
+            "Day": "2001-06-09",
             "Vol.": 0,
             "Price": 0,
-            "Total": "=ROUND((B15*C15),2)"
+            "Total": 0
         },
         {
-            "Day": "=A15+1",
+            "Day": "2001-06-10",
             "Vol.": 0,
             "Price": 0,
-            "Total": "=ROUND((B16*C16),2)"
+            "Total": 0
         },
         {
-            "Day": "=A16+1",
+            "Day": "2001-06-11",
             "Vol.": 0,
             "Price": 0,
-            "Total": "=ROUND((B17*C17),2)"
+            "Total": 0
         },
         {
-            "Day": "=A17+1",
+            "Day": "2001-06-12",
             "Vol.": 0,
             "Price": 0,
-            "Total": "=ROUND((B18*C18),2)"
+            "Total": 0
         },
         {
-            "Day": "=A18+1",
+            "Day": "2001-06-13",
             "Vol.": 0,
             "Price": 0,
-            "Total": "=ROUND((B19*C19),2)"
+            "Total": 0
         },
         {
-            "Day": "=A19+1",
+            "Day": "2001-06-14",
             "Vol.": 0,
             "Price": 0,
-            "Total": "=ROUND((B20*C20),2)"
+            "Total": 0
         },
         {
-            "Day": "=A20+1",
+            "Day": "2001-06-15",
             "Vol.": 0,
             "Price": 0,
-            "Total": "=ROUND((B21*C21),2)"
+            "Total": 0
         },
         {
-            "Day": "=A21+1",
+            "Day": "2001-06-16",
             "Vol.": 0,
             "Price": 0,
-            "Total": "=ROUND((B22*C22),2)"
+            "Total": 0
         },
         {
-            "Day": "=A22+1",
+            "Day": "2001-06-17",
             "Vol.": 0,
             "Price": 0,
-            "Total": "=ROUND((B23*C23),2)"
+            "Total": 0
         },
         {
-            "Day": "=A23+1",
+            "Day": "2001-06-18",
             "Vol.": 0,
             "Price": 0,
-            "Total": "=ROUND((B24*C24),2)"
+            "Total": 0
         },
         {
-            "Day": "=A24+1",
+            "Day": "2001-06-19",
             "Vol.": 0,
             "Price": 0,
-            "Total": "=ROUND((B25*C25),2)"
+            "Total": 0
         },
         {
-            "Day": "=A25+1",
+            "Day": "2001-06-20",
             "Vol.": 0,
             "Price": 0,
-            "Total": "=ROUND((B26*C26),2)"
+            "Total": 0
         },
         {
-            "Day": "=A26+1",
+            "Day": "2001-06-21",
             "Vol.": 0,
             "Price": 0,
-            "Total": "=ROUND((B27*C27),2)"
+            "Total": 0
         },
         {
-            "Day": "=A27+1",
+            "Day": "2001-06-22",
             "Vol.": 0,
             "Price": 0,
-            "Total": "=ROUND((B28*C28),2)"
+            "Total": 0
         },
         {
-            "Day": "=A28+1",
+            "Day": "2001-06-23",
             "Vol.": 0,
             "Price": 0,
-            "Total": "=ROUND((B29*C29),2)"
+            "Total": 0
         },
         {
-            "Day": "=A29+1",
+            "Day": "2001-06-24",
             "Vol.": 0,
             "Price": 0,
-            "Total": "=ROUND((B30*C30),2)"
+            "Total": 0
         },
         {
-            "Day": "=A30+1",
+            "Day": "2001-06-25",
             "Vol.": 0,
             "Price": 0,
-            "Total": "=ROUND((B31*C31),2)"
+            "Total": 0
         },
         {
-            "Day": "=A31+1",
+            "Day": "2001-06-26",
             "Vol.": 0,
             "Price": 0,
-            "Total": "=ROUND((B32*C32),2)"
+            "Total": 0
         },
         {
-            "Day": "=A32+1",
+            "Day": "2001-06-27",
             "Vol.": 0,
             "Price": 0,
-            "Total": "=ROUND((B33*C33),2)"
+            "Total": 0
         },
         {
-            "Day": "=A33+1",
+            "Day": "2001-06-28",
             "Vol.": 0,
             "Price": 0,
-            "Total": "=ROUND((B34*C34),2)"
+            "Total": 0
         },
         {
-            "Day": "=A34+1",
+            "Day": "2001-06-29",
             "Vol.": 0,
             "Price": 0,
-            "Total": "=ROUND((B35*C35),2)"
+            "Total": 0
         },
         {
-            "Day": "=A35+1",
+            "Day": "2001-06-30",
             "Vol.": 0,
             "Price": 0,
-            "Total": "=ROUND((B36*C36),2)"
+            "Total": 0
         },
         {
             "Day": null,
             "Vol.": 0,
             "Price": null,
-            "Total": "=ROUND((B37*C37),2)"
+            "Total": 0
         },
         {
             "Day": null,
-            "Vol.": "=SUM(B7:B37)",
+            "Vol.": 12282,
             "Price": null,
-            "Total": "=SUM(D7:D37)"
+            "Total": 49066.59
         }
     ]
 }

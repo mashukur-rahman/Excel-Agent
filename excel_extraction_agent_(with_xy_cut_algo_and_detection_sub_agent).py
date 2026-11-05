@@ -12,10 +12,12 @@ Extracts all tables from a messy Excel workbook into structured JSON using:
 import os
 import re
 import json
+import math
 import signal
 import logging
 import tempfile
 from collections import Counter
+from datetime import date, datetime
 from typing import TypedDict
 
 import numpy as np
@@ -1309,6 +1311,40 @@ def materialize_unmerged(file_path: str) -> str:
     return tmp_path
 
 
+def _json_safe(value):
+    """Make an extraction result safe for json.dumps.
+
+    Generated code often returns datetime, pandas.Timestamp, and numpy scalars.
+    """
+    if isinstance(value, dict):
+        return {str(k): _json_safe(v) for k, v in value.items()}
+    if isinstance(value, (list, tuple)):
+        return [_json_safe(v) for v in value]
+    if isinstance(value, (pd.Timestamp, datetime)):
+        if pd.isna(value):
+            return None
+        if value.hour == 0 and value.minute == 0 and value.second == 0:
+            return value.strftime("%Y-%m-%d")
+        return value.strftime("%Y-%m-%d %H:%M:%S")
+    if isinstance(value, date):
+        return value.isoformat()
+    if isinstance(value, (np.integer,)):
+        return int(value)
+    if isinstance(value, (np.floating, float)):
+        fv = float(value)
+        if math.isnan(fv):
+            return None
+        return int(fv) if fv.is_integer() else fv
+    if isinstance(value, (np.bool_,)):
+        return bool(value)
+    try:
+        if pd.isna(value):
+            return None
+    except (TypeError, ValueError):
+        pass
+    return value
+
+
 def execute_code_node(state: AgentState) -> dict:
     log.info("── EXECUTE CODE ─────────────────────────")
     code = state["generated_code"]
@@ -1330,6 +1366,7 @@ def execute_code_node(state: AgentState) -> dict:
                                              "hasattr": hasattr, "getattr": getattr,
                                              "max": max, "min": min, "sum": sum,
                                              "abs": abs, "round": round,
+                                             "any": any, "all": all,
                                              "__import__": __import__}}
 
     # Set execution timeout (Unix only; Windows / non-main threads have no SIGALRM)
@@ -1348,7 +1385,7 @@ def execute_code_node(state: AgentState) -> dict:
         extract_all = namespace.get("extract_all")
         if extract_all is None:
             raise NameError("extract_all() function not defined in generated code.")
-        result = extract_all(working_path)
+        result = _json_safe(extract_all(working_path))
         log.info("Execution succeeded. Tables returned: %s", list(result.keys()))
         return {"result": result, "errors": []}
     except Exception as exc:
