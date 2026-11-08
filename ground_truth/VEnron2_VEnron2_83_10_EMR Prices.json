@@ -1,0 +1,268 @@
+{
+    "Sheet1": [
+        {
+            "Region": "NW/N. Rockies",
+            "Delivery Date": "2001-12-27",
+            "Peak > Low": 23,
+            "Peak > High": 25,
+            "Off-Peak > Low": 19,
+            "Off-Peak > High": 21
+        },
+        {
+            "Region": "Mid-Columbia",
+            "Delivery Date": "2001-12-27",
+            "Peak > Low": 23,
+            "Peak > High": 25,
+            "Off-Peak > Low": 19,
+            "Off-Peak > High": 21
+        },
+        {
+            "Region": "COB",
+            "Delivery Date": "2001-12-27",
+            "Peak > Low": 23.25,
+            "Peak > High": 27,
+            "Off-Peak > Low": 18,
+            "Off-Peak > High": 19
+        },
+        {
+            "Region": "N. California",
+            "Delivery Date": "2001-12-27",
+            "Peak > Low": 27,
+            "Peak > High": 28,
+            "Off-Peak > Low": 18.5,
+            "Off-Peak > High": 19.5
+        },
+        {
+            "Region": "Midway/Sylmar",
+            "Delivery Date": "2001-12-27",
+            "Peak > Low": "NA",
+            "Peak > High": "NA",
+            "Off-Peak > Low": "NA",
+            "Off-Peak > High": "NA"
+        },
+        {
+            "Region": "S. California",
+            "Delivery Date": "2001-12-27",
+            "Peak > Low": 27,
+            "Peak > High": 30.5,
+            "Off-Peak > Low": 13.6,
+            "Off-Peak > High": 16.75
+        },
+        {
+            "Region": "Mead",
+            "Delivery Date": "2001-12-27",
+            "Peak > Low": 27,
+            "Peak > High": 29,
+            "Off-Peak > Low": 16,
+            "Off-Peak > High": 18
+        },
+        {
+            "Region": "Palo Verde",
+            "Delivery Date": "2001-12-27",
+            "Peak > Low": 26,
+            "Peak > High": 30,
+            "Off-Peak > Low": 15.25,
+            "Off-Peak > High": 18.25
+        },
+        {
+            "Region": "Inland SW",
+            "Delivery Date": "2001-12-27",
+            "Peak > Low": 26,
+            "Peak > High": 30,
+            "Off-Peak > Low": 15.25,
+            "Off-Peak > High": 18.25
+        },
+        {
+            "Region": "4-Corners",
+            "Delivery Date": "2001-12-27",
+            "Peak > Low": 26,
+            "Peak > High": 28,
+            "Off-Peak > Low": 15,
+            "Off-Peak > High": 18
+        },
+        {
+            "Region": "Central Rockies",
+            "Delivery Date": "2001-12-27",
+            "Peak > Low": 22,
+            "Peak > High": 26,
+            "Off-Peak > Low": 12.5,
+            "Off-Peak > High": 14.5
+        },
+        {
+            "Region": "NW/N. Rockies",
+            "Delivery Date": "2001-12-28",
+            "Peak > Low": 23,
+            "Peak > High": 25,
+            "Off-Peak > Low": 19,
+            "Off-Peak > High": 21
+        },
+        {
+            "Region": "Mid-Columbia",
+            "Delivery Date": "2001-12-28",
+            "Peak > Low": 23,
+            "Peak > High": 25,
+            "Off-Peak > Low": 19,
+            "Off-Peak > High": 21
+        },
+        {
+            "Region": "COB",
+            "Delivery Date": "2001-12-28",
+            "Peak > Low": 23.25,
+            "Peak > High": 27,
+            "Off-Peak > Low": 18,
+            "Off-Peak > High": 19
+        },
+        {
+            "Region": "N. California",
+            "Delivery Date": "2001-12-28",
+            "Peak > Low": 27,
+            "Peak > High": 28,
+            "Off-Peak > Low": 18.5,
+            "Off-Peak > High": 19.5
+        },
+        {
+            "Region": "Midway/Sylmar",
+            "Delivery Date": "2001-12-28",
+            "Peak > Low": "NA",
+            "Peak > High": "NA",
+            "Off-Peak > Low": "NA",
+            "Off-Peak > High": "NA"
+        },
+        {
+            "Region": "S. California",
+            "Delivery Date": "2001-12-28",
+            "Peak > Low": 27,
+            "Peak > High": 30.5,
+            "Off-Peak > Low": 13.6,
+            "Off-Peak > High": 16.75
+        },
+        {
+            "Region": "Mead",
+            "Delivery Date": "2001-12-28",
+            "Peak > Low": 27,
+            "Peak > High": 29,
+            "Off-Peak > Low": 16,
+            "Off-Peak > High": 18
+        },
+        {
+            "Region": "Palo Verde",
+            "Delivery Date": "2001-12-28",
+            "Peak > Low": 26,
+            "Peak > High": 30,
+            "Off-Peak > Low": 15.25,
+            "Off-Peak > High": 18.25
+        },
+        {
+            "Region": "Inland SW",
+            "Delivery Date": "2001-12-28",
+            "Peak > Low": 26,
+            "Peak > High": 30,
+            "Off-Peak > Low": 15.25,
+            "Off-Peak > High": 18.25
+        },
+        {
+            "Region": "4-Corners",
+            "Delivery Date": "2001-12-28",
+            "Peak > Low": 26,
+            "Peak > High": 28,
+            "Off-Peak > Low": 15,
+            "Off-Peak > High": 18
+        },
+        {
+            "Region": "Central Rockies",
+            "Delivery Date": "2001-12-28",
+            "Peak > Low": 22,
+            "Peak > High": 26,
+            "Off-Peak > Low": 12.5,
+            "Off-Peak > High": 14.5
+        },
+        {
+            "Region": "NW/N. Rockies",
+            "Delivery Date": "2001-12-29",
+            "Peak > Low": 23,
+            "Peak > High": 25,
+            "Off-Peak > Low": 19,
+            "Off-Peak > High": 21
+        },
+        {
+            "Region": "Mid-Columbia",
+            "Delivery Date": "2001-12-29",
+            "Peak > Low": 23,
+            "Peak > High": 25,
+            "Off-Peak > Low": 19,
+            "Off-Peak > High": 21
+        },
+        {
+            "Region": "COB",
+            "Delivery Date": "2001-12-29",
+            "Peak > Low": 23.25,
+            "Peak > High": 27,
+            "Off-Peak > Low": 18,
+            "Off-Peak > High": 19
+        },
+        {
+            "Region": "N. California",
+            "Delivery Date": "2001-12-29",
+            "Peak > Low": 27,
+            "Peak > High": 28,
+            "Off-Peak > Low": 18.5,
+            "Off-Peak > High": 19.5
+        },
+        {
+            "Region": "Midway/Sylmar",
+            "Delivery Date": "2001-12-29",
+            "Peak > Low": "NA",
+            "Peak > High": "NA",
+            "Off-Peak > Low": "NA",
+            "Off-Peak > High": "NA"
+        },
+        {
+            "Region": "S. California",
+            "Delivery Date": "2001-12-29",
+            "Peak > Low": 27,
+            "Peak > High": 30.5,
+            "Off-Peak > Low": 13.6,
+            "Off-Peak > High": 16.75
+        },
+        {
+            "Region": "Mead",
+            "Delivery Date": "2001-12-29",
+            "Peak > Low": 27,
+            "Peak > High": 29,
+            "Off-Peak > Low": 16,
+            "Off-Peak > High": 18
+        },
+        {
+            "Region": "Palo Verde",
+            "Delivery Date": "2001-12-29",
+            "Peak > Low": 26,
+            "Peak > High": 30,
+            "Off-Peak > Low": 15.25,
+            "Off-Peak > High": 18.25
+        },
+        {
+            "Region": "Inland SW",
+            "Delivery Date": "2001-12-29",
+            "Peak > Low": 26,
+            "Peak > High": 30,
+            "Off-Peak > Low": 15.25,
+            "Off-Peak > High": 18.25
+        },
+        {
+            "Region": "4-Corners",
+            "Delivery Date": "2001-12-29",
+            "Peak > Low": 26,
+            "Peak > High": 28,
+            "Off-Peak > Low": 15,
+            "Off-Peak > High": 18
+        },
+        {
+            "Region": "Central Rockies",
+            "Delivery Date": "2001-12-29",
+            "Peak > Low": 22,
+            "Peak > High": 26,
+            "Off-Peak > Low": 12.5,
+            "Off-Peak > High": 14.5
+        }
+    ]
+}

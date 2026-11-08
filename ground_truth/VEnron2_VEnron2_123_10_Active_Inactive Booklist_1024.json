@@ -1,0 +1,782 @@
+{
+    "Active Books without Post Id's": [
+        {
+            "Post ID": null,
+            "Book ID": "PWR-NG-ERCT-OPT-GDI",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US POWER EAST",
+            "Admin.": "ADAHLKE",
+            "Position": "N",
+            "Explanations": "Books created on 10/24, should be inactive.  Attribute issues. No positions exist.",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "PWR-NG-ERCT-OPT-GDL",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US POWER EAST",
+            "Admin.": "ADAHLKE",
+            "Position": "N",
+            "Explanations": "Books created on 10/24, should be inactive.  Attribute issues. No positions exist.",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "PWR-PJM-GAS-MTM-GDI",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US POWER EAST",
+            "Admin.": "CEVANS",
+            "Position": "N",
+            "Explanations": "Books created on 10/24, should be inactive.  Attribute issues. No positions exist.",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "PWR-PJM-GAS-MTM-GDL",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US POWER EAST",
+            "Admin.": "CEVANS",
+            "Position": "N",
+            "Explanations": "Books created on 10/24, should be inactive.  Attribute issues. No positions exist.",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "UKCASH",
+            "Status": "ACTIVE",
+            "Trade Grp.": "UK POWER",
+            "Admin.": "UNKNOWN",
+            "Position": "N",
+            "Explanations": "File in late.",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "UKTERM",
+            "Status": "ACTIVE",
+            "Trade Grp.": "UK POWER",
+            "Admin.": "UNKNOWN",
+            "Position": "N",
+            "Explanations": "File in late.",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        }
+    ],
+    "NOT EXCEPTIONS": [
+        {
+            "Post ID": null,
+            "Book ID": "OILSPEC-SO2-INV-PRC",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US GLOBAL PROD",
+            "Admin.": "JBENNET1",
+            "Position": "N",
+            "Explanations": "Book has no forward positions, as a result, there are no post ids.",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "STEEL-EUROPE-PRC",
+            "Status": "ACTIVE",
+            "Trade Grp.": "EURO STEEL",
+            "Admin.": "JLATHAM",
+            "Position": "N",
+            "Explanations": "This is an Accrual Book that only has one position that is a MTM test run on.  It is not officialized each day.",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "BRIDGE-ASSETS-BAS",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US BRIDGELINE",
+            "Admin.": "UNKNOWN",
+            "Position": "N",
+            "Explanations": "Pass-through book that is not officialized but needs to remain Active",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "CR-AG-EES-RP-XL-PRC",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US EES POWER",
+            "Admin.": "JJACKSON",
+            "Position": "N",
+            "Explanations": "Book will be loaded by 9am.",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "FX-ARS",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "FX-AUD",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "FX-BEF",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "FX-BRL",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "FX-CAD",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "FX-CHF",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "FX-COP",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "FX-DEM",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "FX-DKK",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "FX-EUR",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "FX-FIM",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "FX-GBP",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "FX-HKD",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "FX-INR",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "FX-ITL",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "FX-JPY",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "FX-MXN",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "FX-NLG",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "FX-NOK",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "FX-SEK",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "FX-SGD",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "FX-THB",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "FX-ZAR",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "IR-AUD",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "IR-CAD",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "IR-CHF",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "IR-EUR",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "IR-GBP",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "IR-NOK",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "IR-SEK",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "IR-USD",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "NET-FX-AUD",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "NET-FX-BRL",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "NET-FX-CAD",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "NET-FX-CHF",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "NET-FX-DKK",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "NET-FX-EUR",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "NET-FX-GBP",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "NET-FX-JPY",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "NET-FX-MXN",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "NET-FX-NLG",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "NET-FX-NOK",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "NET-FX-SEK",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "NET-FX-USD",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "NET-IR-CAD",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "NET-IR-EUR",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "NET-IR-GBP",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "NET-IR-JPY",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "NET-IR-NOK",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "NET-IR-SEK",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "NET-IR-USD",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "NET-IRFXCASH-AUD",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "NET-IRFXCASH-CAD",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "NET-IRFXCASH-CHF",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "NET-IRFXCASH-EUR",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "NET-IRFXCASH-GBP",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "NET-IRFXCASH-NOK",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "NET-IRFXCASH-SEK",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        },
+        {
+            "Post ID": null,
+            "Book ID": "NET-IRFXCASH-USD",
+            "Status": "ACTIVE",
+            "Trade Grp.": "US FINANCIAL",
+            "Admin.": "CCARRI1",
+            "Position": "N",
+            "Explanations": "Books will not have Post ID's",
+            "EXCEPTIONS": null,
+            "RESOLUTION/CURRENT STATUS": null
+        }
+    ],
+    "OPEN ISSUES FROM 10/22/01": [
+        {
+            "Book ID": "EAF-AUS-PRC",
+            "Explanation": null,
+            "Status": "Done.  Austrialia Hierachy setup in BU and CM portfolios in Risktrac."
+        },
+        {
+            "Book ID": "EAF-AUS-SRA-PRC",
+            "Explanation": null,
+            "Status": "Done.  Austrialia Hierachy setup in BU and CM portfolios in Risktrac."
+        }
+    ],
+    "PENDING ISSUES FROM CREDIT LIST  10/22/01": [
+        {
+            "NONE": null
+        }
+    ]
+}

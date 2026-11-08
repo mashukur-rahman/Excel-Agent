@@ -1,6 +1,17 @@
 {
     "Enron Americas Position Report": [
         {
+            "Category": "Power [MWh 000's]",
+            "Power West > Wholesale": null,
+            "Power West > Retail": null,
+            "Power East > Wholesale": null,
+            "Power East > Retail": null,
+            "Arnold": null,
+            "REST OF GAS FLOOR": null,
+            "Cross Commodity": null,
+            "TOTAL": null
+        },
+        {
             "Category": "Peak",
             "Power West > Wholesale": 11943.70377,
             "Power West > Retail": -1977.82693,
@@ -8,7 +19,7 @@
             "Power East > Retail": -108.26063,
             "Arnold": 0,
             "REST OF GAS FLOOR": 0,
-            "Cross > Commodity": 103.39544,
+            "Cross Commodity": 103.39544,
             "TOTAL": 13412.49626
         },
         {
@@ -19,7 +30,7 @@
             "Power East > Retail": -3291.63975,
             "Arnold": 0,
             "REST OF GAS FLOOR": 0,
-            "Cross > Commodity": 0,
+            "Cross Commodity": 0,
             "TOTAL": 5679.28446
         },
         {
@@ -30,7 +41,7 @@
             "Power East > Retail": -3399.90038,
             "Arnold": 0,
             "REST OF GAS FLOOR": 0,
-            "Cross > Commodity": 103.39544,
+            "Cross Commodity": 103.39544,
             "TOTAL": 19091.78072
         },
         {
@@ -41,7 +52,7 @@
             "Power East > Retail": 346.99,
             "Arnold": -22359,
             "REST OF GAS FLOOR": -12013.42,
-            "Cross > Commodity": -20278,
+            "Cross Commodity": -20278,
             "TOTAL": -78479.75
         },
         {
@@ -52,7 +63,7 @@
             "Power East > Retail": 0,
             "Arnold": 0,
             "REST OF GAS FLOOR": 0,
-            "Cross > Commodity": 0,
+            "Cross Commodity": 0,
             "TOTAL": 1.28612119
         },
         {
@@ -63,7 +74,7 @@
             "Power East > Retail": 0,
             "Arnold": 0.059907,
             "REST OF GAS FLOOR": -0.000514,
-            "Cross > Commodity": 0,
+            "Cross Commodity": 0,
             "TOTAL": 0.059393
         }
     ]

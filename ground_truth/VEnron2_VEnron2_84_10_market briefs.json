@@ -1,0 +1,186 @@
+{
+    "Market Brief": [
+        {
+            "Stocks": "DJIA",
+            "Close": 11070.24,
+            "Change": -105.6,
+            "% Change": -0.0094489541725723
+        },
+        {
+            "Stocks": "DJ 15 Util.",
+            "Close": 372.65,
+            "Change": -9.06,
+            "% Change": -0.0237352964292264
+        },
+        {
+            "Stocks": "NASDAQ",
+            "Close": 2217.73,
+            "Change": -15.9299999999998,
+            "% Change": -0.00713179266316263
+        },
+        {
+            "Stocks": "S&P 500",
+            "Close": 1270.03,
+            "Change": -13.54,
+            "% Change": -0.0105487040052354
+        }
+    ],
+    "Market Vols": [
+        {
+            "Market Vols": "AMEX (000)",
+            "Close": 111256,
+            "Change": -7350,
+            "% Change": -0.0619698834797565
+        },
+        {
+            "Market Vols": "NASDAQ (000)",
+            "Close": 1772162,
+            "Change": -70677,
+            "% Change": -0.0383522380414133
+        },
+        {
+            "Market Vols": "NYSE (000)",
+            "Close": 1062316,
+            "Change": -53401,
+            "% Change": -0.0478624955970018
+        }
+    ],
+    "Commodities": [
+        {
+            "Commodities": "Crude Oil (Jul)",
+            "Close": 27.72,
+            "Change": -0.52,
+            "% Change": -0.018413597733711
+        },
+        {
+            "Commodities": "Heating Oil (Jul)",
+            "Close": 0.7664,
+            "Change": -0.00309999999999999,
+            "% Change": -0.00402858999350226
+        },
+        {
+            "Commodities": "Nat. Gas (Henry)",
+            "Close": 3.801,
+            "Change": -0.0909999999999998,
+            "% Change": -0.0233812949640287
+        },
+        {
+            "Commodities": "Palo Verde (Jul)",
+            "Close": 173,
+            "Change": -49,
+            "% Change": -0.220720720720721
+        },
+        {
+            "Commodities": "COB (Jul)",
+            "Close": 160,
+            "Change": -45,
+            "% Change": -0.219512195121951
+        },
+        {
+            "Commodities": "PJM (Jul)",
+            "Close": 76.5,
+            "Change": -5.5,
+            "% Change": -0.0670731707317073
+        }
+    ],
+    "Dollar US $": [
+        {
+            "Dollar US $": "Australia $",
+            "Close": 1.937,
+            "Change": -0.026,
+            "% Change": -0.0132450331125828
+        },
+        {
+            "Dollar US $": "Canada $",
+            "Close": 1.525,
+            "Change": -0.00500000000000012,
+            "% Change": -0.00326797385620923
+        },
+        {
+            "Dollar US $": "Germany Dmark",
+            "Close": 2.306,
+            "Change": 0.0110000000000001,
+            "% Change": 0.00479302832244014
+        },
+        {
+            "Dollar US $": "Euro",
+            "Close": 0.8474,
+            "Change": -0.00659999999999994,
+            "% Change": -0.00772833723653389
+        },
+        {
+            "Dollar US $": "Japan ¥en",
+            "Close": 120.4,
+            "Change": 0,
+            "% Change": 0
+        },
+        {
+            "Dollar US $": "Mexico NP",
+            "Close": 9.12,
+            "Change": -0.0200000000000014,
+            "% Change": -0.00218818380743997
+        },
+        {
+            "Dollar US $": "UK Pound",
+            "Close": 0.7184,
+            "Change": 0.01,
+            "% Change": 0.0141163184641446
+        }
+    ],
+    "Foreign Indices": [
+        {
+            "Foreign Indices": "Arg MerVal",
+            "Close": 439.19,
+            "Change": -3.70999999999998,
+            "% Change": -0.00837660871528557
+        },
+        {
+            "Foreign Indices": "Austr All Ord.",
+            "Close": 3355.2,
+            "Change": 0.699999999999818,
+            "% Change": 0.000208674914294177
+        },
+        {
+            "Foreign Indices": "Braz Bovespa",
+            "Close": 15328.83,
+            "Change": -65.9899999999998,
+            "% Change": -0.00428650676006603
+        },
+        {
+            "Foreign Indices": "Can TSE 300",
+            "Close": 8194.39,
+            "Change": -64.4300000000003,
+            "% Change": -0.00780135661026639
+        },
+        {
+            "Foreign Indices": "Germany DAX",
+            "Close": 6192.44,
+            "Change": -49.6900000000005,
+            "% Change": -0.00796042376560573
+        },
+        {
+            "Foreign Indices": "HK HangSeng",
+            "Close": 13253.39,
+            "Change": 0,
+            "% Change": 0
+        },
+        {
+            "Foreign Indices": "Japan Nikkei 225",
+            "Close": 13174.84,
+            "Change": -16.1700000000001,
+            "% Change": -0.00122583486783803
+        },
+        {
+            "Foreign Indices": "Mexico IPC",
+            "Close": 6790.98,
+            "Change": 118.629999999999,
+            "% Change": 0.0177793431099986
+        },
+        {
+            "Foreign Indices": "UK FTSE 100",
+            "Close": 5901.5,
+            "Change": -21,
+            "% Change": -0.00354579991557619
+        }
+    ]
+}
