@@ -1,0 +1,164 @@
+{
+    "SCS  OPTION  DATA": [
+        {
+            "TICKER": "HU H2",
+            "STRIKE": 58,
+            "STR BID": 500,
+            "STR ASK": 600,
+            "B VOL": 46.2,
+            "A VOL": 55.5,
+            "M STD/DAY": 1.85,
+            "WHEN": "2002-02-05 10:21:00"
+        },
+        {
+            "TICKER": "HU J2",
+            "STRIKE": 65,
+            "STR BID": 830,
+            "STR ASK": 930,
+            "B VOL": 44.4,
+            "A VOL": 49.7,
+            "M STD/DAY": 1.92,
+            "WHEN": "2002-02-05 10:21:00"
+        },
+        {
+            "TICKER": "HU K2",
+            "STRIKE": 66,
+            "STR BID": 1050,
+            "STR ASK": 1150,
+            "B VOL": 43.3,
+            "A VOL": 47.4,
+            "M STD/DAY": 1.88,
+            "WHEN": "2002-02-05 10:21:00"
+        },
+        {
+            "TICKER": "HU M2",
+            "STRIKE": 66,
+            "STR BID": 1210,
+            "STR ASK": 1310,
+            "B VOL": 42.1,
+            "A VOL": 45.6,
+            "M STD/DAY": 1.82,
+            "WHEN": "2002-02-05 10:21:00"
+        },
+        {
+            "TICKER": "HU N2",
+            "STRIKE": 64,
+            "STR BID": 1280,
+            "STR ASK": 1380,
+            "B VOL": 41.2,
+            "A VOL": 44.4,
+            "M STD/DAY": 1.72,
+            "WHEN": "2002-02-05 10:21:00"
+        },
+        {
+            "TICKER": "HU Q2",
+            "STRIKE": 64,
+            "STR BID": 1325,
+            "STR ASK": 1425,
+            "B VOL": 38.7,
+            "A VOL": 41.7,
+            "M STD/DAY": 1.62,
+            "WHEN": "2002-02-05 10:21:00"
+        },
+        {
+            "TICKER": "HU U2",
+            "STRIKE": 62,
+            "STR BID": 1350,
+            "STR ASK": 1450,
+            "B VOL": 37.6,
+            "A VOL": 40.4,
+            "M STD/DAY": 1.52,
+            "WHEN": "2002-02-05 10:21:00"
+        },
+        {
+            "TICKER": "HU V2",
+            "STRIKE": 60,
+            "STR BID": 1300,
+            "STR ASK": 1425,
+            "B VOL": 35.1,
+            "A VOL": 38.5,
+            "M STD/DAY": 1.39,
+            "WHEN": "2002-02-05 10:21:00"
+        },
+        {
+            "TICKER": "HU X2",
+            "STRIKE": 59,
+            "STR BID": 1300,
+            "STR ASK": 1450,
+            "B VOL": 33.5,
+            "A VOL": 37.4,
+            "M STD/DAY": 1.31,
+            "WHEN": "2002-02-05 10:21:00"
+        },
+        {
+            "TICKER": "HU Z2",
+            "STRIKE": 59,
+            "STR BID": 1300,
+            "STR ASK": 1450,
+            "B VOL": 32,
+            "A VOL": 35.7,
+            "M STD/DAY": 1.26,
+            "WHEN": "2002-02-05 10:21:00"
+        },
+        {
+            "TICKER": "HU F3",
+            "STRIKE": 59,
+            "STR BID": 1300,
+            "STR ASK": 1450,
+            "B VOL": 30.6,
+            "A VOL": 34.2,
+            "M STD/DAY": 1.2,
+            "WHEN": "2002-02-05 10:21:00"
+        },
+        {
+            "TICKER": "HU G3",
+            "STRIKE": null,
+            "STR BID": null,
+            "STR ASK": null,
+            "B VOL": null,
+            "A VOL": null,
+            "M STD/DAY": 1.26,
+            "WHEN": "2001-08-20 15:44:00"
+        },
+        {
+            "TICKER": "HU H3",
+            "STRIKE": null,
+            "STR BID": null,
+            "STR ASK": null,
+            "B VOL": null,
+            "A VOL": null,
+            "M STD/DAY": null,
+            "WHEN": null
+        },
+        {
+            "TICKER": "HU J3",
+            "STRIKE": null,
+            "STR BID": null,
+            "STR ASK": null,
+            "B VOL": null,
+            "A VOL": null,
+            "M STD/DAY": null,
+            "WHEN": null
+        },
+        {
+            "TICKER": "HU K3",
+            "STRIKE": null,
+            "STR BID": null,
+            "STR ASK": null,
+            "B VOL": null,
+            "A VOL": null,
+            "M STD/DAY": 0.56,
+            "WHEN": "2001-07-19 17:15:00"
+        },
+        {
+            "TICKER": "HU M3",
+            "STRIKE": null,
+            "STR BID": null,
+            "STR ASK": null,
+            "B VOL": null,
+            "A VOL": null,
+            "M STD/DAY": null,
+            "WHEN": null
+        }
+    ]
+}

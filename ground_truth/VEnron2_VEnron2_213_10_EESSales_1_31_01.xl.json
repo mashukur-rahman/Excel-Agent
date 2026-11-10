@@ -1,0 +1,533 @@
+{
+    "NP15": [
+        {
+            "Hour": 1,
+            "Fixed": -529.75,
+            "PX Index": 42.35,
+            "DJ Index": 17,
+            "Load": 498.76
+        },
+        {
+            "Hour": 2,
+            "Fixed": -528.16,
+            "PX Index": 15.35,
+            "DJ Index": 17,
+            "Load": 483.51
+        },
+        {
+            "Hour": 3,
+            "Fixed": -528.95,
+            "PX Index": 3.35,
+            "DJ Index": 17,
+            "Load": 475.58
+        },
+        {
+            "Hour": 4,
+            "Fixed": -526.96,
+            "PX Index": 7.35,
+            "DJ Index": 17,
+            "Load": 477.53
+        },
+        {
+            "Hour": 5,
+            "Fixed": -496.3,
+            "PX Index": 37.35,
+            "DJ Index": 17,
+            "Load": 493.33
+        },
+        {
+            "Hour": 6,
+            "Fixed": -395.73,
+            "PX Index": 118.36,
+            "DJ Index": 17,
+            "Load": 539.11
+        },
+        {
+            "Hour": 7,
+            "Fixed": -416.49,
+            "PX Index": 25,
+            "DJ Index": 17,
+            "Load": 416.51
+        },
+        {
+            "Hour": 8,
+            "Fixed": -380.32,
+            "PX Index": 88,
+            "DJ Index": 17,
+            "Load": 451.32
+        },
+        {
+            "Hour": 9,
+            "Fixed": -327.54,
+            "PX Index": 132,
+            "DJ Index": 17,
+            "Load": 473.06
+        },
+        {
+            "Hour": 10,
+            "Fixed": -300.76,
+            "PX Index": 156,
+            "DJ Index": 17,
+            "Load": 485.32
+        },
+        {
+            "Hour": 11,
+            "Fixed": -288.27,
+            "PX Index": 166,
+            "DJ Index": 17,
+            "Load": 488.03
+        },
+        {
+            "Hour": 12,
+            "Fixed": -284.36,
+            "PX Index": 171,
+            "DJ Index": 17,
+            "Load": 489.79
+        },
+        {
+            "Hour": 13,
+            "Fixed": -280.9,
+            "PX Index": 173,
+            "DJ Index": 17,
+            "Load": 490.39
+        },
+        {
+            "Hour": 14,
+            "Fixed": -283.24,
+            "PX Index": 171,
+            "DJ Index": 17,
+            "Load": 487.83
+        },
+        {
+            "Hour": 15,
+            "Fixed": -286.44,
+            "PX Index": 164,
+            "DJ Index": 17,
+            "Load": 481.25
+        },
+        {
+            "Hour": 16,
+            "Fixed": -294.94,
+            "PX Index": 148,
+            "DJ Index": 17,
+            "Load": 472.54
+        },
+        {
+            "Hour": 17,
+            "Fixed": -301.73,
+            "PX Index": 139,
+            "DJ Index": 17,
+            "Load": 464.99
+        },
+        {
+            "Hour": 18,
+            "Fixed": -298.1,
+            "PX Index": 150,
+            "DJ Index": 17,
+            "Load": 463.1
+        },
+        {
+            "Hour": 19,
+            "Fixed": -313.58,
+            "PX Index": 111,
+            "DJ Index": 17,
+            "Load": 447.58
+        },
+        {
+            "Hour": 20,
+            "Fixed": -333.04,
+            "PX Index": 76,
+            "DJ Index": 17,
+            "Load": 424.04
+        },
+        {
+            "Hour": 21,
+            "Fixed": -345.07,
+            "PX Index": 54,
+            "DJ Index": 17,
+            "Load": 416.07
+        },
+        {
+            "Hour": 22,
+            "Fixed": -368.95,
+            "PX Index": 7,
+            "DJ Index": 17,
+            "Load": 392.95
+        },
+        {
+            "Hour": 23,
+            "Fixed": -389.84,
+            "PX Index": 140,
+            "DJ Index": 17,
+            "Load": 543.84
+        },
+        {
+            "Hour": 24,
+            "Fixed": -411.63,
+            "PX Index": 78.35,
+            "DJ Index": 17,
+            "Load": 523.98
+        },
+        {
+            "Hour": null,
+            "Fixed": -8583.52,
+            "PX Index": 2234.76,
+            "DJ Index": 408,
+            "Load": 11606.07
+        }
+    ],
+    "SP15": [
+        {
+            "Hour": 1,
+            "Fixed": 151.3,
+            "PX Index": 25,
+            "DJ Index": 0,
+            "Load": 176.3
+        },
+        {
+            "Hour": 2,
+            "Fixed": 140.4,
+            "PX Index": 25,
+            "DJ Index": 0,
+            "Load": 165.4
+        },
+        {
+            "Hour": 3,
+            "Fixed": 136.93,
+            "PX Index": 25,
+            "DJ Index": 0,
+            "Load": 161.93
+        },
+        {
+            "Hour": 4,
+            "Fixed": 138.71,
+            "PX Index": 25,
+            "DJ Index": 0,
+            "Load": 163.71
+        },
+        {
+            "Hour": 5,
+            "Fixed": 153.02,
+            "PX Index": 25,
+            "DJ Index": 0,
+            "Load": 178.02
+        },
+        {
+            "Hour": 6,
+            "Fixed": 186.37,
+            "PX Index": 25,
+            "DJ Index": 0,
+            "Load": 211.37
+        },
+        {
+            "Hour": 7,
+            "Fixed": 205,
+            "PX Index": 25,
+            "DJ Index": 0,
+            "Load": 230
+        },
+        {
+            "Hour": 8,
+            "Fixed": 232.07,
+            "PX Index": 25,
+            "DJ Index": 0,
+            "Load": 257.07
+        },
+        {
+            "Hour": 9,
+            "Fixed": 253.85,
+            "PX Index": 25,
+            "DJ Index": 0,
+            "Load": 278.85
+        },
+        {
+            "Hour": 10,
+            "Fixed": 264.93,
+            "PX Index": 25,
+            "DJ Index": 0,
+            "Load": 289.93
+        },
+        {
+            "Hour": 11,
+            "Fixed": 272.35,
+            "PX Index": 25,
+            "DJ Index": 0,
+            "Load": 297.35
+        },
+        {
+            "Hour": 12,
+            "Fixed": 274.8,
+            "PX Index": 25,
+            "DJ Index": 0,
+            "Load": 299.8
+        },
+        {
+            "Hour": 13,
+            "Fixed": 276.95,
+            "PX Index": 25,
+            "DJ Index": 0,
+            "Load": 301.95
+        },
+        {
+            "Hour": 14,
+            "Fixed": 277.65,
+            "PX Index": 25,
+            "DJ Index": 0,
+            "Load": 302.65
+        },
+        {
+            "Hour": 15,
+            "Fixed": 276.73,
+            "PX Index": 25,
+            "DJ Index": 0,
+            "Load": 301.73
+        },
+        {
+            "Hour": 16,
+            "Fixed": 270.25,
+            "PX Index": 25,
+            "DJ Index": 0,
+            "Load": 295.25
+        },
+        {
+            "Hour": 17,
+            "Fixed": 263.42,
+            "PX Index": 25,
+            "DJ Index": 0,
+            "Load": 288.42
+        },
+        {
+            "Hour": 18,
+            "Fixed": 266.12,
+            "PX Index": 25,
+            "DJ Index": 0,
+            "Load": 291.12
+        },
+        {
+            "Hour": 19,
+            "Fixed": 258.24,
+            "PX Index": 25,
+            "DJ Index": 0,
+            "Load": 283.24
+        },
+        {
+            "Hour": 20,
+            "Fixed": 247.43,
+            "PX Index": 25,
+            "DJ Index": 0,
+            "Load": 272.43
+        },
+        {
+            "Hour": 21,
+            "Fixed": 234.28,
+            "PX Index": 25,
+            "DJ Index": 0,
+            "Load": 259.28
+        },
+        {
+            "Hour": 22,
+            "Fixed": 211.34,
+            "PX Index": 25,
+            "DJ Index": 0,
+            "Load": 236.34
+        },
+        {
+            "Hour": 23,
+            "Fixed": 207.11,
+            "PX Index": 25,
+            "DJ Index": 0,
+            "Load": 232.11
+        },
+        {
+            "Hour": 24,
+            "Fixed": 173.7,
+            "PX Index": 25,
+            "DJ Index": 0,
+            "Load": 198.7
+        },
+        {
+            "Hour": null,
+            "Fixed": 5352.86,
+            "PX Index": 600,
+            "DJ Index": 0,
+            "Load": 5952.86
+        }
+    ],
+    "ZP26": [
+        {
+            "Hour": 1,
+            "Fixed": -228.88,
+            "PX Index": 0,
+            "DJ Index": 0,
+            "Load": 15.82
+        },
+        {
+            "Hour": 2,
+            "Fixed": -229.28,
+            "PX Index": 0,
+            "DJ Index": 0,
+            "Load": 15.42
+        },
+        {
+            "Hour": 3,
+            "Fixed": -229.34,
+            "PX Index": 0,
+            "DJ Index": 0,
+            "Load": 15.36
+        },
+        {
+            "Hour": 4,
+            "Fixed": -229.36,
+            "PX Index": 0,
+            "DJ Index": 0,
+            "Load": 15.34
+        },
+        {
+            "Hour": 5,
+            "Fixed": -228.94,
+            "PX Index": 0,
+            "DJ Index": 0,
+            "Load": 15.76
+        },
+        {
+            "Hour": 6,
+            "Fixed": -227.7,
+            "PX Index": 0,
+            "DJ Index": 0,
+            "Load": 17
+        },
+        {
+            "Hour": 7,
+            "Fixed": -225.8,
+            "PX Index": 0,
+            "DJ Index": 0,
+            "Load": 18.9
+        },
+        {
+            "Hour": 8,
+            "Fixed": -224.6,
+            "PX Index": 0,
+            "DJ Index": 0,
+            "Load": 20.1
+        },
+        {
+            "Hour": 9,
+            "Fixed": -223.79,
+            "PX Index": 0,
+            "DJ Index": 0,
+            "Load": 20.91
+        },
+        {
+            "Hour": 10,
+            "Fixed": -223.51,
+            "PX Index": 0,
+            "DJ Index": 0,
+            "Load": 21.19
+        },
+        {
+            "Hour": 11,
+            "Fixed": -223.28,
+            "PX Index": 0,
+            "DJ Index": 0,
+            "Load": 21.42
+        },
+        {
+            "Hour": 12,
+            "Fixed": -223.2,
+            "PX Index": 0,
+            "DJ Index": 0,
+            "Load": 21.5
+        },
+        {
+            "Hour": 13,
+            "Fixed": -223.28,
+            "PX Index": 0,
+            "DJ Index": 0,
+            "Load": 21.42
+        },
+        {
+            "Hour": 14,
+            "Fixed": -223.29,
+            "PX Index": 0,
+            "DJ Index": 0,
+            "Load": 21.41
+        },
+        {
+            "Hour": 15,
+            "Fixed": -223.38,
+            "PX Index": 0,
+            "DJ Index": 0,
+            "Load": 21.32
+        },
+        {
+            "Hour": 16,
+            "Fixed": -223.58,
+            "PX Index": 0,
+            "DJ Index": 0,
+            "Load": 21.12
+        },
+        {
+            "Hour": 17,
+            "Fixed": -223.83,
+            "PX Index": 0,
+            "DJ Index": 0,
+            "Load": 20.87
+        },
+        {
+            "Hour": 18,
+            "Fixed": -223.78,
+            "PX Index": 0,
+            "DJ Index": 0,
+            "Load": 20.92
+        },
+        {
+            "Hour": 19,
+            "Fixed": -224.19,
+            "PX Index": 0,
+            "DJ Index": 0,
+            "Load": 20.51
+        },
+        {
+            "Hour": 20,
+            "Fixed": -224.76,
+            "PX Index": 0,
+            "DJ Index": 0,
+            "Load": 19.94
+        },
+        {
+            "Hour": 21,
+            "Fixed": -225.36,
+            "PX Index": 0,
+            "DJ Index": 0,
+            "Load": 19.34
+        },
+        {
+            "Hour": 22,
+            "Fixed": -226.15,
+            "PX Index": 0,
+            "DJ Index": 0,
+            "Load": 18.55
+        },
+        {
+            "Hour": 23,
+            "Fixed": -227.11,
+            "PX Index": 0,
+            "DJ Index": 0,
+            "Load": 17.59
+        },
+        {
+            "Hour": 24,
+            "Fixed": -228.09,
+            "PX Index": 0,
+            "DJ Index": 0,
+            "Load": 16.61
+        },
+        {
+            "Hour": null,
+            "Fixed": -5402.29,
+            "PX Index": 0,
+            "DJ Index": 0,
+            "Load": 466.48
+        }
+    ]
+}

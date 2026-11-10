@@ -1,0 +1,1110 @@
+{
+    "POWER CREDIT WATCH LIST, AS OF 12/18/2000, CALL 3-1803": [
+        {
+            "Counterparty": "ABAG POWER",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "ACN Power, Inc.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "AES Power Inc.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Allegheny Electric Cooperative, Inc.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Alliant Services Company",
+            "Physical": "Call Credit for approval beyond",
+            "Max Tenor": "1 Month",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Alternate Power Source, Inc.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any trade",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_6": "Any Trades"
+        },
+        {
+            "Counterparty": "Ameren Services Company",
+            "Physical": "Call Credit for approval beyond",
+            "Max Tenor": "12 Months",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "American Municipal Power-Ohio Inc.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Avista Energy, Inc.",
+            "Physical": "OK - master, Call beyond",
+            "Max Tenor": "12 Months",
+            "Financial": "OK - master",
+            "Max Tenor > col_6": "12 Months"
+        },
+        {
+            "Counterparty": "AYP Energy, Inc.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Ballard Petroleum LLC",
+            "Physical": "L/C or prepay required",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Besicorp Group Inc.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Big Rivers Electric Corporation",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Blackhills-Pepperell Power Associates, Inc",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "Blue Earth, City of",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Braintree Electric Light Department",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Cajun Electric Power Cooperative, Inc.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "California Independent System Operator",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "California Power Exchange Corporation",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Calpine Power Services Company",
+            "Physical": "OK - master",
+            "Max Tenor": "1 month",
+            "Financial": "Trade subject to credit",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "Cargill-Alliant LLC",
+            "Physical": "Call Credit for approval beyond",
+            "Max Tenor": "9 months",
+            "Financial": "Trade subject to credit",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "Central Hudson Enterprises Corporation",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Central Maine Power Company Inc.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Central Minnesota Municipal Power Agency",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Central Vermont Public Service Corp.",
+            "Physical": "Call Credit for approval beyond",
+            "Max Tenor": "Day Trades",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Chicago Electric Trading, LLC",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Cinergy Capital and Trading, Inc.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Citizens Power Sales",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "City of Redding, CA",
+            "Physical": "OK - master, Call beyond",
+            "Max Tenor": "1 month",
+            "Financial": "Trade subject to credit",
+            "Max Tenor > col_6": "Any trade"
+        },
+        {
+            "Counterparty": "City of Springfield, IL",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "CNG Power Services Corporation",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Commercial Energy of Montana",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Commonwealth Energy Corporation",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Connecticut Light and Power",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Day Trades",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Connecticut Municipal Electric Energy Coop",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Conoco Power Marketing, Inc.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Consolidated Edison Energy, Inc.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "1 month",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Cook Inlet Energy Supply",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "CSW Energy Services, Inc.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "DePere Energy Marketing Inc",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Deseret Generation & Transmission Cooperat",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any trade",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_6": "Any trade"
+        },
+        {
+            "Counterparty": "DPL Energy",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "DTE Energy Trading, Inc.",
+            "Physical": "OK - master, Call beyond",
+            "Max Tenor": "12 months",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "e prime, Inc.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "East Texas Electric Cooperative, Inc.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "Eastern Pulp and Paper Corp.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Eastern Utilities Associates",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Edison Mission Marketing & Trading, Inc.",
+            "Physical": "Call Credit for approval beyond",
+            "Max Tenor": "2000-03-01",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "El Paso Electric Company",
+            "Physical": "Call Credit for approval beyond",
+            "Max Tenor": "3 months",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Electric Energy, Inc.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Energy 2000",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Energy Clearinghouse Corporation",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Energy New England, LLC",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Energy Services, Inc.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Energy West Resources, Inc.",
+            "Physical": "L/C or prepay required",
+            "Max Tenor": "Any Trade",
+            "Financial": "L/C or prepay required",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "Enersys",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "EnerZ Corporation",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Entergy Services, Inc.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Eugene Water & Electric Board",
+            "Physical": "Call Credit for approval beyond",
+            "Max Tenor": "1 month",
+            "Financial": "Call Credit for approval beyond",
+            "Max Tenor > col_6": "1 month"
+        },
+        {
+            "Counterparty": "Exelon Energy",
+            "Physical": "Call Credit for approval beyond",
+            "Max Tenor": "7 Months",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Federal Energy Sales Inc",
+            "Physical": "NO TRADES",
+            "Max Tenor": "NA",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "NA"
+        },
+        {
+            "Counterparty": "Friendly Power Co LLC",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Gen~Sys",
+            "Physical": "Call Credit for approval other than",
+            "Max Tenor": "Day Trades",
+            "Financial": "Trade subject to credit",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "GPU Advanced Resources",
+            "Physical": "Call Credit for approval beyond",
+            "Max Tenor": "1 Month",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Great Bay Power Corporation",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Great River Energy",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Green Mountain Power Cooperative",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "Griffin Energy Marketing, LLC",
+            "Physical": "OK - master, Call beyond",
+            "Max Tenor": "6 Months",
+            "Financial": "Trade subject to credit",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "Hafslund Energy Trading LLC",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any trades",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_6": "Any trades"
+        },
+        {
+            "Counterparty": "Hoosier Energy Rural",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Illinova Power Marketing, Inc.",
+            "Physical": "Call Credit for approval other than",
+            "Max Tenor": "Day Trades",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Indiana Municipal Power Agency",
+            "Physical": "Call Credit for approval other than",
+            "Max Tenor": "Day Trades",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "KeySpan Energy Services, Inc.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "Lincoln County Publishing Co.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Louisiana-Pacific Corporation",
+            "Physical": "OK - master, Call beyond",
+            "Max Tenor": "1 Month",
+            "Financial": "Trade subject to credit",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "Merchant Energy Group of the Americas, Inc",
+            "Physical": "OK - master, Call beyond",
+            "Max Tenor": "3 months",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_6": "3 months"
+        },
+        {
+            "Counterparty": "Michigan Energy Exchange",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Michigan Public Power Agency",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "Trade subject to credit",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "Midland Cogeneration Venture, L.P.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Mieco, Inc.",
+            "Physical": "OK - master, Call beyond",
+            "Max Tenor": "3 months",
+            "Financial": "OK - master, Call beyond",
+            "Max Tenor > col_6": "3 months"
+        },
+        {
+            "Counterparty": "Minnesota Municipal Power Agency",
+            "Physical": "L/C or prepay required",
+            "Max Tenor": "Any Trade",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Missouri River Energy Services",
+            "Physical": "Call Credit for approval beyond",
+            "Max Tenor": "Day Trades",
+            "Financial": "Trade subject to credit",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "Montana Power Trading & Marketing Company",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "1 Month",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Montaup Electric Company",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "NESI Power Marketing, Inc.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "New Power Company",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "NewEnergy, Inc.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "Niagara Mohawk Energy Marketing, Inc.",
+            "Physical": "OK - master, Call beyond",
+            "Max Tenor": "Day Trades",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Niagara Mohawk Power Corporation",
+            "Physical": "Call Credit for approval beyond",
+            "Max Tenor": "1 Month",
+            "Financial": "Call Credit for approval beyond",
+            "Max Tenor > col_6": "1 Month"
+        },
+        {
+            "Counterparty": "Nipsco Energy Services, Inc.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "North American Energy Conservation, Inc.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Northeast Utilities Service Company",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "1 Month",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Northern California Power Agency",
+            "Physical": "Call Credit for approval beyond",
+            "Max Tenor": "1 month",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Northern/AES Energy, LLC",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "NP Energy, Inc.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "NRG Power Marketing, Inc.",
+            "Physical": "Call Credit for approval beyond",
+            "Max Tenor": "3 months",
+            "Financial": "Call Credit for approval beyond",
+            "Max Tenor > col_6": "3 months"
+        },
+        {
+            "Counterparty": "NUI Energy Brokers, Inc.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "NYSEG Solutions Inc.",
+            "Physical": "L/C or prepay required",
+            "Max Tenor": "Any Trade",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Okeelanta Sugar Corporation",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Pacific Gas & Electric Company",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "Pacific Northwest Generating Cooperative",
+            "Physical": "L/C or prepay required",
+            "Max Tenor": "Any Trade",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "PanCanadian Energy Services, Inc.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "People's Electric Cooperative",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "PG&E Energy Trading - Power, L.P.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "3 months",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_6": "3 month"
+        },
+        {
+            "Counterparty": "Plains Electric Generation & Transmission",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Power Company of America, L.P., The",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Power Resources Managers, LLC",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "PPL Montana, LLC",
+            "Physical": "Call Credit for approval beyond",
+            "Max Tenor": "1 month",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Preferred Energy Services",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Proliance Energy, LLC",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "PSEG Energy Technologies Inc.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Public Service Company of New Hampshire",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Day Trades",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "PUD No. 2 of Grant County",
+            "Physical": "Call Credit for approval beyond",
+            "Max Tenor": "1 year",
+            "Financial": "Trade subject to credit",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "PUD No.1 of Benton County, WA",
+            "Physical": "Call Credit for approval beyond",
+            "Max Tenor": "2 Months",
+            "Financial": "Trade subject to credit",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "PUD No.1 of Grays Harbor County",
+            "Physical": "Call Credit for approval beyond",
+            "Max Tenor": "Day Trades",
+            "Financial": "Trade subject to credit",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "P.U.D. of Franklin County",
+            "Physical": "Call Credit for approval beyond",
+            "Max Tenor": "Day Trades",
+            "Financial": "Trade subject to credit",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "QST Energy Trading Inc.",
+            "Physical": "OK - master",
+            "Max Tenor": "1 Month",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Rainbow Energy Marketing Corporation",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Sacramento Municipal Utility District (SMU",
+            "Physical": "Call Credit for approval beyond",
+            "Max Tenor": "1 month",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "San Diego Gas & Electric Company",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "Select Energy Inc.",
+            "Physical": "Call Credit for approval beyond",
+            "Max Tenor": "3 months",
+            "Financial": "Call Credit for approval beyond",
+            "Max Tenor > col_6": "1 month"
+        },
+        {
+            "Counterparty": "Shamrock Trading",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Sikeston Board of Municipal Utilities",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "Silica Products, Inc.",
+            "Physical": "L/C or prepay required",
+            "Max Tenor": "Any Trade",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Sithe Power Marketing, Inc.",
+            "Physical": "Transact as Sithe Power Marketing",
+            "Max Tenor": "Any Trade",
+            "Financial": "Trade subject to credit",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "Smurfit-Stone Container Corp.",
+            "Physical": "OK - master, Call beyond",
+            "Max Tenor": "Day Trades",
+            "Financial": "Trade subject to credit",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "Southern California Edison Company",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "Southern Company Services, Inc.",
+            "Physical": "Call Credit for approval beyond",
+            "Max Tenor": "1 month",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Southern Illinois Power Co-Operative",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Southwest Power Pool",
+            "Physical": "Transmission only",
+            "Max Tenor": "1 Month",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Soyland Power Cooperative, Inc.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Split Rock Energy, LLC",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Stand Energy Inc.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Statoil Energy Trading, Inc.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "Strategic Energy Ltd.",
+            "Physical": "L/C or prepay required",
+            "Max Tenor": "Any Trade",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Sunflower Electric Cooperative, Inc.",
+            "Physical": "L/C or prepay required",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Taunton Municipal Light Plant",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "The Energy Authority, Inc.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "1 Month",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "The Power Authority of the State of New York",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "The Utility Trade  Corp",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Tractebel Energy Marketing, Inc.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "12 Months",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_6": "12 Months"
+        },
+        {
+            "Counterparty": "Transalta Energy Marketing (US) Inc.",
+            "Physical": "Call Credit for approval beyond",
+            "Max Tenor": "1 month",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Tucson Electric Power Company",
+            "Physical": "Call Credit for approval beyond",
+            "Max Tenor": "1 Month",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "United Power Association",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Unitil Power Corp.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Utah Associated Municipal Power Systems",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Vanalco, Inc.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Vermont Public Power",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_6": "Any trade"
+        },
+        {
+            "Counterparty": "Vitol Gas & Electric LLC",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Wabash Valley Power Association Inc.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Western Massachusetts Electric Company",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Day Trades",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Western Power Services, Inc.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "Western Resources, Inc.",
+            "Physical": "Call Credit for approval beyond",
+            "Max Tenor": "3 months",
+            "Financial": "Trade subject to credit",
+            "Max Tenor > col_6": "Any trade"
+        },
+        {
+            "Counterparty": "Wolverine Power Supply Cooperative Inc",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "Any Trade",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_6": "N/A"
+        },
+        {
+            "Counterparty": "WPS Energy Services, Inc.",
+            "Physical": "Call Credit for approval beyond",
+            "Max Tenor": "Day Trades",
+            "Financial": "Trade subject to credit",
+            "Max Tenor > col_6": "Any Trade"
+        },
+        {
+            "Counterparty": "*HQ Energy Services (U.S.), Inc. has been removed from Credit Watch",
+            "Physical": null,
+            "Max Tenor": null,
+            "Financial": null,
+            "Max Tenor > col_6": null
+        },
+        {
+            "Counterparty": "X = Changes to list",
+            "Physical": null,
+            "Max Tenor": null,
+            "Financial": null,
+            "Max Tenor > col_6": null
+        },
+        {
+            "Counterparty": "A = Added to list",
+            "Physical": null,
+            "Max Tenor": null,
+            "Financial": null,
+            "Max Tenor > col_6": null
+        }
+    ]
+}

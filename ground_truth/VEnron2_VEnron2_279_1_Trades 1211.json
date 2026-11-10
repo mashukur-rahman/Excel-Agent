@@ -1,0 +1,404 @@
+{
+    "Trades": [
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": 5,
+            "C/P": "C",
+            "Volume": 180,
+            "Price": 0.003,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": 5,
+            "C/P": "P",
+            "Volume": 180,
+            "Price": 2.22,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": "-",
+            "C/P": "Futures",
+            "Volume": 180,
+            "Price": 2.78,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": 5.05,
+            "C/P": "C",
+            "Volume": 250,
+            "Price": 0.003,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": 5.05,
+            "C/P": "P",
+            "Volume": 250,
+            "Price": 2.27,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": "-",
+            "C/P": "Futures",
+            "Volume": 250,
+            "Price": 2.78,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": 5.4,
+            "C/P": "C",
+            "Volume": 225,
+            "Price": 0.003,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": 5.4,
+            "C/P": "P",
+            "Volume": 225,
+            "Price": 2.62,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": "-",
+            "C/P": "Futures",
+            "Volume": 225,
+            "Price": 2.78,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": 5.45,
+            "C/P": "C",
+            "Volume": 167,
+            "Price": 0.003,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": 5.45,
+            "C/P": "P",
+            "Volume": 167,
+            "Price": 2.67,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": "-",
+            "C/P": "Futures",
+            "Volume": 167,
+            "Price": 2.78,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": 5.55,
+            "C/P": "C",
+            "Volume": 22,
+            "Price": 0.003,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": 5.55,
+            "C/P": "P",
+            "Volume": 22,
+            "Price": 2.77,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": "-",
+            "C/P": "Futures",
+            "Volume": 22,
+            "Price": 2.78,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": 5.6,
+            "C/P": "C",
+            "Volume": 78,
+            "Price": 0.003,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": 5.6,
+            "C/P": "P",
+            "Volume": 78,
+            "Price": 2.82,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": "-",
+            "C/P": "Futures",
+            "Volume": 78,
+            "Price": 2.78,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": 5.65,
+            "C/P": "C",
+            "Volume": 65,
+            "Price": 0.003,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": 5.65,
+            "C/P": "P",
+            "Volume": 65,
+            "Price": 2.87,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": "-",
+            "C/P": "Futures",
+            "Volume": 65,
+            "Price": 2.78,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": 4.8,
+            "C/P": "C",
+            "Volume": 70,
+            "Price": 0.003,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": 4.8,
+            "C/P": "P",
+            "Volume": 70,
+            "Price": 2.02,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": "-",
+            "C/P": "Futures",
+            "Volume": 70,
+            "Price": 2.78,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": 5.2,
+            "C/P": "C",
+            "Volume": 50,
+            "Price": 0.003,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": 5.2,
+            "C/P": "P",
+            "Volume": 50,
+            "Price": 2.42,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": "-",
+            "C/P": "Futures",
+            "Volume": 50,
+            "Price": 2.78,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-08-01",
+            "Strike": 3.55,
+            "C/P": "C",
+            "Volume": 200,
+            "Price": 0.33,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-08-01",
+            "Strike": 3.55,
+            "C/P": "P",
+            "Volume": 200,
+            "Price": 0.9,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-08-01",
+            "Strike": 2.9,
+            "C/P": "P",
+            "Volume": -50,
+            "Price": 0.44,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-08-01",
+            "Strike": 3,
+            "C/P": "P",
+            "Volume": 50,
+            "Price": 0.5,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": 3.85,
+            "C/P": "P",
+            "Volume": -150,
+            "Price": 1.155,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": 3.5,
+            "C/P": "P",
+            "Volume": 150,
+            "Price": 0.82,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": "-",
+            "C/P": "Futures",
+            "Volume": -9,
+            "Price": 2.7,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-05-01",
+            "Strike": 3.25,
+            "C/P": "C",
+            "Volume": 50,
+            "Price": 0.22,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-05-01",
+            "Strike": 3.3,
+            "C/P": "C",
+            "Volume": -50,
+            "Price": 0.205,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-03-01",
+            "Strike": 3.9,
+            "C/P": "P",
+            "Volume": -190,
+            "Price": 1.23,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-03-01",
+            "Strike": "-",
+            "C/P": "Futures",
+            "Volume": -141,
+            "Price": 2.8,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": 4.2,
+            "C/P": "P",
+            "Volume": 190,
+            "Price": 1.485,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        },
+        {
+            "Check": "x",
+            "Month": "2002-01-01",
+            "Strike": "-",
+            "C/P": "Futures",
+            "Volume": 186,
+            "Price": 2.72,
+            "Clearing Broker": "Mann",
+            "Executing Broker": "Clarion"
+        }
+    ]
+}

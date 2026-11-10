@@ -1,0 +1,92 @@
+{
+    "Financial Power Transactions Terminated": [
+        {
+            "Counterparty": "AIG Highstar Capital, LLC",
+            "Description": "Deal # 616996.01"
+        },
+        {
+            "Counterparty": "Allegheny Energy Supply Company, LLC",
+            "Description": "All trades"
+        },
+        {
+            "Counterparty": "American Electric Power Service Corporation",
+            "Description": "All trades"
+        },
+        {
+            "Counterparty": "Aquila Risk Management Corporation",
+            "Description": "All trades"
+        },
+        {
+            "Counterparty": "BP Corporation North America Inc.",
+            "Description": "All trades"
+        },
+        {
+            "Counterparty": "Calpine Energy Services L.P.",
+            "Description": "All trades"
+        },
+        {
+            "Counterparty": "Cargill, Incorporated",
+            "Description": "Deal # 813178.01"
+        },
+        {
+            "Counterparty": "Consolidated Edison Energy, Inc.",
+            "Description": "All trades"
+        },
+        {
+            "Counterparty": "Coral Energy Holding, L.P.",
+            "Description": "All trades"
+        },
+        {
+            "Counterparty": "Duke Energy Trading and Marketing, L.L.C.",
+            "Description": "All trades"
+        },
+        {
+            "Counterparty": "El Paso Merchant Energy, L.P.",
+            "Description": "All trades"
+        },
+        {
+            "Counterparty": "Engage Energy America LLC",
+            "Description": "All trades"
+        },
+        {
+            "Counterparty": "Engage Energy Canada, L.P.",
+            "Description": "633424.01, 633418.01"
+        },
+        {
+            "Counterparty": "Entergy-Koch Trading, LP",
+            "Description": "All trades"
+        },
+        {
+            "Counterparty": "Exelon Generation Company, LLC",
+            "Description": "All trades"
+        },
+        {
+            "Counterparty": "Maclaren Energy Inc.",
+            "Description": "All trades"
+        },
+        {
+            "Counterparty": "Mirant Americas Energy Marketing, LP",
+            "Description": "All trades"
+        },
+        {
+            "Counterparty": "New Power Company, The",
+            "Description": "All trades"
+        },
+        {
+            "Counterparty": "NRG Power Marketing, Inc.",
+            "Description": "All trades"
+        },
+        {
+            "Counterparty": "PPL EnergyPlus, LLC",
+            "Description": "All trades"
+        },
+        {
+            "Counterparty": "Tractebel Energy Marketing, Inc.",
+            "Description": "All trades"
+        },
+        {
+            "Counterparty": "Williams Energy Marketing & Trading Company",
+            "Description": "All trades"
+        }
+    ]
+}

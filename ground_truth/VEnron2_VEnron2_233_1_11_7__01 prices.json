@@ -1,0 +1,28 @@
+{
+    "Price Indications": [
+        {
+            "Category": "2001-12-01",
+            "Nymex": 2.965,
+            "Physical Socal Basis": -0.09,
+            "Physical PG&E Basis": 0.02
+        },
+        {
+            "Category": "Dec-01/Mar-02",
+            "Nymex": 3.09,
+            "Physical Socal Basis": -0.0775,
+            "Physical PG&E Basis": 0.025
+        },
+        {
+            "Category": "Apr-02/Oct-02",
+            "Nymex": 3.155,
+            "Physical Socal Basis": 0.125,
+            "Physical PG&E Basis": 0.75
+        },
+        {
+            "Category": "Cal 2002",
+            "Nymex": 3.21,
+            "Physical Socal Basis": 0.0975,
+            "Physical PG&E Basis": 0.21
+        }
+    ]
+}

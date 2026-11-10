@@ -1,0 +1,314 @@
+{
+  "Sheet1": [
+    {
+      "CounterParty": "CRC",
+      "P.O.D.": "Palo Verde",
+      "MW": 50,
+      "Delivery Pattern": "HLH",
+      "Term": "thru 12/31/01",
+      "$": 58,
+      "Tariff": null,
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "CRC",
+      "P.O.D.": "Mead",
+      "MW": 50,
+      "Delivery Pattern": "0100 - 0600",
+      "Term": "thru 12/31/01",
+      "$": 19.5,
+      "Tariff": null,
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "Burbank",
+      "P.O.D.": "Palo Verde",
+      "MW": 25,
+      "Delivery Pattern": "HLH",
+      "Term": "thru 12/31/01",
+      "$": 155,
+      "Tariff": null,
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "Nevada",
+      "P.O.D.": "Mead",
+      "MW": 150,
+      "Delivery Pattern": "RTC",
+      "Term": "thru 12/31/01",
+      "$": 82,
+      "Tariff": "WSPP",
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "Sierra Pacific",
+      "P.O.D.": "Palo Verde",
+      "MW": 125,
+      "Delivery Pattern": "HLH",
+      "Term": "thru 12/31/01",
+      "$": 121,
+      "Tariff": "WSPP",
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "Sierra Pacific",
+      "P.O.D.": "Palo Verde",
+      "MW": 125,
+      "Delivery Pattern": "LLH",
+      "Term": "thru 12/31/01",
+      "$": 86,
+      "Tariff": "WSPP",
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "MWD",
+      "P.O.D.": "Mead",
+      "MW": 100,
+      "Delivery Pattern": "LLH",
+      "Term": "thru 12/31/01",
+      "$": 67.5,
+      "Tariff": null,
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "VEA",
+      "P.O.D.": "Mead",
+      "MW": 40,
+      "Delivery Pattern": "RTC",
+      "Term": "thru 12/31/01",
+      "$": 39.33,
+      "Tariff": null,
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "WAPA",
+      "P.O.D.": "Pinnacle Peak",
+      "MW": 25,
+      "Delivery Pattern": "RTC",
+      "Term": "thru 04/06/02",
+      "$": 45,
+      "Tariff": null,
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "San Diego",
+      "P.O.D.": "Palo Verde",
+      "MW": 25,
+      "Delivery Pattern": "LLH",
+      "Term": "thru 12/31/01",
+      "$": 19.25,
+      "Tariff": "Swap Contract",
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "Redding",
+      "P.O.D.": "NP15",
+      "MW": 25,
+      "Delivery Pattern": "RTC",
+      "Term": "thru 12/31/01",
+      "$": 200,
+      "Tariff": null,
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "NCPA",
+      "P.O.D.": "NP15",
+      "MW": 45,
+      "Delivery Pattern": "LLH",
+      "Term": "thru 12/31/01",
+      "$": 134.2,
+      "Tariff": null,
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "NCPA",
+      "P.O.D.": "NP15",
+      "MW": 85,
+      "Delivery Pattern": "HLH",
+      "Term": "thru 12/31/01",
+      "$": 172.05,
+      "Tariff": null,
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "Oakland Muni",
+      "P.O.D.": "NP15",
+      "MW": 7,
+      "Delivery Pattern": "RTC",
+      "Term": "thru 12/31/01",
+      "$": 187.5,
+      "Tariff": null,
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "City of Roseville",
+      "P.O.D.": "NP15",
+      "MW": 50,
+      "Delivery Pattern": "RTC",
+      "Term": "thru 4/6/02",
+      "$": 49,
+      "Tariff": null,
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "Waum",
+      "P.O.D.": "NP15",
+      "MW": 50,
+      "Delivery Pattern": "LLH",
+      "Term": "thru 12/31/01",
+      "$": 33.75,
+      "Tariff": null,
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "Dympi",
+      "P.O.D.": "NP15",
+      "MW": 40,
+      "Delivery Pattern": "LLH",
+      "Term": "thru 12/31/01",
+      "$": 28.15,
+      "Tariff": null,
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "Dympi",
+      "P.O.D.": "NP15",
+      "MW": 60,
+      "Delivery Pattern": "HLH",
+      "Term": "thru 12/31/01",
+      "$": 34.13,
+      "Tariff": null,
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "Dympi",
+      "P.O.D.": "SP15",
+      "MW": 93,
+      "Delivery Pattern": "LLH",
+      "Term": "thru 12/31/01",
+      "$": 23.06,
+      "Tariff": null,
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "City of Riverside",
+      "P.O.D.": "SP15",
+      "MW": 25,
+      "Delivery Pattern": "HLH",
+      "Term": "thru 12/31/01",
+      "$": 180,
+      "Tariff": null,
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "Douglas PUD",
+      "P.O.D.": "Mid-C",
+      "MW": 25,
+      "Delivery Pattern": "HLH",
+      "Term": "thru 2/28/02",
+      "$": 37.15,
+      "Tariff": null,
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "McMinnville",
+      "P.O.D.": "Mid-C",
+      "MW": 5,
+      "Delivery Pattern": "RTC",
+      "Term": "thru 9/30/04",
+      "$": 23.7,
+      "Tariff": null,
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "Gray's Harbor",
+      "P.O.D.": "Mid-C",
+      "MW": 10,
+      "Delivery Pattern": "HLH",
+      "Term": "thru 2/28/02",
+      "$": 64,
+      "Tariff": null,
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "Air Products",
+      "P.O.D.": "Mid-C",
+      "MW": 6,
+      "Delivery Pattern": "RTC",
+      "Term": "thru 8/31/04",
+      "$": 44.2,
+      "Tariff": null,
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "Powerex",
+      "P.O.D.": "COB N/S",
+      "MW": 176,
+      "Delivery Pattern": "RTC",
+      "Term": "thru 12/31/14",
+      "$": 24.73,
+      "Tariff": null,
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "BPA",
+      "P.O.D.": "COB N/S",
+      "MW": 25,
+      "Delivery Pattern": "LLH",
+      "Term": "thru 12/31/01",
+      "$": 42.75,
+      "Tariff": null,
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "BPA",
+      "P.O.D.": "COB N/S",
+      "MW": 25,
+      "Delivery Pattern": "LLH",
+      "Term": "thru 12/31/01",
+      "$": 27.25,
+      "Tariff": null,
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "BPA",
+      "P.O.D.": "COB N/S",
+      "MW": 25,
+      "Delivery Pattern": "LLH",
+      "Term": "thru 12/31/01",
+      "$": 43,
+      "Tariff": null,
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "BPA",
+      "P.O.D.": "COB N/S",
+      "MW": 25,
+      "Delivery Pattern": "LLH",
+      "Term": "thru 12/31/01",
+      "$": 43,
+      "Tariff": null,
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "Santa Clara",
+      "P.O.D.": "COB N/S",
+      "MW": 50,
+      "Delivery Pattern": "HLH",
+      "Term": "thru 12/31/09",
+      "$": 47.15,
+      "Tariff": null,
+      "Currently Delivering?": "No"
+    },
+    {
+      "CounterParty": "Sierra Pacific",
+      "P.O.D.": "COB N/S",
+      "MW": 25,
+      "Delivery Pattern": "HLH",
+      "Term": "thru 12/31/01",
+      "$": 311,
+      "Tariff": null,
+      "Currently Delivering?": "No"
+    }
+  ]
+}

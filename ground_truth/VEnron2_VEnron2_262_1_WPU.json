@@ -1,0 +1,621 @@
+
+{
+  "WPU": [
+    {
+      "Region": "NW/N. Rock",
+      "Date": "2001-10-16",
+      "Peak > Low": 22,
+      "Peak > High": 24.9,
+      "Off-Peak > Low": 17,
+      "Off-Peak > High": 19.5
+    },
+    {
+      "Region": "NW/N. Rock",
+      "Date": "2001-10-17",
+      "Peak > Low": 22.05,
+      "Peak > High": 23,
+      "Off-Peak > Low": 18,
+      "Off-Peak > High": 19.75
+    },
+    {
+      "Region": "NW/N. Rock",
+      "Date": "2001-10-18",
+      "Peak > Low": 24,
+      "Peak > High": 27,
+      "Off-Peak > Low": 22,
+      "Off-Peak > High": 23.5
+    },
+    {
+      "Region": "NW/N. Rock",
+      "Date": "2001-10-19",
+      "Peak > Low": 23,
+      "Peak > High": 25.5,
+      "Off-Peak > Low": 21.5,
+      "Off-Peak > High": 22.25
+    },
+    {
+      "Region": "NW/N. Rock",
+      "Date": "2001-10-20",
+      "Peak > Low": 23,
+      "Peak > High": 25.5,
+      "Off-Peak > Low": 21.5,
+      "Off-Peak > High": 22.25
+    },
+    {
+      "Region": "NW/N. Rock",
+      "Date": "2001-10-21",
+      "Peak > Low": 23.75,
+      "Peak > High": 24.5,
+      "Off-Peak > Low": 23.75,
+      "Off-Peak > High": 24.5
+    },
+    {
+      "Region": "NW/N. Rock",
+      "Date": "2001-10-22",
+      "Peak > Low": 26,
+      "Peak > High": 28,
+      "Off-Peak > Low": 23.75,
+      "Off-Peak > High": 24.5
+    },
+    {
+      "Region": "Mid-Columbia",
+      "Date": "2001-10-16",
+      "Peak > Low": 22,
+      "Peak > High": 24.9,
+      "Off-Peak > Low": 17,
+      "Off-Peak > High": 19.5
+    },
+    {
+      "Region": "Mid-Columbia",
+      "Date": "2001-10-17",
+      "Peak > Low": 22.05,
+      "Peak > High": 23,
+      "Off-Peak > Low": 18,
+      "Off-Peak > High": 19.75
+    },
+    {
+      "Region": "Mid-Columbia",
+      "Date": "2001-10-18",
+      "Peak > Low": 24,
+      "Peak > High": 27,
+      "Off-Peak > Low": 22,
+      "Off-Peak > High": 23.5
+    },
+    {
+      "Region": "Mid-Columbia",
+      "Date": "2001-10-19",
+      "Peak > Low": 23,
+      "Peak > High": 25.5,
+      "Off-Peak > Low": 21.5,
+      "Off-Peak > High": 22.25
+    },
+    {
+      "Region": "Mid-Columbia",
+      "Date": "2001-10-20",
+      "Peak > Low": 23,
+      "Peak > High": 25.5,
+      "Off-Peak > Low": 21.5,
+      "Off-Peak > High": 22.25
+    },
+    {
+      "Region": "Mid-Columbia",
+      "Date": "2001-10-21",
+      "Peak > Low": 23.75,
+      "Peak > High": 24.5,
+      "Off-Peak > Low": 23.75,
+      "Off-Peak > High": 24.5
+    },
+    {
+      "Region": "Mid-Columbia",
+      "Date": "2001-10-22",
+      "Peak > Low": 26,
+      "Peak > High": 28,
+      "Off-Peak > Low": 23.75,
+      "Off-Peak > High": 24.5
+    },
+    {
+      "Region": "COB",
+      "Date": "2001-10-16",
+      "Peak > Low": 24,
+      "Peak > High": 27,
+      "Off-Peak > Low": 18,
+      "Off-Peak > High": 18.5
+    },
+    {
+      "Region": "COB",
+      "Date": "2001-10-17",
+      "Peak > Low": 25,
+      "Peak > High": 26.5,
+      "Off-Peak > Low": 19.25,
+      "Off-Peak > High": 20
+    },
+    {
+      "Region": "COB",
+      "Date": "2001-10-18",
+      "Peak > Low": 28.25,
+      "Peak > High": 28.75,
+      "Off-Peak > Low": 23.25,
+      "Off-Peak > High": 23.5
+    },
+    {
+      "Region": "COB",
+      "Date": "2001-10-19",
+      "Peak > Low": 25.25,
+      "Peak > High": 27,
+      "Off-Peak > Low": 22,
+      "Off-Peak > High": 24
+    },
+    {
+      "Region": "COB",
+      "Date": "2001-10-20",
+      "Peak > Low": 25.25,
+      "Peak > High": 27,
+      "Off-Peak > Low": 22,
+      "Off-Peak > High": 24
+    },
+    {
+      "Region": "COB",
+      "Date": "2001-10-21",
+      "Peak > Low": 23.5,
+      "Peak > High": 24.5,
+      "Off-Peak > Low": 23.5,
+      "Off-Peak > High": 24.5
+    },
+    {
+      "Region": "COB",
+      "Date": "2001-10-22",
+      "Peak > Low": 26,
+      "Peak > High": 28,
+      "Off-Peak > Low": 23.5,
+      "Off-Peak > High": 24.5
+    },
+    {
+      "Region": "N. California",
+      "Date": "2001-10-16",
+      "Peak > Low": 25,
+      "Peak > High": 28.5,
+      "Off-Peak > Low": 17,
+      "Off-Peak > High": 20
+    },
+    {
+      "Region": "N. California",
+      "Date": "2001-10-17",
+      "Peak > Low": 25.5,
+      "Peak > High": 27.5,
+      "Off-Peak > Low": 19.25,
+      "Off-Peak > High": 23.5
+    },
+    {
+      "Region": "N. California",
+      "Date": "2001-10-18",
+      "Peak > Low": 27.75,
+      "Peak > High": 30,
+      "Off-Peak > Low": 25,
+      "Off-Peak > High": 26.5
+    },
+    {
+      "Region": "N. California",
+      "Date": "2001-10-19",
+      "Peak > Low": 25.5,
+      "Peak > High": 26.75,
+      "Off-Peak > Low": 23,
+      "Off-Peak > High": 24.5
+    },
+    {
+      "Region": "N. California",
+      "Date": "2001-10-20",
+      "Peak > Low": 25.5,
+      "Peak > High": 26.75,
+      "Off-Peak > Low": 23,
+      "Off-Peak > High": 24.5
+    },
+    {
+      "Region": "N. California",
+      "Date": "2001-10-21",
+      "Peak > Low": 22.5,
+      "Peak > High": 24.8,
+      "Off-Peak > Low": 22.5,
+      "Off-Peak > High": 24.8
+    },
+    {
+      "Region": "N. California",
+      "Date": "2001-10-22",
+      "Peak > Low": 25.5,
+      "Peak > High": 27.3,
+      "Off-Peak > Low": 22.5,
+      "Off-Peak > High": 24.8
+    },
+    {
+      "Region": "Midway/Sylmar",
+      "Date": "2001-10-16",
+      "Peak > Low": "NA",
+      "Peak > High": "NA",
+      "Off-Peak > Low": "NA",
+      "Off-Peak > High": "NA"
+    },
+    {
+      "Region": "Midway/Sylmar",
+      "Date": "2001-10-17",
+      "Peak > Low": "NA",
+      "Peak > High": "NA",
+      "Off-Peak > Low": "NA",
+      "Off-Peak > High": "NA"
+    },
+    {
+      "Region": "Midway/Sylmar",
+      "Date": "2001-10-18",
+      "Peak > Low": "NA",
+      "Peak > High": "NA",
+      "Off-Peak > Low": "NA",
+      "Off-Peak > High": "NA"
+    },
+    {
+      "Region": "Midway/Sylmar",
+      "Date": "2001-10-19",
+      "Peak > Low": "NA",
+      "Peak > High": "NA",
+      "Off-Peak > Low": "NA",
+      "Off-Peak > High": "NA"
+    },
+    {
+      "Region": "Midway/Sylmar",
+      "Date": "2001-10-20",
+      "Peak > Low": "NA",
+      "Peak > High": "NA",
+      "Off-Peak > Low": "NA",
+      "Off-Peak > High": "NA"
+    },
+    {
+      "Region": "Midway/Sylmar",
+      "Date": "2001-10-21",
+      "Peak > Low": "NA",
+      "Peak > High": "NA",
+      "Off-Peak > Low": "NA",
+      "Off-Peak > High": "NA"
+    },
+    {
+      "Region": "Midway/Sylmar",
+      "Date": "2001-10-22",
+      "Peak > Low": "NA",
+      "Peak > High": "NA",
+      "Off-Peak > Low": "NA",
+      "Off-Peak > High": "NA"
+    },
+    {
+      "Region": "S. California",
+      "Date": "2001-10-16",
+      "Peak > Low": 25,
+      "Peak > High": 28.5,
+      "Off-Peak > Low": 16,
+      "Off-Peak > High": 18.75
+    },
+    {
+      "Region": "S. California",
+      "Date": "2001-10-17",
+      "Peak > Low": 26,
+      "Peak > High": 28,
+      "Off-Peak > Low": 16.25,
+      "Off-Peak > High": 21
+    },
+    {
+      "Region": "S. California",
+      "Date": "2001-10-18",
+      "Peak > Low": 29,
+      "Peak > High": 30.75,
+      "Off-Peak > Low": 21.25,
+      "Off-Peak > High": 26
+    },
+    {
+      "Region": "S. California",
+      "Date": "2001-10-19",
+      "Peak > Low": 25.75,
+      "Peak > High": 27.15,
+      "Off-Peak > Low": 21,
+      "Off-Peak > High": 22.5
+    },
+    {
+      "Region": "S. California",
+      "Date": "2001-10-20",
+      "Peak > Low": 25.75,
+      "Peak > High": 27.15,
+      "Off-Peak > Low": 21,
+      "Off-Peak > High": 22.5
+    },
+    {
+      "Region": "S. California",
+      "Date": "2001-10-21",
+      "Peak > Low": 22.25,
+      "Peak > High": 23.75,
+      "Off-Peak > Low": 22.25,
+      "Off-Peak > High": 23.75
+    },
+    {
+      "Region": "S. California",
+      "Date": "2001-10-22",
+      "Peak > Low": 26,
+      "Peak > High": 27,
+      "Off-Peak > Low": 22.25,
+      "Off-Peak > High": 23.75
+    },
+    {
+      "Region": "Mead",
+      "Date": "2001-10-16",
+      "Peak > Low": 26,
+      "Peak > High": 26.5,
+      "Off-Peak > Low": 14.5,
+      "Off-Peak > High": 15.75
+    },
+    {
+      "Region": "Mead",
+      "Date": "2001-10-17",
+      "Peak > Low": 25,
+      "Peak > High": 27.1,
+      "Off-Peak > Low": 15.25,
+      "Off-Peak > High": 18.5
+    },
+    {
+      "Region": "Mead",
+      "Date": "2001-10-18",
+      "Peak > Low": 30.25,
+      "Peak > High": 31,
+      "Off-Peak > Low": 24,
+      "Off-Peak > High": 25.25
+    },
+    {
+      "Region": "Mead",
+      "Date": "2001-10-19",
+      "Peak > Low": 25.5,
+      "Peak > High": 26.5,
+      "Off-Peak > Low": 20,
+      "Off-Peak > High": 22.5
+    },
+    {
+      "Region": "Mead",
+      "Date": "2001-10-20",
+      "Peak > Low": 25.5,
+      "Peak > High": 26.5,
+      "Off-Peak > Low": 20,
+      "Off-Peak > High": 22.5
+    },
+    {
+      "Region": "Mead",
+      "Date": "2001-10-21",
+      "Peak > Low": 23,
+      "Peak > High": 25,
+      "Off-Peak > Low": 23,
+      "Off-Peak > High": 25
+    },
+    {
+      "Region": "Mead",
+      "Date": "2001-10-22",
+      "Peak > Low": 26.5,
+      "Peak > High": 28,
+      "Off-Peak > Low": 23,
+      "Off-Peak > High": 25
+    },
+    {
+      "Region": "Palo Verde",
+      "Date": "2001-10-16",
+      "Peak > Low": 25.5,
+      "Peak > High": 28.25,
+      "Off-Peak > Low": 14.2,
+      "Off-Peak > High": 16.25
+    },
+    {
+      "Region": "Palo Verde",
+      "Date": "2001-10-17",
+      "Peak > Low": 25,
+      "Peak > High": 28.35,
+      "Off-Peak > Low": 15,
+      "Off-Peak > High": 19
+    },
+    {
+      "Region": "Palo Verde",
+      "Date": "2001-10-18",
+      "Peak > Low": 27.5,
+      "Peak > High": 31.5,
+      "Off-Peak > Low": 19.5,
+      "Off-Peak > High": 25.5
+    },
+    {
+      "Region": "Palo Verde",
+      "Date": "2001-10-19",
+      "Peak > Low": 25.5,
+      "Peak > High": 28,
+      "Off-Peak > Low": 20.5,
+      "Off-Peak > High": 22.25
+    },
+    {
+      "Region": "Palo Verde",
+      "Date": "2001-10-20",
+      "Peak > Low": 25.5,
+      "Peak > High": 28,
+      "Off-Peak > Low": 20.5,
+      "Off-Peak > High": 22.25
+    },
+    {
+      "Region": "Palo Verde",
+      "Date": "2001-10-21",
+      "Peak > Low": 21,
+      "Peak > High": 25,
+      "Off-Peak > Low": 21,
+      "Off-Peak > High": 25
+    },
+    {
+      "Region": "Palo Verde",
+      "Date": "2001-10-22",
+      "Peak > Low": 26,
+      "Peak > High": 28,
+      "Off-Peak > Low": 21,
+      "Off-Peak > High": 25
+    },
+    {
+      "Region": "Inland SW",
+      "Date": "2001-10-16",
+      "Peak > Low": 25.5,
+      "Peak > High": 28.25,
+      "Off-Peak > Low": 14.2,
+      "Off-Peak > High": 16.25
+    },
+    {
+      "Region": "Inland SW",
+      "Date": "2001-10-17",
+      "Peak > Low": 25,
+      "Peak > High": 28.35,
+      "Off-Peak > Low": 15,
+      "Off-Peak > High": 19
+    },
+    {
+      "Region": "Inland SW",
+      "Date": "2001-10-18",
+      "Peak > Low": 27.5,
+      "Peak > High": 31.5,
+      "Off-Peak > Low": 19.5,
+      "Off-Peak > High": 25.5
+    },
+    {
+      "Region": "Inland SW",
+      "Date": "2001-10-19",
+      "Peak > Low": 25.5,
+      "Peak > High": 28,
+      "Off-Peak > Low": 20.5,
+      "Off-Peak > High": 22.5
+    },
+    {
+      "Region": "Inland SW",
+      "Date": "2001-10-20",
+      "Peak > Low": 25.5,
+      "Peak > High": 28,
+      "Off-Peak > Low": 20.5,
+      "Off-Peak > High": 22.5
+    },
+    {
+      "Region": "Inland SW",
+      "Date": "2001-10-21",
+      "Peak > Low": 21,
+      "Peak > High": 25,
+      "Off-Peak > Low": 21,
+      "Off-Peak > High": 25
+    },
+    {
+      "Region": "Inland SW",
+      "Date": "2001-10-22",
+      "Peak > Low": 26,
+      "Peak > High": 28,
+      "Off-Peak > Low": 21,
+      "Off-Peak > High": 25
+    },
+    {
+      "Region": "4-Corners",
+      "Date": "2001-10-16",
+      "Peak > Low": 25,
+      "Peak > High": 27,
+      "Off-Peak > Low": 14,
+      "Off-Peak > High": 15.5
+    },
+    {
+      "Region": "4-Corners",
+      "Date": "2001-10-17",
+      "Peak > Low": 25,
+      "Peak > High": 28.5,
+      "Off-Peak > Low": 15,
+      "Off-Peak > High": 18.5
+    },
+    {
+      "Region": "4-Corners",
+      "Date": "2001-10-18",
+      "Peak > Low": 28.5,
+      "Peak > High": 31.5,
+      "Off-Peak > Low": 22,
+      "Off-Peak > High": 25
+    },
+    {
+      "Region": "4-Corners",
+      "Date": "2001-10-19",
+      "Peak > Low": 23,
+      "Peak > High": 26,
+      "Off-Peak > Low": 20,
+      "Off-Peak > High": 21.25
+    },
+    {
+      "Region": "4-Corners",
+      "Date": "2001-10-20",
+      "Peak > Low": 23,
+      "Peak > High": 26,
+      "Off-Peak > Low": 20,
+      "Off-Peak > High": 21.25
+    },
+    {
+      "Region": "4-Corners",
+      "Date": "2001-10-21",
+      "Peak > Low": 21,
+      "Peak > High": 24,
+      "Off-Peak > Low": 21,
+      "Off-Peak > High": 24
+    },
+    {
+      "Region": "4-Corners",
+      "Date": "2001-10-22",
+      "Peak > Low": 26,
+      "Peak > High": 27,
+      "Off-Peak > Low": 21,
+      "Off-Peak > High": 24
+    },
+    {
+      "Region": "Central Rockies",
+      "Date": "2001-10-16",
+      "Peak > Low": 22.5,
+      "Peak > High": 25.5,
+      "Off-Peak > Low": 13.5,
+      "Off-Peak > High": 15
+    },
+    {
+      "Region": "Central Rockies",
+      "Date": "2001-10-17",
+      "Peak > Low": 23,
+      "Peak > High": 28.5,
+      "Off-Peak > Low": 14.25,
+      "Off-Peak > High": 17.5
+    },
+    {
+      "Region": "Central Rockies",
+      "Date": "2001-10-18",
+      "Peak > Low": 23.5,
+      "Peak > High": 27.5,
+      "Off-Peak > Low": 15,
+      "Off-Peak > High": 19
+    },
+    {
+      "Region": "Central Rockies",
+      "Date": "2001-10-19",
+      "Peak > Low": 21,
+      "Peak > High": 23.5,
+      "Off-Peak > Low": 13.5,
+      "Off-Peak > High": 18
+    },
+    {
+      "Region": "Central Rockies",
+      "Date": "2001-10-20",
+      "Peak > Low": 21,
+      "Peak > High": 23.5,
+      "Off-Peak > Low": 13.5,
+      "Off-Peak > High": 18
+    },
+    {
+      "Region": "Central Rockies",
+      "Date": "2001-10-21",
+      "Peak > Low": 15.25,
+      "Peak > High": 19.5,
+      "Off-Peak > Low": 15.25,
+      "Off-Peak > High": 19.5
+    },
+    {
+      "Region": "Central Rockies",
+      "Date": "2001-10-22",
+      "Peak > Low": 23.5,
+      "Peak > High": 26,
+      "Off-Peak > Low": 15.25,
+      "Off-Peak > High": 19.5
+    }
+  ]
+}
