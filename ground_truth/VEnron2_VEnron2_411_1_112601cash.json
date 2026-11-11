@@ -1,0 +1,230 @@
+{
+  "ENA": [
+    {
+      "Customer Name": "AEP Energy Services, In Total",
+      "Forecasted Amount": 23734253.9,
+      "Actual Amount": null,
+      "Variance": 23734253.9,
+      "Comments": "AEP will not pay due to $10 mill o/s with other Enron entity per AEP credit"
+    },
+    {
+      "Customer Name": "Ashland Specialty Chemi Total",
+      "Forecasted Amount": 374214.16,
+      "Actual Amount": null,
+      "Variance": 374214.16,
+      "Comments": null
+    },
+    {
+      "Customer Name": "CES - Municipal Gas Aut Total",
+      "Forecasted Amount": 1220555.25,
+      "Actual Amount": null,
+      "Variance": 1220555.25,
+      "Comments": null
+    },
+    {
+      "Customer Name": "CES - Tennessee Energy Total",
+      "Forecasted Amount": 498679.48,
+      "Actual Amount": null,
+      "Variance": 498679.48,
+      "Comments": null
+    },
+    {
+      "Customer Name": "CLECO Corporation Total",
+      "Forecasted Amount": 387881.18,
+      "Actual Amount": null,
+      "Variance": 387881.18,
+      "Comments": null
+    },
+    {
+      "Customer Name": "CLECO Marketing and Tra Total",
+      "Forecasted Amount": 1784854.97,
+      "Actual Amount": null,
+      "Variance": 1784854.97,
+      "Comments": "called and said they would pay today"
+    },
+    {
+      "Customer Name": "Constellation Power Sou Total",
+      "Forecasted Amount": 942753.23,
+      "Actual Amount": 10295727.34,
+      "Variance": -9352974.11,
+      "Comments": null
+    },
+    {
+      "Customer Name": "Coral Energy Canada Inc Total",
+      "Forecasted Amount": 6269982.23,
+      "Actual Amount": null,
+      "Variance": 6269982.23,
+      "Comments": "netted today - customer owes net 500k to be paid 11/28/01"
+    },
+    {
+      "Customer Name": "Duke Energy Trading and Total",
+      "Forecasted Amount": 1878883.59,
+      "Actual Amount": null,
+      "Variance": 1878883.59,
+      "Comments": null
+    },
+    {
+      "Customer Name": "Enron LNG Marketing LLC Total",
+      "Forecasted Amount": 4689560.96,
+      "Actual Amount": null,
+      "Variance": 4689560.96,
+      "Comments": "checking with intercompany payments."
+    },
+    {
+      "Customer Name": "Entergy Louisiana, Inc. Total",
+      "Forecasted Amount": 966153.41,
+      "Actual Amount": null,
+      "Variance": 966153.41,
+      "Comments": "LM's with Bob Whiley."
+    },
+    {
+      "Customer Name": "Exelon Energy Company Total",
+      "Forecasted Amount": 710530.96,
+      "Actual Amount": null,
+      "Variance": 710530.96,
+      "Comments": "LM with Sandy Noren and Patty Beavers."
+    },
+    {
+      "Customer Name": "Lakeland, City Of Total",
+      "Forecasted Amount": 1100511.2,
+      "Actual Amount": null,
+      "Variance": 1100511.2,
+      "Comments": "wire kicked out in treasury; will pay 11/27/01"
+    },
+    {
+      "Customer Name": "Louisiana Gas Service, Total",
+      "Forecasted Amount": 1359334.5,
+      "Actual Amount": null,
+      "Variance": 1359334.5,
+      "Comments": null
+    },
+    {
+      "Customer Name": "NG Energy Trading, L.L. Total",
+      "Forecasted Amount": 7424010.89,
+      "Actual Amount": null,
+      "Variance": 7424010.89,
+      "Comments": "will pay 11/27/01"
+    },
+    {
+      "Customer Name": "Ormet Primary Aluminum Total",
+      "Forecasted Amount": 914906.41,
+      "Actual Amount": null,
+      "Variance": 914906.41,
+      "Comments": null
+    },
+    {
+      "Customer Name": "PG&E Energy Trading, Ca Total",
+      "Forecasted Amount": 3395260.98,
+      "Actual Amount": null,
+      "Variance": 3395260.98,
+      "Comments": "counterparty said they are working with Bill Bradford"
+    },
+    {
+      "Customer Name": "PanCanadian Energy Serv Total",
+      "Forecasted Amount": 17711735.81,
+      "Actual Amount": null,
+      "Variance": 17711735.81,
+      "Comments": "waiting for our wire; their wire failed at 5:00 will pay 11/27/01"
+    },
+    {
+      "Customer Name": "Public Service Company Total",
+      "Forecasted Amount": 1267837.61,
+      "Actual Amount": 846213.5,
+      "Variance": 421624.11,
+      "Comments": null
+    },
+    {
+      "Customer Name": "Southwestern Electric P Total",
+      "Forecasted Amount": 308450.56,
+      "Actual Amount": null,
+      "Variance": 308450.56,
+      "Comments": "Will not pay…Tom & Lisa to handle"
+    },
+    {
+      "Customer Name": "TXU Gas Distribution Total",
+      "Forecasted Amount": 528220,
+      "Actual Amount": null,
+      "Variance": 528220,
+      "Comments": null
+    },
+    {
+      "Customer Name": "Texex Energy Partners L Total",
+      "Forecasted Amount": 876975.01,
+      "Actual Amount": 86633.2,
+      "Variance": 790341.81,
+      "Comments": null
+    },
+    {
+      "Customer Name": "TransCanada Gas Service Total",
+      "Forecasted Amount": 8298143.37,
+      "Actual Amount": null,
+      "Variance": 8298143.37,
+      "Comments": null
+    },
+    {
+      "Customer Name": "West Linn Paper Company Total",
+      "Forecasted Amount": 353492.38,
+      "Actual Amount": null,
+      "Variance": 353492.38,
+      "Comments": null
+    },
+    {
+      "Customer Name": "Wisconsin Gas Company Total",
+      "Forecasted Amount": 2951547.46,
+      "Actual Amount": null,
+      "Variance": 2951547.46,
+      "Comments": null
+    },
+    {
+      "Customer Name": null,
+      "Forecasted Amount": 119828949.26,
+      "Actual Amount": null,
+      "Variance": 119828949.26,
+      "Comments": null
+    }
+  ],
+  "ENA Upstream": [
+    {
+      "Customer Name": "AEP/HPL Total",
+      "Forecasted Amount": 35677.9,
+      "Actual Amount": null,
+      "Variance": 35677.9,
+      "Comments": null
+    },
+    {
+      "Customer Name": "Ashland Distribution Co Total",
+      "Forecasted Amount": 559550,
+      "Actual Amount": null,
+      "Variance": 559550,
+      "Comments": null
+    },
+    {
+      "Customer Name": "Energy Marketing, a Div Total",
+      "Forecasted Amount": 1366850.92,
+      "Actual Amount": null,
+      "Variance": 1366850.92,
+      "Comments": "11/26 lm"
+    },
+    {
+      "Customer Name": "Equitable Energy L.L.C. Total",
+      "Forecasted Amount": 1342687.5,
+      "Actual Amount": null,
+      "Variance": 1342687.5,
+      "Comments": "11/26 lm"
+    },
+    {
+      "Customer Name": "Southern Natural Gas Co Total",
+      "Forecasted Amount": 41447.52,
+      "Actual Amount": null,
+      "Variance": 41447.52,
+      "Comments": "VM"
+    },
+    {
+      "Customer Name": null,
+      "Forecasted Amount": 3346213.84,
+      "Actual Amount": null,
+      "Variance": 3346213.84,
+      "Comments": null
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "Non Delivery Penalties Charged by Customer West Desk": [
+    {
+      "Sitara": 490242,
+      "Counterparty": "TransCanada Gas Services",
+      "Penalty Amount": 81724,
+      "Month": "2000-12-01",
+      "Settlements Coordinator": "Shielah Castro"
+    },
+    {
+      "Sitara": 221943,
+      "Counterparty": "Southwest Gas Corporation",
+      "Penalty Amount": 67599,
+      "Month": "2000-11-01",
+      "Settlements Coordinator": "Laurie Ellis"
+    },
+    {
+      "Sitara": 386140,
+      "Counterparty": "Southwest Gas Corporation",
+      "Penalty Amount": 119373,
+      "Month": "2000-11-01",
+      "Settlements Coordinator": "Laurie Ellis"
+    },
+    {
+      "Sitara": 416106,
+      "Counterparty": "Southwest Gas Corporation",
+      "Penalty Amount": 11055,
+      "Month": "2000-11-01",
+      "Settlements Coordinator": "Laurie Ellis"
+    },
+    {
+      "Sitara": 221943,
+      "Counterparty": "Southwest Gas Corporation",
+      "Penalty Amount": 14432,
+      "Month": "2000-12-01",
+      "Settlements Coordinator": "Laurie Ellis"
+    },
+    {
+      "Sitara": 416106,
+      "Counterparty": "Southwest Gas Corporation",
+      "Penalty Amount": 1954,
+      "Month": "2000-12-01",
+      "Settlements Coordinator": "Laurie Ellis"
+    },
+    {
+      "Sitara": 221943,
+      "Counterparty": "Southwest Gas Corporation",
+      "Penalty Amount": 38206,
+      "Month": "2001-01-01",
+      "Settlements Coordinator": "Laurie Ellis"
+    },
+    {
+      "Sitara": 386140,
+      "Counterparty": "Southwest Gas Corporation",
+      "Penalty Amount": 77825,
+      "Month": "2001-01-01",
+      "Settlements Coordinator": "Laurie Ellis"
+    },
+    {
+      "Sitara": 416106,
+      "Counterparty": "Southwest Gas Corporation",
+      "Penalty Amount": 1272,
+      "Month": "2001-01-01",
+      "Settlements Coordinator": "Laurie Ellis"
+    },
+    {
+      "Sitara": 504567,
+      "Counterparty": "National Fuel Marketing",
+      "Penalty Amount": 15234,
+      "Month": null,
+      "Settlements Coordinator": null
+    },
+    {
+      "Sitara": null,
+      "Counterparty": null,
+      "Penalty Amount": 428674,
+      "Month": null,
+      "Settlements Coordinator": null
+    }
+  ]
+}

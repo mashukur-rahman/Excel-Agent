@@ -1,0 +1,116 @@
+{
+  "Sheet1": [
+    {
+      "Commodity": "US Gas",
+      "1st Two Weeks: Q3, 2000 > Deal Count": 14479,
+      "1st Two Weeks: Q3, 2000 > Volume": 2624962358.16,
+      "1st Two Weeks: Q3, 2001 > Deal Count": 29040,
+      "1st Two Weeks: Q3, 2001 > Volume": 4320762715
+    },
+    {
+      "Commodity": "Canadian Gas",
+      "1st Two Weeks: Q3, 2000 > Deal Count": 2061,
+      "1st Two Weeks: Q3, 2000 > Volume": 212236526.68,
+      "1st Two Weeks: Q3, 2001 > Deal Count": 3171,
+      "1st Two Weeks: Q3, 2001 > Volume": 122278277
+    },
+    {
+      "Commodity": "Continental Gas",
+      "1st Two Weeks: Q3, 2000 > Deal Count": 25,
+      "1st Two Weeks: Q3, 2000 > Volume": 3612500,
+      "1st Two Weeks: Q3, 2001 > Deal Count": 104,
+      "1st Two Weeks: Q3, 2001 > Volume": 7686711
+    },
+    {
+      "Commodity": "UK Gas",
+      "1st Two Weeks: Q3, 2000 > Deal Count": 639,
+      "1st Two Weeks: Q3, 2000 > Volume": 71405000,
+      "1st Two Weeks: Q3, 2001 > Deal Count": 606,
+      "1st Two Weeks: Q3, 2001 > Volume": 98402000
+    },
+    {
+      "Commodity": "US Power",
+      "1st Two Weeks: Q3, 2000 > Deal Count": 1090,
+      "1st Two Weeks: Q3, 2000 > Volume": 7838460,
+      "1st Two Weeks: Q3, 2001 > Deal Count": 7568,
+      "1st Two Weeks: Q3, 2001 > Volume": 73680766
+    },
+    {
+      "Commodity": "Continental Power",
+      "1st Two Weeks: Q3, 2000 > Deal Count": 394,
+      "1st Two Weeks: Q3, 2000 > Volume": 3405670,
+      "1st Two Weeks: Q3, 2001 > Deal Count": 1227,
+      "1st Two Weeks: Q3, 2001 > Volume": 12388450
+    },
+    {
+      "Commodity": "Nordic Power",
+      "1st Two Weeks: Q3, 2000 > Deal Count": 125,
+      "1st Two Weeks: Q3, 2000 > Volume": 1757567,
+      "1st Two Weeks: Q3, 2001 > Deal Count": 108,
+      "1st Two Weeks: Q3, 2001 > Volume": 1967031
+    },
+    {
+      "Commodity": "UK Power",
+      "1st Two Weeks: Q3, 2000 > Deal Count": 33,
+      "1st Two Weeks: Q3, 2000 > Volume": 890880,
+      "1st Two Weeks: Q3, 2001 > Deal Count": 152,
+      "1st Two Weeks: Q3, 2001 > Volume": 7627655
+    },
+    {
+      "Commodity": "Crude & Products",
+      "1st Two Weeks: Q3, 2000 > Deal Count": 521,
+      "1st Two Weeks: Q3, 2000 > Volume": 16891600,
+      "1st Two Weeks: Q3, 2001 > Deal Count": 3018,
+      "1st Two Weeks: Q3, 2001 > Volume": 135962875
+    },
+    {
+      "Commodity": "LPG",
+      "1st Two Weeks: Q3, 2000 > Deal Count": 64,
+      "1st Two Weeks: Q3, 2000 > Volume": 910000,
+      "1st Two Weeks: Q3, 2001 > Deal Count": 125,
+      "1st Two Weeks: Q3, 2001 > Volume": 2279000
+    },
+    {
+      "Commodity": "Petrochemicals",
+      "1st Two Weeks: Q3, 2000 > Deal Count": 10,
+      "1st Two Weeks: Q3, 2000 > Volume": 84000,
+      "1st Two Weeks: Q3, 2001 > Deal Count": 4,
+      "1st Two Weeks: Q3, 2001 > Volume": 60000
+    },
+    {
+      "Commodity": "Coal",
+      "1st Two Weeks: Q3, 2000 > Deal Count": 52,
+      "1st Two Weeks: Q3, 2000 > Volume": 2685750,
+      "1st Two Weeks: Q3, 2001 > Deal Count": 10,
+      "1st Two Weeks: Q3, 2001 > Volume": 149500
+    },
+    {
+      "Commodity": "Emissions",
+      "1st Two Weeks: Q3, 2000 > Deal Count": 21,
+      "1st Two Weeks: Q3, 2000 > Volume": 52500,
+      "1st Two Weeks: Q3, 2001 > Deal Count": 2,
+      "1st Two Weeks: Q3, 2001 > Volume": 5000
+    },
+    {
+      "Commodity": "Paper and Pulp",
+      "1st Two Weeks: Q3, 2000 > Deal Count": 1,
+      "1st Two Weeks: Q3, 2000 > Volume": 1250,
+      "1st Two Weeks: Q3, 2001 > Deal Count": 33,
+      "1st Two Weeks: Q3, 2001 > Volume": 4881
+    },
+    {
+      "Commodity": "Weather",
+      "1st Two Weeks: Q3, 2000 > Deal Count": 39,
+      "1st Two Weeks: Q3, 2000 > Volume": 3900,
+      "1st Two Weeks: Q3, 2001 > Deal Count": 26,
+      "1st Two Weeks: Q3, 2001 > Volume": 7100
+    },
+    {
+      "Commodity": "Metals",
+      "1st Two Weeks: Q3, 2000 > Deal Count": 3,
+      "1st Two Weeks: Q3, 2000 > Volume": 50,
+      "1st Two Weeks: Q3, 2001 > Deal Count": 3699,
+      "1st Two Weeks: Q3, 2001 > Volume": 1159809
+    }
+  ]
+}

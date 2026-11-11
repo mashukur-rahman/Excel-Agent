@@ -1,0 +1,34 @@
+{
+    "Sinclair  Reconciliation": [
+      {
+        "Deal #": "VC3518",
+        "Term": "June 01 (Only)",
+        "Volume": 4000,
+        "Price": 2.645
+      },
+      {
+        "Deal #": "VA4410",
+        "Term": "June 01 - Feb 02",
+        "Volume": 2000,
+        "Price": 3.67
+      },
+      {
+        "Deal #": "VC3558",
+        "Term": "July 01 - Feb 02",
+        "Volume": 1000,
+        "Price": 3.5225
+      },
+      {
+        "Deal #": "VK9218",
+        "Term": "Aug 01 - Feb 02",
+        "Volume": 1000,
+        "Price": 2.96
+      },
+      {
+        "Deal #": "Y46204",
+        "Term": "October 01 (Only)",
+        "Volume": 2000,
+        "Price": 1.57
+      }
+    ]
+  }

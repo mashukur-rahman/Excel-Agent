@@ -1,0 +1,116 @@
+{
+  "Database Reorgs": [
+    {
+      "Databases": "casp",
+      "Current file size (GB)": 21,
+      "Actual segment size (GB)": 10,
+      "Future size": 16,
+      "Space saved": 5,
+      "Estimated time": 2
+    },
+    {
+      "Databases": "cprp",
+      "Current file size (GB)": 19,
+      "Actual segment size (GB)": 4,
+      "Future size": 12,
+      "Space saved": 7,
+      "Estimated time": 2
+    },
+    {
+      "Databases": "dcfp",
+      "Current file size (GB)": 50,
+      "Actual segment size (GB)": 2,
+      "Future size": 10,
+      "Space saved": 40,
+      "Estimated time": 2
+    },
+    {
+      "Databases": "ermtp",
+      "Current file size (GB)": 276,
+      "Actual segment size (GB)": 38,
+      "Future size": 50,
+      "Space saved": 226,
+      "Estimated time": 8
+    },
+    {
+      "Databases": "erpp",
+      "Current file size (GB)": 8,
+      "Actual segment size (GB)": 1,
+      "Future size": 5,
+      "Space saved": 3,
+      "Estimated time": 1
+    },
+    {
+      "Databases": "kmnap",
+      "Current file size (GB)": 45,
+      "Actual segment size (GB)": 7,
+      "Future size": 12,
+      "Space saved": 33,
+      "Estimated time": 4
+    },
+    {
+      "Databases": "gblp",
+      "Current file size (GB)": 14,
+      "Actual segment size (GB)": 6,
+      "Future size": 9,
+      "Space saved": 5,
+      "Estimated time": 2
+    },
+    {
+      "Databases": "pwrp1",
+      "Current file size (GB)": 65,
+      "Actual segment size (GB)": 14,
+      "Future size": 30,
+      "Space saved": 35,
+      "Estimated time": 3
+    },
+    {
+      "Databases": "pwrp2",
+      "Current file size (GB)": 65,
+      "Actual segment size (GB)": 14,
+      "Future size": 30,
+      "Space saved": 35,
+      "Estimated time": 3
+    },
+    {
+      "Databases": "rmsp",
+      "Current file size (GB)": 179,
+      "Actual segment size (GB)": 28,
+      "Future size": 50,
+      "Space saved": 129,
+      "Estimated time": 8
+    },
+    {
+      "Databases": "sitp",
+      "Current file size (GB)": 43,
+      "Actual segment size (GB)": 3,
+      "Future size": 10,
+      "Space saved": 33,
+      "Estimated time": 3
+    },
+    {
+      "Databases": "sitrp",
+      "Current file size (GB)": 54,
+      "Actual segment size (GB)": 8,
+      "Future size": 20,
+      "Space saved": 34,
+      "Estimated time": 5
+    },
+    {
+      "Databases": "trdp",
+      "Current file size (GB)": 30,
+      "Actual segment size (GB)": 6,
+      "Future size": 15,
+      "Space saved": 15,
+      "Estimated time": 4
+    },
+    {
+      "Databases": "tdsp",
+      "Current file size (GB)": 102,
+      "Actual segment size (GB)": 55,
+      "Future size": 60,
+      "Space saved": 42,
+      "Estimated time": 4
+    }
+  ]
+}

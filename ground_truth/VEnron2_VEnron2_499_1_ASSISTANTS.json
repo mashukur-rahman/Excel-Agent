@@ -1,0 +1,534 @@
+{
+  "Enron Serviços do Brasil Ltda. SÃO PAULO OFFICE": [
+    {
+      "BOSS": "ALEXANDRE VENEZIANO",
+      "EXT.": 1240,
+      "ASSISTANT": "FABIANA LOPES",
+      "EXT. > col_3": 1208,
+      "DEPARTMENT": "Information Technology",
+      "FLOOR": "7th"
+    },
+    {
+      "BOSS": "ALLISON VENDITTI",
+      "EXT.": 1215,
+      "ASSISTANT": "ANE BORGES",
+      "EXT. > col_3": 1288,
+      "DEPARTMENT": "Origination",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "ANDRÉ CANGUÇU",
+      "EXT.": 1200,
+      "ASSISTANT": "ANE BORGES",
+      "EXT. > col_3": 1288,
+      "DEPARTMENT": "Origination",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "ANDREA BERTONE",
+      "EXT.": 1272,
+      "ASSISTANT": "GISELE BRAZ",
+      "EXT. > col_3": 1238,
+      "DEPARTMENT": "Legal",
+      "FLOOR": "7th"
+    },
+    {
+      "BOSS": "ARMANDO LAUDÓRIO",
+      "EXT.": 1227,
+      "ASSISTANT": "GABRIELLE BARDET",
+      "EXT. > col_3": 1247,
+      "DEPARTMENT": "Commercial Development",
+      "FLOOR": "7th"
+    },
+    {
+      "BOSS": "BRETT WIGGS",
+      "EXT.": 1205,
+      "ASSISTANT": "MARIANNE ARAKE",
+      "EXT. > col_3": 1197,
+      "DEPARTMENT": "Integrated Projects",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "CLAÚDIA BRUN",
+      "EXT.": 1201,
+      "ASSISTANT": "ANE BORGES",
+      "EXT. > col_3": 1288,
+      "DEPARTMENT": "Origination",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "CORBIN BARNES",
+      "EXT.": 1198,
+      "ASSISTANT": "ANE BORGES",
+      "EXT. > col_3": 1288,
+      "DEPARTMENT": "Origination",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "D´ARCY CARROLL",
+      "EXT.": 1261,
+      "ASSISTANT": "ANE BORGES",
+      "EXT. > col_3": 1288,
+      "DEPARTMENT": "Origination",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "DENISE MACEDO",
+      "EXT.": 1239,
+      "ASSISTANT": "FABIANA LOPES",
+      "EXT. > col_3": 1208,
+      "DEPARTMENT": "Public Relations",
+      "FLOOR": "7th"
+    },
+    {
+      "BOSS": "DIOMEDES CHRISTODOULOU",
+      "EXT.": 1158,
+      "ASSISTANT": "ROSANE FABOZZI",
+      "EXT. > col_3": 1159,
+      "DEPARTMENT": "Executive Staff",
+      "FLOOR": "6th"
+    },
+    {
+      "BOSS": "DISNEU SANTIAGO",
+      "EXT.": 1221,
+      "ASSISTANT": "FABIANA LOPES",
+      "EXT. > col_3": 1208,
+      "DEPARTMENT": "Human Resources",
+      "FLOOR": "7th"
+    },
+    {
+      "BOSS": "DON BLACK",
+      "EXT.": 1279,
+      "ASSISTANT": "MARIANNE ARAKE",
+      "EXT. > col_3": 1197,
+      "DEPARTMENT": "Origination",
+      "FLOOR": "6th"
+    },
+    {
+      "BOSS": "ED GRAHAM",
+      "EXT.": 1211,
+      "ASSISTANT": "ELIANE EUSÉBIO",
+      "EXT. > col_3": 1196,
+      "DEPARTMENT": "Acting Elektro CFO",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "EDSON PAVÃO",
+      "EXT.": 1216,
+      "ASSISTANT": "GISELE BRAZ",
+      "EXT. > col_3": 1238,
+      "DEPARTMENT": "Legal",
+      "FLOOR": "7th"
+    },
+    {
+      "BOSS": "EMMANUEL RENGADE",
+      "EXT.": 1181,
+      "ASSISTANT": "JULIANA ROCHA",
+      "EXT. > col_3": 1289,
+      "DEPARTMENT": "Commercial Development",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "GEORGE FRUMKIN",
+      "EXT.": 1219,
+      "ASSISTANT": "ANA CRISTINA SANTOS",
+      "EXT. > col_3": 1218,
+      "DEPARTMENT": "Legal",
+      "FLOOR": "7th"
+    },
+    {
+      "BOSS": "GUSTAVO AZEVEDO",
+      "EXT.": 1295,
+      "ASSISTANT": "GABRIELLE BARDET",
+      "EXT. > col_3": 1247,
+      "DEPARTMENT": "Trainee",
+      "FLOOR": "7th"
+    },
+    {
+      "BOSS": "GUSTAVO JUNQUEIRA",
+      "EXT.": 1212,
+      "ASSISTANT": "MARIANNE ARAKE",
+      "EXT. > col_3": 1197,
+      "DEPARTMENT": "Origination",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "IDEL METZGER",
+      "EXT.": 1257,
+      "ASSISTANT": "ANE BORGES",
+      "EXT. > col_3": 1288,
+      "DEPARTMENT": "Origination",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "JIM BANNANTINE",
+      "EXT.": 1150,
+      "ASSISTANT": "MÁRCIA MANARIN",
+      "EXT. > col_3": 1151,
+      "DEPARTMENT": "Executive Staff",
+      "FLOOR": "6th"
+    },
+    {
+      "BOSS": "JOÃO CARLOS PACIELO",
+      "EXT.": 1232,
+      "ASSISTANT": "ERIKA WOLF",
+      "EXT. > col_3": 1252,
+      "DEPARTMENT": "Gaspart",
+      "FLOOR": "7th"
+    },
+    {
+      "BOSS": "JOE KISHKILL",
+      "EXT.": 1267,
+      "ASSISTANT": "EDINETH SANTOS",
+      "EXT. > col_3": 1154,
+      "DEPARTMENT": "Finance",
+      "FLOOR": "6th"
+    },
+    {
+      "BOSS": "JOHN HUTEN",
+      "EXT.": 1234,
+      "ASSISTANT": "EDINETH SANTOS",
+      "EXT. > col_3": 1154,
+      "DEPARTMENT": "Planning",
+      "FLOOR": "6th"
+    },
+    {
+      "BOSS": "JOSÉ ANSON",
+      "EXT.": 1184,
+      "ASSISTANT": "KÁTIA CARDEANO",
+      "EXT. > col_3": 1188,
+      "DEPARTMENT": "Development Engineering",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "JOSÉ BESTARD",
+      "EXT.": 1175,
+      "ASSISTANT": "JULIANA ROCHA",
+      "EXT. > col_3": 1187,
+      "DEPARTMENT": "Commercial Development",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "LÚCIO DOS REIS NETO",
+      "EXT.": 1294,
+      "ASSISTANT": "GABRIELLE BARDET",
+      "EXT. > col_3": 1247,
+      "DEPARTMENT": "Regulatory Affairs",
+      "FLOOR": "6th"
+    },
+    {
+      "BOSS": "JULIE RAMOS",
+      "EXT.": 1193,
+      "ASSISTANT": "FABIANA LOPES",
+      "EXT. > col_3": 1208,
+      "DEPARTMENT": "Information Systems",
+      "FLOOR": "7th"
+    },
+    {
+      "BOSS": "KENT CASTLEMAN",
+      "EXT.": 1195,
+      "ASSISTANT": "EDINETH SANTOS",
+      "EXT. > col_3": 1154,
+      "DEPARTMENT": "Accountig/Finance",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "LEWIS MAY",
+      "EXT.": 1274,
+      "ASSISTANT": "FRANCY BOTARO",
+      "EXT. > col_3": 1224,
+      "DEPARTMENT": "Asset Management",
+      "FLOOR": "7th"
+    },
+    {
+      "BOSS": "LINDOLFO PAIXÃO",
+      "EXT.": 1155,
+      "ASSISTANT": "ELIZABETH SERRALHEIRO",
+      "EXT. > col_3": 1268,
+      "DEPARTMENT": "Regulatory Affairs",
+      "FLOOR": "6th"
+    },
+    {
+      "BOSS": "LUIZ WATANABE",
+      "EXT.": 1217,
+      "ASSISTANT": "ANA CRISTINA SANTOS",
+      "EXT. > col_3": 1218,
+      "DEPARTMENT": "Legal",
+      "FLOOR": "7th"
+    },
+    {
+      "BOSS": "LUIZ MAURER",
+      "EXT.": 1166,
+      "ASSISTANT": "GABRIELLE BARDET",
+      "EXT. > col_3": 1247,
+      "DEPARTMENT": "Regulatory Affairs",
+      "FLOOR": "7th"
+    }
+  ],
+  "Enron Serviços do Brasil Ltda. SÃO PAULO OFFICE > col_0": [
+    {
+      "BOSS": "MARCELO PARODI",
+      "EXT.": 1229,
+      "ASSISTANT": "ANE BORGES",
+      "EXT. > col_3": 1288,
+      "DEPARTMENT": "Origination",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "MARIA INÊS GRANADO",
+      "EXT.": 1258,
+      "ASSISTANT": "MARIANNE ARAKE",
+      "EXT. > col_3": 1197,
+      "DEPARTMENT": "Origination",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "MATHIS CONNER",
+      "EXT.": 1176,
+      "ASSISTANT": "JULIANA ROCHA",
+      "EXT. > col_3": 1187,
+      "DEPARTMENT": "Commercial Development",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "MELAINE FERNANDES",
+      "EXT.": 1233,
+      "ASSISTANT": "CLÁUDIA BOMFIM",
+      "EXT. > col_3": 1253,
+      "DEPARTMENT": "Budget Performance",
+      "FLOOR": "7th"
+    },
+    {
+      "BOSS": "MICHELLE PARKS",
+      "EXT.": null,
+      "ASSISTANT": "MARIANNE ARAKE",
+      "EXT. > col_3": 1197,
+      "DEPARTMENT": "Integrated Projects",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "MIGUEL PADRON",
+      "EXT.": 1220,
+      "ASSISTANT": "ROSELY NASSAR",
+      "EXT. > col_3": 1243,
+      "DEPARTMENT": "Human Resources",
+      "FLOOR": "7th"
+    },
+    {
+      "BOSS": "MIKE GUERRIERO",
+      "EXT.": 1277,
+      "ASSISTANT": "ANE BORGES",
+      "EXT. > col_3": 1288,
+      "DEPARTMENT": "Origination",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "MIKE SMITH",
+      "EXT.": 1191,
+      "ASSISTANT": "GABRIELLE BARDET",
+      "EXT. > col_3": 1247,
+      "DEPARTMENT": "Regulatory Affairs",
+      "FLOOR": "7th"
+    },
+    {
+      "BOSS": "NADEGE ARAÚJO",
+      "EXT.": 1185,
+      "ASSISTANT": "ELIZANGELA CRUZ",
+      "EXT. > col_3": 1192,
+      "DEPARTMENT": "Administrative Dept.",
+      "FLOOR": "7th"
+    },
+    {
+      "BOSS": "NASIM KHAN",
+      "EXT.": null,
+      "ASSISTANT": "JULIANA ROCHA",
+      "EXT. > col_3": 1289,
+      "DEPARTMENT": "Commercial Development",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "ODAIR RIBEIRO",
+      "EXT.": 1235,
+      "ASSISTANT": "CLÁUDIA BOMFIM",
+      "EXT. > col_3": 1253,
+      "DEPARTMENT": "Accountig/Finance",
+      "FLOOR": "7th"
+    },
+    {
+      "BOSS": "PEDRO OLIVEIRA",
+      "EXT.": 1301,
+      "ASSISTANT": "ELIANE EUSÉBIO",
+      "EXT. > col_3": 1196,
+      "DEPARTMENT": "M &A",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "PLÍNIO PRADO",
+      "EXT.": 1231,
+      "ASSISTANT": "CLÁUDIA BOMFIM",
+      "EXT. > col_3": 1253,
+      "DEPARTMENT": "Treasury",
+      "FLOOR": "7th"
+    },
+    {
+      "BOSS": "PRAVIN JAIN",
+      "EXT.": 1228,
+      "ASSISTANT": "FRANCY BOTARO",
+      "EXT. > col_3": 1224,
+      "DEPARTMENT": "Communication",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "RANDY YOUNG",
+      "EXT.": 1168,
+      "ASSISTANT": "ELIZABETH SERRALHEIRO",
+      "EXT. > col_3": 1268,
+      "DEPARTMENT": "Legal",
+      "FLOOR": "6th"
+    },
+    {
+      "BOSS": "REMI COLLONGES",
+      "EXT.": 1259,
+      "ASSISTANT": "MARIANNE ARAKE",
+      "EXT. > col_3": 1197,
+      "DEPARTMENT": "Integrated Projects",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "RICARDO CUNHA",
+      "EXT.": 1179,
+      "ASSISTANT": "MARIANNE ARAKE",
+      "EXT. > col_3": 1197,
+      "DEPARTMENT": "Integrated Projects",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "RICARDO LISBOA",
+      "EXT.": 1276,
+      "ASSISTANT": "ANE BORGES",
+      "EXT. > col_3": 1288,
+      "DEPARTMENT": "Origination",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "RICARDO MUCCI",
+      "EXT.": 1260,
+      "ASSISTANT": "MARIANNE ARAKE",
+      "EXT. > col_3": 1197,
+      "DEPARTMENT": "Integrated Projects",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "RICK FRANCIS",
+      "EXT.": 1206,
+      "ASSISTANT": "JULIANA ROCHA",
+      "EXT. > col_3": 1289,
+      "DEPARTMENT": "Commercial Development",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "RICK LAMMERS",
+      "EXT.": 1161,
+      "ASSISTANT": "GABRIELA ROCHA",
+      "EXT. > col_3": 1187,
+      "DEPARTMENT": "Commercial Development",
+      "FLOOR": "6th"
+    },
+    {
+      "BOSS": "RICK WADDELL",
+      "EXT.": 1160,
+      "ASSISTANT": "EDINETH SANTOS",
+      "EXT. > col_3": 1154,
+      "DEPARTMENT": "Executive Staff",
+      "FLOOR": "6th"
+    },
+    {
+      "BOSS": "ROBERT GEORGE",
+      "EXT.": 1285,
+      "ASSISTANT": "GISELE BRAZ",
+      "EXT. > col_3": 1238,
+      "DEPARTMENT": "Legal",
+      "FLOOR": "7th"
+    },
+    {
+      "BOSS": "ROBERT GROSS",
+      "EXT.": 1230,
+      "ASSISTANT": "GABRIELLE BARDET",
+      "EXT. > col_3": 1247,
+      "DEPARTMENT": "Government Relations",
+      "FLOOR": "7th"
+    },
+    {
+      "BOSS": "ROBSON FREITAS",
+      "EXT.": 1173,
+      "ASSISTANT": "ANDRÉIA ALMEIDA",
+      "EXT. > col_3": 1203,
+      "DEPARTMENT": "Development",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "SCOTT NEAL",
+      "EXT.": 1213,
+      "ASSISTANT": "MARIANNE ARAKE",
+      "EXT. > col_3": 1197,
+      "DEPARTMENT": "Origination",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "SCOTT PORTER",
+      "EXT.": 1280,
+      "ASSISTANT": "ANE BORGES",
+      "EXT. > col_3": 1288,
+      "DEPARTMENT": "Origination",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "SÉRGIO NOMURA",
+      "EXT.": 1183,
+      "ASSISTANT": "KÁTIA CARDEANO",
+      "EXT. > col_3": 1188,
+      "DEPARTMENT": "Engineering",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "SILVIA VEITIA",
+      "EXT.": 1202,
+      "ASSISTANT": "MARIANNE ARAKE",
+      "EXT. > col_3": 1197,
+      "DEPARTMENT": "Integrated Projects",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "STEVE PEARLMAN",
+      "EXT.": 1287,
+      "ASSISTANT": "MARIANNE ARAKE",
+      "EXT. > col_3": 1197,
+      "DEPARTMENT": "Integrated Projects",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "STEVEN MADRID",
+      "EXT.": 1222,
+      "ASSISTANT": "CLÁUDIA BOMFIM",
+      "EXT. > col_3": 1253,
+      "DEPARTMENT": "Administrative Dept.",
+      "FLOOR": "7th"
+    },
+    {
+      "BOSS": "VIDULA SAWANT",
+      "EXT.": 1284,
+      "ASSISTANT": "ADRIANA SÁLVIA",
+      "EXT. > col_3": 1214,
+      "DEPARTMENT": "Communication",
+      "FLOOR": "5th"
+    },
+    {
+      "BOSS": "XAVIER SUNIGA",
+      "EXT.": 1213,
+      "ASSISTANT": "FRANCY BOTARO",
+      "EXT. > col_3": 1224,
+      "DEPARTMENT": "Engeneering",
+      "FLOOR": "5th"
+    }
+  ]
+}

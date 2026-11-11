@@ -1,0 +1,134 @@
+{
+  "Sheet1": [
+    {
+      "Bid Month": "2000-12-01",
+      "Bid Week": "12/22 - 12/29",
+      "Natural Gas Close": "12/27 Jan K",
+      "Natural Gas Options": "12/26 Jan K",
+      "Crude Oil Close": "12/19 Jan K",
+      "Crude Oil Options": "12/14 Jan K",
+      "Enron Holidays": "12/25, 12/26",
+      "NYMEX Holidays": "12/25"
+    },
+    {
+      "Bid Month": "2001-01-01",
+      "Bid Week": "1/24 - 1/26",
+      "Natural Gas Close": "1/29 Feb K",
+      "Natural Gas Options": "1/26 Feb K",
+      "Crude Oil Close": "1/22 Feb K",
+      "Crude Oil Options": "1/17 Feb K",
+      "Enron Holidays": "1/1, 1/15",
+      "NYMEX Holidays": "1/1, 1/15"
+    },
+    {
+      "Bid Month": "2001-02-01",
+      "Bid Week": "2/21 - 2/23",
+      "Natural Gas Close": "2/26 Mar K",
+      "Natural Gas Options": "2/23 Mar K",
+      "Crude Oil Close": "2/20 Mar K",
+      "Crude Oil Options": "2/14 Mar K",
+      "Enron Holidays": "2/19",
+      "NYMEX Holidays": "2/19"
+    },
+    {
+      "Bid Month": "2001-03-01",
+      "Bid Week": "3/23 - 3/27",
+      "Natural Gas Close": "3/28 Apr K",
+      "Natural Gas Options": "3/27 Apr K",
+      "Crude Oil Close": "3/20 Apr K",
+      "Crude Oil Options": "3/15 Apr K",
+      "Enron Holidays": null,
+      "NYMEX Holidays": null
+    },
+    {
+      "Bid Month": "2001-04-01",
+      "Bid Week": "4/23 - 4/26",
+      "Natural Gas Close": "4/26 May K",
+      "Natural Gas Options": "4/25 May K",
+      "Crude Oil Close": "4/20 May K",
+      "Crude Oil Options": "4/17 May K",
+      "Enron Holidays": null,
+      "NYMEX Holidays": "4/13"
+    },
+    {
+      "Bid Month": "2001-05-01",
+      "Bid Week": "5/24 - 5/28",
+      "Natural Gas Close": "5/29 Jun K",
+      "Natural Gas Options": "5/25 Jun K",
+      "Crude Oil Close": "5/22 Jun K",
+      "Crude Oil Options": "5/17 Jun K",
+      "Enron Holidays": "5/28",
+      "NYMEX Holidays": "5/28"
+    },
+    {
+      "Bid Month": "2001-06-01",
+      "Bid Week": "6/22 - 6/26",
+      "Natural Gas Close": "6/27 Jul K",
+      "Natural Gas Options": "6/26 Jul K",
+      "Crude Oil Close": "6/20 Jul K",
+      "Crude Oil Options": "6/15 Jul K",
+      "Enron Holidays": null,
+      "NYMEX Holidays": null
+    },
+    {
+      "Bid Month": "2001-07-01",
+      "Bid Week": "7/24 - 7/26",
+      "Natural Gas Close": "7/27 Aug K",
+      "Natural Gas Options": "7/26 Aug K",
+      "Crude Oil Close": "7/20 Aug K",
+      "Crude Oil Options": "7/17 Aug K",
+      "Enron Holidays": "7/4",
+      "NYMEX Holidays": "7/4"
+    },
+    {
+      "Bid Month": "2001-08-01",
+      "Bid Week": "8/24 - 8/28",
+      "Natural Gas Close": "8/29 Sep K",
+      "Natural Gas Options": "8/28 Sep K",
+      "Crude Oil Close": "8/21 Sep K",
+      "Crude Oil Options": "8/16 Sep K",
+      "Enron Holidays": null,
+      "NYMEX Holidays": null
+    },
+    {
+      "Bid Month": "2001-09-01",
+      "Bid Week": "9/21 - 9/25",
+      "Natural Gas Close": "9/26 Oct K",
+      "Natural Gas Options": "9/25 Oct K",
+      "Crude Oil Close": "9/20 Oct K",
+      "Crude Oil Options": "9/17 Oct K",
+      "Enron Holidays": "9/3",
+      "NYMEX Holidays": "9/3"
+    },
+    {
+      "Bid Month": "2001-10-01",
+      "Bid Week": "10/24 - 10/26",
+      "Natural Gas Close": "10/29 Nov K",
+      "Natural Gas Options": "10/26 Nov K",
+      "Crude Oil Close": "10/22 Nov K",
+      "Crude Oil Options": "10/17 Nov K",
+      "Enron Holidays": null,
+      "NYMEX Holidays": null
+    },
+    {
+      "Bid Month": "2001-11-01",
+      "Bid Week": "11/23 - 11/27",
+      "Natural Gas Close": "11/28 Dec K",
+      "Natural Gas Options": "11/27 Dec K",
+      "Crude Oil Close": "11/19 Dec K",
+      "Crude Oil Options": "11/14 Dec K",
+      "Enron Holidays": "11/22, 11/23",
+      "NYMEX Holidays": "11/22, 11/23 (early closing)"
+    },
+    {
+      "Bid Month": "2001-12-01",
+      "Bid Week": "12/20 - 12/26",
+      "Natural Gas Close": "12/27 Jan K",
+      "Natural Gas Options": "12/26 Jan K",
+      "Crude Oil Close": "12/19 Jan K",
+      "Crude Oil Options": "12/14 Jan K",
+      "Enron Holidays": "12/24, 12/25",
+      "NYMEX Holidays": "12/24, 12/25"
+    }
+  ]
+}

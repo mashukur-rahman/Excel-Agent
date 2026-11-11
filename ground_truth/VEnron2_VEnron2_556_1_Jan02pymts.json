@@ -1,0 +1,120 @@
+{
+  "Transwestern Pipeline January transportation Outstanding shipper invoices": [
+    {
+      "Shipper Name": "ASTRA POWER",
+      "Total Amt": 56653.46
+    },
+    {
+      "Shipper Name": "BASS ENTERPRISES PRODUCTION COMPANY",
+      "Total Amt": 6975
+    },
+    {
+      "Shipper Name": "BP ENERGY CO",
+      "Total Amt": 1228366.24
+    },
+    {
+      "Shipper Name": "CMS MKTG, SERVICES & TRADING CO",
+      "Total Amt": 349.44
+    },
+    {
+      "Shipper Name": "CONOCO, INC.",
+      "Total Amt": 219.7
+    },
+    {
+      "Shipper Name": "CORAL ENERGY RESOURCES, L.P.",
+      "Total Amt": 1625
+    },
+    {
+      "Shipper Name": "DUKE ENERGY TRADING AND MARKETING,L",
+      "Total Amt": 500988.17
+    },
+    {
+      "Shipper Name": "KN PROCESSING, INC.",
+      "Total Amt": 20150
+    },
+    {
+      "Shipper Name": "MERCADO GAS SERVICES INC",
+      "Total Amt": 1490.07
+    },
+    {
+      "Shipper Name": "NEW MEXICO NATURAL GAS INC",
+      "Total Amt": 889.05
+    },
+    {
+      "Shipper Name": "PACIFIC GAS AND ELECTRIC COMPANY",
+      "Total Amt": 115920.73
+    },
+    {
+      "Shipper Name": "PHILLIPS PETROLEUM COMPANY",
+      "Total Amt": 32550
+    },
+    {
+      "Shipper Name": "RICHARDSON PRODUCTS COMPANY",
+      "Total Amt": 115363.36
+    },
+    {
+      "Shipper Name": "SEMPRA ENERGY SOLUTIONS, LLC",
+      "Total Amt": 2039.45
+    },
+    {
+      "Shipper Name": "North Start Steele",
+      "Total Amt": 31122.43
+    },
+    {
+      "Shipper Name": "SID RICHARDSON GASOLINE CO.",
+      "Total Amt": 488.5
+    },
+    {
+      "Shipper Name": "SOUTHERN CALIFORNIA GAS COMPANY",
+      "Total Amt": 53130.73
+    },
+    {
+      "Shipper Name": "STATE OF TEXAS",
+      "Total Amt": 730.78
+    },
+    {
+      "Shipper Name": "TENASKA MARKETING VENTURES",
+      "Total Amt": 53080
+    },
+    {
+      "Shipper Name": "TEXACO NATURAL GAS, INC.",
+      "Total Amt": 265458.65
+    },
+    {
+      "Shipper Name": "TXU ENERGY TRADING COMPANY",
+      "Total Amt": 128810.75
+    },
+    {
+      "Shipper Name": "VIRGINIA POWER ENERGY MARKETING",
+      "Total Amt": 9281.31
+    },
+    {
+      "Shipper Name": "WASATCH ENERGY LLC",
+      "Total Amt": 1743.59
+    },
+    {
+      "Shipper Name": "WILLIAMS ENERGY MARKETING & TRADING",
+      "Total Amt": 185934.07
+    },
+    {
+      "Shipper Name": "WTG GAS MARKETING, INC.",
+      "Total Amt": 7030.88
+    },
+    {
+      "Shipper Name": "Total unpaid",
+      "Total Amt": 2813531.56
+    },
+    {
+      "Shipper Name": "Total invoiced(including PGE prepayment collected 1/26/02)",
+      "Total Amt": 12603726.95
+    },
+    {
+      "Shipper Name": "Total paid",
+      "Total Amt": 9790195.39
+    },
+    {
+      "Shipper Name": "Percentage paid",
+      "Total Amt": 0.776772728906497
+    }
+  ]
+}
