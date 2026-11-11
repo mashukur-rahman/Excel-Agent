@@ -1,0 +1,179 @@
+{
+    "Project Doorstep - London": [
+      {
+        "Items to be addressed": "No formal procedures exist to ensure that deals maintained outside of the main deal database systems and that manual adjustments made to the face of the DPR are captured in the Credit Aggregation System on a timely basis for Credit risk monitoring purposes.",
+        "Action Step": "Completion of analysis which will identify incomplete data in CAS and then implementation of solutions to capture this data in order to ensure CAS is populated with complete credit exposure information.",
+        "Target Date": "June 30, 2000",
+        "Sponsor": "M. Jordan              S. Young",
+        "Primary Responsibility": "A. Cornfield                         T. Davies"
+      },
+      {
+        "Items to be addressed": "Global Products Logistics uses spreadsheets to schedule and monitor deliveries which are not always reconciled on a timely basis to Right Angle which Credit relies on to update exposures.",
+        "Action Step": "Ensure the Coordination Group (recently implemented) has responsibility for maintaining Right Angle information on an accurate and timely basis, and that they serve as an interface for Credit.",
+        "Target Date": "May 31, 2000",
+        "Sponsor": "T. Nath",
+        "Primary Responsibility": "R. Millerchip"
+      },
+      {
+        "Items to be addressed": "Lack of effective controls to ensure Global Product deliveries are not made in excess of contracted amounts.",
+        "Action Step": "Implement real-time system controls (Project Thunderball) which do not allow scheduling of volumes unless contract capacity is available.",
+        "Target Date": "Sept. 30, 2000",
+        "Sponsor": "T. Nath",
+        "Primary Responsibility": "K. Sweeney"
+      },
+      {
+        "Items to be addressed": null,
+        "Action Step": "Independent reconciliation of deliveries to contracted volumes to be performed by the Coordination Group in a timely manner.",
+        "Target Date": "May 31, 2000",
+        "Sponsor": "T. Nath",
+        "Primary Responsibility": "R. Millerchip"
+      },
+      {
+        "Items to be addressed": "EnPower for Continental Power does not satisfy power scheduling needs resulting in the use of stand-alone spreadsheets for scheduling purposes.",
+        "Action Step": "Enhance EnPower to meet the scheduling requirements of Continental Power.",
+        "Target Date": "June 30, 2000",
+        "Sponsor": "J. Gold                     M. Pickering",
+        "Primary Responsibility": "TBD                                  P. Pissanetzky"
+      },
+      {
+        "Items to be addressed": "Prioritsation of system projects has resulted in a lack of certain control functionality and a reliance on manual processes within the support infrastructure.",
+        "Action Step": "Implement an IT project management process which will specify and document project timelines, IT and business resources required, and accountability for project completion.",
+        "Target Date": "June 30, 2000",
+        "Sponsor": "M. Jordan              M. Pickering",
+        "Primary Responsibility": "J. New                               TBD"
+      },
+      {
+        "Items to be addressed": "Stand-alone models have not been independently reviewed and formally approved, the largest being the Eastern spread option deals.",
+        "Action Step": "Finalise and implement Socrates system to value Eastern Spread Options in a more controlled and centralised environment (linking to other systems).  For other positions valued outside the Risk system, establish formal procedures for the review, approval and maintenance of models utilized for valuation and create links from those models to the Credit system.",
+        "Target Date": "June 30, 2000",
+        "Sponsor": "M. Jordan                S. Young",
+        "Primary Responsibility": "J. New                               D. Port"
+      },
+      {
+        "Items to be addressed": "No standard Documentation system exists for all products.  The multi-system approach results in a time-consuming and resource intensive Documentation process.  Specifically the Continental Power Documentation process is predominantly manual due to systems limitations and differing laws, regulations and contracts in place for different countries.",
+        "Action Step": "Enhancement of Autoconfirms for Continental Power to reduce the risk of manual errors and enhance the efficiency of the Documentation process.",
+        "Target Date": "June 30, 2000",
+        "Sponsor": "J. New                     M. Pickering",
+        "Primary Responsibility": "G. Hill                                E. Virro"
+      },
+      {
+        "Items to be addressed": "Timeliness of deal capture.",
+        "Action Step": "Ensure trades are entered into the system by Trading or Risk Management on the same day as transacted.  Exceptions should be reported to Trading Head for the applicable product via a DPR attachment.",
+        "Target Date": "May 31, 2000",
+        "Sponsor": "M. Jordan",
+        "Primary Responsibility": "J. New"
+      },
+      {
+        "Items to be addressed": "Inconsistent use of Enron legal entity names between deal tickets and confirms.",
+        "Action Step": "Perform a periodic assessment of the effectiveness of the legal entity determination process as it relates to operational risk.",
+        "Target Date": "June 30, 2000",
+        "Sponsor": "J. New",
+        "Primary Responsibility": "G. Hill"
+      },
+      {
+        "Items to be addressed": "Trades are conducted on mobile phones on a limited basis.",
+        "Action Step": "Implement technology and/or procedures to ensure no trades are conducted without adequate recorded evidence.",
+        "Target Date": "June 30, 2000",
+        "Sponsor": "B. Price",
+        "Primary Responsibility": "R. Sage"
+      },
+      {
+        "Items to be addressed": "No front-end deal capture process for UK & Continental Gas Trading:<br>- Documentation inputs deals into system via Gas Trading written log;<br>- No subsequent review of system deal ticket or confirm by trader.",
+        "Action Step": "Require UK & Continental Gas traders to input deals directly into the Trade Blotter from which Documentation will validate and confirm deals.",
+        "Target Date": "June 30, 2000",
+        "Sponsor": "R. Lewis",
+        "Primary Responsibility": "J. New"
+      },
+      {
+        "Items to be addressed": "No front-end deal capture system for Global Products trading:<br>- Risk Management inputs deals into system via manually completed deal tickets.",
+        "Action Step": "Implement the trade capture functionality of Project Thunderball which will allow Global Products traders to input deals directly into the system.  Documentation will then validate and confirm deals within the system.",
+        "Target Date": "Sept. 30, 2000",
+        "Sponsor": "T. Nath",
+        "Primary Responsibility": "K. Sweeney"
+      },
+      {
+        "Items to be addressed": "Unauthorised traders transacting deals with counterparties.",
+        "Action Step": "Formalise procedures for creating and updating authorised trader listing to ensure trades are conducted by approved personnel and that the SFA audit requirements are satisfied.",
+        "Target Date": "July 31, 2000",
+        "Sponsor": "M. Jordan",
+        "Primary Responsibility": "A. Cornfield"
+      },
+      {
+        "Items to be addressed": "Global Product letters of credit received from counterparties are not always applied to the appropriate contract.",
+        "Action Step": "Request for letters of credit should require that the letter reference the specific contract number.  The receipt of such letter should be documented to facilitate release of contract volumes.",
+        "Target Date": "June 30, 2000",
+        "Sponsor": "T. Nath",
+        "Primary Responsibility": "T. Poullain-Patterson"
+      },
+      {
+        "Items to be addressed": null,
+        "Action Step": "Coordination between Global Products Support and Credit will also be required – update meetings are taking place on a daily basis between the groups.",
+        "Target Date": "June 30, 2000",
+        "Sponsor": "T. Nath",
+        "Primary Responsibility": "T. Poullain-Patterson"
+      },
+      {
+        "Items to be addressed": "Inaccurate credit information in respect of settled deals between operational systems and SAP is not clear as a result of unallocated cash within the system.",
+        "Action Step": "Completion of unallocated cash clean-up efforts and maintaining current status on a go-forward basis.",
+        "Target Date": "June 30, 2000",
+        "Sponsor": "J. New",
+        "Primary Responsibility": "I. Sloman"
+      },
+      {
+        "Items to be addressed": "Currently unregulated exchanges such as Nordpool & the APX are assumed not to carry credit risk.",
+        "Action Step": "Complete recently initiated review of the Nordpool and APX for creditworthiness.",
+        "Target Date": "June 30, 2000",
+        "Sponsor": "S. Young",
+        "Primary Responsibility": "T. Davies"
+      },
+      {
+        "Items to be addressed": "Confirmation process is slowed by Credit and Legal review process.",
+        "Action Step": "Expedite the review of documentation by Legal & Credit to ensure confirms are sent to counterparties in a timely manner.",
+        "Target Date": "June 30, 2000",
+        "Sponsor": "J. New                      M. Brown                     S. Young",
+        "Primary Responsibility": "G. Hill                                TBD                                     T. Davies"
+      },
+      {
+        "Items to be addressed": "No established procedures in place for legal review of applicable laws & terms for confirmations.",
+        "Action Step": "Formalise and document procedures and requirements for legal review of transaction documentation.",
+        "Target Date": "June 30, 2000",
+        "Sponsor": "J. New                     M. Brown",
+        "Primary Responsibility": "G. Hill                                TBD"
+      },
+      {
+        "Items to be addressed": "No confirmations generated for EnBank OnLine trades.",
+        "Action Step": "Ensure confirmations are generated for all OnLine trades and sent to counterparties according to Legal policy.",
+        "Target Date": "May 31, 2000",
+        "Sponsor": "J. New",
+        "Primary Responsibility": "G. Hill"
+      },
+      {
+        "Items to be addressed": "No formal procedure in place for periodic reviews of remote location offices by departmental heads (Risk Management, Documentation, Settlements etc).",
+        "Action Step": "Formalise and document London Office Review procedures for remote offices including periodic visitation plans and regular update meetings.",
+        "Target Date": "June 30, 2000",
+        "Sponsor": "B. Price",
+        "Primary Responsibility": "R. Sage"
+      },
+      {
+        "Items to be addressed": "Deal entry fields in EnPower are completely manual and can be overwritten subsequent to initial deal input.",
+        "Action Step": "Develop functionality within EnPower to automate validation aspects of deal capture (i.e trader names defaulted and not changeable, Enron entity defaults for appropriate deal type) and restrict overwrite capabilities to authorised personnel.",
+        "Target Date": "Nov. 30, 2000",
+        "Sponsor": "M. Jordan                M. Pickering",
+        "Primary Responsibility": "J. New                               P. Pissanetzky"
+      },
+      {
+        "Items to be addressed": "Lack of Master Agreements in place for a large number of counterparties.",
+        "Action Step": "Continue Commercial and Legal efforts to execute Master Agreements with targeted counterparties and develop a reporting tool so that Commercial, Legal and RAC can review progress on a regular basis.",
+        "Target Date": "June 30, 2000",
+        "Sponsor": "J. New                   M. Brown",
+        "Primary Responsibility": "G. Hill                                TBD"
+      },
+      {
+        "Items to be addressed": "Manual process exists to input deals from Nordpool Exchange into EnPower / Power’99 and calculate margin requirements.",
+        "Action Step": "Develop automated link to download deals from Nordpool Exchange to EnPower / Power’99 and create automated algorithm to calculate margin requirements.",
+        "Target Date": "Nov. 30, 2000",
+        "Sponsor": "M. Jordan                M. Pickering",
+        "Primary Responsibility": "J. New                               P. Pissanetzky"
+      }
+    ]
+  }

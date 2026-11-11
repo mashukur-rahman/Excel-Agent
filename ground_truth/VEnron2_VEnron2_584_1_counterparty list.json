@@ -1,0 +1,594 @@
+{
+    "Counterparty Legal Names": [
+      {
+        "Counterparty Legal Names": "Adams Resource Marketing",
+        "FIN/PHY": "all",
+        "Short Name": "ADAMSRESMAR"
+      },
+      {
+        "Counterparty Legal Names": "AEC Marketing",
+        "FIN/PHY": "phy",
+        "Short Name": "AECMAR"
+      },
+      {
+        "Counterparty Legal Names": "AEC Storage & Hubservice",
+        "FIN/PHY": "phy",
+        "Short Name": "AECSTOAND"
+      },
+      {
+        "Counterparty Legal Names": "AEP Energy Services, Inc.",
+        "FIN/PHY": "all",
+        "Short Name": "AEPENESER"
+      },
+      {
+        "Counterparty Legal Names": "AIG Energy Trading, Inc",
+        "FIN/PHY": "all",
+        "Short Name": "AIGENETRA"
+      },
+      {
+        "Counterparty Legal Names": "Alberta Company Ltd. (must be ecc)",
+        "FIN/PHY": "all",
+        "Short Name": "AEC-OIL&GAS"
+      },
+      {
+        "Counterparty Legal Names": "Amereda Hess Corp",
+        "FIN/PHY": "all",
+        "Short Name": "AMERADO"
+      },
+      {
+        "Counterparty Legal Names": "Amoco Energy Trading Corporation",
+        "FIN/PHY": "phy",
+        "Short Name": "AMOCO"
+      },
+      {
+        "Counterparty Legal Names": "Anadarko Petroleum Corporation",
+        "FIN/PHY": "fin",
+        "Short Name": "ANADARKOPETCOR"
+      },
+      {
+        "Counterparty Legal Names": "Aquila Energy Marketing Corporation",
+        "FIN/PHY": "phy",
+        "Short Name": "AQUILA"
+      },
+      {
+        "Counterparty Legal Names": "Aquila Risk Management (formerly Utilicorp United, Inc.)",
+        "FIN/PHY": "fin",
+        "Short Name": "AQUILA RISK"
+      },
+      {
+        "Counterparty Legal Names": "Arizona Public Service Co.",
+        "FIN/PHY": "all",
+        "Short Name": "APS"
+      },
+      {
+        "Counterparty Legal Names": "Avista Energy, Inc.",
+        "FIN/PHY": "all",
+        "Short Name": "AVISTAENE"
+      },
+      {
+        "Counterparty Legal Names": "Axia Energy L.P. (formerly Koch Energy Trading)",
+        "FIN/PHY": "all",
+        "Short Name": "AXIAENELP"
+      },
+      {
+        "Counterparty Legal Names": "Bank of America, National Association",
+        "FIN/PHY": "all",
+        "Short Name": "BANKAMENAT"
+      },
+      {
+        "Counterparty Legal Names": "Bank of Montreal",
+        "FIN/PHY": "all",
+        "Short Name": "BANKMONTREALCAN"
+      },
+      {
+        "Counterparty Legal Names": "Bank One",
+        "FIN/PHY": "all",
+        "Short Name": "BANKONENAT"
+      },
+      {
+        "Counterparty Legal Names": "Bankers Trust (Deutsch Bank)",
+        "FIN/PHY": "all",
+        "Short Name": "DEUTSCHEBANAKT"
+      },
+      {
+        "Counterparty Legal Names": "Banque Paribas",
+        "FIN/PHY": "all",
+        "Short Name": "BNPPARIBAS"
+      },
+      {
+        "Counterparty Legal Names": "Barrett Resources Corporation",
+        "FIN/PHY": "all",
+        "Short Name": "BARRETTRESOUR"
+      },
+      {
+        "Counterparty Legal Names": "BP Amoco Corporation",
+        "FIN/PHY": "all",
+        "Short Name": "BPAMOCOR"
+      },
+      {
+        "Counterparty Legal Names": "BP Canada Energy Co.",
+        "FIN/PHY": "phy",
+        "Short Name": "BPCANENECOM"
+      },
+      {
+        "Counterparty Legal Names": "BP Exploration & Oil, Inc.",
+        "FIN/PHY": "all",
+        "Short Name": "BPEXPLORE"
+      },
+      {
+        "Counterparty Legal Names": "Bridgeline Gas Marketing, LLC",
+        "FIN/PHY": "all",
+        "Short Name": "BRIDGELIGASMAR"
+      },
+      {
+        "Counterparty Legal Names": "Calpine Energy Services",
+        "FIN/PHY": "all",
+        "Short Name": "CALPINEENESER"
+      },
+      {
+        "Counterparty Legal Names": "Canadian Imperial Bank of Commerce  (CIBC Financial Prod)",
+        "FIN/PHY": "all",
+        "Short Name": "CIBC"
+      },
+      {
+        "Counterparty Legal Names": "Cargill Energy, a division of Cargill Incorporated",
+        "FIN/PHY": "all",
+        "Short Name": "CARGILLENEA D"
+      },
+      {
+        "Counterparty Legal Names": "Chase Manhattan Bank",
+        "FIN/PHY": "all",
+        "Short Name": "CHASEMANBANCOR"
+      },
+      {
+        "Counterparty Legal Names": "Cinergy Marketing and Trading, LLC",
+        "FIN/PHY": "all",
+        "Short Name": "CINERGYMARTRA"
+      },
+      {
+        "Counterparty Legal Names": "Cleco Marketing and Trading, LLC",
+        "FIN/PHY": "all",
+        "Short Name": "CLECOMARAND"
+      },
+      {
+        "Counterparty Legal Names": "CMS Field Service Inc.",
+        "FIN/PHY": "all",
+        "Short Name": "CMSFIESER"
+      },
+      {
+        "Counterparty Legal Names": "CMS Marketing, Services and Trading Company",
+        "FIN/PHY": "all",
+        "Short Name": "CMSMARSERTRA"
+      },
+      {
+        "Counterparty Legal Names": "Coast Energy Group, a division of Conerstone Propane, L.P.",
+        "FIN/PHY": "all",
+        "Short Name": "COASTENEGRO"
+      },
+      {
+        "Counterparty Legal Names": "Coastal Merchant Energy",
+        "FIN/PHY": "all",
+        "Short Name": "COASTALMERENE"
+      },
+      {
+        "Counterparty Legal Names": "Conagra Energy Services, Inc.",
+        "FIN/PHY": "all",
+        "Short Name": "CONGRAENESER"
+      },
+      {
+        "Counterparty Legal Names": "Connectiv Energy Supply, Inc.",
+        "FIN/PHY": "all",
+        "Short Name": "CONECTIVENESUP"
+      },
+      {
+        "Counterparty Legal Names": "Conoco Inc.",
+        "FIN/PHY": "all",
+        "Short Name": "CONOCO"
+      },
+      {
+        "Counterparty Legal Names": "Constellation Energy Source",
+        "FIN/PHY": "all",
+        "Short Name": "CONSTELLENESOU"
+      },
+      {
+        "Counterparty Legal Names": "Cook Inlet Energy Supply",
+        "FIN/PHY": "all",
+        "Short Name": "COOK"
+      },
+      {
+        "Counterparty Legal Names": "Coral Energy Canada (ECC)",
+        "FIN/PHY": "all",
+        "Short Name": "CORALENECAN"
+      },
+      {
+        "Counterparty Legal Names": "Coral Energy Holding L.P.",
+        "FIN/PHY": "all",
+        "Short Name": "CORALENEHOL"
+      },
+      {
+        "Counterparty Legal Names": "Coral Energy Resources, L.P.",
+        "FIN/PHY": "phy",
+        "Short Name": "CORALENERES"
+      },
+      {
+        "Counterparty Legal Names": "Cornerstone Propane, L.P.",
+        "FIN/PHY": "all",
+        "Short Name": "CORNERSTPOL P"
+      },
+      {
+        "Counterparty Legal Names": "Credit Lyonnais Rouse Derivatives, div'n of Credit Lyonnais SA",
+        "FIN/PHY": null,
+        "Short Name": "CREDITLYOROU"
+      },
+      {
+        "Counterparty Legal Names": "Cross Timbers",
+        "FIN/PHY": "all",
+        "Short Name": "CROSSTIMBERS"
+      },
+      {
+        "Counterparty Legal Names": "Dreyfus Plastic Corp",
+        "FIN/PHY": "all",
+        "Short Name": "LOUISDREPLA"
+      },
+      {
+        "Counterparty Legal Names": "Duke Energy Field Svcs.Mktg LLC",
+        "FIN/PHY": "all",
+        "Short Name": "DUKEFSVCMAR"
+      },
+      {
+        "Counterparty Legal Names": "Duke Energy Marketing Limited Partnership (Aeco)",
+        "FIN/PHY": "all",
+        "Short Name": "DUKENEMARTLD"
+      },
+      {
+        "Counterparty Legal Names": "Duke Energy Marketing Limited Partnership (Dawn/Empress)",
+        "FIN/PHY": "(Aeco-must be ecc)",
+        "Short Name": "DUKENEMARTLD"
+      },
+      {
+        "Counterparty Legal Names": "Duke Energy Trading and Marketing, L.L.C.",
+        "FIN/PHY": "all",
+        "Short Name": "DUKEENETRA"
+      },
+      {
+        "Counterparty Legal Names": "Dynegy Canada Inc. (must be ecc)",
+        "FIN/PHY": "all",
+        "Short Name": "DYNEGYCAN"
+      },
+      {
+        "Counterparty Legal Names": "Dynegy Marketing and Trading",
+        "FIN/PHY": "all",
+        "Short Name": "DYNEGYMARAND"
+      },
+      {
+        "Counterparty Legal Names": "Dynegy Marketing & Trade Canada (ECC)",
+        "FIN/PHY": "all",
+        "Short Name": "DYNEGYCANMAR"
+      },
+      {
+        "Counterparty Legal Names": "E Prime, Inc.",
+        "FIN/PHY": "all",
+        "Short Name": "EPRI"
+      },
+      {
+        "Counterparty Legal Names": "El Paso Merchant Energy, L.P.",
+        "FIN/PHY": "all",
+        "Short Name": "ELPASOMERLP"
+      },
+      {
+        "Counterparty Legal Names": "EnergyUSA-TPC Corp.",
+        "FIN/PHY": "all",
+        "Short Name": "ENERGYUSA"
+      },
+      {
+        "Counterparty Legal Names": "Engage Energy Canada L.P. (must be ecc)",
+        "FIN/PHY": "all",
+        "Short Name": "ENGAGEENECAN"
+      },
+      {
+        "Counterparty Legal Names": "Enserco Energy",
+        "FIN/PHY": "all",
+        "Short Name": "ENSERCOENE"
+      },
+      {
+        "Counterparty Legal Names": "Entergy Power Marketing Corp.",
+        "FIN/PHY": "all",
+        "Short Name": "ENTERGYPOWMAR"
+      },
+      {
+        "Counterparty Legal Names": "Enterprise Products Operating, L.P.",
+        "FIN/PHY": "all",
+        "Short Name": "ENTERPRIPROOPE"
+      },
+      {
+        "Counterparty Legal Names": "Glencore AG",
+        "FIN/PHY": "all",
+        "Short Name": "GLENCOREAG"
+      },
+      {
+        "Counterparty Legal Names": "Glencore LTD",
+        "FIN/PHY": "all",
+        "Short Name": "GLENCORELTD"
+      },
+      {
+        "Counterparty Legal Names": "Hess Energy Services Company, LLC",
+        "FIN/PHY": "all",
+        "Short Name": "HESSENESER"
+      },
+      {
+        "Counterparty Legal Names": "Hess Energy Trading Company, LLC",
+        "FIN/PHY": "all",
+        "Short Name": "HESSENETRA"
+      },
+      {
+        "Counterparty Legal Names": "HS Energy Services, Inc.",
+        "FIN/PHY": "all",
+        "Short Name": "HSENESER"
+      },
+      {
+        "Counterparty Legal Names": "Idacorp Energy Solutions, L.P.",
+        "FIN/PHY": "all",
+        "Short Name": "IDACORPENESOL"
+      },
+      {
+        "Counterparty Legal Names": "J. Aron & Company",
+        "FIN/PHY": "all",
+        "Short Name": "JARON"
+      },
+      {
+        "Counterparty Legal Names": "Kinder Morgan, Inc.",
+        "FIN/PHY": "all",
+        "Short Name": "KINMORINC"
+      },
+      {
+        "Counterparty Legal Names": "LG & E Energy Marketing",
+        "FIN/PHY": "all",
+        "Short Name": "LGEENEMAR"
+      },
+      {
+        "Counterparty Legal Names": "Louis Dreyfus Corp",
+        "FIN/PHY": "all",
+        "Short Name": "LOUISDRECOR"
+      },
+      {
+        "Counterparty Legal Names": "Louis Dreyfus Plastics LLD",
+        "FIN/PHY": "all",
+        "Short Name": "LOUISDREPLA1"
+      },
+      {
+        "Counterparty Legal Names": "Merchant Energy Group of the Americas, Inc.",
+        "FIN/PHY": "all",
+        "Short Name": "MERCHANTENEGRO"
+      },
+      {
+        "Counterparty Legal Names": "Merrill Lynch",
+        "FIN/PHY": "all",
+        "Short Name": "MERRILL"
+      },
+      {
+        "Counterparty Legal Names": "MidAmerican Energy Company",
+        "FIN/PHY": "all",
+        "Short Name": "MIDAMERIENECO"
+      },
+      {
+        "Counterparty Legal Names": "Mirant Americas Energy Marketing L.P. (formerly Southern Company)",
+        "FIN/PHY": null,
+        "Short Name": "MIRANTAMEENE"
+      },
+      {
+        "Counterparty Legal Names": "Morgan Stanley Capitol Group, Inc.",
+        "FIN/PHY": "all",
+        "Short Name": "MORGAN"
+      },
+      {
+        "Counterparty Legal Names": "Nexen Marketing",
+        "FIN/PHY": "all",
+        "Short Name": "NEXENMARKET"
+      },
+      {
+        "Counterparty Legal Names": "Nexen Marketing USA",
+        "FIN/PHY": "all",
+        "Short Name": "NEXENMARUSA"
+      },
+      {
+        "Counterparty Legal Names": "NGTS LLC",
+        "FIN/PHY": "all",
+        "Short Name": "NGTS LLC"
+      },
+      {
+        "Counterparty Legal Names": "NRG Power Marketing",
+        "FIN/PHY": "all",
+        "Short Name": "NRGPOWMAR"
+      },
+      {
+        "Counterparty Legal Names": "NUI Energy Brokers, Inc.",
+        "FIN/PHY": "all",
+        "Short Name": "NUIENEBRO"
+      },
+      {
+        "Counterparty Legal Names": "Occidental Energy Marketing, Inc.",
+        "FIN/PHY": "all",
+        "Short Name": "OCCIDENTENEMAR"
+      },
+      {
+        "Counterparty Legal Names": "OGE Energy Resources, Inc.",
+        "FIN/PHY": "all",
+        "Short Name": "OGEENERES"
+      },
+      {
+        "Counterparty Legal Names": "Oneok Energy Marketing and Trading Company, L.P.",
+        "FIN/PHY": "all",
+        "Short Name": "ONEOKMARTRA"
+      },
+      {
+        "Counterparty Legal Names": "PanCanadian Energy Services, Inc.",
+        "FIN/PHY": "all",
+        "Short Name": "PANCANADENESER"
+      },
+      {
+        "Counterparty Legal Names": "PG&E Energy Trading-Gas Corporation",
+        "FIN/PHY": "all",
+        "Short Name": "PGEENETRAGAS"
+      },
+      {
+        "Counterparty Legal Names": "Phibro Inc.",
+        "FIN/PHY": "all",
+        "Short Name": "PHIBROINC"
+      },
+      {
+        "Counterparty Legal Names": "PPL Energyplus",
+        "FIN/PHY": "all",
+        "Short Name": "PPL E"
+      },
+      {
+        "Counterparty Legal Names": "PSEG Energy Resources & Trade",
+        "FIN/PHY": "all",
+        "Short Name": "PSEGENERES"
+      },
+      {
+        "Counterparty Legal Names": "Public Service Electric and Gas Company",
+        "FIN/PHY": "all",
+        "Short Name": "PSE&G"
+      },
+      {
+        "Counterparty Legal Names": "Puget Sound Energy, Inc.",
+        "FIN/PHY": "all",
+        "Short Name": "PUGETSOUENE"
+      },
+      {
+        "Counterparty Legal Names": "Reliant Energy Services, Inc.",
+        "FIN/PHY": "all",
+        "Short Name": "RELIANTENESER"
+      },
+      {
+        "Counterparty Legal Names": "Richardson Products II, Ltd.",
+        "FIN/PHY": "all",
+        "Short Name": "RICHARDSPROII"
+      },
+      {
+        "Counterparty Legal Names": "Scana Energy Marketing",
+        "FIN/PHY": "fin",
+        "Short Name": "SCANAENGRY"
+      },
+      {
+        "Counterparty Legal Names": "Sempra Energy Trading Corp.",
+        "FIN/PHY": "all",
+        "Short Name": "SEMPRAENETRA"
+      },
+      {
+        "Counterparty Legal Names": "Societe Generale",
+        "FIN/PHY": "all",
+        "Short Name": "SOCIETE"
+      },
+      {
+        "Counterparty Legal Names": "Southern California Gas Company",
+        "FIN/PHY": "all",
+        "Short Name": "SOCAL"
+      },
+      {
+        "Counterparty Legal Names": "Sprague Energy Corp.",
+        "FIN/PHY": "all",
+        "Short Name": "SPRAGUEENECOR"
+      },
+      {
+        "Counterparty Legal Names": "Statoil Energy Trading, Inc.",
+        "FIN/PHY": "all",
+        "Short Name": "STATOILENETRA"
+      },
+      {
+        "Counterparty Legal Names": "Tejas Gas Marketing LLC",
+        "FIN/PHY": "all",
+        "Short Name": "TEJASGASMAR"
+      },
+      {
+        "Counterparty Legal Names": "Tenaska Marketing Ventures",
+        "FIN/PHY": "all",
+        "Short Name": "TENASKA"
+      },
+      {
+        "Counterparty Legal Names": "Texaco Natural Gas (Texaco)",
+        "FIN/PHY": "all",
+        "Short Name": "TEXACOGASMKT"
+      },
+      {
+        "Counterparty Legal Names": "Tractebel Energy Marketing, Inc.",
+        "FIN/PHY": "all",
+        "Short Name": "TRACTEBEENEMAR"
+      },
+      {
+        "Counterparty Legal Names": "Transcanada Energy Financial Products Limited (must be ecc)",
+        "FIN/PHY": "fin",
+        "Short Name": "TRANSCANENEFIN"
+      },
+      {
+        "Counterparty Legal Names": "Transcanada Energy Marketing USA, Inc (must be ecc)",
+        "FIN/PHY": "all",
+        "Short Name": null
+      },
+      {
+        "Counterparty Legal Names": "Transcanada Gas Services, Inc.",
+        "FIN/PHY": "phy",
+        "Short Name": "TRANSCANGASSERI"
+      },
+      {
+        "Counterparty Legal Names": "TXU Energy Trading Canada Limited",
+        "FIN/PHY": "phy",
+        "Short Name": "TXUENETRCANL"
+      },
+      {
+        "Counterparty Legal Names": "TXU Energy Trading Company",
+        "FIN/PHY": "fin",
+        "Short Name": "TXUENETRA"
+      },
+      {
+        "Counterparty Legal Names": "Union Oil Company of California",
+        "FIN/PHY": "fin",
+        "Short Name": "UNOCAL"
+      },
+      {
+        "Counterparty Legal Names": "Unocal Corporation",
+        "FIN/PHY": "all",
+        "Short Name": "UNION"
+      },
+      {
+        "Counterparty Legal Names": "Unocal Energy Trading",
+        "FIN/PHY": "phy",
+        "Short Name": "UNOCALENETRA"
+      },
+      {
+        "Counterparty Legal Names": "Venoco Inc.",
+        "FIN/PHY": "all",
+        "Short Name": "VENOCO"
+      },
+      {
+        "Counterparty Legal Names": "Virginia Power Energy Marketing, Inc.",
+        "FIN/PHY": "all",
+        "Short Name": "VIRGINIAPOWENE"
+      },
+      {
+        "Counterparty Legal Names": "Vitol S.A., Inc.",
+        "FIN/PHY": "all",
+        "Short Name": "VITOL S.A."
+      },
+      {
+        "Counterparty Legal Names": "Western Gas Resources, Inc.",
+        "FIN/PHY": "all",
+        "Short Name": "WESTERNGASRESO"
+      },
+      {
+        "Counterparty Legal Names": "Western Resources, Inc.",
+        "FIN/PHY": "all",
+        "Short Name": "WESTERNRES"
+      },
+      {
+        "Counterparty Legal Names": "Williams Energy Marketing & Trading Company",
+        "FIN/PHY": "all",
+        "Short Name": "WILLIAMSENEMAR"
+      },
+      {
+        "Counterparty Legal Names": "WPS Energy Services, Inc.",
+        "FIN/PHY": "all",
+        "Short Name": "WPSENGRYSVC"
+      }
+    ]
+  }
