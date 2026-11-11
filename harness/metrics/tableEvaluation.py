@@ -191,7 +191,7 @@ class TableResultAdapter(GroundTruth):
             'F1Score' : f1,
             'Accuracy' : acc
         }
-        print(self.tabledetection)
+        #print(self.tabledetection)
 
         
 
@@ -214,7 +214,7 @@ class TableResultAdapter(GroundTruth):
             'Output Token' : total_out,
             'Total' : total_in + total_out
         }
-        print(self.token_cost)
+        #print(self.token_cost)
 
 
 
@@ -228,7 +228,7 @@ class TableResultAdapter(GroundTruth):
             return {'status': 'NO JSON RESULT',}
         llm_dfs = dict2dataframe(self.response)
         pairs = matching_dataframe(gt_dfs, llm_dfs)
-        print(pairs)
+        #print(pairs)
         self.json_results = {}
         total_gt_rows_all = 0
         total_llm_rows_all = 0
@@ -285,7 +285,7 @@ class TableResultAdapter(GroundTruth):
                 "total_gt_cells": total_gt_cells_all,
                 "total_cell_mismatches": total_cell_mismatches_all,
             }
-        print(self.json_results)
+        #print(self.json_results)
 
     # def columnNameIdentificationPerformance(self):
     #     ''' number of accuratly return column name'''

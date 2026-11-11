@@ -18,6 +18,8 @@ import tempfile
 from collections import Counter
 from typing import TypedDict
 
+from config import API_KEY
+
 import numpy as np
 import pandas as pd
 from openpyxl import load_workbook
@@ -32,6 +34,7 @@ logging.basicConfig(
     format="%(asctime)s [%(levelname)s] %(message)s",
 )
 log = logging.getLogger(__name__)
+log.disabled = True
 
 
 class AgentState(TypedDict):
@@ -1451,6 +1454,38 @@ def build_graph(llm):
 
     return graph.compile()
 
+def _table_to_a1_region(table: dict) -> str | None:
+    """Convert a detected table's 0-based bounds to an Excel A1 range.
+
+    Box = first header_row .. data_end_row, min(header_cols) .. max(header_cols).
+    Example: {"header_rows": [5], "data_end_row": 115, "header_cols": [0..14]}
+    → "A6:O116".
+    """
+    hr = [int(r) for r in (table.get("header_rows") or [])]
+    cols = [int(c) for c in (table.get("header_cols") or [])]
+    if not hr or not cols:
+        return None
+    try:
+        r0 = min(hr)
+        r1 = int(table.get("data_end_row", max(hr)))
+        c0, c1 = min(cols), max(cols)
+    except (TypeError, ValueError):
+        return None
+    if r1 < r0 or c1 < c0:
+        return None
+    return (f"{get_column_letter(c0 + 1)}{r0 + 1}:"
+            f"{get_column_letter(c1 + 1)}{r1 + 1}")
+
+
+def _tables_to_a1_regions(tables: list[dict] | None) -> list[str]:
+    """Final post-repair regions as TableSense-style A1 strings."""
+    out = []
+    for t in tables or []:
+        a1 = _table_to_a1_region(t)
+        if a1 and a1 not in out:
+            out.append(a1)
+    return out
+
 def run_agent(
     file_path: str,
     user_prompt: str = "Extract all tables as JSON objects keyed by table title.",
@@ -1480,7 +1515,9 @@ def run_agent(
         model="gemini-3.1-flash-lite",
         model_provider="google_genai",
         temperature=0,
-        google_api_key="AIzaSyAAujAXtxvFWpgTPYlit7ZkXfyOyLtC2dQ",
+        google_api_key = API_KEY,
+        #google_api_key="AIzaSyAAujAXtxvFWpgTPYlit7ZkXfyOyLtC2dQ",
+        
     )
 
     app = build_graph(llm)
@@ -1498,5 +1535,9 @@ def run_agent(
         "success": False,
         "token_usage": [],
     })
+    final_state["output"] = {
+        "tables": final_state.get("result"),
+        "table_regions": {},
+    }
 
     return final_state
