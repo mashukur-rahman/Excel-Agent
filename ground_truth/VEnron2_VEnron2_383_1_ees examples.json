@@ -1,0 +1,160 @@
+{
+  "Sheet1": [
+    {
+      "Company": "Citgo Refining",
+      "Commodity": "Power",
+      "Timeframe": "2001-08-01",
+      "Notes": "We providing pricing for a facility in Illinois. The customer indicated he already had a bid from EES."
+    },
+    {
+      "Company": "AE Staley",
+      "Commodity": "Power",
+      "Timeframe": "2001-08-01",
+      "Notes": "Customer indicated he had been dealing with a rep from Enron Direct"
+    },
+    {
+      "Company": "Dow",
+      "Commodity": "Power",
+      "Timeframe": "2001-07-01",
+      "Notes": "EES spoke to customer about a product which appears to be a put option."
+    },
+    {
+      "Company": "Air Products",
+      "Commodity": "Power",
+      "Timeframe": "2001-07-01",
+      "Notes": "EES spoke to customer about a product which appears to be a put option."
+    },
+    {
+      "Company": "Praxair",
+      "Commodity": "Power",
+      "Timeframe": "2001-07-01",
+      "Notes": "EES spoke to customer about a product which appears to be a put option."
+    },
+    {
+      "Company": "Abitibi Price",
+      "Commodity": "Power",
+      "Timeframe": "2001-07-01",
+      "Notes": "EES has contacted customer and submitted a proposal"
+    },
+    {
+      "Company": "Shintech",
+      "Commodity": "Power",
+      "Timeframe": "2001-07-01",
+      "Notes": "EES has contacted customer"
+    },
+    {
+      "Company": "Alcoa",
+      "Commodity": "Power",
+      "Timeframe": "2001-09-01",
+      "Notes": "EES submitted response to RFP (EPMI also submitted response)"
+    },
+    {
+      "Company": "Solutia",
+      "Commodity": "Power",
+      "Timeframe": "2001-07-01",
+      "Notes": "EES has contacted customer"
+    },
+    {
+      "Company": "Kinder Morgan",
+      "Commodity": "Power",
+      "Timeframe": "2001-08-01",
+      "Notes": "EES submitted response to RFP (EPMI also submitted response)"
+    },
+    {
+      "Company": "Cities Aggregation Project (CAP)",
+      "Commodity": "Power",
+      "Timeframe": "2001-10-01",
+      "Notes": "EES providing tour of Enron facilities, including trading operations to wholesale aggregator"
+    },
+    {
+      "Company": "San Antonio",
+      "Commodity": "Power",
+      "Timeframe": "2001-07-01",
+      "Notes": "EES discussing \"whitepaper\" product with customer"
+    },
+    {
+      "Company": "Georgia Pacific",
+      "Commodity": "Power",
+      "Timeframe": "2001-10-01",
+      "Notes": "EES arranging meeting with customer"
+    },
+    {
+      "Company": "UGI (Pa)",
+      "Commodity": "Power",
+      "Timeframe": "This year",
+      "Notes": "EES offering a full requirements transaction"
+    },
+    {
+      "Company": "Austin",
+      "Commodity": "Power",
+      "Timeframe": "2001-09-01",
+      "Notes": "We found out from Austin that EES is talking to them"
+    },
+    {
+      "Company": "Brownsville Public Utility Board",
+      "Commodity": "Power",
+      "Timeframe": "2001-09-01",
+      "Notes": "Customer informed us that EES was talking to them about serving a portion of their customer base"
+    },
+    {
+      "Company": "Entergy",
+      "Commodity": "Power",
+      "Timeframe": "2001-10-01",
+      "Notes": "EES is working with Entergy on a plan for wholesale supply of their load (not specific customers)"
+    },
+    {
+      "Company": "General Motors",
+      "Commodity": "Power",
+      "Timeframe": "2001-09-01",
+      "Notes": "EES submitted response to RFP."
+    },
+    {
+      "Company": "New Jersey Natural",
+      "Commodity": "Gas",
+      "Timeframe": "This Year",
+      "Notes": "EES are attempting to set up meetings with senior reps."
+    },
+    {
+      "Company": "PSE&G",
+      "Commodity": "Gas",
+      "Timeframe": "This Year",
+      "Notes": "EES are attempting to set up meetings with senior reps."
+    },
+    {
+      "Company": "NUI",
+      "Commodity": "Gas",
+      "Timeframe": "This Year",
+      "Notes": "EES are attempting to set up meetings with senior reps."
+    },
+    {
+      "Company": "South Jersey",
+      "Commodity": "Gas",
+      "Timeframe": "This Year",
+      "Notes": "EES are attempting to set up meetings with senior reps."
+    },
+    {
+      "Company": "Keyspan",
+      "Commodity": "Gas",
+      "Timeframe": "This Year",
+      "Notes": "EES are attempting to set up meetings with senior reps."
+    },
+    {
+      "Company": "Temple Inland",
+      "Commodity": "Gas",
+      "Timeframe": "This Year",
+      "Notes": "EES contacting customer"
+    },
+    {
+      "Company": "Puget Sound",
+      "Commodity": "Gas",
+      "Timeframe": "This Year",
+      "Notes": "EES attempting to set up meeting with senior reps"
+    },
+    {
+      "Company": "Willameete Industries",
+      "Commodity": "Gas",
+      "Timeframe": "This Year",
+      "Notes": "EES contacting customer"
+    }
+  ]
+}

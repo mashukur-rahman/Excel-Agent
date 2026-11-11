@@ -1,0 +1,46 @@
+{
+  "Sheet1": [
+    {
+      "Category": "Assistants & Clerks",
+      "Attendees": "No meeting",
+      "Process": "Supervisors to rank on basis of a 1-3 rating.",
+      "Bonus": "HR to provide grid on basis of 1-3 per category. OOC to make decision",
+      "Promotions": "Promotion nominations to be made to HR.HR to make preliminary review with Group Head.OOC to officialize."
+    },
+    {
+      "Category": "Non - Commercial Enron Americas",
+      "Attendees": "HR to produce a list of primary stakeholders with some of the following VP/MD attendees (Presto, Belden, Duran, Arnold, Shively)",
+      "Process": "Traditional ranking with no forced ranking but guidelines in place 10/80/10.",
+      "Bonus": "HR to provide grid of rankings. OOC to officialize.",
+      "Promotions": "Attendees to nominate promotion candidates to Head of Group VP or MD. OOC to officialize."
+    },
+    {
+      "Category": "Analysts & Associates",
+      "Attendees": "Managers & Directors (with A&As) reporting to them.  Group to be created by HR to avoid duplication.  There may be a separate A&A ranking which is does not impact this ranking.",
+      "Process": "Ranking to follow the distribution dictated by the A&A leadership.",
+      "Bonus": "Bonus - A&A to give EA the pool of money associated with EA and we can add/subtract as we see fit.  They will provide guidance numbers.",
+      "Promotions": "Attendees(following completion of rankings) nominate promotion candidates and HR deliver to Managers & Directors Ranking attendees."
+    },
+    {
+      "Category": "Managers & Directors (Origination & Non Trading Commercial)",
+      "Attendees": "Joint Meeting with Directors (with Origination/Commercial Managers reporting to them leaving after their employees are ranked) & all commercial VPs&MDs",
+      "Process": "Ranking on basis of 1-200 (or whatever the number is with clustering where appropriate)",
+      "Bonus": "OOC",
+      "Promotions": "Following the meeting, the group will nominate promotion candidates both to Director and VP,  HR to deliver to the VP ranking attendees."
+    },
+    {
+      "Category": "Managers & Directors (Trading)",
+      "Attendees": "Joint Meeting with Directors (with Trading Managers reporting to them leaving after their employees are ranked) & all commercial VPs&MDs",
+      "Process": "Ranking on basis of 1-200 (or whatever the number is with clustering where appropriate)",
+      "Bonus": "OOC",
+      "Promotions": "Following the meeting, the group will nominate promotion candidates both to Director and VP,  HR to deliver to the VP ranking attendees."
+    },
+    {
+      "Category": "VPs",
+      "Attendees": "MDs plus Presto & Arnold (until they are discussed)",
+      "Process": "Ranking on basis of 1-50 with clustering",
+      "Bonus": "OOC",
+      "Promotions": "Following the meeting, the group will nominate promotion candidates both to Director and VP,  HR to deliver to the VP ranking attendees."
+    }
+  ]
+}

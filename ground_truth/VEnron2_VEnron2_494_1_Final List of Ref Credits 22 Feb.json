@@ -1,0 +1,2234 @@
+{
+  "Final List of Ref Credits": [
+    {
+      "#": 1,
+      "Name": "Fortum Power and Heat Oy",
+      "S&P": "NR",
+      "E-Rating": 4,
+      "Credit and Legal": "Y",
+      "Country": "Finland",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 2,
+      "Name": "Heidelberger Zement AG",
+      "S&P": "NR",
+      "E-Rating": 3,
+      "Credit and Legal": "Y",
+      "Country": "Germany",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 3,
+      "Name": "Den Norske Stats Oljeselskap A/S",
+      "S&P": "AA+",
+      "E-Rating": 1,
+      "Credit and Legal": "Y",
+      "Country": "Norway",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 4,
+      "Name": "Norsk Hydro Produksjon ASA",
+      "S&P": "NR",
+      "E-Rating": 3,
+      "Credit and Legal": "Y",
+      "Country": "Norway",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 5,
+      "Name": "Statkraft SF",
+      "S&P": null,
+      "E-Rating": null,
+      "Credit and Legal": "Y",
+      "Country": "Norway",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 6,
+      "Name": "Birka Energi AB",
+      "S&P": "BBB+",
+      "E-Rating": 4,
+      "Credit and Legal": "Y",
+      "Country": "Sweden",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 7,
+      "Name": "Sydkraft AB",
+      "S&P": "NR",
+      "E-Rating": 2,
+      "Credit and Legal": "Y",
+      "Country": "Sweden",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 8,
+      "Name": "Vattenfall AB",
+      "S&P": "NR",
+      "E-Rating": 2,
+      "Credit and Legal": "Y",
+      "Country": "Sweden",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 9,
+      "Name": "British Energy Generation Limited",
+      "S&P": "NR",
+      "E-Rating": 4,
+      "Credit and Legal": "Y",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 10,
+      "Name": "British Telecommunications plc",
+      "S&P": "AA+",
+      "E-Rating": 1,
+      "Credit and Legal": "Y",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Telecom"
+    },
+    {
+      "#": 11,
+      "Name": "Cable and Wireless plc",
+      "S&P": "NR",
+      "E-Rating": 3,
+      "Credit and Legal": "Y",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Telecom"
+    },
+    {
+      "#": 12,
+      "Name": "Centrica plc",
+      "S&P": "NR",
+      "E-Rating": 3,
+      "Credit and Legal": "Y",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 13,
+      "Name": "London Electricity plc",
+      "S&P": "A+",
+      "E-Rating": 3,
+      "Credit and Legal": "Y",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 14,
+      "Name": "Midlands Electricity plc",
+      "S&P": "A-",
+      "E-Rating": 3,
+      "Credit and Legal": "Y",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 15,
+      "Name": "National Grid Company plc",
+      "S&P": "AA+",
+      "E-Rating": 1,
+      "Credit and Legal": "Y",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 16,
+      "Name": "National Power plc",
+      "S&P": "A-",
+      "E-Rating": 3,
+      "Credit and Legal": "Y",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 17,
+      "Name": "Northern Electric plc",
+      "S&P": "NR",
+      "E-Rating": 3,
+      "Credit and Legal": "Y",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 18,
+      "Name": "Northumbrian Water Group Limited",
+      "S&P": "A",
+      "E-Rating": 2,
+      "Credit and Legal": "Y",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 19,
+      "Name": "Norweb plc",
+      "S&P": "NR",
+      "E-Rating": 2,
+      "Credit and Legal": "Y",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 20,
+      "Name": "PowerGen UK plc",
+      "S&P": "A",
+      "E-Rating": 2,
+      "Credit and Legal": "Y",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 21,
+      "Name": "Scottish and Southern Energy plc",
+      "S&P": "NR",
+      "E-Rating": 2,
+      "Credit and Legal": "Y",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 22,
+      "Name": "Scottish Power UK plc",
+      "S&P": "A",
+      "E-Rating": 2,
+      "Credit and Legal": "Y",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 23,
+      "Name": "Seeboard plc",
+      "S&P": "BBB+",
+      "E-Rating": 3,
+      "Credit and Legal": "Y",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 24,
+      "Name": "South Wales Electricity plc",
+      "S&P": "A-",
+      "E-Rating": 3,
+      "Credit and Legal": "Y",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 25,
+      "Name": "South Western Electricity plc",
+      "S&P": "A-",
+      "E-Rating": 3,
+      "Credit and Legal": "Y",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 26,
+      "Name": "United Utilities plc",
+      "S&P": "A",
+      "E-Rating": 3,
+      "Credit and Legal": "Y",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 27,
+      "Name": "Vodafone Airtouch plc",
+      "S&P": "A",
+      "E-Rating": 2,
+      "Credit and Legal": "Y",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Telecom"
+    },
+    {
+      "#": 28,
+      "Name": "Yorkshire Electricity Group plc",
+      "S&P": "BBB+",
+      "E-Rating": 4,
+      "Credit and Legal": "Y",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 29,
+      "Name": "AGL Resources Inc.",
+      "S&P": "BBB+",
+      "E-Rating": 3,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 30,
+      "Name": "AT & T",
+      "S&P": "AA-",
+      "E-Rating": 2,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Telecom"
+    },
+    {
+      "#": 31,
+      "Name": "Baltimore Gas and Electric Company",
+      "S&P": "A+",
+      "E-Rating": 3,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 32,
+      "Name": "Bell Atlantic Corp",
+      "S&P": "A+",
+      "E-Rating": 4,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Telecom"
+    },
+    {
+      "#": 33,
+      "Name": "BellSouth Corp.",
+      "S&P": "AAA",
+      "E-Rating": 2,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Telecom"
+    },
+    {
+      "#": 34,
+      "Name": "Burlington Resources Inc.",
+      "S&P": "A-",
+      "E-Rating": 3,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 35,
+      "Name": "Carolina Power & Light Company",
+      "S&P": "A",
+      "E-Rating": 3,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 36,
+      "Name": "Central Illinois Light Company",
+      "S&P": "BBB-",
+      "E-Rating": 2,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 37,
+      "Name": "Central Maine Power Company",
+      "S&P": "A-",
+      "E-Rating": 3,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 38,
+      "Name": "Central Power and Light Company",
+      "S&P": "A",
+      "E-Rating": 3,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 39,
+      "Name": "Cinergy Corp.",
+      "S&P": "BBB+",
+      "E-Rating": 5,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 40,
+      "Name": "Cisco Systems Inc",
+      "S&P": "A-",
+      "E-Rating": 3,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Telecom"
+    },
+    {
+      "#": 41,
+      "Name": "Citizens Utilities Company",
+      "S&P": "A+",
+      "E-Rating": 2,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 42,
+      "Name": "Constellation Energy Group",
+      "S&P": "A",
+      "E-Rating": 3,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 43,
+      "Name": "Cox Communications Inc",
+      "S&P": "BBB+",
+      "E-Rating": 4,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Telecom"
+    },
+    {
+      "#": 44,
+      "Name": "Dayton Power and Light Company, The",
+      "S&P": "BBB+",
+      "E-Rating": 2,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 45,
+      "Name": "DPL Incorporated",
+      "S&P": "BBB+",
+      "E-Rating": 4,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 46,
+      "Name": "DQE Inc",
+      "S&P": "BBB+",
+      "E-Rating": 4,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 47,
+      "Name": "IDACORP Inc.",
+      "S&P": "A",
+      "E-Rating": 2,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 48,
+      "Name": "Idaho Power Company",
+      "S&P": "A+",
+      "E-Rating": 2,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 49,
+      "Name": "Lucent Technologies",
+      "S&P": "A",
+      "E-Rating": 3,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Telecom"
+    },
+    {
+      "#": 50,
+      "Name": "MCI World Com",
+      "S&P": "A-",
+      "E-Rating": 3,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Telecom"
+    },
+    {
+      "#": 51,
+      "Name": "New Jersey Natural Gas Company",
+      "S&P": "A",
+      "E-Rating": 3,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 52,
+      "Name": "Niagara Mohawk Power Corporation",
+      "S&P": "BBB",
+      "E-Rating": 5,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 53,
+      "Name": "Pennzoil-Quaker State Company",
+      "S&P": "BBB-",
+      "E-Rating": 5,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 54,
+      "Name": "Piedmont Natural Gas Co",
+      "S&P": "A",
+      "E-Rating": 3,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 55,
+      "Name": "San Diego Gas & Electric Company",
+      "S&P": "AA-",
+      "E-Rating": 2,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 56,
+      "Name": "Sierra Pacific Power Company",
+      "S&P": "BBB+",
+      "E-Rating": 4,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 57,
+      "Name": "Texas-New Mexico Power Company",
+      "S&P": "BBB-",
+      "E-Rating": 5,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 58,
+      "Name": "The Peoples Gas Light & Coke Company",
+      "S&P": "AA-",
+      "E-Rating": 2,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 59,
+      "Name": "Washington Gas Light Company",
+      "S&P": "AA-",
+      "E-Rating": 3,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 60,
+      "Name": "Wisconsin Electric Power Company",
+      "S&P": "AA+",
+      "E-Rating": 2,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 61,
+      "Name": "Wisconsin Gas Company",
+      "S&P": "AA-",
+      "E-Rating": 2,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 62,
+      "Name": "Wisconsin Power And Light Company",
+      "S&P": "AA-",
+      "E-Rating": 2,
+      "Credit and Legal": "Y",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 63,
+      "Name": "3Com",
+      "S&P": "BBB",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Network Communications"
+    },
+    {
+      "#": 64,
+      "Name": "Air Products & Chemicals Inc.",
+      "S&P": "A",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 65,
+      "Name": "Alltel Corp.",
+      "S&P": "A",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Telecoms"
+    },
+    {
+      "#": 66,
+      "Name": "Ameritech Corp.",
+      "S&P": "AA",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Telecoms"
+    },
+    {
+      "#": 67,
+      "Name": "Analog Devices Inc.",
+      "S&P": "BBB+",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Semiconductors"
+    },
+    {
+      "#": 68,
+      "Name": "Applied Materials Inc.",
+      "S&P": "A-",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Scientific, Photo, Control Equip."
+    },
+    {
+      "#": 69,
+      "Name": "Automatic Data Processing Inc.",
+      "S&P": "AAA",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Computer and Data Services"
+    },
+    {
+      "#": 70,
+      "Name": "Avery Dennison Corp.",
+      "S&P": "A",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 71,
+      "Name": "B.F. Goodrich Co.",
+      "S&P": "A -",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Aerospace"
+    },
+    {
+      "#": 72,
+      "Name": "Boeing Co.",
+      "S&P": "AA -",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Aerospace"
+    },
+    {
+      "#": 73,
+      "Name": "Cabot Corp.",
+      "S&P": "BBB +",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 74,
+      "Name": "CBS Corp.",
+      "S&P": "BBB-",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Entertainment"
+    },
+    {
+      "#": 75,
+      "Name": "CenturyTel Inc.",
+      "S&P": "BBB+",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Telecoms"
+    },
+    {
+      "#": 76,
+      "Name": "Ceridian Corp.",
+      "S&P": "BBB",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Computer and Data Services"
+    },
+    {
+      "#": 77,
+      "Name": "CK Witco Corp",
+      "S&P": "BBB",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 78,
+      "Name": "Clear Channel Communications, Inc.",
+      "S&P": "BBB-",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Entertainment"
+    },
+    {
+      "#": 79,
+      "Name": "Coltec Industries Inc.",
+      "S&P": "A -",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Aerospace"
+    },
+    {
+      "#": 80,
+      "Name": "Comdisco Inc.",
+      "S&P": "BBB +",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Computer and Data Services"
+    },
+    {
+      "#": 81,
+      "Name": "Computer Associates International Inc.",
+      "S&P": "BBB +",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Computer Software"
+    },
+    {
+      "#": 82,
+      "Name": "Computer Sciences Corp.",
+      "S&P": "A",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Computer and Data Services"
+    },
+    {
+      "#": 83,
+      "Name": "Cooper Industries Inc.",
+      "S&P": "A -",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Electronics, Electrical Equipment"
+    },
+    {
+      "#": 84,
+      "Name": "Cordant Technologies Inc.",
+      "S&P": "BBB",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Aerospace"
+    },
+    {
+      "#": 85,
+      "Name": "Cytec Industries Inc.",
+      "S&P": "BBB",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 86,
+      "Name": "Dell Computer Corp.",
+      "S&P": "BBB +",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Computers, Office Equipment"
+    },
+    {
+      "#": 87,
+      "Name": "Dow Chemical Co. (The)",
+      "S&P": "A",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 88,
+      "Name": "DuPont (E.I.) De Nemours & Co.",
+      "S&P": "AA -",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 89,
+      "Name": "Eastman Chemical Co.",
+      "S&P": "BBB +",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 90,
+      "Name": "Eastman Kodak",
+      "S&P": "A+",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Scientific, Photo, Control Equip."
+    },
+    {
+      "#": 91,
+      "Name": "Eaton Corp.",
+      "S&P": "A",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Electronics, Electrical Equipment"
+    },
+    {
+      "#": 92,
+      "Name": "Ecolab Inc.",
+      "S&P": "A",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 93,
+      "Name": "Electronic Data Systems Corp.",
+      "S&P": "A +",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Computer and Data Services"
+    },
+    {
+      "#": 94,
+      "Name": "Emerson Electric Co.",
+      "S&P": "AA -",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Electronics, Electrical Equipment"
+    },
+    {
+      "#": 95,
+      "Name": "Engelhard Corp.",
+      "S&P": "A -",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 96,
+      "Name": "Equifax Inc.",
+      "S&P": "A -",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Computer and Data Services"
+    },
+    {
+      "#": 97,
+      "Name": "Ferro Corp.",
+      "S&P": "BBB +",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 98,
+      "Name": "First Data Corp.",
+      "S&P": "A",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Computer and Data Services"
+    },
+    {
+      "#": 99,
+      "Name": "FMC Corp.",
+      "S&P": "BBB -",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 100,
+      "Name": "General Dynamics Corp.",
+      "S&P": "A",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Aerospace"
+    },
+    {
+      "#": 101,
+      "Name": "General Electric Co.",
+      "S&P": "AAA",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Electronics, Electrical Equipment"
+    },
+    {
+      "#": 102,
+      "Name": "Geon Co.",
+      "S&P": "BBB",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 103,
+      "Name": "Great Lakes Chemical Corp.",
+      "S&P": "A",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 104,
+      "Name": "GTE Corp.",
+      "S&P": "A+",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Telecoms"
+    },
+    {
+      "#": 105,
+      "Name": "Harman International Industries Inc.",
+      "S&P": "BBB -",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Electronics, Electrical Equipment"
+    },
+    {
+      "#": 106,
+      "Name": "Harris Corp.",
+      "S&P": "BBB",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Electronics, Electrical Equipment"
+    },
+    {
+      "#": 107,
+      "Name": "Hercules Inc.",
+      "S&P": "BBB -",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 108,
+      "Name": "Hewlett-Packard Co.",
+      "S&P": "AA -",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Computers, Office Equipment"
+    },
+    {
+      "#": 109,
+      "Name": "Honeywell International Inc.",
+      "S&P": "A",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Electronics, Electrical Equipment"
+    },
+    {
+      "#": 110,
+      "Name": "Hubbell Inc.",
+      "S&P": "AA -",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Electronics, Electrical Equipment"
+    },
+    {
+      "#": 111,
+      "Name": "IMC Global Inc.",
+      "S&P": "BBB",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 112,
+      "Name": "Intel Corp.",
+      "S&P": "A+",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Semiconductors"
+    },
+    {
+      "#": 113,
+      "Name": "International Business Machines Corp.",
+      "S&P": "A +",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Computers, Office Equipment"
+    },
+    {
+      "#": 114,
+      "Name": "Lexmark International Inc.",
+      "S&P": "BBB -",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Computer Peripherals"
+    },
+    {
+      "#": 115,
+      "Name": "Litton Industries Inc.",
+      "S&P": "BBB",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Electronics, Electrical Equipment"
+    },
+    {
+      "#": 116,
+      "Name": "Lockheed Martin Corp.",
+      "S&P": "BBB -",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Aerospace"
+    },
+    {
+      "#": 117,
+      "Name": "Lubrizol Corp.",
+      "S&P": "A +",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 118,
+      "Name": "Lucent Technologies Inc.",
+      "S&P": "A",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Electronics, Electrical Equipment"
+    },
+    {
+      "#": 119,
+      "Name": "Maytag Corp.",
+      "S&P": "A -",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Electronics, Electrical Equipment"
+    },
+    {
+      "#": 120,
+      "Name": "MediaOne Group Inc.",
+      "S&P": "BBB",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Telecoms"
+    },
+    {
+      "#": 121,
+      "Name": "Millennium Chemicals Inc.",
+      "S&P": "BBB -",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 122,
+      "Name": "Minnesota Mining & Mfg.",
+      "S&P": "AA",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Scientific, Photo, Control Equip."
+    },
+    {
+      "#": 123,
+      "Name": "Monsanto Co.",
+      "S&P": "A",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 124,
+      "Name": "Morton International Inc.",
+      "S&P": "A -",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 125,
+      "Name": "Motorola Inc.",
+      "S&P": "A +",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Electronics, Electrical Equipment"
+    },
+    {
+      "#": 126,
+      "Name": "National Service Industries Inc.",
+      "S&P": "A",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Electronics, Electrical Equipment"
+    },
+    {
+      "#": 127,
+      "Name": "Olin Corp.",
+      "S&P": "BBB",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 128,
+      "Name": "Oracle Corp.",
+      "S&P": "A -",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Computer Software"
+    },
+    {
+      "#": 129,
+      "Name": "PE Corp.",
+      "S&P": "A-",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Scientific, Photo, Control Equip."
+    },
+    {
+      "#": 130,
+      "Name": "Pentair Inc.",
+      "S&P": "BBB",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Electronics, Electrical Equipment"
+    },
+    {
+      "#": 131,
+      "Name": "Pitney Bowes Inc.",
+      "S&P": "AA",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Computers, Office Equipment"
+    },
+    {
+      "#": 132,
+      "Name": "PPG Industries Inc.",
+      "S&P": "A",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 133,
+      "Name": "Praxair Inc.",
+      "S&P": "BBB +",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 134,
+      "Name": "Raychem Corp.",
+      "S&P": "A -",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Electronics, Electrical Equipment"
+    },
+    {
+      "#": 135,
+      "Name": "Raytheon Co.",
+      "S&P": "BBB -",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Aerospace"
+    },
+    {
+      "#": 136,
+      "Name": "Rockwell International Corp.",
+      "S&P": "A +",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Electronics, Electrical Equipment"
+    },
+    {
+      "#": 137,
+      "Name": "Rohm & Haas Co.",
+      "S&P": "A -",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 138,
+      "Name": "RPM Inc.",
+      "S&P": "BBB",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 139,
+      "Name": "SBC Communications Inc.",
+      "S&P": "AA",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Telecoms"
+    },
+    {
+      "#": 140,
+      "Name": "Science Applications International Corp.",
+      "S&P": "A -",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Computer and Data Services"
+    },
+    {
+      "#": 141,
+      "Name": "Seagate Technology Inc.",
+      "S&P": "BBB",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Computer Peripherals"
+    },
+    {
+      "#": 142,
+      "Name": "Sherwin-Williams Co.",
+      "S&P": "A",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 143,
+      "Name": "Solectron Corp.",
+      "S&P": "BBB",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Electronics, Electrical Equipment"
+    },
+    {
+      "#": 144,
+      "Name": "Solutia Inc.",
+      "S&P": "BBB",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 145,
+      "Name": "Sprint Corp.",
+      "S&P": "BBB+",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Telecoms"
+    },
+    {
+      "#": 146,
+      "Name": "Sun Microsystems Inc.",
+      "S&P": "BBB +",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Computers, Office Equipment"
+    },
+    {
+      "#": 147,
+      "Name": "Sundstrand Corp.",
+      "S&P": "A +",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Aerospace"
+    },
+    {
+      "#": 148,
+      "Name": "Telephone & Data Systems Inc.",
+      "S&P": "BBB",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Telecoms"
+    },
+    {
+      "#": 149,
+      "Name": "Texas Instruments Inc.",
+      "S&P": "A",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Semiconductors"
+    },
+    {
+      "#": 150,
+      "Name": "Textron Inc.",
+      "S&P": "A",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Aerospace"
+    },
+    {
+      "#": 151,
+      "Name": "Thomas & Betts Corp.",
+      "S&P": "BBB",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Electronics, Electrical Equipment"
+    },
+    {
+      "#": 152,
+      "Name": "Time Warner Inc.",
+      "S&P": "BBB",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Entertainment"
+    },
+    {
+      "#": 153,
+      "Name": "Union Carbide Corp.",
+      "S&P": "BBB",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 154,
+      "Name": "United Technologies Corp.",
+      "S&P": "A +",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Aerospace"
+    },
+    {
+      "#": 155,
+      "Name": "US West Communications Inc.",
+      "S&P": "A",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Telecoms"
+    },
+    {
+      "#": 156,
+      "Name": "USA Networks Inc.",
+      "S&P": "BBB-",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Entertainment"
+    },
+    {
+      "#": 157,
+      "Name": "Valspar Corp.",
+      "S&P": "BBB +",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Chemicals"
+    },
+    {
+      "#": 158,
+      "Name": "Viacom Inc.",
+      "S&P": "BBB-",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Entertainment"
+    },
+    {
+      "#": 159,
+      "Name": "Walt Disney",
+      "S&P": "A",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Entertainment"
+    },
+    {
+      "#": 160,
+      "Name": "Whirlpool Corp.",
+      "S&P": "BBB +",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Electronics, Electrical Equipment"
+    },
+    {
+      "#": 161,
+      "Name": "Xerox Corp.",
+      "S&P": "A",
+      "E-Rating": null,
+      "Credit and Legal": "WB",
+      "Country": "US",
+      "Notional Limit": null,
+      "Industry": "Computers, Office Equipment"
+    },
+    {
+      "#": 162,
+      "Name": "Espoon Sahko Oy",
+      "S&P": null,
+      "E-Rating": 4,
+      "Credit and Legal": "DW",
+      "Country": "Finland",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 163,
+      "Name": "Helsingin Energia",
+      "S&P": null,
+      "E-Rating": 4,
+      "Credit and Legal": "DW",
+      "Country": "Finland",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 164,
+      "Name": "Outokumpu OYJ",
+      "S&P": null,
+      "E-Rating": 4,
+      "Credit and Legal": "DW",
+      "Country": "Finland",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 165,
+      "Name": "Stora Enso OYJ",
+      "S&P": "BBB+",
+      "E-Rating": 4,
+      "Credit and Legal": "DW",
+      "Country": "Finland",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 166,
+      "Name": "Turku Energia Oy",
+      "S&P": null,
+      "E-Rating": 4,
+      "Credit and Legal": "DW",
+      "Country": "Finland",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 167,
+      "Name": "UPM-Kymmene Oyj",
+      "S&P": "BBB+",
+      "E-Rating": 5,
+      "Credit and Legal": "DW",
+      "Country": "Finland",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 168,
+      "Name": "BASF Aktiengesellschaft",
+      "S&P": null,
+      "E-Rating": 3,
+      "Credit and Legal": "DW",
+      "Country": "Germany",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 169,
+      "Name": "Bayerngas GmbH",
+      "S&P": null,
+      "E-Rating": 4,
+      "Credit and Legal": "DW",
+      "Country": "Germany",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 170,
+      "Name": "Hamburgische Electricitats-Werke AG",
+      "S&P": null,
+      "E-Rating": 3,
+      "Credit and Legal": "DW",
+      "Country": "Germany",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 171,
+      "Name": "Ruhrgas AG",
+      "S&P": null,
+      "E-Rating": 5,
+      "Credit and Legal": "DW",
+      "Country": "Germany",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 172,
+      "Name": "Rwe Aktiengesellschaft",
+      "S&P": null,
+      "E-Rating": 3,
+      "Credit and Legal": "DW",
+      "Country": "Germany",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 173,
+      "Name": "RWE Energie AG",
+      "S&P": null,
+      "E-Rating": 3,
+      "Credit and Legal": "DW",
+      "Country": "Germany",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 174,
+      "Name": "Stadtwerke Dusseldorf AG",
+      "S&P": null,
+      "E-Rating": 3,
+      "Credit and Legal": "DW",
+      "Country": "Germany",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 175,
+      "Name": "Stadtwerke Hannover AG",
+      "S&P": null,
+      "E-Rating": 4,
+      "Credit and Legal": "DW",
+      "Country": "Germany",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 176,
+      "Name": "Stadtwerke Munchen GmbH",
+      "S&P": null,
+      "E-Rating": 3,
+      "Credit and Legal": "DW",
+      "Country": "Germany",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 177,
+      "Name": "Veba Oil Supply and Trading GmbH",
+      "S&P": null,
+      "E-Rating": 5,
+      "Credit and Legal": "DW",
+      "Country": "Germany",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 178,
+      "Name": "Haugaland Kraft AS",
+      "S&P": "NR",
+      "E-Rating": 5,
+      "Credit and Legal": "DW",
+      "Country": "Norway",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 179,
+      "Name": "Helgeland Kraftlag A/L",
+      "S&P": "NR",
+      "E-Rating": 4,
+      "Credit and Legal": "DW",
+      "Country": "Norway",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 180,
+      "Name": "Nordhordland Kraftlag DA",
+      "S&P": "NR",
+      "E-Rating": 4,
+      "Credit and Legal": "DW",
+      "Country": "Norway",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 181,
+      "Name": "Oppland Energi Produksjon AS",
+      "S&P": "NR",
+      "E-Rating": 5,
+      "Credit and Legal": "DW",
+      "Country": "Norway",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 182,
+      "Name": "Oslo Energi Produksjon AS",
+      "S&P": "NR",
+      "E-Rating": 3,
+      "Credit and Legal": "DW",
+      "Country": "Norway",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 183,
+      "Name": "Salten Kraftsamband AS",
+      "S&P": "NR",
+      "E-Rating": 4,
+      "Credit and Legal": "DW",
+      "Country": "Norway",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 184,
+      "Name": "Sogn og Fjordane Energiverk AS",
+      "S&P": "NR",
+      "E-Rating": 4,
+      "Credit and Legal": "DW",
+      "Country": "Norway",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 185,
+      "Name": "Sunnhordland Kraftlag AS",
+      "S&P": "NR",
+      "E-Rating": 3,
+      "Credit and Legal": "DW",
+      "Country": "Norway",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 186,
+      "Name": "TronderEnergi ANS",
+      "S&P": "NR",
+      "E-Rating": 4,
+      "Credit and Legal": "DW",
+      "Country": "Norway",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 187,
+      "Name": "Tussa Energi A/S",
+      "S&P": "NR",
+      "E-Rating": 5,
+      "Credit and Legal": "DW",
+      "Country": "Norway",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 188,
+      "Name": "Varanger Kraft AS",
+      "S&P": "NR",
+      "E-Rating": 3,
+      "Credit and Legal": "DW",
+      "Country": "Norway",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 189,
+      "Name": "Vestfold Kraft Energi AS",
+      "S&P": "NR",
+      "E-Rating": 4,
+      "Credit and Legal": "DW",
+      "Country": "Norway",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 190,
+      "Name": "Goteborg Energi AB",
+      "S&P": "NR",
+      "E-Rating": 4,
+      "Credit and Legal": "DW",
+      "Country": "Sweden",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 191,
+      "Name": "Graningeverkens A/B",
+      "S&P": "NR",
+      "E-Rating": 3,
+      "Credit and Legal": "DW",
+      "Country": "Sweden",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 192,
+      "Name": "Helsingborg Energi AB",
+      "S&P": "NR",
+      "E-Rating": 4,
+      "Credit and Legal": "DW",
+      "Country": "Sweden",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 193,
+      "Name": "Lund Eastern Energi AB",
+      "S&P": "NR",
+      "E-Rating": 5,
+      "Credit and Legal": "DW",
+      "Country": "Sweden",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 194,
+      "Name": "Mo och Domsjo AB",
+      "S&P": "BBB+",
+      "E-Rating": 4,
+      "Credit and Legal": "DW",
+      "Country": "Sweden",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 195,
+      "Name": "Molndal Energi AB",
+      "S&P": "NR",
+      "E-Rating": 5,
+      "Credit and Legal": "DW",
+      "Country": "Sweden",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 196,
+      "Name": "Skelleftea Kraft AB",
+      "S&P": "NR",
+      "E-Rating": 3,
+      "Credit and Legal": "DW",
+      "Country": "Sweden",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 197,
+      "Name": "Telge Energi AB",
+      "S&P": "NR",
+      "E-Rating": 5,
+      "Credit and Legal": "DW",
+      "Country": "Sweden",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 198,
+      "Name": "Uppsala Energi AB",
+      "S&P": "NR",
+      "E-Rating": 3,
+      "Credit and Legal": "DW",
+      "Country": "Sweden",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 199,
+      "Name": "Vasteras Energi & Vatten AB",
+      "S&P": "NR",
+      "E-Rating": 4,
+      "Credit and Legal": "DW",
+      "Country": "Sweden",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 200,
+      "Name": "ABB Energy Ventures Jersey Ltd",
+      "S&P": null,
+      "E-Rating": 2,
+      "Credit and Legal": "DW",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 201,
+      "Name": "Amerada Hess Gas Limited",
+      "S&P": "N.R.",
+      "E-Rating": 4,
+      "Credit and Legal": "DW",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 202,
+      "Name": "ARCO British Limited",
+      "S&P": null,
+      "E-Rating": 5,
+      "Credit and Legal": "DW",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 203,
+      "Name": "BP Amoco p.l.c.",
+      "S&P": "AA+",
+      "E-Rating": 1,
+      "Credit and Legal": "DW",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 204,
+      "Name": "BP Gas Marketing Limited",
+      "S&P": null,
+      "E-Rating": 3,
+      "Credit and Legal": "DW",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 205,
+      "Name": "British Energy plc",
+      "S&P": "A-",
+      "E-Rating": 3,
+      "Credit and Legal": "DW",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 206,
+      "Name": "British Gas plc",
+      "S&P": "A",
+      "E-Rating": 3,
+      "Credit and Legal": "DW",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 207,
+      "Name": "British Gas Trading Limited",
+      "S&P": "A",
+      "E-Rating": 3,
+      "Credit and Legal": "DW",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 208,
+      "Name": "Chevron UK Ltd",
+      "S&P": null,
+      "E-Rating": 2,
+      "Credit and Legal": "DW",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 209,
+      "Name": "Credit Suisse Financial Products",
+      "S&P": "AA",
+      "E-Rating": 2,
+      "Credit and Legal": "DW",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Financial"
+    },
+    {
+      "#": 210,
+      "Name": "DuPont (UK) Ltd.",
+      "S&P": null,
+      "E-Rating": 3,
+      "Credit and Legal": "DW",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 211,
+      "Name": "Enterprise Oil plc",
+      "S&P": "BBB+",
+      "E-Rating": 4,
+      "Credit and Legal": "DW",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 212,
+      "Name": "Esso Exploration & Production UK Ltd",
+      "S&P": null,
+      "E-Rating": 3,
+      "Credit and Legal": "DW",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 213,
+      "Name": "Hess Energy Trading Company (UK) Limited",
+      "S&P": null,
+      "E-Rating": 4,
+      "Credit and Legal": "DW",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 214,
+      "Name": "Magnox Electric plc",
+      "S&P": null,
+      "E-Rating": 1,
+      "Credit and Legal": "DW",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 215,
+      "Name": "Mobil Gas Marketing (UK) Limited",
+      "S&P": null,
+      "E-Rating": 4,
+      "Credit and Legal": "DW",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 216,
+      "Name": "Norsk Hydro (UK) Limited",
+      "S&P": null,
+      "E-Rating": 4,
+      "Credit and Legal": "DW",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 217,
+      "Name": "RWE Energy Trading Limited",
+      "S&P": null,
+      "E-Rating": 5,
+      "Credit and Legal": "DW",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 218,
+      "Name": "Shell Gas Direct Limited",
+      "S&P": null,
+      "E-Rating": 3,
+      "Credit and Legal": "DW",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 219,
+      "Name": "Southern Electric Gas Ltd.",
+      "S&P": null,
+      "E-Rating": 2,
+      "Credit and Legal": "DW",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 220,
+      "Name": "Texaco Limited",
+      "S&P": null,
+      "E-Rating": 3,
+      "Credit and Legal": "DW",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 221,
+      "Name": "Texaco Oil Trading Limited",
+      "S&P": null,
+      "E-Rating": 4,
+      "Credit and Legal": "DW",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 222,
+      "Name": "The BOC Group PLC",
+      "S&P": null,
+      "E-Rating": 2,
+      "Credit and Legal": "DW",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    },
+    {
+      "#": 223,
+      "Name": "Total Gas Marketing Limited",
+      "S&P": null,
+      "E-Rating": 2,
+      "Credit and Legal": "DW",
+      "Country": "UK",
+      "Notional Limit": null,
+      "Industry": "Energy"
+    }
+  ]
+}

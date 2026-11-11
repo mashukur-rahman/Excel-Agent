@@ -1,0 +1,227 @@
+{
+  "1) Producer Netback": [
+    {
+      "Marketing Target": "Huber",
+      "Lead": "Mark Whitt",
+      "Customer Contact": "Brian Stone",
+      "Status": "Should close this week",
+      "Comments": "Recommending to Management"
+    },
+    {
+      "Marketing Target": "Pure",
+      "Lead": "J.Z.",
+      "Customer Contact": null,
+      "Status": "Package being prepared--presented this week",
+      "Comments": null
+    },
+    {
+      "Marketing Target": "Phillips",
+      "Lead": "Mark Whitt",
+      "Customer Contact": "Mike Hastings",
+      "Status": "Not considering long term deals at this time",
+      "Comments": null
+    },
+    {
+      "Marketing Target": "Amoco",
+      "Lead": "Paul Lucci",
+      "Customer Contact": null,
+      "Status": "Continuing conversations via phone",
+      "Comments": "low probability"
+    },
+    {
+      "Marketing Target": "Devon",
+      "Lead": "Paul Lucci",
+      "Customer Contact": null,
+      "Status": "Will look at deal in next few weeks",
+      "Comments": "low probability"
+    },
+    {
+      "Marketing Target": "Texaco/Chevron",
+      "Lead": "Paul Lucci",
+      "Customer Contact": null,
+      "Status": "Continuing conversations via phone",
+      "Comments": "medium probability"
+    },
+    {
+      "Marketing Target": "Cross Timbars",
+      "Lead": "Paul Lucci",
+      "Customer Contact": null,
+      "Status": "not interested",
+      "Comments": null
+    },
+    {
+      "Marketing Target": "Western Gas",
+      "Lead": "M.N.",
+      "Customer Contact": "Bruce Sposi",
+      "Status": "reviewing; minimal interest",
+      "Comments": null
+    },
+    {
+      "Marketing Target": "BP Amoco (Irvine)",
+      "Lead": "Dave Fuller",
+      "Customer Contact": null,
+      "Status": "Interested in capacity for Calpeak deal",
+      "Comments": "-$30MM bid, negotiating"
+    }
+  ],
+  "2) Generation": [
+    {
+      "Marketing Target": "Reliant",
+      "Lead": "Paul Lucci",
+      "Customer Contact": null,
+      "Status": "Had detailed conversation in which they informed me they are not interested",
+      "Comments": "Dead for now"
+    },
+    {
+      "Marketing Target": "Calpine",
+      "Lead": "Stephanie Miller",
+      "Customer Contact": null,
+      "Status": "10/3 Calpine \"frozen \" - do not expect action soon",
+      "Comments": "medium probability"
+    },
+    {
+      "Marketing Target": "Mirant",
+      "Lead": "Stephanie Miller",
+      "Customer Contact": null,
+      "Status": "Based on 9/25 discussion,Mark Stack to provide feedback on their valuation - 10/3 left message",
+      "Comments": "low probability"
+    },
+    {
+      "Marketing Target": "NRG",
+      "Lead": "Dave Fuller",
+      "Customer Contact": "Nicole Dobson",
+      "Status": "Call into Nicole Dobson",
+      "Comments": "low probability"
+    },
+    {
+      "Marketing Target": "FPL",
+      "Lead": "Stephanie Miller",
+      "Customer Contact": null,
+      "Status": "Proposal sent to Bill Barrett 9/26 - phone call from FPL 10/5 Weyman Ng is rep.",
+      "Comments": "low probability"
+    },
+    {
+      "Marketing Target": "AES",
+      "Lead": "Stephanie Miller",
+      "Customer Contact": null,
+      "Status": "2 low load factor plants in N. CA. with 2004 start. Not looking to buy firm transport - projects doubtful (John Woodum)",
+      "Comments": "no probability"
+    },
+    {
+      "Marketing Target": "Tractabel",
+      "Lead": "Stephanie Miller",
+      "Customer Contact": null,
+      "Status": "Mike Wickland advised (9/25) that they're \"done\" on firm transport. No need for incremental",
+      "Comments": "medium probability"
+    },
+    {
+      "Marketing Target": "Mexicana de Cobre",
+      "Lead": "Stephanie Miller",
+      "Customer Contact": null,
+      "Status": "Offered earlier start date (9/21) to go with package previously assigned",
+      "Comments": "low probability"
+    },
+    {
+      "Marketing Target": "SPPC/NPC",
+      "Lead": "Barry Tycholiz",
+      "Customer Contact": null,
+      "Status": null,
+      "Comments": "low probability"
+    },
+    {
+      "Marketing Target": "Valero Refining (Benecia)",
+      "Lead": "Dave Fuller",
+      "Customer Contact": "David Dyck",
+      "Status": "Showed term sheet",
+      "Comments": "Waiting for reply"
+    },
+    {
+      "Marketing Target": "Delta Power",
+      "Lead": "Dave Fuller",
+      "Customer Contact": "Ken Smith",
+      "Status": "Showed term sheet",
+      "Comments": "Waiting for reply"
+    },
+    {
+      "Marketing Target": "Ogden Pacific",
+      "Lead": "Dave Fuller",
+      "Customer Contact": "Matt Mulrayhee",
+      "Status": "Showed term sheet",
+      "Comments": "Plant not on-line until 04"
+    }
+  ],
+  "3) Current EPNG Shippers": [
+    {
+      "Marketing Target": "Duke",
+      "Lead": "Stephanie Miller",
+      "Customer Contact": null,
+      "Status": "Low interest on Duke's part - last offer was $7.5 - $8MM for 1/02 start  and $1 MM for a 11/03 start",
+      "Comments": "low probability"
+    },
+    {
+      "Marketing Target": "El Paso",
+      "Lead": "N/A",
+      "Customer Contact": null,
+      "Status": null,
+      "Comments": null
+    },
+    {
+      "Marketing Target": "Tenaska",
+      "Lead": "Stephanie Miller",
+      "Customer Contact": null,
+      "Status": "Fred passed to Karen Swett -will call today.",
+      "Comments": "low probability"
+    },
+    {
+      "Marketing Target": "SMUD",
+      "Lead": "Barry Tycholiz",
+      "Customer Contact": null,
+      "Status": "Email regarding '03 capacity sent",
+      "Comments": null
+    }
+  ],
+  "4) Industrial": [
+    {
+      "Marketing Target": "Palo Alto",
+      "Lead": "Kim Ward",
+      "Customer Contact": "monica padilla",
+      "Status": "create term sheet/structure.  Would only be interest jan. 2003 forward.   Sent presentation and will discuss this week.",
+      "Comments": "Interseted"
+    },
+    {
+      "Marketing Target": "NCPA",
+      "Lead": "Kim Ward",
+      "Customer Contact": "Tom Lee",
+      "Status": "create term sheet/structure.  No interest in additional capacity of any kind.",
+      "Comments": "No Interest"
+    },
+    {
+      "Marketing Target": "Santa Clara",
+      "Lead": "Kim Ward",
+      "Customer Contact": "steve hance",
+      "Status": "create term sheet/structure.  Would only be interest jan. 2003 forward.  Sent presentation and left three phone messages to discuss",
+      "Comments": "Interested but low probability"
+    },
+    {
+      "Marketing Target": "Knauf Fiberglass",
+      "Lead": "Kim Ward",
+      "Customer Contact": "jeff brown",
+      "Status": "create term sheet/structure.  Working on structure for Knauf.",
+      "Comments": null
+    },
+    {
+      "Marketing Target": "Merced",
+      "Lead": "Kim Ward",
+      "Customer Contact": "Jeff Fuller",
+      "Status": "No interest.",
+      "Comments": "No Interest"
+    },
+    {
+      "Marketing Target": "United Cogen",
+      "Lead": "Kim Ward",
+      "Customer Contact": "Lou Barton",
+      "Status": "Left messages for Lou.  No returned calls.",
+      "Comments": "Very low probability due to current market - for power and airlines!"
+    }
+  ]
+}

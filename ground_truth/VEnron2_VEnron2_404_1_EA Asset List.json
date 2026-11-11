@@ -1,0 +1,533 @@
+{
+  "Generation Assets": [
+    {
+      "Asset": "East Coast Power",
+      "Description": "$336 million swap with El Paso Merchant L.P. (guaranteed by El Paso) held $185 million in JEDI II and $151 million in ECT Trutta (Whitewing).",
+      "Basis (millions)": 336,
+      "Current Market Value (millions)": 300,
+      "P&L (millions)": -36,
+      "Cash to Enron (millions)": 243.5,
+      "Sales Timing (months)": 2,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "East Coast Power",
+      "Description": "$29 million Sub Debt from East Coast Power.",
+      "Basis (millions)": 29,
+      "Current Market Value (millions)": 15,
+      "P&L (millions)": -14,
+      "Cash to Enron (millions)": 15,
+      "Sales Timing (months)": 6,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "Colstrip Energy, LP",
+      "Description": "25% ownership in 37 MW waste coal QF in Billings, MT (WSCC).  Partners: Rosebud/Spruce.",
+      "Basis (millions)": 26.5,
+      "Current Market Value (millions)": 18,
+      "P&L (millions)": -8.5,
+      "Cash to Enron (millions)": 18,
+      "Sales Timing (months)": 3,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "Tenaska IV Texas Partners, LTD",
+      "Description": "100% ownership (FOE) of 258 MW gas-fired, combined cycle QF in Cleburne, TX (ERCOT).",
+      "Basis (millions)": 243,
+      "Current Market Value (millions)": 225,
+      "P&L (millions)": -18,
+      "Cash to Enron (millions)": 3,
+      "Sales Timing (months)": 2,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "Michigan Projects",
+      "Description": "50% ownership (FOE) in (i) a 29 MW gas-fired, combined cycle QF in Ada, MI (MECS).  Partners: ConEd/Delta Power and (ii) a 123 MW gas-fired, combined cycle QF in Ludington, MI (MECS).  Partners: Dynegy.",
+      "Basis (millions)": 63,
+      "Current Market Value (millions)": 50,
+      "P&L (millions)": -13,
+      "Cash to Enron (millions)": -14.5,
+      "Sales Timing (months)": 4,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "Saguaro Power Company",
+      "Description": "15% ownership (FOE) in 100 MW gas-fired, combined cycle QF in Henderson, NV (WSCC).  Partners: NRG/Magna.",
+      "Basis (millions)": 20.5,
+      "Current Market Value (millions)": 21,
+      "P&L (millions)": 0.5,
+      "Cash to Enron (millions)": 15,
+      "Sales Timing (months)": 1,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "Electrobolt",
+      "Description": "375 MW power plant in Brazil.",
+      "Basis (millions)": 285,
+      "Current Market Value (millions)": null,
+      "P&L (millions)": null,
+      "Cash to Enron (millions)": null,
+      "Sales Timing (months)": "Restricted",
+      "Market Effect": "Yes"
+    },
+    {
+      "Asset": "Sundance B PPA",
+      "Description": "706 MW, 20-year power purchase arrangement (\"PPA\") with TransAlta Corporation whereby Enron pays Variable O&M and Fixed O&M in exchange for the right to receive capacity, energy and ancillary services.",
+      "Basis (millions)": 234,
+      "Current Market Value (millions)": 200,
+      "P&L (millions)": -34,
+      "Cash to Enron (millions)": 200,
+      "Sales Timing (months)": 4,
+      "Market Effect": "Yes"
+    },
+    {
+      "Asset": "Vitro",
+      "Description": "20% ownership in Monterrey Power Project.  Partner: Tractebel.",
+      "Basis (millions)": 10,
+      "Current Market Value (millions)": 14,
+      "P&L (millions)": 4,
+      "Cash to Enron (millions)": 14,
+      "Sales Timing (months)": "Restricted",
+      "Market Effect": "Yes"
+    },
+    {
+      "Asset": "Longview",
+      "Description": "Development site in Washington state.",
+      "Basis (millions)": 3,
+      "Current Market Value (millions)": 0,
+      "P&L (millions)": -3,
+      "Cash to Enron (millions)": -3,
+      "Sales Timing (months)": 2,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "Emission Credits",
+      "Description": "California emission credits.",
+      "Basis (millions)": 30,
+      "Current Market Value (millions)": 30,
+      "P&L (millions)": 0,
+      "Cash to Enron (millions)": 30,
+      "Sales Timing (months)": 6,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "Development Sites",
+      "Description": "Sites in Florida, Haywood, Doyle, Onadago.",
+      "Basis (millions)": 20,
+      "Current Market Value (millions)": 20,
+      "P&L (millions)": 0,
+      "Cash to Enron (millions)": 20,
+      "Sales Timing (months)": 3,
+      "Market Effect": "No"
+    }
+  ],
+  "Turbines": [
+    {
+      "Description": "One (1) 501D5A simple cycle turbine.",
+      "Basis (millions)": 25,
+      "Current Market Value (millions)": 20,
+      "P&L (millions)": -5,
+      "Cash to Enron (millions)": 20,
+      "Sales Timing (months)": 3,
+      "Market Effect": "No"
+    },
+    {
+      "Description": "Three (3) GE 9FA STAG power islands.",
+      "Basis (millions)": 250,
+      "Current Market Value (millions)": 200,
+      "P&L (millions)": -50,
+      "Cash to Enron (millions)": -50,
+      "Sales Timing (months)": 4,
+      "Market Effect": "No"
+    },
+    {
+      "Description": "Two (2) ABB 11N1 turbines.",
+      "Basis (millions)": 35,
+      "Current Market Value (millions)": 25,
+      "P&L (millions)": -10,
+      "Cash to Enron (millions)": -10,
+      "Sales Timing (months)": 4,
+      "Market Effect": "No"
+    },
+    {
+      "Description": "One (1) MHI 501F simple cycle turbine.",
+      "Basis (millions)": 37,
+      "Current Market Value (millions)": 30,
+      "P&L (millions)": -7,
+      "Cash to Enron (millions)": -7,
+      "Sales Timing (months)": 4,
+      "Market Effect": "No"
+    },
+    {
+      "Description": "Three (3) MHI 501F simple cycle turbines.",
+      "Basis (millions)": 105,
+      "Current Market Value (millions)": 90,
+      "P&L (millions)": -15,
+      "Cash to Enron (millions)": -15,
+      "Sales Timing (months)": 4,
+      "Market Effect": "No"
+    },
+    {
+      "Description": "One (1) GE 7FA simple cycle turbine.",
+      "Basis (millions)": 40,
+      "Current Market Value (millions)": 30,
+      "P&L (millions)": -10,
+      "Cash to Enron (millions)": -10,
+      "Sales Timing (months)": 4,
+      "Market Effect": "No"
+    },
+    {
+      "Description": "Two (2) HRSG.",
+      "Basis (millions)": 26,
+      "Current Market Value (millions)": 20,
+      "P&L (millions)": -6,
+      "Cash to Enron (millions)": -6,
+      "Sales Timing (months)": 4,
+      "Market Effect": "No"
+    }
+  ],
+  "Merchant Investments": [
+    {
+      "Asset": "AMPS Equity.",
+      "Basis (millions)": 10,
+      "Current Market Value (millions)": 5,
+      "P&L (millions)": -5,
+      "Cash to Enron (millions)": 5,
+      "Sales Timing (months)": 6,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "City Forest Loan.",
+      "Basis (millions)": 10.5,
+      "Current Market Value (millions)": 7.5,
+      "P&L (millions)": -3,
+      "Cash to Enron (millions)": 7.5,
+      "Sales Timing (months)": 12,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "Destec Coal ORRI.",
+      "Basis (millions)": 15.5,
+      "Current Market Value (millions)": null,
+      "P&L (millions)": null,
+      "Cash to Enron (millions)": null,
+      "Sales Timing (months)": null,
+      "Market Effect": "Unsalable"
+    },
+    {
+      "Asset": "EcoGas Tax Credits.",
+      "Basis (millions)": 4.9,
+      "Current Market Value (millions)": 2.5,
+      "P&L (millions)": -2.4,
+      "Cash to Enron (millions)": 2.5,
+      "Sales Timing (months)": 6,
+      "Market Effect": "No"
+    }
+  ],
+  "E&P": [
+    {
+      "Asset": "Ameritex",
+      "Description": "Ownership: 100% ENA.",
+      "Basis (millions)": 2.6,
+      "Current Market Value (millions)": 0.1,
+      "P&L (millions)": -2.5,
+      "Cash to Enron (millions)": 0.1,
+      "Sales Timing (months)": 6,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "Andex",
+      "Description": "Ownership: 50% ENA, 50% JEDI II.",
+      "Basis (millions)": 3.3,
+      "Current Market Value (millions)": 3.3,
+      "P&L (millions)": 0,
+      "Cash to Enron (millions)": 3.3,
+      "Sales Timing (months)": 6,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "Bonne Terre",
+      "Description": "Ownership: 25% ENA, 75% JEDI II.",
+      "Basis (millions)": 17.6,
+      "Current Market Value (millions)": 12.5,
+      "P&L (millions)": -5.1,
+      "Cash to Enron (millions)": 12.5,
+      "Sales Timing (months)": 6,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "CGAS",
+      "Description": "Ownership: 100% ENA.",
+      "Basis (millions)": 32.3,
+      "Current Market Value (millions)": 32.3,
+      "P&L (millions)": 0,
+      "Cash to Enron (millions)": 0,
+      "Sales Timing (months)": 3,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "Crescendo",
+      "Description": "Ownership: 50% ENA, 50% JEDI II.",
+      "Basis (millions)": 12.5,
+      "Current Market Value (millions)": 12.5,
+      "P&L (millions)": 0,
+      "Cash to Enron (millions)": 12.5,
+      "Sales Timing (months)": 6,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "Cypress",
+      "Description": "Ownership: 100% ENA.",
+      "Basis (millions)": 22.4,
+      "Current Market Value (millions)": 5,
+      "P&L (millions)": -17.4,
+      "Cash to Enron (millions)": 5,
+      "Sales Timing (months)": 6,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "Hanson",
+      "Description": "Ownership: 100% ENA.",
+      "Basis (millions)": 2.1,
+      "Current Market Value (millions)": 3.7,
+      "P&L (millions)": 1.6,
+      "Cash to Enron (millions)": 3.7,
+      "Sales Timing (months)": 6,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "Juniper",
+      "Description": "Ownership: 25% ENA, 75% JEDI II.",
+      "Basis (millions)": 16.3,
+      "Current Market Value (millions)": 11.3,
+      "P&L (millions)": -5,
+      "Cash to Enron (millions)": 11.3,
+      "Sales Timing (months)": 6,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "Nutech",
+      "Description": "Ownership: 100% ENA.",
+      "Basis (millions)": 4.4,
+      "Current Market Value (millions)": 2,
+      "P&L (millions)": -2.4,
+      "Cash to Enron (millions)": 2,
+      "Sales Timing (months)": 6,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "Texland",
+      "Description": "Ownership: 25% ENA, 75% JEDI II.",
+      "Basis (millions)": 7,
+      "Current Market Value (millions)": 7,
+      "P&L (millions)": 0,
+      "Cash to Enron (millions)": 7,
+      "Sales Timing (months)": 6,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "Tri-C",
+      "Description": "Ownership: 100% ENA.",
+      "Basis (millions)": 0.2,
+      "Current Market Value (millions)": 0.2,
+      "P&L (millions)": 0,
+      "Cash to Enron (millions)": 0.2,
+      "Sales Timing (months)": 6,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "Vastar",
+      "Description": "Ownership: 100% JEDI II.",
+      "Basis (millions)": 1.9,
+      "Current Market Value (millions)": 0.5,
+      "P&L (millions)": -1.4,
+      "Cash to Enron (millions)": 0.5,
+      "Sales Timing (months)": 6,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "Westwin",
+      "Description": "Ownership: 50% ENA, 50% JEDI II.",
+      "Basis (millions)": 7.8,
+      "Current Market Value (millions)": 7.8,
+      "P&L (millions)": 0,
+      "Cash to Enron (millions)": 7.8,
+      "Sales Timing (months)": 6,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "Mariner Debt and Equity",
+      "Description": "Ownership: 100% ENA.",
+      "Basis (millions)": 516,
+      "Current Market Value (millions)": 275,
+      "P&L (millions)": -241,
+      "Cash to Enron (millions)": 275,
+      "Sales Timing (months)": 3,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "Preston Equity",
+      "Description": "Ownership: 100% ENA.",
+      "Basis (millions)": 0.8,
+      "Current Market Value (millions)": 0.8,
+      "P&L (millions)": 0,
+      "Cash to Enron (millions)": 0.8,
+      "Sales Timing (months)": 6,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "Preston Gulf Coast Equity",
+      "Description": "Ownership: 50% ENA, 50% JEDI II.",
+      "Basis (millions)": 0.2,
+      "Current Market Value (millions)": 0.2,
+      "P&L (millions)": 0,
+      "Cash to Enron (millions)": 0.2,
+      "Sales Timing (months)": 6,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "Tarpon",
+      "Description": "Ownership: 50% ENA, 50% JEDI II.",
+      "Basis (millions)": 0.4,
+      "Current Market Value (millions)": 0.4,
+      "P&L (millions)": 0,
+      "Cash to Enron (millions)": 0.4,
+      "Sales Timing (months)": 6,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "Veneco",
+      "Description": "Ownership: 25% ENA, 75% JEDI II.",
+      "Basis (millions)": 25,
+      "Current Market Value (millions)": 25,
+      "P&L (millions)": 0,
+      "Cash to Enron (millions)": 25,
+      "Sales Timing (months)": 6,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "MEGS",
+      "Description": "Ownership: 100% ENA.",
+      "Basis (millions)": 17,
+      "Current Market Value (millions)": 14,
+      "P&L (millions)": -3,
+      "Cash to Enron (millions)": 14,
+      "Sales Timing (months)": 3,
+      "Market Effect": "No"
+    }
+  ],
+  "Other Assets": [
+    {
+      "Asset": "Bridgeline Holdings, LP",
+      "Description": "JV between Enron (40%) and Texaco Exploration and Production (60%) which owns the Louisiana Resources Pipeline Limited Partership pipeline system and the Bridgeline Gas Distribution LLC pipeline system.",
+      "Basis (millions)": 245,
+      "Current Market Value (millions)": 200,
+      "P&L (millions)": -45,
+      "Cash to Enron (millions)": 200,
+      "Sales Timing (months)": 7,
+      "Market Effect": "No"
+    }
+  ],
+  "Enron Industrial Markets Assets": [
+    {
+      "Asset": "Fishtail",
+      "Description": "Sale/Markup of EIM business.",
+      "Basis (millions)": 219.5,
+      "Current Market Value (millions)": 50,
+      "P&L (millions)": -169.5,
+      "Cash to Enron (millions)": 50,
+      "Sales Timing (months)": 6,
+      "Market Effect": "Yes"
+    },
+    {
+      "Asset": "Garden State",
+      "Description": "220,000 TPY newsprint paper mill, 3 recycling centers in Garfield, NJ, 300 employees, union.",
+      "Basis (millions)": 66.6,
+      "Current Market Value (millions)": 25,
+      "P&L (millions)": -41.6,
+      "Cash to Enron (millions)": 25,
+      "Sales Timing (months)": 6,
+      "Market Effect": "Yes"
+    },
+    {
+      "Asset": "Stadacona",
+      "Description": "390,000 TPY NP, 75,000 TPY, directory and newsprint paper mill and sawmill in Quebec City, 1,100 employees, union.",
+      "Basis (millions)": 389,
+      "Current Market Value (millions)": 361,
+      "P&L (millions)": -28,
+      "Cash to Enron (millions)": 361,
+      "Sales Timing (months)": 6,
+      "Market Effect": "Yes"
+    },
+    {
+      "Asset": "Satco",
+      "Description": "Maine Timberlands from Stadacona.",
+      "Basis (millions)": 13.8,
+      "Current Market Value (millions)": 10,
+      "P&L (millions)": -3.8,
+      "Cash to Enron (millions)": 10,
+      "Sales Timing (months)": 6,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "PML Equity Interest",
+      "Description": "Minority equity interest in Newsprint mill.",
+      "Basis (millions)": 24.2,
+      "Current Market Value (millions)": 17,
+      "P&L (millions)": -7.2,
+      "Cash to Enron (millions)": 17,
+      "Sales Timing (months)": 6,
+      "Market Effect": "No"
+    },
+    {
+      "Asset": "Newsprint Inventory",
+      "Description": "Easily-sold inventory.",
+      "Basis (millions)": 10,
+      "Current Market Value (millions)": 10,
+      "P&L (millions)": 0,
+      "Cash to Enron (millions)": 10,
+      "Sales Timing (months)": 1,
+      "Market Effect": "Yes"
+    },
+    {
+      "Asset": "Pulp Inventory",
+      "Description": "Easily-sold inventory.",
+      "Basis (millions)": 26,
+      "Current Market Value (millions)": 26,
+      "P&L (millions)": 0,
+      "Cash to Enron (millions)": 26,
+      "Sales Timing (months)": 4,
+      "Market Effect": "Yes"
+    },
+    {
+      "Asset": "Lumber Inventory",
+      "Description": "Easily-sold inventory.",
+      "Basis (millions)": 5,
+      "Current Market Value (millions)": 5,
+      "P&L (millions)": 0,
+      "Cash to Enron (millions)": 5,
+      "Sales Timing (months)": 1,
+      "Market Effect": "Yes"
+    },
+    {
+      "Asset": "Recovered Inventory",
+      "Description": "Easily-sold inventory.",
+      "Basis (millions)": 0,
+      "Current Market Value (millions)": 0,
+      "P&L (millions)": 0,
+      "Cash to Enron (millions)": 0,
+      "Sales Timing (months)": 1,
+      "Market Effect": "Yes"
+    },
+    {
+      "Asset": "Steel Inventory",
+      "Description": "Easily-sold inventory.",
+      "Basis (millions)": 61,
+      "Current Market Value (millions)": 58,
+      "P&L (millions)": -3,
+      "Cash to Enron (millions)": 58,
+      "Sales Timing (months)": 6,
+      "Market Effect": "Yes"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "OPTIONS SCHEDULE": [
+    {
+      "#": 1,
+      "PROJECT LOCATION": "Florida - Midway (Cooney-Midway Grove)",
+      "ACREAGE": "75.01 acres, St. Lucie County",
+      "OPTIONEE": "Lauderdale Land Development Company, L.L.C."
+    },
+    {
+      "#": 2,
+      "PROJECT LOCATION": "Florida - Midway (Thompson)",
+      "ACREAGE": null,
+      "OPTIONEE": "Midway Development Company, L.L.C."
+    },
+    {
+      "#": 3,
+      "PROJECT LOCATION": "Florida - Midway (Freeman) - In negotiation",
+      "ACREAGE": null,
+      "OPTIONEE": "Midway Development Company, L.L.C."
+    },
+    {
+      "#": 4,
+      "PROJECT LOCATION": "Florida - Corbet",
+      "ACREAGE": "40 acres,  Palm Beach County Florida",
+      "OPTIONEE": "Lauderdale Land Development Company, L.L.C."
+    },
+    {
+      "#": 5,
+      "PROJECT LOCATION": "Florida - Pompano Beach - Thornbrough",
+      "ACREAGE": "28 acres, Broward County, Florida",
+      "OPTIONEE": "Lauderdale Land Development Company, L.L.C."
+    },
+    {
+      "#": 6,
+      "PROJECT LOCATION": "Florida - Homestread/Nitram",
+      "ACREAGE": "38.5 acres, Miami-Dade  County, Florida",
+      "OPTIONEE": "Lauderdale Land Development Company, L.L.C."
+    },
+    {
+      "#": 7,
+      "PROJECT LOCATION": "Florida - Deerfield Beach - Broward (Mancini)",
+      "ACREAGE": "30 acres, Broward County, Florida",
+      "OPTIONEE": "Lauderdale Land Development Company, L.L.C."
+    },
+    {
+      "#": 8,
+      "PROJECT LOCATION": "Florida - Deerfield - Broward (Roderick Thompson)",
+      "ACREAGE": "60' strip of land, Broward County, Florida",
+      "OPTIONEE": "Lauderdale Land Development Company, L.L.C."
+    },
+    {
+      "#": 9,
+      "PROJECT LOCATION": "Florida - Fort Pierce",
+      "ACREAGE": "St. Lucie County, Florida",
+      "OPTIONEE": null
+    },
+    {
+      "#": 10,
+      "PROJECT LOCATION": "Florida - Certosa Holdings, Inc.",
+      "ACREAGE": "64 acres, Miami-Dade County, Florida",
+      "OPTIONEE": "Dade Development Company, L.L.C."
+    },
+    {
+      "#": 1,
+      "PROJECT LOCATION": "Georgia - Athens (Summerour)",
+      "ACREAGE": "84 acres, Clarke County, Georgia",
+      "OPTIONEE": "Athens Green Land Development Company, L.L.C."
+    },
+    {
+      "#": 2,
+      "PROJECT LOCATION": "Georgia - Athens (Tillman)",
+      "ACREAGE": "83.634 acres, Clarke County, Georgia",
+      "OPTIONEE": "Athens Development Company, L.L.C."
+    },
+    {
+      "#": 3,
+      "PROJECT LOCATION": "Georgia - Hartwell",
+      "ACREAGE": "83.92 acres, Hart County, Georgia",
+      "OPTIONEE": "Brave Land Development Company, L.L.C."
+    },
+    {
+      "#": 1,
+      "PROJECT LOCATION": "Illinois, Chicago - Pontiac (Green)",
+      "ACREAGE": "117 acres, Livingston County, Illinois",
+      "OPTIONEE": "Titan Land Development Company, L.L.C."
+    },
+    {
+      "#": 2,
+      "PROJECT LOCATION": "Illinois, Pontiac (Ledford)",
+      "ACREAGE": "Livingston County, Illinois",
+      "OPTIONEE": "Titan Land Development Company, L.L.C."
+    },
+    {
+      "#": 3,
+      "PROJECT LOCATION": "Illinois, Pontiac (Fehr)",
+      "ACREAGE": "Livintston County, Illinois",
+      "OPTIONEE": "Titan Land Development Company, L.L.C."
+    },
+    {
+      "#": 4,
+      "PROJECT LOCATION": "Illinois, Chicago - Plano (Konicek)",
+      "ACREAGE": "120 acres, Kendall County, Illinois",
+      "OPTIONEE": "Kendall New Century Development, L.L.C."
+    },
+    {
+      "#": 5,
+      "PROJECT LOCATION": "Illinois, Pontiac (Schaffer)",
+      "ACREAGE": "29.5 acres, Livingston County, Illinois",
+      "OPTIONEE": "Titan Land Development Company, L.L.C."
+    },
+    {
+      "#": 1,
+      "PROJECT LOCATION": "Indiana - East Fork (Stone Farms, Inc.)",
+      "ACREAGE": "79.5 acres, Pike County, Indiana",
+      "OPTIONEE": "East Fork Land Development Company, L.L.C."
+    },
+    {
+      "#": 2,
+      "PROJECT LOCATION": "Indiana - Switzerland (Curry Exec. Of Cutter Est)",
+      "ACREAGE": "88 acres, Switzerland County, Indiana",
+      "OPTIONEE": "East Fork Land Development Company, L.L.C."
+    },
+    {
+      "#": 3,
+      "PROJECT LOCATION": "Indiana - Lawrence (Jones & Jones)",
+      "ACREAGE": "60 acres,  Lawrence County, Indiana",
+      "OPTIONEE": "East Fork Land Development Company, L.L.C."
+    },
+    {
+      "#": 1,
+      "PROJECT LOCATION": "Iowa - Boone (Bristle)",
+      "ACREAGE": "80 acres, Boone County, Iowa",
+      "OPTIONEE": "Hawkeye Land Development Company, L.L.C."
+    },
+    {
+      "#": 2,
+      "PROJECT LOCATION": "Iowa - Louisa (Farrier)",
+      "ACREAGE": "80 acres, Louisa County, Iowa",
+      "OPTIONEE": "Hawkeye Land Development Company, L.L.C."
+    },
+    {
+      "#": 3,
+      "PROJECT LOCATION": "Iowa - Washington (Ossman, Est of Kaufman)",
+      "ACREAGE": "80 acres, Washington County, Iowa",
+      "OPTIONEE": "Hawkeye Land Development Company, L.L.C."
+    },
+    {
+      "#": 1,
+      "PROJECT LOCATION": "Kentucky - Calvert City (Riley)",
+      "ACREAGE": "35 acres, Marshall County, Kentucky",
+      "OPTIONEE": "Calvert City Power I, L.L.C."
+    },
+    {
+      "#": 2,
+      "PROJECT LOCATION": "Kentucky - Calvert City (Riley)",
+      "ACREAGE": "43.44 acres, Marshall County, Kentucky",
+      "OPTIONEE": "Calvert City Power I, L.L.C."
+    },
+    {
+      "#": 1,
+      "PROJECT LOCATION": "Louisiana - Calcasieu (Palvest, Inc.)",
+      "ACREAGE": "60 acres, Calcasieu Parish, Louisiana",
+      "OPTIONEE": "Delta Land Development Company, L.L.C."
+    },
+    {
+      "#": 2,
+      "PROJECT LOCATION": "Louisiana - St. Charles (3C Riverside Properties)",
+      "ACREAGE": "45 acres, St. Charles Parish, Louisiana",
+      "OPTIONEE": "Delta Land Development Company, L.L.C."
+    },
+    {
+      "#": 3,
+      "PROJECT LOCATION": "Louisiana - Jefferson Davis (Brown & Guillory)",
+      "ACREAGE": "120 acres, Jefferson Davis Parish, La",
+      "OPTIONEE": "Delta Land Development Company, L.L.C."
+    },
+    {
+      "#": 1,
+      "PROJECT LOCATION": "Missouri - Stoddard (Bond, et al.)",
+      "ACREAGE": "60.5 acres, Stoddard County, Missouri",
+      "OPTIONEE": "Position Land Development Company, L.L.C."
+    },
+    {
+      "#": 2,
+      "PROJECT LOCATION": "Missouri - Cape Girardeau (AKA Lutesville) (Lorberg Trust)",
+      "ACREAGE": "42 acres, Cape Girardeau County, Missouri",
+      "OPTIONEE": "Position Land Development Company, L.L.C."
+    },
+    {
+      "#": 1,
+      "PROJECT LOCATION": "North Carolina - Edgecombe (NCEMPA)",
+      "ACREAGE": "10.16 acres, Edgecombe County, NC",
+      "OPTIONEE": "Tarheel Land Development Company, L.L.C."
+    },
+    {
+      "#": 2,
+      "PROJECT LOCATION": "North Carolina - Edgecombe (Reierson)",
+      "ACREAGE": "16 acres, Edgecombe County, NC",
+      "OPTIONEE": "Tarheel Land Development Company, L.L.C."
+    },
+    {
+      "#": 1,
+      "PROJECT LOCATION": "Tennessee - Haywood (Mann)",
+      "ACREAGE": "80 acres, Haywood County, Tennessee",
+      "OPTIONEE": "Volunteer Land Development Company, L.L.C."
+    },
+    {
+      "#": 2,
+      "PROJECT LOCATION": "Tennessee - Haywood (English)",
+      "ACREAGE": "80 - 100 acres, Haywood County, Tennessee",
+      "OPTIONEE": "Volunteer Land Development Company, L.L.C."
+    },
+    {
+      "#": 3,
+      "PROJECT LOCATION": "Tennessee - Shelby (Rachel Ann Hays)",
+      "ACREAGE": "97.214 acres, Shelby County, Tennessee",
+      "OPTIONEE": "Volunteer Land Development Company, L.L.C."
+    },
+    {
+      "#": 1,
+      "PROJECT LOCATION": "Wisconsin - Arpin (O'Shasky)",
+      "ACREAGE": "59 acres, Wood County, Wisconsin",
+      "OPTIONEE": "Enron North America Corp. (50%); Great River Energy (50%)"
+    }
+  ]
+}
