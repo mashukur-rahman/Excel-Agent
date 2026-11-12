@@ -1,0 +1,188 @@
+{
+    "Workshop Choirs": [
+        {
+            "Church": "Abundant Life Assembly",
+            "Address": "6865 Shadowherd Place",
+            "Zip": "Woodlands, 77381",
+            "Phone": "281 292-2909",
+            "Minister of Music": "Randy Harvey"
+        },
+        {
+            "Church": "Calvery Baptist Church",
+            "Address": "7550 Cherry Park",
+            "Zip": "Hou, TX 77095",
+            "Phone": "281 550-4323",
+            "Minister of Music": "Robert Smith"
+        },
+        {
+            "Church": "Champion Forest Baptist Church",
+            "Address": "1555 Steubner Airline",
+            "Zip": "Hou, TX 77066",
+            "Phone": "281 440-3800",
+            "Minister of Music": "Dick Hill"
+        },
+        {
+            "Church": "Christ Covenant Church",
+            "Address": "5870 Hwy 6 Suite 202",
+            "Zip": "Hou, TX 77084",
+            "Phone": "281 463 6600",
+            "Minister of Music": "Susan Gertson"
+        },
+        {
+            "Church": "Christ the Redeemer Catholic Church",
+            "Address": "11507 Huffmister",
+            "Zip": "Hou, TX 77065",
+            "Phone": "281 469-5533",
+            "Minister of Music": "Carla Jackson"
+        },
+        {
+            "Church": "Cornerstone Baptist Church",
+            "Address": "14314 Walters Rd",
+            "Zip": "Hou, TX 77014",
+            "Phone": "281 586-8383",
+            "Minister of Music": "Susan Plemmons"
+        },
+        {
+            "Church": "Cypress Creek Christian Church",
+            "Address": "6823 Cypresswood Dr.",
+            "Zip": "Spring, TX 77379",
+            "Phone": "281 376-7113",
+            "Minister of Music": "Carla Lewis"
+        },
+        {
+            "Church": "Greater Zion Missionary Bapt. Church",
+            "Address": "944 Rev. B.J. Lewis Dr.",
+            "Zip": "Hou, TX 77088",
+            "Phone": "281 447-2399",
+            "Minister of Music": "Karen La Groom"
+        },
+        {
+            "Church": "Greenspoint Baptist Church",
+            "Address": "11703 Walters Rd",
+            "Zip": "Hou, TX 77067",
+            "Phone": "281 440-9422",
+            "Minister of Music": "Harold Gullory"
+        },
+        {
+            "Church": "Mount Ararat Baptist Church",
+            "Address": "580 West Montgomery",
+            "Zip": "Houston, TX 77091",
+            "Phone": "713 692-9954",
+            "Minister of Music": "Glen Spelling"
+        },
+        {
+            "Church": "Northside Assembly of God",
+            "Address": "10715 Veterans Memorial Dr.",
+            "Zip": "Hou, TX 77038",
+            "Phone": "281 820-5935",
+            "Minister of Music": "Pauletha White"
+        },
+        {
+            "Church": "Spring Cypress Presbyterian",
+            "Address": "6000 Spring Cypress",
+            "Zip": "Spring, TX 77379",
+            "Phone": "281 376-8952",
+            "Minister of Music": "Steve Whittle"
+        },
+        {
+            "Church": "Trinity Lutheran Church",
+            "Address": "189 Klein Church Rd",
+            "Zip": "Spring, TX",
+            "Phone": "281 376-5773",
+            "Minister of Music": "Mel Schewart"
+        },
+        {
+            "Church": "Victory Christian Center",
+            "Address": "11420 Cutten Rd",
+            "Zip": "Hou, TX 77066",
+            "Phone": "281 587-1110",
+            "Minister of Music": "Bobby & Shirley Vangant"
+        },
+        {
+            "Church": "Wildewood Baptist Church",
+            "Address": "5110 Louetta",
+            "Zip": "Hou, TX 77379",
+            "Phone": "281 376-8020",
+            "Minister of Music": "Wayne Cohn"
+        },
+        {
+            "Church": "Worship Center",
+            "Address": "9522 Veterans Memorial Dr.",
+            "Zip": "Hou, TX 77038",
+            "Phone": "?",
+            "Minister of Music": "Rev. Kendall Bridges"
+        }
+    ],
+    "Workshop Choirs > Sheet2": [
+        {
+            "Church": "Champion Forest Baptist Church",
+            "Address": "1555 Steubner Airline",
+            "Zip": "Hou, TX 77066",
+            "Phone": "281 440-3800",
+            "Minister of Music": "Dick Hill"
+        },
+        {
+            "Church": "Calvery Baptist Church",
+            "Address": "7550 Cherry Park",
+            "Zip": "Hou, TX 77095",
+            "Phone": "281 550-4323",
+            "Minister of Music": "Robert Smith"
+        },
+        {
+            "Church": "Christ Covenant Church",
+            "Address": "5870 Hwy 6 Suite 202",
+            "Zip": "Hou, TX 77084",
+            "Phone": "281 463 6600",
+            "Minister of Music": "Susan Gertson"
+        },
+        {
+            "Church": "Christ the Redeemer Catholic Church",
+            "Address": "11507 Huffmister",
+            "Zip": "Hou, TX 77065",
+            "Phone": "281 469-5533",
+            "Minister of Music": "Carla Jackson"
+        },
+        {
+            "Church": "Northside Assembly of God",
+            "Address": "10715 Veterans Memorial Dr.",
+            "Zip": "Hou, TX 77038",
+            "Phone": "281 820-5935",
+            "Minister of Music": "Pauletha White"
+        },
+        {
+            "Church": "Cypress Creek Christian Church",
+            "Address": "6823 Cypresswood Dr.",
+            "Zip": "Spring, TX 77379",
+            "Phone": "281 376-7113",
+            "Minister of Music": "Carla Lewis"
+        },
+        {
+            "Church": "Victory Christian Center",
+            "Address": "11420 Cutten Rd",
+            "Zip": "Hou, TX 77066",
+            "Phone": "281 587-1110",
+            "Minister of Music": "Bobby & Shirley Vangant"
+        },
+        {
+            "Church": "Worship Center",
+            "Address": "9522 Veterans Memorial Dr.",
+            "Zip": "Hou, TX 77038",
+            "Phone": null,
+            "Minister of Music": "Rev. Kendall Bridges"
+        },
+        {
+            "Church": "Abundant Life Assembly",
+            "Address": "6865 Shadowherd Place",
+            "Zip": "Woodlands, 77381",
+            "Phone": "281 292-2909",
+            "Minister of Music": "Randy Harvey"
+        },
+        {
+            "Church": "Greater Zion Missionary Bapt. Church",
+            "Address": "944 Rev. B.J. Lewis Dr.",
+            "Zip": "Hou, TX 77088",
+            "Phone": "281 447-2399",
+            "Minister of Music": "Karen La Groom"
+        }
+    ]
+}

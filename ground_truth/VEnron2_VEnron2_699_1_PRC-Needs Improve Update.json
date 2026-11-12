@@ -1,0 +1,104 @@
+{
+  "Sheet1": [
+    {
+      "Employee": "Alton Honore",
+      "Supervisor": "Katherine Kelly",
+      "Status": "Feels he has improved, but may not be enough; questionable"
+    },
+    {
+      "Employee": "Ron Gaskey",
+      "Supervisor": "Byrce Baxter",
+      "Status": "Feels he has improved, but may not be enough; questionable"
+    },
+    {
+      "Employee": "Robert Lloyd",
+      "Supervisor": "Ed Terry",
+      "Status": "No remarkable improvement or problems"
+    },
+    {
+      "Employee": "Patrick Clynes",
+      "Supervisor": "Bob Hall",
+      "Status": "No remarkable improvement or problems"
+    },
+    {
+      "Employee": "Aimee Lannou",
+      "Supervisor": "Patrick Clynes",
+      "Status": "Has improved, still monitoring"
+    },
+    {
+      "Employee": "Samuel Schott",
+      "Supervisor": "Mary Gosnell",
+      "Status": "Improving, should be out of NI category"
+    },
+    {
+      "Employee": "Mary Tyler Marz",
+      "Supervisor": "Byrce Baxter",
+      "Status": "Still needs improvement high risk for termination"
+    },
+    {
+      "Employee": "Gloria Barkowsky",
+      "Supervisor": "Byrce Baxter",
+      "Status": "Terminated"
+    },
+    {
+      "Employee": "Cynthia Gin",
+      "Supervisor": "Robert Klein",
+      "Status": "Terminated"
+    },
+    {
+      "Employee": "Chris Mendoza",
+      "Supervisor": "Linda Byran",
+      "Status": "Terminated"
+    },
+    {
+      "Employee": "Judy Barnes",
+      "Supervisor": "Mary Solmonson",
+      "Status": "Terminated"
+    },
+    {
+      "Employee": "Charlotte Hawkins",
+      "Supervisor": "Patrick Clynes",
+      "Status": "Terminated"
+    },
+    {
+      "Employee": "Julia Love",
+      "Supervisor": "Stacy White",
+      "Status": "Terminated"
+    },
+    {
+      "Employee": "Shyril Scott",
+      "Supervisor": "Michael Gilbert",
+      "Status": "Terminated"
+    },
+    {
+      "Employee": "Robert Klein",
+      "Supervisor": "Jeff Sorenson",
+      "Status": "Terminated"
+    },
+    {
+      "Employee": "Shawna Johnson",
+      "Supervisor": "Kam Kaiser",
+      "Status": "Transferred"
+    },
+    {
+      "Employee": "Veronica Gonzalez",
+      "Supervisor": "Kim Theriot",
+      "Status": "Transferred"
+    },
+    {
+      "Employee": "Matthew Lippert",
+      "Supervisor": "Theresa Brogan",
+      "Status": "Transferred"
+    },
+    {
+      "Employee": "Dianne Swiber",
+      "Supervisor": "Jeff Sorenson",
+      "Status": "Transferred"
+    },
+    {
+      "Employee": "Stephen Schwarz",
+      "Supervisor": "Sally Beck",
+      "Status": "Transferred"
+    }
+  ]
+}

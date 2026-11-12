@@ -1,0 +1,44 @@
+{
+    "Pipeline Contract Set-up": [
+        {
+            "Pipe": "East Texas Gas Systems",
+            "Trading Contact > Name": "William Speckels",
+            "Trading Contact > Ph #": "713-627-6290",
+            "Contracts Contact > Name": null,
+            "Contracts Contact > Ph #": null,
+            "Date": "2002-01-04",
+            "Time": "10:40:00",
+            "Info": "William is contacting the contracts person and will fax blank copies to us.  He said that once the company information is received, it should only take a few minutes to finalize (same day turn around)."
+        },
+        {
+            "Pipe": "El Paso Gas Transmission Texas Pipeline",
+            "Trading Contact > Name": "Dan Burns",
+            "Trading Contact > Ph #": "832-676-5576",
+            "Contracts Contact > Name": null,
+            "Contracts Contact > Ph #": null,
+            "Date": "2002-01-04",
+            "Time": "10:50:00",
+            "Info": "Left a voice mail message with Dan, requesting him to give me the anme of their contracts person.  This same person should also be able to provide the contract info for El Paso Field Services Channel"
+        },
+        {
+            "Pipe": "Oasis Pipe Line",
+            "Trading Contact > Name": "Pauyl McPheeters",
+            "Trading Contact > Ph #": "713-758-9804",
+            "Contracts Contact > Name": "Sandra Conner",
+            "Contracts Contact > Ph #": null,
+            "Date": "2002-01-04",
+            "Time": "11:10:00",
+            "Info": "Paul will be e-mailing me copies of their IT contracts."
+        },
+        {
+            "Pipe": "Guadalupe Pipe Line",
+            "Trading Contact > Name": "Brian Kerns",
+            "Trading Contact > Ph #": "713-627-6463",
+            "Contracts Contact > Name": null,
+            "Contracts Contact > Ph #": null,
+            "Date": "2002-01-04",
+            "Time": "11:20:00",
+            "Info": "Brian will be e-mailing IT contracts."
+        }
+    ]
+}

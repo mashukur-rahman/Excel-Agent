@@ -1,0 +1,553 @@
+{
+    "Contacts": [
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": "Yes",
+            "Name": "Baker, Natalie",
+            "Commodity": "Gas",
+            "System(s)": "Unify/ Sitara",
+            "Work Phone": "713-853-1580",
+            "Cell/ Pgr": null
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": "Yes",
+            "Name": "Baxter, Bryce",
+            "Commodity": "Gas",
+            "System(s)": "Unify",
+            "Work Phone": "713-853-6587",
+            "Cell/ Pgr": null
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": "Yes",
+            "Name": "Bentley, Corry",
+            "Commodity": "Power",
+            "System(s)": "EnPower",
+            "Work Phone": "713-853-0421",
+            "Cell/ Pgr": null
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": "Yes",
+            "Name": "Brackett, Debbie R.",
+            "Commodity": "Both",
+            "System(s)": "CAS",
+            "Work Phone": "713-853-5856",
+            "Cell/ Pgr": "713-417-9501"
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": "Yes",
+            "Name": "Camos, Sylvia",
+            "Commodity": "Gas",
+            "System(s)": "Global Facilities",
+            "Work Phone": "713-853-5755",
+            "Cell/ Pgr": null
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": "Yes",
+            "Name": "Campos, Anthony",
+            "Commodity": "Gas",
+            "System(s)": "DCAF 2",
+            "Work Phone": "713-853-5755",
+            "Cell/ Pgr": "713-503-4889"
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": "Yes",
+            "Name": "Dahlke, Andrea",
+            "Commodity": "Power",
+            "System(s)": "EnPower",
+            "Work Phone": "713-345-4080",
+            "Cell/ Pgr": "NA"
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": "Yes",
+            "Name": "Denton, Rhonda L.",
+            "Commodity": "Power",
+            "System(s)": "Global Contracts & Facilities",
+            "Work Phone": "713-853-5871",
+            "Cell/ Pgr": "281-705-4959"
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": "Yes",
+            "Name": "Hanks, Clarissa",
+            "Commodity": "Gas",
+            "System(s)": "Unify",
+            "Work Phone": "713-853-7179",
+            "Cell/ Pgr": "800-951-3587 - Pager"
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": "Yes",
+            "Name": "Hare, Bill D.",
+            "Commodity": "Both",
+            "System(s)": "Global CP",
+            "Work Phone": "713-853-9249",
+            "Cell/ Pgr": "713-302-5182"
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": "Yes",
+            "Name": "Hayden, Frank",
+            "Commodity": "Both",
+            "System(s)": "RiskTrac",
+            "Work Phone": "713-345-8341",
+            "Cell/ Pgr": "713-306-6207"
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": "Yes",
+            "Name": "Hunter, Larry Joe",
+            "Commodity": "Gas",
+            "System(s)": "DCAF",
+            "Work Phone": "713-853-3316",
+            "Cell/ Pgr": null
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": "Yes",
+            "Name": "McLaughlin Jr., Errol",
+            "Commodity": "Both",
+            "System(s)": "TAGG/ERMS",
+            "Work Phone": "713-345-8274",
+            "Cell/ Pgr": "713-870-8211"
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": "Yes",
+            "Name": "Murphy, Melissa Ann",
+            "Commodity": "Power",
+            "System(s)": "Power Confirms",
+            "Work Phone": "713-853-1886",
+            "Cell/ Pgr": "281-381-7140"
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": "Yes",
+            "Name": "Robinson, Rhonda",
+            "Commodity": "Power",
+            "System(s)": "Unify",
+            "Work Phone": "713-853-6772",
+            "Cell/ Pgr": null
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": "Yes",
+            "Name": "Rodriguez, Bernice",
+            "Commodity": "Both",
+            "System(s)": "Global CP",
+            "Work Phone": "713-853-7972",
+            "Cell/ Pgr": "713-788-9458 - Pager"
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": "Yes",
+            "Name": "Severson, Russ",
+            "Commodity": "Gas",
+            "System(s)": "Sitara, TDS, CPR",
+            "Work Phone": "713-853-7386",
+            "Cell/ Pgr": "713-851-4905"
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": "Yes",
+            "Name": "Spears, Chris",
+            "Commodity": "Gas",
+            "System(s)": "Unify",
+            "Work Phone": "713-853-3965",
+            "Cell/ Pgr": "713-710-9638 - Pager"
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": "Yes",
+            "Name": "Stevens, Mechelle",
+            "Commodity": "Power",
+            "System(s)": "Unify",
+            "Work Phone": "713-853-7278",
+            "Cell/ Pgr": "281-639-4675"
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": "Yes",
+            "Name": "Winfree, O'Neal D.",
+            "Commodity": "Gas",
+            "System(s)": "TAGG/ERMS",
+            "Work Phone": "713-853-9686",
+            "Cell/ Pgr": "832-372-8000"
+        },
+        {
+            "Business/IT": "IT",
+            "Sunday 01/13 schedule testers": "Yes",
+            "Name": "Cinelli, Steve",
+            "Commodity": "Both",
+            "System(s)": "Integration Test",
+            "Work Phone": "713-853-9607",
+            "Cell/ Pgr": "713-305-7623"
+        },
+        {
+            "Business/IT": "IT",
+            "Sunday 01/13 schedule testers": "Yes",
+            "Name": "Greig, Iain",
+            "Commodity": "Both",
+            "System(s)": "Integration Test",
+            "Work Phone": "713-853-9547",
+            "Cell/ Pgr": "281-850-6606"
+        },
+        {
+            "Business/IT": "IT",
+            "Sunday 01/13 schedule testers": "Yes",
+            "Name": "Saleem, Aftab",
+            "Commodity": "Both",
+            "System(s)": "Integration Test",
+            "Work Phone": "713-345-1727",
+            "Cell/ Pgr": "713-302-8720"
+        },
+        {
+            "Business/IT": "IT",
+            "Sunday 01/13 schedule testers": "Yes",
+            "Name": "Sanvido, Terry",
+            "Commodity": "Both",
+            "System(s)": "Integration Test",
+            "Work Phone": "713-853-4754",
+            "Cell/ Pgr": "713-444-7061"
+        },
+        {
+            "Business/IT": "IT",
+            "Sunday 01/13 schedule testers": "Yes",
+            "Name": "Smith, Regan M.",
+            "Commodity": "Both",
+            "System(s)": "Integration Test",
+            "Work Phone": "713-853-9291",
+            "Cell/ Pgr": "281-850-7551"
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Allen, Thresa",
+            "Commodity": "Power",
+            "System(s)": "Unify",
+            "Work Phone": "713-853-6598",
+            "Cell/ Pgr": null
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Anderson, Diane",
+            "Commodity": "Gas",
+            "System(s)": "DCAF",
+            "Work Phone": "713-853-0443",
+            "Cell/ Pgr": "NA"
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Aucoin, Evelyn",
+            "Commodity": "Power",
+            "System(s)": "SAP",
+            "Work Phone": "713-853-5686",
+            "Cell/ Pgr": "713-557-4127"
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Bowen, Bob",
+            "Commodity": "Gas",
+            "System(s)": "DCAF 2",
+            "Work Phone": "713-853-7859",
+            "Cell/ Pgr": null
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Clemons, Amy",
+            "Commodity": "Power",
+            "System(s)": "Unify",
+            "Work Phone": "713-853-9741",
+            "Cell/ Pgr": "NA"
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Dupuy, Mark",
+            "Commodity": "Power",
+            "System(s)": "EnPower, Unify",
+            "Work Phone": "403-974-6779",
+            "Cell/ Pgr": null
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Evans, Casey",
+            "Commodity": "Power",
+            "System(s)": "EnPower",
+            "Work Phone": "713-853-4361",
+            "Cell/ Pgr": "713-824-5448"
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Gillis, Brian",
+            "Commodity": "Gas",
+            "System(s)": "TAGG/ERMS, RiskTrac, EOL Reports",
+            "Work Phone": "403-974-6774",
+            "Cell/ Pgr": null
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Heal, Kevin",
+            "Commodity": "Both",
+            "System(s)": "Logistics, Sitara, Unify",
+            "Work Phone": "403-974-6727",
+            "Cell/ Pgr": null
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Hilliard, Marlene",
+            "Commodity": "Gas",
+            "System(s)": "Global Facilities",
+            "Work Phone": "713-853-9167",
+            "Cell/ Pgr": "713-761-3469 - Pager"
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Jaquet, Tammy",
+            "Commodity": "Gas",
+            "System(s)": "EDI",
+            "Work Phone": "713.853.5375",
+            "Cell/ Pgr": "877-245-1598"
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "McGinnis, Stephanie",
+            "Commodity": "Both",
+            "System(s)": "CAS",
+            "Work Phone": "713-853-9283",
+            "Cell/ Pgr": null
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Moorer, Torrey",
+            "Commodity": "Both",
+            "System(s)": "EOL",
+            "Work Phone": "713-853-6218",
+            "Cell/ Pgr": null
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Price, Wade R.",
+            "Commodity": "Gas",
+            "System(s)": "Unify",
+            "Work Phone": "713-853-3082",
+            "Cell/ Pgr": "713-304-6806"
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Reeves, Kathy",
+            "Commodity": "Power",
+            "System(s)": "EnPower, EOL Reports",
+            "Work Phone": "403-974-6735",
+            "Cell/ Pgr": null
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Richardson, Stacey",
+            "Commodity": "Gas",
+            "System(s)": "Global Contracts",
+            "Work Phone": "713-853-0569",
+            "Cell/ Pgr": "713-710-6084 - Pager"
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Schield, Elaine",
+            "Commodity": "Both",
+            "System(s)": "SAP",
+            "Work Phone": "713-853-5476",
+            "Cell/ Pgr": null
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Schrab, Mark L.",
+            "Commodity": "Gas",
+            "System(s)": "Unify",
+            "Work Phone": "713-853-7164",
+            "Cell/ Pgr": "713-203-2063"
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Seib, Dianne",
+            "Commodity": "Both",
+            "System(s)": "Documentation",
+            "Work Phone": "403-974-6762",
+            "Cell/ Pgr": null
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Sullivan, Patti",
+            "Commodity": "Gas",
+            "System(s)": "Unify",
+            "Work Phone": "713-853-0494",
+            "Cell/ Pgr": "713-306-2543"
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Sweitzer, Tara",
+            "Commodity": "Both",
+            "System(s)": "EOL",
+            "Work Phone": "713-853-4523",
+            "Cell/ Pgr": "877-473-1344 - Pager"
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Theriot, Kim",
+            "Commodity": "Both",
+            "System(s)": "Global, DCAFII, Power, DCAF",
+            "Work Phone": "713-853-1771",
+            "Cell/ Pgr": "713-509-5629 - Pager"
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Vander Velde, Nikole",
+            "Commodity": "Both",
+            "System(s)": "Global Data, Global Systems",
+            "Work Phone": "403-974-6915",
+            "Cell/ Pgr": null
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Wallumrod, Ellen",
+            "Commodity": "Gas",
+            "System(s)": "DCAF 2",
+            "Work Phone": "713-345-4099",
+            "Cell/ Pgr": "281-797-9060"
+        },
+        {
+            "Business/IT": "Business",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Wynne, Rita",
+            "Commodity": "Gas",
+            "System(s)": "Unify",
+            "Work Phone": "713-853-7694",
+            "Cell/ Pgr": null
+        },
+        {
+            "Business/IT": "IT",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Chitradurga, Sundar",
+            "Commodity": "Both",
+            "System(s)": "Global CP",
+            "Work Phone": "713-853-0672",
+            "Cell/ Pgr": "713-303-4068"
+        },
+        {
+            "Business/IT": "IT",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Elwood, Richard",
+            "Commodity": "Both",
+            "System(s)": "Global Codes",
+            "Work Phone": "713-853-1489",
+            "Cell/ Pgr": "NA"
+        },
+        {
+            "Business/IT": "IT",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Franks, Shawn",
+            "Commodity": "Both",
+            "System(s)": "SAP",
+            "Work Phone": "713-345-7703",
+            "Cell/ Pgr": "281-844-0488"
+        },
+        {
+            "Business/IT": "IT",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Hunter, Wade",
+            "Commodity": "Both",
+            "System(s)": "SAP",
+            "Work Phone": "713-345-4340",
+            "Cell/ Pgr": "877-499-5177 - Pager"
+        },
+        {
+            "Business/IT": "IT",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Johnson, Jeff",
+            "Commodity": "Both",
+            "System(s)": "Integration Test",
+            "Work Phone": "713-853-9694",
+            "Cell/ Pgr": "281-850-5712"
+        },
+        {
+            "Business/IT": "IT",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "McKeel, Richard",
+            "Commodity": "Both",
+            "System(s)": "Canada IT",
+            "Work Phone": "403-974-6742",
+            "Cell/ Pgr": null
+        },
+        {
+            "Business/IT": "IT",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Nolte, Ron",
+            "Commodity": "Both",
+            "System(s)": "DCAF/ DCAF2",
+            "Work Phone": "713-853-7659",
+            "Cell/ Pgr": "713-327-1946 - Pager"
+        },
+        {
+            "Business/IT": "IT",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Powell, John",
+            "Commodity": "Both",
+            "System(s)": "CAS",
+            "Work Phone": "713-853-5822",
+            "Cell/ Pgr": null
+        },
+        {
+            "Business/IT": "IT",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Ramesh, Ganapathy",
+            "Commodity": "Both",
+            "System(s)": "RiskTrac",
+            "Work Phone": "713-853-5918",
+            "Cell/ Pgr": "281-541-1862"
+        },
+        {
+            "Business/IT": "IT",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Schmidt, Mark",
+            "Commodity": "Both",
+            "System(s)": "SAP",
+            "Work Phone": "713-345-7367",
+            "Cell/ Pgr": "713-301-3078"
+        },
+        {
+            "Business/IT": "IT",
+            "Sunday 01/13 schedule testers": null,
+            "Name": "Yanowski, Tommy",
+            "Commodity": "Both",
+            "System(s)": "AEP, Bridgeline",
+            "Work Phone": "713-853-6858",
+            "Cell/ Pgr": "713-539-7094"
+        }
+    ]
+}

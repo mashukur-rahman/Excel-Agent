@@ -1,0 +1,44 @@
+{
+  "EOL New England Trades": [
+    {
+      "Location": "Algonquin Citygate",
+      "April > Fixed": "n/a",
+      "April > EFP": "n/a",
+      "May > Fixed": 0,
+      "May > EFP": 5,
+      "Jun > Fixed": 12,
+      "Jun > EFP": 8,
+      "Total": 25
+    },
+    {
+      "Location": "Tennessee Dracut",
+      "April > Fixed": 1,
+      "April > EFP": 5,
+      "May > Fixed": 1,
+      "May > EFP": 3,
+      "Jun > Fixed": 0,
+      "Jun > EFP": 1,
+      "Total": 11
+    },
+    {
+      "Location": "Iroquois Zone 2",
+      "April > Fixed": "n/a",
+      "April > EFP": "n/a",
+      "May > Fixed": 1,
+      "May > EFP": 2,
+      "Jun > Fixed": 4,
+      "Jun > EFP": 3,
+      "Total": 10
+    },
+    {
+      "Location": null,
+      "April > Fixed": null,
+      "April > EFP": null,
+      "May > Fixed": null,
+      "May > EFP": null,
+      "Jun > Fixed": null,
+      "Jun > EFP": null,
+      "Total": 46
+    }
+  ]
+}

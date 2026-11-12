@@ -78,14 +78,14 @@
         "Primary Responsibility": "R. Sage"
       },
       {
-        "Items to be addressed": "No front-end deal capture process for UK & Continental Gas Trading:<br>- Documentation inputs deals into system via Gas Trading written log;<br>- No subsequent review of system deal ticket or confirm by trader.",
+        "Items to be addressed": "No front-end deal capture process for UK & Continental Gas Trading: - Documentation inputs deals into system via Gas Trading written log; - No subsequent review of system deal ticket or confirm by trader.",
         "Action Step": "Require UK & Continental Gas traders to input deals directly into the Trade Blotter from which Documentation will validate and confirm deals.",
         "Target Date": "June 30, 2000",
         "Sponsor": "R. Lewis",
         "Primary Responsibility": "J. New"
       },
       {
-        "Items to be addressed": "No front-end deal capture system for Global Products trading:<br>- Risk Management inputs deals into system via manually completed deal tickets.",
+        "Items to be addressed": "No front-end deal capture system for Global Products trading: - Risk Management inputs deals into system via manually completed deal tickets.",
         "Action Step": "Implement the trade capture functionality of Project Thunderball which will allow Global Products traders to input deals directly into the system.  Documentation will then validate and confirm deals within the system.",
         "Target Date": "Sept. 30, 2000",
         "Sponsor": "T. Nath",

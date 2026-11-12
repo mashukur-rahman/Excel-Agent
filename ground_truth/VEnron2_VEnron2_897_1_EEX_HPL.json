@@ -1,0 +1,46 @@
+{
+    "EEX Production Bids": [
+        {
+            "Field": "Dinn",
+            "Vol": 3300,
+            "Notes": "Tville area, Mtr 9721.  Currently purced at IFHSC-.28. Effective May 2001, price changes to97.5% IFHSC-.28",
+            "Bid Point": null
+        },
+        {
+            "Field": "Berry Cox",
+            "Vol": 1200,
+            "Notes": "Big Cowboy, Mtr 9699. Currently buying at 91.5% IFHSC",
+            "Bid Point": null
+        },
+        {
+            "Field": "Vaquillas Ranch",
+            "Vol": 8000,
+            "Notes": "Big Cowboy, Mtr 599.  Currently priced at IFHSC-.11",
+            "Bid Point": null
+        },
+        {
+            "Field": "Monte Christo",
+            "Vol": 2000,
+            "Notes": "King Ranch.  Currenlty being sold to Duke.",
+            "Bid Point": null
+        },
+        {
+            "Field": "Guerra Field",
+            "Vol": 1800,
+            "Notes": "Tville area.Mtr 6500.Currently priced at 95.5% IFHSC.",
+            "Bid Point": null
+        },
+        {
+            "Field": "Garwood/Buck Snag",
+            "Vol": 100,
+            "Notes": "Currently no volume flowing. On Edna line. Mtr 6510?",
+            "Bid Point": null
+        },
+        {
+            "Field": "Dan A Hughes",
+            "Vol": 120,
+            "Notes": "South Texas line.",
+            "Bid Point": null
+        }
+    ]
+}

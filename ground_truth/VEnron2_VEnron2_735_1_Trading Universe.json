@@ -1,0 +1,26 @@
+{
+  "Sheet1": [
+    {
+      "VaR Portfolio": null,
+      "Commodity": "NG",
+      "Trader": "Lavo",
+      "Book": "NG Price",
+      "Instrument": "Futures",
+      "Location": "HH -Hub",
+      "Tenor": "1 - 7 years",
+      "Liquidity (volume/day)": "10,000k/day",
+      "Best Risk Mitigator": null
+    },
+    {
+      "VaR Portfolio": null,
+      "Commodity": "NG",
+      "Trader": "Lavo",
+      "Book": "IM-Gas Daily",
+      "Instrument": "Swing swaps",
+      "Location": "HEHUB",
+      "Tenor": "<30 days",
+      "Liquidity (volume/day)": "1,000k/day",
+      "Best Risk Mitigator": null
+    }
+  ]
+}

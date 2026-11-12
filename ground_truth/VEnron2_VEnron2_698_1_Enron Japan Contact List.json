@@ -1,0 +1,204 @@
+{
+  "Enron - Japan Team": [
+    {
+      "Member": "Ambler, John",
+      "Office Phone": "713-646-6423",
+      "Mobile Phone": "713-823-3972",
+      "Home Phone": "713-572-9556",
+      "email address": "john.ambler@enron.com",
+      "Assistant": "Ruth Lancaster - 713-646-6568"
+    },
+    {
+      "Member": "Anai, Rousseau",
+      "Office Phone": "813-5404-3816",
+      "Mobile Phone": null,
+      "Home Phone": null,
+      "email address": "rousseau.anai@enron.com",
+      "Assistant": null
+    },
+    {
+      "Member": "Aronowitz, Alan",
+      "Office Phone": "713-853-3214",
+      "Mobile Phone": "713-858-7795",
+      "Home Phone": "713-461-4404",
+      "email address": "alan.aronowitz@enron.com",
+      "Assistant": "Joya Davis - 713-853-9559"
+    },
+    {
+      "Member": "Beck, Sally",
+      "Office Phone": "713-853-5926",
+      "Mobile Phone": "713-417-1591",
+      "Home Phone": "281-370-8568",
+      "email address": "sally.beck@enron.com",
+      "Assistant": "Patti Thompson - 713-853-9106"
+    },
+    {
+      "Member": "Bekeng, Jan-Erland",
+      "Office Phone": "4-723-102-515",
+      "Mobile Phone": "4-795-210-844",
+      "Home Phone": "4-722-434-376",
+      "email address": "jan-erland.bekeng@enron.com",
+      "Assistant": null
+    },
+    {
+      "Member": "Brelsford, Loretta",
+      "Office Phone": "713-345-5541",
+      "Mobile Phone": "713-304-6073",
+      "Home Phone": "281-392-9596",
+      "email address": "loretta.brelsford@enron.com",
+      "Assistant": "Alice Hritz  - 713-345-5543"
+    },
+    {
+      "Member": "Dayao, Anthony",
+      "Office Phone": "713-853-7122",
+      "Mobile Phone": "713-412-2418",
+      "Home Phone": "281-565-2521",
+      "email address": "anthony.dayao@enron.com",
+      "Assistant": "Linda Shoup - 713-853-4532"
+    },
+    {
+      "Member": "Eubanks, Archie",
+      "Office Phone": "713-646-7125",
+      "Mobile Phone": "713-515-4129",
+      "Home Phone": "281-580-6519",
+      "email address": "archie.n.eubanks@enron.com",
+      "Assistant": "Maria Luna - 713-646-8229"
+    },
+    {
+      "Member": "Flores, Nony",
+      "Office Phone": "713-853-7541",
+      "Mobile Phone": "713-320-3879",
+      "Home Phone": "281-208-3716",
+      "email address": "nony.flores@enron.com",
+      "Assistant": "Becky Tlucek - 713-853-7599"
+    },
+    {
+      "Member": "Gilchrist, Scott",
+      "Office Phone": "713-646-7081",
+      "Mobile Phone": "713-202-4112",
+      "Home Phone": "713-664-8284",
+      "email address": "scott.gilchrist@enron.com",
+      "Assistant": "Eddie Robles - 713-345-6351"
+    },
+    {
+      "Member": "Grimes, Michael",
+      "Office Phone": "813-5404-3816",
+      "Mobile Phone": null,
+      "Home Phone": "813-3794-7756.",
+      "email address": "michael.grimes@enron.com",
+      "Assistant": null
+    },
+    {
+      "Member": "Halliburton, Tom",
+      "Office Phone": "713-345-8539",
+      "Mobile Phone": "-",
+      "Home Phone": "281-496-9181",
+      "email address": "tom.halliburton@enron.com",
+      "Assistant": "Sam Smith 713-345-8322"
+    },
+    {
+      "Member": "Hirl, Joseph",
+      "Office Phone": "813-5404-3818",
+      "Mobile Phone": "614-1984-8629",
+      "Home Phone": "813-5261-0652",
+      "email address": "joseph.hirl@enron.com",
+      "Assistant": "Eddie Robles - 713-345-6351"
+    },
+    {
+      "Member": "Mason, Heidi",
+      "Office Phone": "612-9229-2335",
+      "Mobile Phone": "041-821-2602",
+      "Home Phone": "612-9420-9087",
+      "email address": "heidi.mason@enron.com",
+      "Assistant": null
+    },
+    {
+      "Member": "Musch, Susan",
+      "Office Phone": "713-345-6010",
+      "Mobile Phone": "713-301-3498",
+      "Home Phone": "281-486-6525",
+      "email address": "susan.musch@enron.com",
+      "Assistant": "Diann Walpool - 713-345-5644"
+    },
+    {
+      "Member": "O'Day, Nicholas",
+      "Office Phone": "813-5404-3820",
+      "Mobile Phone": "813-9040-679-870",
+      "Home Phone": "813-5261-0539",
+      "email address": "nicholas.o'day@enron.com",
+      "Assistant": null
+    },
+    {
+      "Member": "Perez, Eugenio",
+      "Office Phone": "713-853-5828",
+      "Mobile Phone": "713-712-9370- Pgr.",
+      "Home Phone": "281-313-2177",
+      "email address": "eugenio.perez@enron.com",
+      "Assistant": "Maria Sandoval - 713-853-5586"
+    },
+    {
+      "Member": "Perry, Pamela",
+      "Office Phone": "713-853-6946",
+      "Mobile Phone": "-",
+      "Home Phone": "281-489-1143",
+      "email address": "pamela.perry@enron.com",
+      "Assistant": null
+    },
+    {
+      "Member": "Pettersen, Morten Erik",
+      "Office Phone": "813-5404-3814",
+      "Mobile Phone": "81-090-4811-5855",
+      "Home Phone": "813-5261-0286",
+      "email address": "morten.e.pettersen@enron.com",
+      "Assistant": null
+    },
+    {
+      "Member": "Robles, Eddie",
+      "Office Phone": "713-345-6351",
+      "Mobile Phone": "281-851-3596",
+      "Home Phone": "281-893-0246",
+      "email address": "eduardo.robles@enron.com",
+      "Assistant": "John Blaylock - 713-646-9598"
+    },
+    {
+      "Member": "Schultz, Cassandra",
+      "Office Phone": "713-646-7972",
+      "Mobile Phone": "713-858-2618",
+      "Home Phone": "409-321-2185",
+      "email address": "cassandra.schultz@enron.com",
+      "Assistant": "Araceli Romero - 713-345-6044"
+    },
+    {
+      "Member": "Taylor, Phil",
+      "Office Phone": "612-9229-2308",
+      "Mobile Phone": "0413-450-268",
+      "Home Phone": "612-9665-4460",
+      "email address": "philip.taylor@enron.com",
+      "Assistant": "Kristy Noyce 612-9229-2300"
+    },
+    {
+      "Member": "Viverito, John",
+      "Office Phone": "713-345-7814",
+      "Mobile Phone": "713-962-8967",
+      "Home Phone": "713-523-0804",
+      "email address": "john.viverito@enron.com",
+      "Assistant": "Joya Davis - 713-853-9559"
+    },
+    {
+      "Member": "Whitehead, Jonathan",
+      "Office Phone": "44-207-783-6534",
+      "Mobile Phone": "44-467-621-696",
+      "Home Phone": "44-207-386-0919",
+      "email address": "jonathan.whitehead@enron.com",
+      "Assistant": "Alison Reid - 44-207-783-5300"
+    },
+    {
+      "Member": "Wilson, Shona",
+      "Office Phone": "713-853-9123",
+      "Mobile Phone": "713-628-7570",
+      "Home Phone": "281-532-4627",
+      "email address": "shona.wilson@enron.com",
+      "Assistant": "Patti Thompson - 713-853-9106"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "Enron America's Projected Cost Savings": [
+    {
+      "Category": "Salaries",
+      "Amount": 2237916
+    },
+    {
+      "Category": "Benefits & Tax",
+      "Amount": 553884
+    },
+    {
+      "Category": "Subtotal",
+      "Amount": 2791800
+    },
+    {
+      "Category": "Associates",
+      "Amount": 864000
+    },
+    {
+      "Category": "Analysis",
+      "Amount": 280800
+    },
+    {
+      "Category": "Contractors",
+      "Amount": 300000
+    },
+    {
+      "Category": "Logistics Trip",
+      "Amount": 100000
+    },
+    {
+      "Category": "Employee expense",
+      "Amount": 150000
+    },
+    {
+      "Category": "Subtotal Misc",
+      "Amount": 1694800
+    },
+    {
+      "Category": "Total Savings",
+      "Amount": 4486600
+    }
+  ]
+}

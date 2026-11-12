@@ -1,0 +1,67 @@
+{
+    "New World Products": [
+        {
+            "Term": "First 15days",
+            "Transco ZN 6 > Basis": null,
+            "Tetco M 3 > Basis": null,
+            "Dominion > Basis": null,
+            "TCO > Basis": null
+        },
+        {
+            "Term": "Last 15days",
+            "Transco ZN 6 > Basis": null,
+            "Tetco M 3 > Basis": null,
+            "Dominion > Basis": null,
+            "TCO > Basis": null
+        },
+        {
+            "Term": "Jan",
+            "Transco ZN 6 > Basis": "Yes",
+            "Tetco M 3 > Basis": "Yes",
+            "Dominion > Basis": "Yes",
+            "TCO > Basis": "Yes"
+        },
+        {
+            "Term": "Feb",
+            "Transco ZN 6 > Basis": "Yes",
+            "Tetco M 3 > Basis": "Yes",
+            "Dominion > Basis": "Yes",
+            "TCO > Basis": "Yes"
+        },
+        {
+            "Term": "Mar",
+            "Transco ZN 6 > Basis": "Yes",
+            "Tetco M 3 > Basis": "Yes",
+            "Dominion > Basis": "Yes",
+            "TCO > Basis": "Yes"
+        },
+        {
+            "Term": "Jan-Mar",
+            "Transco ZN 6 > Basis": "Yes",
+            "Tetco M 3 > Basis": "Yes",
+            "Dominion > Basis": "Yes",
+            "TCO > Basis": "Yes"
+        },
+        {
+            "Term": "Apr02-Oct02",
+            "Transco ZN 6 > Basis": "Yes",
+            "Tetco M 3 > Basis": "Yes",
+            "Dominion > Basis": "Yes",
+            "TCO > Basis": "Yes"
+        },
+        {
+            "Term": "Nov02-Mar03",
+            "Transco ZN 6 > Basis": "Yes",
+            "Tetco M 3 > Basis": "Yes",
+            "Dominion > Basis": "Yes",
+            "TCO > Basis": "Yes"
+        },
+        {
+            "Term": "Apr03-Oct03",
+            "Transco ZN 6 > Basis": "Yes",
+            "Tetco M 3 > Basis": "Yes",
+            "Dominion > Basis": "Yes",
+            "TCO > Basis": "Yes"
+        }
+    ]
+}
