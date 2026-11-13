@@ -20,12 +20,16 @@ echo " Runnning Table Extraction Evaluation using Multimodal Model without XY CU
 # python3 test.py --directory ./dataset/ --method MM --data old --tag mm
 
 echo " Calculating Total Performance of Adaptive Exploration Model with XY CUT"
+#python3 evaluation.py  --method XY_AM
 
 echo " Calculating Total Performance of Multimodal Model with XY CUT"
+#python3 evaluation.py  --method XY_MM
 
 echo " Calculating Total Performance of Adaptive Exploration Model without XY CUT"
+#python3 evaluation.py  --method AM
 
 echo " Calculating Total Performance of Multimodal  Model without XY CUT"
+#python3 evaluation.py  --method MM
 
 
 echo "=========================================="
