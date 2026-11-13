@@ -1,0 +1,76 @@
+{
+  "OPTION EXPIRATION PROCESSING CLEARING MEMBER PROCEDURE SUMMARY": [
+    {
+      "TIME": "2:30P",
+      "ACTIVITY": "Expits, H/C transfers, Option Position Reduction and Exercise/Abandon notices.",
+      "EVENT": "Submission to Clearing cutoff time.",
+      "NOTES": "Final cutoff for Expits and H/C transfers."
+    },
+    {
+      "TIME": "2:45P",
+      "ACTIVITY": "Call Fast Facts to obtain availability time of Preliminary Option Expiration Reports.",
+      "EVENT": "Fast Facts notice of Availability.",
+      "NOTES": null
+    },
+    {
+      "TIME": "3:15P",
+      "ACTIVITY": "Preliminary option expiration reports available to clearing members at Nymex Clearing Department.",
+      "EVENT": null,
+      "NOTES": null
+    },
+    {
+      "TIME": "4:00P",
+      "ACTIVITY": "Options Position Reduction, Exercise/Abandon notices and Gross Position Adjustments.",
+      "EVENT": "Submission to Clearing cutoff time.",
+      "NOTES": "Final cutoff for Option Position Reduction, Exercise/Abandon notices and Gross Position Adjustments."
+    },
+    {
+      "TIME": "4:05P",
+      "ACTIVITY": "Call Fast Facts to obtain availability time of Final Preliminary Option Expiration Reports.",
+      "EVENT": "Fast Facts notice of Availability.",
+      "NOTES": null
+    },
+    {
+      "TIME": "4:30P",
+      "ACTIVITY": "Final Preliminary option expiration reports available to clearing members at Nymex Clearing Department.",
+      "EVENT": null,
+      "NOTES": null
+    },
+    {
+      "TIME": "4:45P",
+      "ACTIVITY": "Call Fast Facts to obtain Preliminary In The Money Abandonment and Out Of The Money Exercise information.",
+      "EVENT": "Fast Facts notice of information.",
+      "NOTES": "New Event."
+    },
+    {
+      "TIME": "5:00P",
+      "ACTIVITY": "Corrections to previously submitted adjustments or notices.",
+      "EVENT": "Correction period cutoff time(30 Minutes after final Preliminary Report is distributed.)",
+      "NOTES": "Final cutoff for corrections."
+    },
+    {
+      "TIME": "6:00P",
+      "ACTIVITY": "Call Fast Facts to obtain availability of final expiring option position and Exercise/Assignment report.",
+      "EVENT": "Fast Facts notice of Availability.",
+      "NOTES": null
+    },
+    {
+      "TIME": "6:30P",
+      "ACTIVITY": "Final expirating options position and Exercise/Assignment report available in clearing member's lockbox at Nymex Clearing Department.",
+      "EVENT": null,
+      "NOTES": null
+    },
+    {
+      "TIME": "7:30P",
+      "ACTIVITY": "Call Fast Facts to obtain availability of final clearing reports.",
+      "EVENT": "Fast Facts notice of Availability.",
+      "NOTES": null
+    },
+    {
+      "TIME": "8:00P",
+      "ACTIVITY": "Final clearing reports available in clearing member's lockbox at Nymex Clearing Department.",
+      "EVENT": null,
+      "NOTES": null
+    }
+  ]
+}

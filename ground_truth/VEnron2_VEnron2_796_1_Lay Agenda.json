@@ -1,0 +1,32 @@
+{
+    "PROPOSED AGENDA FOR LAY REVIEWS": [
+        {
+            "Agenda": "ETS",
+            "Time": "1:00-2:00"
+        },
+        {
+            "Agenda": "EGAS",
+            "Time": "2:00-3:30"
+        },
+        {
+            "Agenda": "PGG",
+            "Time": "3:30-3:50"
+        },
+        {
+            "Agenda": "EEOS",
+            "Time": "3:50-4:10"
+        },
+        {
+            "Agenda": "AZURIX",
+            "Time": "4:10-4:30"
+        },
+        {
+            "Agenda": "EREC",
+            "Time": "4:30-4:50"
+        },
+        {
+            "Agenda": "Summary",
+            "Time": "4:50-5:00"
+        }
+    ]
+}

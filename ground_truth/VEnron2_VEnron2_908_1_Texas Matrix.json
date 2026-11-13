@@ -1,0 +1,823 @@
+{
+    "EFSC": [
+        {
+            "User ID": "alannou",
+            "User Name": "Aimee Lannou",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "bfletch",
+            "User Name": "Brenda Fletcher",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "ccernos",
+            "User Name": "C C Cernosek",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "ekam",
+            "User Name": "Emma Kam Welsch",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "jcoates",
+            "User Name": "Jeff Coates",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "jpattis",
+            "User Name": "Jennifer Pattison",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "kbussel",
+            "User Name": "Kathryn Bussell",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "klenart",
+            "User Name": "Kirk Lenart",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "kmoore",
+            "User Name": "Kathy Moore",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "kolinge",
+            "User Name": "Kim Olinger",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "mbowen",
+            "User Name": "Melba Bowen",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "mfrankl",
+            "User Name": "Mary Theresa Franklin",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "mmackin",
+            "User Name": "Mandy MacKinnon",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "mmcclur",
+            "User Name": "Mark McClure",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "rcotten",
+            "User Name": "Bob Cotten",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "rpinion",
+            "User Name": "Richard Pinion",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "rstanle",
+            "User Name": "Ralph Stanley",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "rsupert",
+            "User Name": "Robert Superty",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "sgilber",
+            "User Name": "Scotty Gilbert",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "csulliv",
+            "User Name": "Colleen Sullivan-Shaklovitz",
+            "Role": "Risk Analytics"
+        },
+        {
+            "User ID": "dbaumba",
+            "User Name": "David Baumbach",
+            "Role": "Risk Analytics"
+        },
+        {
+            "User ID": "hwither",
+            "User Name": "Heidi Withers",
+            "Role": "Risk Analytics"
+        },
+        {
+            "User ID": "mfriedm",
+            "User Name": "Mark Friedman",
+            "Role": "Risk Analytics"
+        },
+        {
+            "User ID": "mwalter",
+            "User Name": "Michael Walters",
+            "Role": "Risk Analytics"
+        },
+        {
+            "User ID": "nferrie",
+            "User Name": "Nelson Ferries",
+            "Role": "Risk Analytics"
+        },
+        {
+            "User ID": "lhesse",
+            "User Name": "Lisa Hesse",
+            "Role": "Trader"
+        }
+    ],
+    "HPLC": [
+        {
+            "User ID": "achoksh",
+            "User Name": "Ami Chokski",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "alannou",
+            "User Name": "Aimee Lannou",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "bfletch",
+            "User Name": "Brenda Fletcher",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "ccernos",
+            "User Name": "C C Cernosek",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "chawkin",
+            "User Name": "Charlotte Hawkins",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "crodrig",
+            "User Name": "Carlos Rodriguez",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "dfarmer",
+            "User Name": "Daren Farmer",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "ekam",
+            "User Name": "Emma Kam Welsch",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "ggrant",
+            "User Name": "George Grant",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "jcoates",
+            "User Name": "Jeff Coates",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "jpattis",
+            "User Name": "Jennifer Pattison",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "jyoung",
+            "User Name": "Jackie Young",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "kbussel",
+            "User Name": "Kathryn Bussell",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "klenart",
+            "User Name": "Kirk Lenart",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "kmoore",
+            "User Name": "Kathy Moore",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "kolinge",
+            "User Name": "Kim Olinger",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "kseaman",
+            "User Name": "Ken Seaman",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "kvaughn",
+            "User Name": "Kim Vaughn",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "mbowen",
+            "User Name": "Melba Bowen",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "meiben",
+            "User Name": "Michael Eiben",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "mfrankl",
+            "User Name": "Mary Theresa Franklin",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "mmackin",
+            "User Name": "Mandy MacKinnon",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "mmcclur",
+            "User Name": "Mark McClure",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "mmsmith",
+            "User Name": "Mary Smith",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "pclynes",
+            "User Name": "Pat Clynes",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "rcotten",
+            "User Name": "Bob Cotten",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "rcrocke",
+            "User Name": "Robert Crockett",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "rlloyd",
+            "User Name": "Robert Lloyd",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "rpinion",
+            "User Name": "Richard Pinion",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "rstanle",
+            "User Name": "Ralph Stanley",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "rsupert",
+            "User Name": "Robert Superty",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "sgilber",
+            "User Name": "Scotty Gilbert",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "smorris",
+            "User Name": "Stella Morris",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "sneuwei",
+            "User Name": "Stacy Neuweiler",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "strevin",
+            "User Name": "Susan Trevino",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "tacton",
+            "User Name": "Tom Acton",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "tmaire",
+            "User Name": "Theresa Maire",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "bherod",
+            "User Name": "Brenda Herod",
+            "Role": "Risk Analytics"
+        },
+        {
+            "User ID": "bhull",
+            "User Name": "Bryan Hull",
+            "Role": "Risk Analytics"
+        },
+        {
+            "User ID": "csulliv",
+            "User Name": "Colleen Sullivan-Shaklovitz",
+            "Role": "Risk Analytics"
+        },
+        {
+            "User ID": "dbaumba",
+            "User Name": "David Baumbach",
+            "Role": "Risk Analytics"
+        },
+        {
+            "User ID": "ebass",
+            "User Name": "Eric Bass",
+            "Role": "Risk Analytics"
+        },
+        {
+            "User ID": "hwither",
+            "User Name": "Heidi Withers",
+            "Role": "Risk Analytics"
+        },
+        {
+            "User ID": "mfriedm",
+            "User Name": "Mark Friedman",
+            "Role": "Risk Analytics"
+        },
+        {
+            "User ID": "mwalter",
+            "User Name": "Michael Walters",
+            "Role": "Risk Analytics"
+        },
+        {
+            "User ID": "nferrie",
+            "User Name": "Nelson Ferries",
+            "Role": "Risk Analytics"
+        },
+        {
+            "User ID": "owinfre",
+            "User Name": "O'Neal Winfree",
+            "Role": "Risk Analytics"
+        },
+        {
+            "User ID": "cmetz",
+            "User Name": "Carey Metz",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "egottlo",
+            "User Name": "Ed Gottlob",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "etisdal",
+            "User Name": "Earl Tisdale",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "evillar",
+            "User Name": "Elsa Villarreal",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "ghanks",
+            "User Name": "Gary Hanks",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "glamphi",
+            "User Name": "Gary Lamphier",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "gmcclen",
+            "User Name": "Greg McClendon",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "gweissm",
+            "User Name": "George Weissman",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "jlatham",
+            "User Name": "Jenny Latham",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "jmckay",
+            "User Name": "James McKay",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "jsabine",
+            "User Name": "Jennifer Sabine",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "jschwie",
+            "User Name": "Jim Schwieger",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "jwallis",
+            "User Name": "Janet Wallis",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "ksoigne",
+            "User Name": "Kenny Soigney",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "lallen",
+            "User Name": "Lauri Allen",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "lhesse",
+            "User Name": "Lisa Hesse",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "lpapayo",
+            "User Name": "Lee Papayoti",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "mabraha",
+            "User Name": "Michael Abraham",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "mmorris",
+            "User Name": "Michael Morris",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "nhlavaty",
+            "User Name": "Nathan Hlavaty",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "ssmith5",
+            "User Name": "Susan Smith",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "tmartin",
+            "User Name": "Tom Martin",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "vtaylor",
+            "User Name": "Vance Taylor",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "wfalbau",
+            "User Name": "William Falbaum (Craig)",
+            "Role": "Trader"
+        }
+    ],
+    "Texas": [
+        {
+            "User ID": "achoksh",
+            "User Name": "Ami Chokski",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "alannou",
+            "User Name": "Aimee Lannou",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "bfletch",
+            "User Name": "Brenda Fletcher",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "ccernos",
+            "User Name": "C C Cernosek",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "chawkin",
+            "User Name": "Charlotte Hawkins",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "crodrig",
+            "User Name": "Carlos Rodriguez",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "dfarmer",
+            "User Name": "Daren Farmer",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "ekam",
+            "User Name": "Emma Kam Welsch",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "ggrant",
+            "User Name": "George Grant",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "jcoates",
+            "User Name": "Jeff Coates",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "jpattis",
+            "User Name": "Jennifer Pattison",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "jyoung",
+            "User Name": "Jackie Young",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "kbussel",
+            "User Name": "Kathryn Bussell",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "klenart",
+            "User Name": "Kirk Lenart",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "kmoore",
+            "User Name": "Kathy Moore",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "kolinge",
+            "User Name": "Kim Olinger",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "kseaman",
+            "User Name": "Ken Seaman",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "kvaughn",
+            "User Name": "Kim Vaughn",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "mbowen",
+            "User Name": "Melba Bowen",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "mfrankl",
+            "User Name": "Mary Theresa Franklin",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "mmackin",
+            "User Name": "Mandy MacKinnon",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "mmcclur",
+            "User Name": "Mark McClure",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "mmsmith",
+            "User Name": "Mary Smith",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "pclynes",
+            "User Name": "Pat Clynes",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "rcotten",
+            "User Name": "Bob Cotten",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "rcrocke",
+            "User Name": "Robert Crockett",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "rlloyd",
+            "User Name": "Robert Lloyd",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "rpinion",
+            "User Name": "Richard Pinion",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "rstanle",
+            "User Name": "Ralph Stanley",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "rsupert",
+            "User Name": "Robert Superty",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "sgilber",
+            "User Name": "Scotty Gilbert",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "smorris",
+            "User Name": "Stella Morris",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "sneuwei",
+            "User Name": "Stacy Neuweiler",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "strevin",
+            "User Name": "Susan Trevino",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "tacton",
+            "User Name": "Tom Acton",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "tmaire",
+            "User Name": "Theresa Maire",
+            "Role": "Logistics"
+        },
+        {
+            "User ID": "bherod",
+            "User Name": "Brenda Herod",
+            "Role": "Risk Analytics"
+        },
+        {
+            "User ID": "bhull",
+            "User Name": "Bryan Hull",
+            "Role": "Risk Analytics"
+        },
+        {
+            "User ID": "csulliv",
+            "User Name": "Colleen Sullivan-Shaklovitz",
+            "Role": "Risk Analytics"
+        },
+        {
+            "User ID": "dbaumba",
+            "User Name": "David Baumbach",
+            "Role": "Risk Analytics"
+        },
+        {
+            "User ID": "ebass",
+            "User Name": "Eric Bass",
+            "Role": "Risk Analytics"
+        },
+        {
+            "User ID": "hwither",
+            "User Name": "Heidi Withers",
+            "Role": "Risk Analytics"
+        },
+        {
+            "User ID": "mfriedm",
+            "User Name": "Mark Friedman",
+            "Role": "Risk Analytics"
+        },
+        {
+            "User ID": "mwalter",
+            "User Name": "Michael Walters",
+            "Role": "Risk Analytics"
+        },
+        {
+            "User ID": "nferrie",
+            "User Name": "Nelson Ferries",
+            "Role": "Risk Analytics"
+        },
+        {
+            "User ID": "owinfre",
+            "User Name": "O'Neal Winfree",
+            "Role": "Risk Analytics"
+        },
+        {
+            "User ID": "sventur",
+            "User Name": "Steve Venturatos",
+            "Role": "Risk Analytics"
+        },
+        {
+            "User ID": "cmetz",
+            "User Name": "Carey Metz",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "egottlo",
+            "User Name": "Ed Gottlob",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "etisdal",
+            "User Name": "Earl Tisdale",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "evillar",
+            "User Name": "Elsa Villarreal",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "ewardle",
+            "User Name": "Eric Wardle",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "ghanks",
+            "User Name": "Gary Hanks",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "glamphi",
+            "User Name": "Gary Lamphier",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "gmcclen",
+            "User Name": "Greg McClendon",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "jlatham",
+            "User Name": "Jenny Latham",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "jmckay",
+            "User Name": "James McKay",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "jquick",
+            "User Name": "Joan Quick",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "jsabine",
+            "User Name": "Jennifer Sabine",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "jwallis",
+            "User Name": "Janet Wallis",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "lallen",
+            "User Name": "Lauri Allen",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "lhesse",
+            "User Name": "Lisa Hesse",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "lpapayo",
+            "User Name": "Lee Papayoti",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "mabraha",
+            "User Name": "Michael Abraham",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "tmartin",
+            "User Name": "Tom Martin",
+            "Role": "Trader"
+        },
+        {
+            "User ID": "wfalbau",
+            "User Name": "William Falbaum (Craig)",
+            "Role": "Trader"
+        }
+    ]
+}
