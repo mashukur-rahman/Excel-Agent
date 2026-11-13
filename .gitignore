@@ -5,6 +5,5 @@ __pycache__
 TEST_FILES/
 Temp.ipynb
 runs/
-run.sh
 temp/
 .env

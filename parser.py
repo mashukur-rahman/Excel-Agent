@@ -31,8 +31,8 @@ def parse_arguments():
     )
     method_group.add_argument(
         "--method", 
-        choices=["AM", "MM"], 
-        help="Run a single specified method (AM or MM)."
+        choices=["XY_AM", "XY_MM", "AM", "MM"], 
+        help="Run a single specified method (AM or MM) with or without XY cut."
     )
     parser.add_argument(
             "--mode",
@@ -48,5 +48,6 @@ def parse_arguments():
         )
     parser.add_argument(
          "--tag", type=str,
+         default= 'run',
          help="An title prefix for JSON response.")
     return parser.parse_args()
