@@ -1,0 +1,997 @@
+
+{
+  "TECHNICAL RISK REPORT": [
+    {
+      "Business Unit": "West QF",
+      "Project Name": "Elvis<br> (LVCLP)",
+      "Responsible  Party": "J. Blackburn",
+      "Project Type": "O&M",
+      "$$ Exposure": null,
+      "Assessment of Risk": "The trips and alarms caused by the Mark V LM Control System remain a concern.  The erroneous trips and alarms have stopped since GE replaced the control engine in May.  The trips result is lost revenues associated with the PPA and merchant sales.",
+      "Updated": "2000-07-20",
+      "Update/Comments": "GE continues to perform a root cause analysis to determine the cause.  LVCLP officially filed a warranty claim that covers any issues involved with the workmanship, material, design and software of the control system."
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "Priscilla (LVCII)",
+      "Responsible  Party": "Bill Williams/ Mark Mullen/ Don Hammond",
+      "Project Type": "Development/      Construction",
+      "$$ Exposure": null,
+      "Assessment of Risk": "1) Bid player options limited. Two bidders involved. Med risk.<br>2) Site boundary noise level - Low risk<br>3) HRSG long lead items - Med risk",
+      "Updated": "2000-07-20",
+      "Update/Comments": "1) High level of involvement in bid scope preparation and bidder response preparation.<br>2) Modeling for mitigation.<br>3) Working optionality early in the process with HRSG suppliers."
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "Columbia",
+      "Responsible  Party": "Bill Williams/ Mark Mullen/ Don Hammond",
+      "Project Type": "Development/      Construction",
+      "$$ Exposure": "Development Budget Amount",
+      "Assessment of Risk": "1) Verify the quantity of water the Port can provide under its current water right. <br>2) Interconnection - Need to get ahead of Avista-Steag<br>3) Determine if the project can go through the Washington Energy Facility Siting Council's (EFSEC) expedited process.<br>4) Determine if a full year of ambient air data collection is required.",
+      "Updated": "2000-07-20",
+      "Update/Comments": "1) Pursue options with the City of Longview if quantity is not available at the Port.<br>2) Issued request for interconnection to BPA 7/19/00.<br>3) Meeting scheduled with EFSEC to discuss expedited process.<br>4) Consultant hired to determine if data is required by 7/31/00."
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "Black Mtn Power  (Cactus)",
+      "Responsible  Party": "Chuck Ward",
+      "Project Type": "Operational Review",
+      "$$ Exposure": null,
+      "Assessment of Risk": "No current Risk",
+      "Updated": "2000-08-03",
+      "Update/Comments": "The facility is currently over 95% available and ENA's ownership is 15%.  The plant availability has to fall below 90% for capacity payments to decrease substantially."
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "Bighorn (Colstrip)",
+      "Responsible  Party": "Chuck Ward",
+      "Project Type": "Operational Review",
+      "$$ Exposure": null,
+      "Assessment of Risk": "No current Risk",
+      "Updated": "2000-08-03",
+      "Update/Comments": "Big Horn's historic availability exceeds 92%."
+    },
+    {
+      "Business Unit": "Canada",
+      "Project Name": "Invasion Energy",
+      "Responsible  Party": "Kitigawa",
+      "Project Type": "Operational Review",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-08-03",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": "Canada/           Industrials",
+      "Project Name": "Papier Masson",
+      "Responsible  Party": "Wayne Mays",
+      "Project Type": "Construction",
+      "$$ Exposure": "$3-$5mm",
+      "Assessment of Risk": "1) Construction completion - Delays in achieving mechanical completion.  Weekly conference calls with EPC contractor to monitor.<br>2)  Production ramp-up not meeting plan.",
+      "Updated": "2000-07-20",
+      "Update/Comments": "1) Construction completion delayed 4 weeks due to problems with piping contractor.  <br>2) Production ramp-up curve has been delayed one week from plan.  Close to summer \"non-construction\" period which could impact project completion.  Some contractors are seeking additional payments for delays and changes in scope - $3-$5mm on a $70 mm project."
+    },
+    {
+      "Business Unit": "Industrials",
+      "Project Name": "Garden State",
+      "Responsible  Party": null,
+      "Project Type": "Asset Monetization",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-08-03",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "Dioshawa",
+      "Responsible  Party": null,
+      "Project Type": "Asset Monetization",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-08-03",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "Pomona",
+      "Responsible  Party": null,
+      "Project Type": "Asset Monetization",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-08-03",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": "Principal Investing",
+      "Project Name": "Catalytica",
+      "Responsible  Party": "Lydecker / Mays",
+      "Project Type": "Xonon",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-08-03",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "Linder Petroleum",
+      "Responsible  Party": "Lydecker",
+      "Project Type": "Operational Review",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-08-03",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "Venoco",
+      "Responsible  Party": "Lydecker",
+      "Project Type": "Operational Review",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-08-03",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": "Special Assets",
+      "Project Name": "Heartland Steel",
+      "Responsible  Party": "Wayne Mays",
+      "Project Type": "Construction",
+      "$$ Exposure": null,
+      "Assessment of Risk": "1) Production ramp-up, output quantity and quality not matching ramp-up production.  Brought in industry technical expert (David Armstrong from Metal Projects Engineering and Management in Chicago) to assist in plant evaluation and study.  He has been on site with Enron financial people for 4 weeks.",
+      "Updated": "2000-07-20",
+      "Update/Comments": "Working through problems with automated production and billing system.  Technical problems with cold mill startup have been discovered.  Alignment check scheduled for next week."
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "Kafus",
+      "Responsible  Party": "Wayne Mays",
+      "Project Type": "Construction",
+      "$$ Exposure": null,
+      "Assessment of Risk": "1) Construction risk at Lackawanna MDF plant.  Stone and Webster Engineers and Constructors did not pay subcontractors for 60 days so subs left on May 5.  Have met with CanFibre and closely monitoring their construction progress.<br>2) Riverside MDF plant - Production ramp-up outputquantity and quality not matching projections.  Brought in industry expert (jim Wilson from Oregon State University Forest products) to assist in evaluation.<br>3) Kanaf - production ramp-up.  Evaluated new plant manager.<br>4) Kafus Biocomposites - production ramp-up, review and monitoring.",
+      "Updated": "2000-07-20",
+      "Update/Comments": "1)  Lackawanna - Stone and Webstre is now off the property and CanFibre is managing the project directly.<br>2) Riverside - sales is not keeping up with production so the plant may be shut down for two weeks in August.<br>3)  Kanaf - production quality has improved markedly and now seems to be acceptable and stable.<br>4) Kafus Biocomposites - rejected material has been removed from building and they are now producing acceptable product."
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "City Forest",
+      "Responsible  Party": "Wayne Mays",
+      "Project Type": "Construction",
+      "$$ Exposure": null,
+      "Assessment of Risk": "1) Production ramp up not matching projection for outputquantity and quality.  Brought in industry experts (Floyd Gustafson and Associates) to assist in evaluation process.  Poor internal coordination between two divisions of the paper machine manufacturer (voith Sulzer) let to problems with Yankee dryer and headbox.  Weekly conference calls to review progress.",
+      "Updated": "2000-07-20",
+      "Update/Comments": "Have a sheet wrinkle problem since last September which is still not completely understood.  It was learned in May that the Yankee had an incorrect face profile, which was reground in June.  Production is now up to over 60 tons per day but needs to come up another 20 tons per day.  Ramp-up is still 6 months behind where it should be."
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "EcoGas",
+      "Responsible  Party": "Maffet/Mays",
+      "Project Type": "Operational Review",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-08-03",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "NG Resources",
+      "Responsible  Party": "Wayne Mays",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-07-20",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": "East",
+      "Project Name": "Austin",
+      "Responsible  Party": "Virgo",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": null,
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": "East QF",
+      "Project Name": "Linden 6",
+      "Responsible  Party": "Mike Coleman",
+      "Project Type": "Construction",
+      "$$ Exposure": null,
+      "Assessment of Risk": "1) Construction risk - quarantees and liquidated damages with EPC contractor (NEPCO)<br>2) Machine - GE guarantees  East Coast Power has a capable project manager following this project.",
+      "Updated": "2000-07-20",
+      "Update/Comments": "Orders have been placed for major equipment."
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "East Coast Power",
+      "Responsible  Party": null,
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-08-03",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "MCN",
+      "Responsible  Party": "Mike Mazowita 248-442-4823",
+      "Project Type": "O&M",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-07-20",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "ADA Cogen",
+      "Responsible  Party": "Mike Mazowita 248-442-4823",
+      "Project Type": "O&M",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-07-20",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "Tenaska",
+      "Responsible  Party": "Mike Mazowita 248-442-4823",
+      "Project Type": "O&M",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-07-20",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": "Mexico",
+      "Project Name": "Vitro",
+      "Responsible  Party": "Virgo",
+      "Project Type": "Development/ Construction",
+      "$$ Exposure": null,
+      "Assessment of Risk": "1) Engineering and design of project - will assign an engineering manager to work with contract engineer during critical early stages of project.<br>2) Construction risk - will assign a construction manager from ENA to monitor project through completion.",
+      "Updated": "2000-07-20",
+      "Update/Comments": "Hiring ENA engineering manager and will utilize ENA construction management team.  Core team will be complemented by EE&CC or other resources on specific issues."
+    },
+    {
+      "Business Unit": "HPL/LRC",
+      "Project Name": "Project Neptune",
+      "Responsible  Party": null,
+      "Project Type": "Development/ Construction",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-08-03",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": "Coal",
+      "Project Name": "American Coal Company",
+      "Responsible  Party": "Helfrich",
+      "Project Type": "Operational Review",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-08-03",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "Black Mtn Resources",
+      "Responsible  Party": "Helfrich",
+      "Project Type": "Operational Review",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-08-03",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "DPR Holding Co",
+      "Responsible  Party": "Wayne Mays",
+      "Project Type": "Reserves & Operational",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-08-03",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "Jupiter Holdings",
+      "Responsible  Party": "Helfrich",
+      "Project Type": "Operational Review",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-08-03",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": "Energy Capital Resources",
+      "Project Name": "Aspect Resources",
+      "Responsible  Party": "Pruett",
+      "Project Type": "Operational Review",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-07-20",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "Bonne Terre Exploration",
+      "Responsible  Party": "Pruett",
+      "Project Type": "Operational Review",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-08-03",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "Brighman Exploration",
+      "Responsible  Party": "Neyman",
+      "Project Type": "Operational Review",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-08-03",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "CGAS",
+      "Responsible  Party": "Pruett",
+      "Project Type": "Operational Review",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-08-03",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "Cypress Energy",
+      "Responsible  Party": "Pruett",
+      "Project Type": "Operational Review",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-08-03",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "Juniper Energy",
+      "Responsible  Party": "Pruett",
+      "Project Type": "Operational Review",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-08-03",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "Mariner Energy",
+      "Responsible  Party": "Melendrez",
+      "Project Type": "Operational Review",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-08-03",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "Sapphire Bay",
+      "Responsible  Party": "Pruett",
+      "Project Type": "Operational Review",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-08-03",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "Sacramento Basin   (Amerada Hess)",
+      "Responsible  Party": "Neyman",
+      "Project Type": "Operational Review",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-08-03",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "Sierra Well Service",
+      "Responsible  Party": "Neyman",
+      "Project Type": "Operational Review",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-08-03",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "Texland Ltd",
+      "Responsible  Party": "Pruett",
+      "Project Type": "Operational Review",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-08-03",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "Vastar Onshore",
+      "Responsible  Party": "Pruett",
+      "Project Type": "Operational Review",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-08-03",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "WB Oil & Gas",
+      "Responsible  Party": "Neyman",
+      "Project Type": "Operational Review",
+      "$$ Exposure": null,
+      "Assessment of Risk": null,
+      "Updated": "2000-08-03",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": "Other",
+      "Project Name": "Syntroleum",
+      "Responsible  Party": "Vetters",
+      "Project Type": "Operational Review",
+      "$$ Exposure": null,
+      "Assessment of Risk": "Austrialian Synfuels project",
+      "Updated": "2000-08-03",
+      "Update/Comments": null
+    },
+    {
+      "Business Unit": null,
+      "Project Name": "Masada",
+      "Responsible  Party": "Lydecker",
+      "Project Type": "Operational Review",
+      "$$ Exposure": null,
+      "Assessment of Risk": "Solid Waste Conversion",
+      "Updated": "2000-08-03",
+      "Update/Comments": null
+    }
+  ],
+  "No Risk": [
+    {
+      "Industry Group": "Power",
+      "Project Name": "Active Power",
+      "Responsible  Party": "Kuykendall",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Private Minority Interest, no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Encorp",
+      "Responsible  Party": "Vetters",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Private Minority Interest, no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Mobile Energy",
+      "Responsible  Party": "Helfrich",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "No technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": "Coal",
+      "Project Name": "Destec",
+      "Responsible  Party": "Helfrich",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "15 year monetized coal contract/No technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": "Exploration / Exploitation",
+      "Project Name": "Ameritex Ventures",
+      "Responsible  Party": "Pruett",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "No technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Carrizzo",
+      "Responsible  Party": "Pruett",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Written off",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Costilla",
+      "Responsible  Party": "Pruett",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Written off",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "EEX E&P",
+      "Responsible  Party": "Pruett",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Syndicated",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Esenjay",
+      "Responsible  Party": "Pruett / Lydecker",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "U.S. Public, no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Eugene Offshore",
+      "Responsible  Party": "Pruett",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Sold",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Hughes Rawls",
+      "Responsible  Party": "Pruett",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Sale in progress",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Lyco Energy",
+      "Responsible  Party": "Pruett",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "No technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Place Resources",
+      "Responsible  Party": "Pruett",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Canadian Public no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Quicksilver",
+      "Responsible  Party": "Pruett",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "U.S. Public, no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Ridgelake Energy",
+      "Responsible  Party": "Pruett",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Overriding interest, no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Startech Energy",
+      "Responsible  Party": "Pruett",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Canadian Public no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Zargon",
+      "Responsible  Party": "Pruett",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Public Minority Interest, no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": "Acquisition & Development",
+      "Project Name": "Beau Canada",
+      "Responsible  Party": "Kitigawa",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Canadian Public no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Belco Oil & Gas",
+      "Responsible  Party": "Lydecker",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Minority Warrants, no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Chesapeake Energy",
+      "Responsible  Party": "Lydecker",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "No technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Hogan Exploration",
+      "Responsible  Party": "--",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Written off no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Inland Resources",
+      "Responsible  Party": "Lydecker",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Preferred minority interest, no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Lewis Energy Group",
+      "Responsible  Party": "--",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Sold",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Queen Sand Resources",
+      "Responsible  Party": "Neyman",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Minority Public, no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Swift Energy",
+      "Responsible  Party": "Neyman",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "VPP ending, no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Titan Exploration",
+      "Responsible  Party": "Pruett",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Minority Public, no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": "Oil Field Service/Other",
+      "Project Name": "Alpine",
+      "Responsible  Party": "Calger",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Small preferred position, minimal risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Black Bay",
+      "Responsible  Party": "Lydecker",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Seismic Sales, no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Bonus Resources",
+      "Responsible  Party": "Neyman",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "No technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "EB/GB",
+      "Responsible  Party": "Neyman",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "No technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "EnSerCo",
+      "Responsible  Party": "Vass / Lydecker",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Sale in progress",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Gasco Distribution",
+      "Responsible  Party": "Enerson",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Loan Payoff in 5/00, no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Hanover Compressor",
+      "Responsible  Party": "Byargeon",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Minority Public, no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "HV Marine",
+      "Responsible  Party": "Lydecker",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Minority Warrants, no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "ICE Drilling Systems",
+      "Responsible  Party": "--",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Sold",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Industrial Holdings",
+      "Responsible  Party": "Enerson",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Debt written down, no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Keathley Canyon",
+      "Responsible  Party": "Lydecker",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Seismic Sales, no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "LSI Electric Speciality",
+      "Responsible  Party": "Lydecker",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Cable sales, no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Paradigm Geophysical",
+      "Responsible  Party": "Neyman",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Warrants, no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Tetonka Drilling",
+      "Responsible  Party": "Lydecker",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Minority Interest, no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "TransCoastal Marine",
+      "Responsible  Party": "Lydecker",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Bankruptcy, no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Tri-Point",
+      "Responsible  Party": "Lydecker",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Written off, no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Quanta Services",
+      "Responsible  Party": "--",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Sold",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Utiliquest",
+      "Responsible  Party": "Kuykendall",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Locates pipe & wires subsurface, no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": "Pulp & Paper",
+      "Project Name": "PCDI Oconto Falls",
+      "Responsible  Party": "Helfrich",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Converting to Debt, no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Repap",
+      "Responsible  Party": "--",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Sold",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": "Steel",
+      "Project Name": "NSM",
+      "Responsible  Party": "--",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Written off, no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Qualitech",
+      "Responsible  Party": "--",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Bankruptcy, no debt survived, no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": "Other",
+      "Project Name": "Chuckwalla",
+      "Responsible  Party": "Kerrigan",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "ENA FASB 125 transaction",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Cook Inlet",
+      "Responsible  Party": "--",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Sold",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Crown Energy",
+      "Responsible  Party": "--",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Sold?",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "ENA CLO Trust",
+      "Responsible  Party": "--",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Sold?",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Hancock Mezzanine Partners",
+      "Responsible  Party": "Lydecker",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Investment vehicle, no technical risk",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    },
+    {
+      "Industry Group": null,
+      "Project Name": "Terradyne Group",
+      "Responsible  Party": "--",
+      "Project Type": null,
+      "$$ Exposure": null,
+      "Assessment of Risk": "Sold?",
+      "Updated": "2000-08-01",
+      "Update/Comments": null
+    }
+  ]
+}

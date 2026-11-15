@@ -1,0 +1,834 @@
+{
+  "Sheet1": [
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "366540.1",
+      "COUNTERPARTY NAME": "Allegheny Energy Supply Company, LLC",
+      "TRADER": "Dean  Laurent",
+      "DEAL DATE": "2000-06-30",
+      "START DATE": "2000-06-30",
+      "END DATE": "2000-06-30",
+      "DELIVERY POINT": "FINANCIAL DEAL-R1E Western HUB"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "366539.1",
+      "COUNTERPARTY NAME": "Amerada Hess Corporation",
+      "TRADER": "Dean  Laurent",
+      "DEAL DATE": "2000-06-30",
+      "START DATE": "2000-06-30",
+      "END DATE": "2000-06-30",
+      "DELIVERY POINT": "FINANCIAL DEAL-R1E Western HUB"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "366592.1",
+      "COUNTERPARTY NAME": "Amerada Hess Corporation",
+      "TRADER": "Dean  Laurent",
+      "DEAL DATE": "2000-06-30",
+      "START DATE": "2000-06-30",
+      "END DATE": "2000-06-30",
+      "DELIVERY POINT": "FINANCIAL DEAL-R1E Western HUB"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "360069.1",
+      "COUNTERPARTY NAME": "American Electric Power Service Corporation",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-06-27",
+      "START DATE": "2000-06-29",
+      "END DATE": "2000-06-30",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "360747.1",
+      "COUNTERPARTY NAME": "American Electric Power Service Corporation",
+      "TRADER": "Dana Davis",
+      "DEAL DATE": "2000-06-28",
+      "START DATE": "2000-07-03",
+      "END DATE": "2000-07-07",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "360748.1",
+      "COUNTERPARTY NAME": "American Electric Power Service Corporation",
+      "TRADER": "Dana Davis",
+      "DEAL DATE": "2000-06-28",
+      "START DATE": "2000-07-03",
+      "END DATE": "2000-07-07",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "360753.1",
+      "COUNTERPARTY NAME": "American Electric Power Service Corporation",
+      "TRADER": "Dana Davis",
+      "DEAL DATE": "2000-06-28",
+      "START DATE": "2000-07-03",
+      "END DATE": "2000-07-07",
+      "DELIVERY POINT": "In City NY - NYISO  Zone J"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "366894.1",
+      "COUNTERPARTY NAME": "American Electric Power Service Corporation",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-06-30",
+      "START DATE": "2000-07-03",
+      "END DATE": "2000-07-03",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "367916.1",
+      "COUNTERPARTY NAME": "American Electric Power Service Corporation",
+      "TRADER": "Dana Davis",
+      "DEAL DATE": "2000-07-05",
+      "START DATE": "2001-01-01",
+      "END DATE": "2001-12-31",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "368383.1",
+      "COUNTERPARTY NAME": "American Electric Power Service Corporation",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-05",
+      "START DATE": "2000-07-10",
+      "END DATE": "2000-07-14",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "368427.1",
+      "COUNTERPARTY NAME": "American Electric Power Service Corporation",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-05",
+      "START DATE": "2000-07-07",
+      "END DATE": "2000-07-07",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "369104.1",
+      "COUNTERPARTY NAME": "American Electric Power Service Corporation",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-06",
+      "START DATE": "2000-07-07",
+      "END DATE": "2000-07-07",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "369623.1",
+      "COUNTERPARTY NAME": "American Electric Power Service Corporation",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-07",
+      "START DATE": "2000-07-10",
+      "END DATE": "2000-07-14",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "369637.1",
+      "COUNTERPARTY NAME": "American Electric Power Service Corporation",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-07",
+      "START DATE": "2000-07-10",
+      "END DATE": "2000-07-14",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "369710.1",
+      "COUNTERPARTY NAME": "American Electric Power Service Corporation",
+      "TRADER": "Dana Davis",
+      "DEAL DATE": "2000-07-07",
+      "START DATE": "2000-08-01",
+      "END DATE": "2000-08-31",
+      "DELIVERY POINT": "In City NY - NYISO  Zone J"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "359456.1",
+      "COUNTERPARTY NAME": "Calpine Power Services Company",
+      "TRADER": "Bob  Badeer",
+      "DEAL DATE": "2000-06-26",
+      "START DATE": "2000-07-01",
+      "END DATE": "2000-09-30",
+      "DELIVERY POINT": "NP-15"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "359386.1",
+      "COUNTERPARTY NAME": "CalPX Trading Services, a division of The California Power Exchange",
+      "TRADER": "Matt  Motley",
+      "DEAL DATE": "2000-06-26",
+      "START DATE": "2001-07-01",
+      "END DATE": "2001-09-30",
+      "DELIVERY POINT": "Financial Deal - R11"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "359388.1",
+      "COUNTERPARTY NAME": "CalPX Trading Services, a division of The California Power Exchange",
+      "TRADER": "Matt  Motley",
+      "DEAL DATE": "2000-06-26",
+      "START DATE": "2001-07-01",
+      "END DATE": "2001-09-30",
+      "DELIVERY POINT": "Financial Deal - R11"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "360768.1",
+      "COUNTERPARTY NAME": "CalPX Trading Services, a division of The California Power Exchange",
+      "TRADER": "Bob  Badeer",
+      "DEAL DATE": "2000-06-28",
+      "START DATE": "2000-10-01",
+      "END DATE": "2000-12-31",
+      "DELIVERY POINT": "Financial Deal - R11"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "369124.1",
+      "COUNTERPARTY NAME": "CalPX Trading Services, a division of The California Power Exchange",
+      "TRADER": "Bob  Badeer",
+      "DEAL DATE": "2000-07-06",
+      "START DATE": "2000-10-01",
+      "END DATE": "2000-12-31",
+      "DELIVERY POINT": "Financial Deal - R11"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "369770.1",
+      "COUNTERPARTY NAME": "CalPX Trading Services, a division of The California Power Exchange",
+      "TRADER": "Bob  Badeer",
+      "DEAL DATE": "2000-07-07",
+      "START DATE": "2000-10-01",
+      "END DATE": "2000-12-31",
+      "DELIVERY POINT": "Financial Deal - R10"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "359876.1",
+      "COUNTERPARTY NAME": "Cinergy Services, Inc.",
+      "TRADER": "Dean  Laurent",
+      "DEAL DATE": "2000-06-27",
+      "START DATE": "2000-06-27",
+      "END DATE": "2000-06-27",
+      "DELIVERY POINT": "FINANCIAL DEAL-R1E Western HUB"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "369103.1",
+      "COUNTERPARTY NAME": "Citizens Power Sales LLC",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-06",
+      "START DATE": "2000-07-07",
+      "END DATE": "2000-07-07",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "368399.1",
+      "COUNTERPARTY NAME": "Constellation Power Source, Inc.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-05",
+      "START DATE": "2000-07-07",
+      "END DATE": "2000-07-07",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "369635.1",
+      "COUNTERPARTY NAME": "Constellation Power Source, Inc.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-07",
+      "START DATE": "2000-07-10",
+      "END DATE": "2000-07-10",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "361638.1",
+      "COUNTERPARTY NAME": "Duke Energy Trading and Marketing, L.L.C.",
+      "TRADER": "Doug  Miller",
+      "DEAL DATE": "2000-06-26",
+      "START DATE": "2000-06-27",
+      "END DATE": "2000-06-27",
+      "DELIVERY POINT": "NEPOOL PTF"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "367939.1",
+      "COUNTERPARTY NAME": "Enron Energy Services, Inc.",
+      "TRADER": "Dana Davis",
+      "DEAL DATE": "2000-07-05",
+      "START DATE": "2001-01-01",
+      "END DATE": "2001-12-31",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "366882.1",
+      "COUNTERPARTY NAME": "Entergy Power Marketing Corp.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-06-30",
+      "START DATE": "2000-07-03",
+      "END DATE": "2000-07-07",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "360070.1",
+      "COUNTERPARTY NAME": "HQ Energy Services (U.S.) Inc.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-06-27",
+      "START DATE": "2000-06-29",
+      "END DATE": "2000-06-30",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "360071.1",
+      "COUNTERPARTY NAME": "HQ Energy Services (U.S.) Inc.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-06-27",
+      "START DATE": "2000-06-29",
+      "END DATE": "2000-06-30",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "360842.1",
+      "COUNTERPARTY NAME": "HQ Energy Services (U.S.) Inc.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-06-28",
+      "START DATE": "2000-06-30",
+      "END DATE": "2000-06-30",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "369102.1",
+      "COUNTERPARTY NAME": "HQ Energy Services (U.S.) Inc.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-06",
+      "START DATE": "2000-07-07",
+      "END DATE": "2000-07-07",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "369111.1",
+      "COUNTERPARTY NAME": "HQ Energy Services (U.S.) Inc.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-06",
+      "START DATE": "2000-07-10",
+      "END DATE": "2000-07-14",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "369638.1",
+      "COUNTERPARTY NAME": "Merrill Lynch Capital Services, Inc.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-07",
+      "START DATE": "2000-07-10",
+      "END DATE": "2000-07-14",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "361677.1",
+      "COUNTERPARTY NAME": "Morgan Stanley Capital Group, Inc.",
+      "TRADER": "Dana Davis",
+      "DEAL DATE": "2000-06-29",
+      "START DATE": "2000-07-01",
+      "END DATE": "2000-07-31",
+      "DELIVERY POINT": "In City NY - NYISO  Zone J"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "368248.1",
+      "COUNTERPARTY NAME": "New England Power Pool",
+      "TRADER": "Dana Davis",
+      "DEAL DATE": "2000-07-01",
+      "START DATE": "2000-07-01",
+      "END DATE": "2000-07-31",
+      "DELIVERY POINT": "NEPOOL System Border"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "368379.1",
+      "COUNTERPARTY NAME": "New York State Electric & Gas Corporation",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-05",
+      "START DATE": "2000-07-06",
+      "END DATE": "2000-07-06",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "369304.1",
+      "COUNTERPARTY NAME": "NewEnergy, Inc.",
+      "TRADER": "Dean  Laurent",
+      "DEAL DATE": "2000-07-07",
+      "START DATE": "2000-07-07",
+      "END DATE": "2000-07-07",
+      "DELIVERY POINT": "FINANCIAL DEAL-R1E Western HUB"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "369723.1",
+      "COUNTERPARTY NAME": "NewEnergy, Inc.",
+      "TRADER": "Dean  Laurent",
+      "DEAL DATE": "2000-07-07",
+      "START DATE": "2000-07-07",
+      "END DATE": "2000-07-07",
+      "DELIVERY POINT": "FINANCIAL DEAL-R1E Western HUB"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "359570.1",
+      "COUNTERPARTY NAME": "Niagara Mohawk Energy Marketing, Inc.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-06-26",
+      "START DATE": "2000-06-28",
+      "END DATE": "2000-06-28",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "366898.1",
+      "COUNTERPARTY NAME": "Niagara Mohawk Energy Marketing, Inc.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-06-30",
+      "START DATE": "2000-07-03",
+      "END DATE": "2000-07-03",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "360735.1",
+      "COUNTERPARTY NAME": "NRG Power Marketing Inc.",
+      "TRADER": "Dana Davis",
+      "DEAL DATE": "2000-06-28",
+      "START DATE": "2000-07-03",
+      "END DATE": "2000-07-07",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "360773.1",
+      "COUNTERPARTY NAME": "NRG Power Marketing Inc.",
+      "TRADER": "Dana Davis",
+      "DEAL DATE": "2000-06-28",
+      "START DATE": "2000-07-05",
+      "END DATE": "2000-07-07",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "360796.1",
+      "COUNTERPARTY NAME": "NRG Power Marketing Inc.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-06-28",
+      "START DATE": "2000-07-05",
+      "END DATE": "2000-07-07",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "369107.1",
+      "COUNTERPARTY NAME": "NRG Power Marketing Inc.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-06",
+      "START DATE": "2000-07-10",
+      "END DATE": "2000-07-14",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "369624.1",
+      "COUNTERPARTY NAME": "NRG Power Marketing Inc.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-07",
+      "START DATE": "2000-07-10",
+      "END DATE": "2000-07-14",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "369625.1",
+      "COUNTERPARTY NAME": "NRG Power Marketing Inc.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-07",
+      "START DATE": "2000-07-10",
+      "END DATE": "2000-07-14",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "360757.1",
+      "COUNTERPARTY NAME": "PG&E Energy Trading - Power, L.P.",
+      "TRADER": "John  Suarez",
+      "DEAL DATE": "2000-06-28",
+      "START DATE": "2000-06-28",
+      "END DATE": "2000-06-28",
+      "DELIVERY POINT": "NEPOOL PTF"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "366883.1",
+      "COUNTERPARTY NAME": "PG&E Energy Trading - Power, L.P.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-06-30",
+      "START DATE": "2000-07-03",
+      "END DATE": "2000-07-03",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "366887.1",
+      "COUNTERPARTY NAME": "PG&E Energy Trading - Power, L.P.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-06-30",
+      "START DATE": "2000-07-05",
+      "END DATE": "2000-07-07",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "366893.1",
+      "COUNTERPARTY NAME": "PG&E Energy Trading - Power, L.P.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-06-30",
+      "START DATE": "2000-07-03",
+      "END DATE": "2000-07-03",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "366907.1",
+      "COUNTERPARTY NAME": "PG&E Energy Trading - Power, L.P.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-06-30",
+      "START DATE": "2000-07-03",
+      "END DATE": "2000-07-03",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "368380.1",
+      "COUNTERPARTY NAME": "PG&E Energy Trading - Power, L.P.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-05",
+      "START DATE": "2000-07-06",
+      "END DATE": "2000-07-06",
+      "DELIVERY POINT": "In City NY - NYISO  Zone J"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "369110.1",
+      "COUNTERPARTY NAME": "PG&E Energy Trading - Power, L.P.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-06",
+      "START DATE": "2000-07-10",
+      "END DATE": "2000-07-10",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "369181.1",
+      "COUNTERPARTY NAME": "PG&E Energy Trading - Power, L.P.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-06",
+      "START DATE": "2000-07-10",
+      "END DATE": "2000-07-10",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "369626.1",
+      "COUNTERPARTY NAME": "PG&E Energy Trading - Power, L.P.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-07",
+      "START DATE": "2000-07-10",
+      "END DATE": "2000-07-10",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "366886.1",
+      "COUNTERPARTY NAME": "PPL Corporation",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-06-30",
+      "START DATE": "2000-07-05",
+      "END DATE": "2000-07-07",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "369108.1",
+      "COUNTERPARTY NAME": "PPL EnergyPlus, LLC",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-06",
+      "START DATE": "2000-07-10",
+      "END DATE": "2000-07-14",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "367059.1",
+      "COUNTERPARTY NAME": "Public Service Electric and Gas Company",
+      "TRADER": "Greg  Trefz",
+      "DEAL DATE": "2000-06-30",
+      "START DATE": "2000-06-30",
+      "END DATE": "2000-07-01",
+      "DELIVERY POINT": "PJM"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "368389.1",
+      "COUNTERPARTY NAME": "Public Service Electric and Gas Company",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-05",
+      "START DATE": "2000-07-07",
+      "END DATE": "2000-07-07",
+      "DELIVERY POINT": "In City NY - NYISO  Zone J"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "368920.1",
+      "COUNTERPARTY NAME": "Public Service Electric and Gas Company",
+      "TRADER": "Dean  Laurent",
+      "DEAL DATE": "2000-07-06",
+      "START DATE": "2000-07-06",
+      "END DATE": "2000-07-06",
+      "DELIVERY POINT": "FINANCIAL DEAL-R1E Western HUB"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "369105.1",
+      "COUNTERPARTY NAME": "Public Service Electric and Gas Company",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-06",
+      "START DATE": "2000-07-07",
+      "END DATE": "2000-07-07",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "369634.1",
+      "COUNTERPARTY NAME": "Public Service Electric and Gas Company",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-07",
+      "START DATE": "2000-07-10",
+      "END DATE": "2000-07-10",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "368384.1",
+      "COUNTERPARTY NAME": "Select Energy, Inc.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-05",
+      "START DATE": "2000-07-07",
+      "END DATE": "2000-07-07",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "359327.1",
+      "COUNTERPARTY NAME": "Sempra Energy Trading Corp.",
+      "TRADER": "Dean  Laurent",
+      "DEAL DATE": "2000-06-26",
+      "START DATE": "2000-06-26",
+      "END DATE": "2000-06-26",
+      "DELIVERY POINT": "FINANCIAL DEAL-R1E Western HUB"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "359878.1",
+      "COUNTERPARTY NAME": "Sempra Energy Trading Corp.",
+      "TRADER": "Dean  Laurent",
+      "DEAL DATE": "2000-06-27",
+      "START DATE": "2000-06-27",
+      "END DATE": "2000-06-27",
+      "DELIVERY POINT": "FINANCIAL DEAL-R1E Western HUB"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "366888.1",
+      "COUNTERPARTY NAME": "Southern Company Energy Marketing, L.P.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-06-30",
+      "START DATE": "2000-07-05",
+      "END DATE": "2000-07-07",
+      "DELIVERY POINT": "In City NY - NYISO  Zone J"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "360825.1",
+      "COUNTERPARTY NAME": "Tractebel Energy Marketing, Inc.",
+      "TRADER": "Matt  Motley",
+      "DEAL DATE": "2000-06-28",
+      "START DATE": "2001-01-01",
+      "END DATE": "2001-12-31",
+      "DELIVERY POINT": "Financial Deal - R10"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "368200.1",
+      "COUNTERPARTY NAME": "Tractebel Energy Marketing, Inc.",
+      "TRADER": "Bob  Badeer",
+      "DEAL DATE": "2000-07-05",
+      "START DATE": "2001-01-01",
+      "END DATE": "2001-12-31",
+      "DELIVERY POINT": "Financial Deal - R11"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "369610.1",
+      "COUNTERPARTY NAME": "Tractebel Energy Marketing, Inc.",
+      "TRADER": "Laurel  Bolt",
+      "DEAL DATE": "2000-07-07",
+      "START DATE": "2000-06-28",
+      "END DATE": "2000-06-28",
+      "DELIVERY POINT": "FINANCIAL DEAL-R1E Western HUB"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "368390.1",
+      "COUNTERPARTY NAME": "Utilicorp United Inc.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-05",
+      "START DATE": "2000-07-07",
+      "END DATE": "2000-07-07",
+      "DELIVERY POINT": "In City NY - NYISO  Zone J"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "369622.1",
+      "COUNTERPARTY NAME": "Utilicorp United Inc.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-07",
+      "START DATE": "2000-07-10",
+      "END DATE": "2000-07-14",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "369639.1",
+      "COUNTERPARTY NAME": "Utilicorp United Inc.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-07",
+      "START DATE": "2000-07-10",
+      "END DATE": "2000-07-14",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "369641.1",
+      "COUNTERPARTY NAME": "Utilicorp United Inc.",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-07",
+      "START DATE": "2000-07-10",
+      "END DATE": "2000-07-10",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "361643.1",
+      "COUNTERPARTY NAME": "Virginia Electric and Power Company",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-06-29",
+      "START DATE": "2000-06-30",
+      "END DATE": "2000-06-30",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "366884.1",
+      "COUNTERPARTY NAME": "Virginia Electric and Power Company",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-06-30",
+      "START DATE": "2000-07-05",
+      "END DATE": "2000-07-07",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "366591.1",
+      "COUNTERPARTY NAME": "Williams Energy Marketing & Trading Company",
+      "TRADER": "Dean  Laurent",
+      "DEAL DATE": "2000-06-30",
+      "START DATE": "2000-06-30",
+      "END DATE": "2000-06-30",
+      "DELIVERY POINT": "FINANCIAL DEAL-R1E Western HUB"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "366885.1",
+      "COUNTERPARTY NAME": "Williams Energy Marketing & Trading Company",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-06-30",
+      "START DATE": "2000-07-05",
+      "END DATE": "2000-07-07",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "S",
+      "DEAL #": "368387.1",
+      "COUNTERPARTY NAME": "Williams Energy Marketing & Trading Company",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-05",
+      "START DATE": "2000-07-07",
+      "END DATE": "2000-07-07",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "369109.1",
+      "COUNTERPARTY NAME": "Williams Energy Marketing & Trading Company",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-06",
+      "START DATE": "2000-07-10",
+      "END DATE": "2000-07-14",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "369621.1",
+      "COUNTERPARTY NAME": "Williams Energy Marketing & Trading Company",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-07",
+      "START DATE": "2000-07-10",
+      "END DATE": "2000-07-14",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "369636.1",
+      "COUNTERPARTY NAME": "Williams Energy Marketing & Trading Company",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-07",
+      "START DATE": "2000-07-10",
+      "END DATE": "2000-07-14",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    },
+    {
+      "BUY/SELL": "B",
+      "DEAL #": "369640.1",
+      "COUNTERPARTY NAME": "Williams Energy Marketing & Trading Company",
+      "TRADER": "Tom  May",
+      "DEAL DATE": "2000-07-07",
+      "START DATE": "2000-07-10",
+      "END DATE": "2000-07-14",
+      "DELIVERY POINT": "NYISO Zone A (WEST)"
+    }
+  ]
+}

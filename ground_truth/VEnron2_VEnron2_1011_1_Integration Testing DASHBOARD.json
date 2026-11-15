@@ -1,0 +1,88 @@
+{
+    "SCHEDULED": [
+        {
+            "Date": "Wed 01/30 4:00pm - 5:00pm",
+            "Test": "Estate test with Netco hardware offline",
+            "Test Lead": "M. Pena",
+            "Review Meeting": "Wed 11am",
+            "Goals": "To ensure we have no dependencies on Estate hardware when running Netco applications.<br><br>A simplified spreadsheet provided which has the a breakdown of all hardware / type and database for each application along with their respective owners.  <br>We'd like to shut everything down on Netco at 4:00 P.M. on this Wednesday in order to test that we've identified everything for Estate converted over and running without any perceived dependencies on Netco hardware.  At 5:00 P.M., we can then restart all the services.",
+            "Testers/ audience": "IT staff/ user base",
+            "Issues Closed": null,
+            "Issues open": null
+        },
+        {
+            "Date": "Thu 01/31 1:00pm",
+            "Test": "Tibco cross dependency test",
+            "Test Lead": "S. Bennett",
+            "Review Meeting": "Wed 2pm",
+            "Goals": "1) ensure that Tibco messages on one side (Estate or Netco) are making it to the appropriate receiver (Estate or Netco) <br>2) ensure that Tibco messages on one side (Estate or Netco) are not making it to an inappropriate receiver (Netco or Estate)",
+            "Testers/ audience": "IT staff",
+            "Issues Closed": null,
+            "Issues open": null
+        },
+        {
+            "Date": "Friday 02/01 - Power (time?)<br>Friday 02/01 - Gas (time?)",
+            "Test": "Netco test with Estate hardware offline",
+            "Test Lead": "M. Pena",
+            "Review Meeting": null,
+            "Goals": "To ensure we have no dependencies on Netco hardware when running Estate applications",
+            "Testers/ audience": "IT staff/ user base",
+            "Issues Closed": null,
+            "Issues open": null
+        },
+        {
+            "Date": "Mon 02/04, 1pm, into Tue",
+            "Test": "Regression test with 3 test type scenarios",
+            "Test Lead": "R. Smith",
+            "Review Meeting": null,
+            "Goals": "Integration end-to-end test to ensure new NetCo global data is setup correctly, and integration is successful between system.  The focus is on recentaly defined profit centers, books, counterparties, addresses, and SAP information.",
+            "Testers/ audience": "User base",
+            "Issues Closed": null,
+            "Issues open": null
+        },
+        {
+            "Date": "Tue 02/05, 1pm",
+            "Test": "SAP test with new NetCo controlling area",
+            "Test Lead": "C. Clark",
+            "Review Meeting": "Wed 2pm",
+            "Goals": "Test SAP's new controlling area setup for NetCo.  This will include new deal entry from Unify to SAP.  Existing GL Accounts, new profit centers, desks, book codes, Intercompany.",
+            "Testers/ audience": "B. Baxter (Gas/ Pwr), E. Aucoin (Fin), others?",
+            "Issues Closed": null,
+            "Issues open": null
+        }
+    ],
+    "COMPLETED": [
+        {
+            "Date": "Sunday, 01/13",
+            "Test": "Estate Test after cutover to new hardware",
+            "Goals": "Ensure the cutover from Estate hardware to stage is successful.  Scripts will be executed creating/ flowing scenarios to downstream systems.",
+            "Testers/ audience": "User base",
+            "Issues Closed": 12,
+            "Issues open": 0
+        },
+        {
+            "Date": "Friday, 01/18",
+            "Test": "Execute a subset of Gas/ Power scenarios",
+            "Goals": "To test that all platform components are setup  <br>1) Test logins for NETCO users and drive mappings <br>2) Execute a subset of the Gas and Power scenarios to test that all platform components are setup.",
+            "Testers/ audience": "User base",
+            "Issues Closed": 20,
+            "Issues open": 0
+        },
+        {
+            "Date": "Wed/ Thu - 01/23-24",
+            "Test": "Integration testing of 25 transaction type scenarios - from EOL entry, Sitara, TDS, Tagg.  <br>",
+            "Goals": "This includes the sample testing of scripts, and the end to end testing to SAP.  <br>1) By 11:00am – all IT systems to have deleted any estate data & backups completed<br>2) 11:00am – Global to repush any setup data if needed <br>3) 12:00pm – global data setup by users<br>4) 1:00pm – 5:00pm User integration test of all test scenarios.  The goal is to test ‘end to end’ to ensure the all issues are resolved, and data removal and resetup is valid.",
+            "Testers/ audience": "User base",
+            "Issues Closed": 10,
+            "Issues open": 2
+        },
+        {
+            "Date": "Thurs 01/24",
+            "Test": "EDI 'connection test'",
+            "Goals": "Path using historical data form an nomination to an Enron pipeline<br>Create and send the nomination via Unify/EDI functionality<br>Verify that the nomination was successfully sent to the pipeline.<br>Have the pipeline send back a quick response<br>Verify receipt form pipeline/hub<br>Verify via Unify Client<br>Have the pipeline send a Scheduled Quantity<br>Verify Receipt form pipeline/hub<br>Verify via Unify client",
+            "Testers/ audience": "Tammy Jacquet, Robert Virnau",
+            "Issues Closed": null,
+            "Issues open": null
+        }
+    ]
+}

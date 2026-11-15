@@ -1,0 +1,49 @@
+{
+  "Target Prices as of August 6, 2001": [
+    {
+      "Volume MMBtu/d": 5000,
+      "Target Hedge Price - Bullish Market": 5.05,
+      "Target Hedge Price - Bearish Market": 5.05,
+      "Hedge Transaction Date": null,
+      "Term of Hedge": "Cal 2002",
+      "Confirmed Hedged Price": 5.05,
+      "Comments": null
+    },
+    {
+      "Volume MMBtu/d": 5000,
+      "Target Hedge Price - Bullish Market": 3.5,
+      "Target Hedge Price - Bearish Market": 3.25,
+      "Hedge Transaction Date": null,
+      "Term of Hedge": null,
+      "Confirmed Hedged Price": null,
+      "Comments": "As we evaluate the signals of the market place through technical analysis, we are watching the prompt continuation price so that if prompt price close above $3.355, then we have a good chance to observe more bullish price scenarios.  If prompt price close below $2.6150, then we have a greater chance of pushing into more bearish prices.  Therefore, the prices in blue represent target bullish prices in which we feel comfortable in triggering.  The prices in red represent target bearish prices that we would want to lock-in to protect against a more powerful decline in prices."
+    },
+    {
+      "Volume MMBtu/d": 5000,
+      "Target Hedge Price - Bullish Market": 3.65,
+      "Target Hedge Price - Bearish Market": 3.25,
+      "Hedge Transaction Date": null,
+      "Term of Hedge": null,
+      "Confirmed Hedged Price": null,
+      "Comments": "See comment above"
+    },
+    {
+      "Volume MMBtu/d": 5000,
+      "Target Hedge Price - Bullish Market": "open",
+      "Target Hedge Price - Bearish Market": "open",
+      "Hedge Transaction Date": "monthly/seasonally",
+      "Term of Hedge": null,
+      "Confirmed Hedged Price": null,
+      "Comments": "Due to the total amount of fuel overcollection estimated at 21,000 MMBtu/d, it is our recommendation to enter 2002 with this 5,000 MMBtu/d plus any other fuel identified during the year and lay out a monthly/seasonal strategy for hedging.  These target prices will be identified in Nov/Dec 2001."
+    },
+    {
+      "Volume MMBtu/d": "Average price for 15,000 MMBtu/d",
+      "Target Hedge Price - Bullish Market": 4.067,
+      "Target Hedge Price - Bearish Market": 3.85,
+      "Hedge Transaction Date": null,
+      "Term of Hedge": null,
+      "Confirmed Hedged Price": null,
+      "Comments": "Cal 02 Perm Strip $3.389"
+    }
+  ]
+}

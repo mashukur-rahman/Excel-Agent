@@ -1,0 +1,120 @@
+{
+    "Outstanding issues": [
+        {
+            "Area": "EnPower",
+            "Problem": "PortCalc - when try to calc., connection refused.  Connection is pointing to quark (estate hardware).  This should be neptune (netco)!",
+            "Assigned": "David Poston",
+            "Status": "4:00pm; In progress"
+        },
+        {
+            "Area": "ERMS",
+            "Problem": "Post Ids - (per Francis) - Ramesh said that numbers for post_id 1 is not right. This is a data problem.",
+            "Assigned": "Jeremy",
+            "Status": "Jemery will check  where the data problem resides"
+        },
+        {
+            "Area": "Gas",
+            "Problem": "Known Balancing issue per Matt -",
+            "Assigned": "Matt Pena",
+            "Status": "Fri 5:15pm; In progress"
+        },
+        {
+            "Area": "Global Replication",
+            "Problem": "Contracts not going to Unify Gas - shadow tables not being populated",
+            "Assigned": "Jaikishore/ Sundar",
+            "Status": "Fri 5:15pm; In progress"
+        },
+        {
+            "Area": "Global Replication",
+            "Problem": "No Global replication info Unify financials",
+            "Assigned": "Jaikishore/ Sundar",
+            "Status": "Fri 5:15pm; In progress"
+        },
+        {
+            "Area": "Power",
+            "Problem": "EnPower deal replication to Unify - not able to load deals.  CRD_Desk not populated in EnPower oracle table",
+            "Assigned": "Michael Berger/ David Poston",
+            "Status": "Fri 5:15pm; In progress"
+        },
+        {
+            "Area": "Power Confirmations",
+            "Problem": "TNS Server error 57541",
+            "Assigned": "Schomer/ Kumaran",
+            "Status": "IT Fix in; not confirmed by user yet"
+        },
+        {
+            "Area": "TAGG",
+            "Problem": "Tagg web reports need to be checked to make sure it goes to the NETCO url",
+            "Assigned": "Sangeev Gupta",
+            "Status": "Open"
+        }
+    ],
+    "Resolved Issues": [
+        {
+            "Area": "EnPower",
+            "Problem": "Power Contract not showing in EnPower",
+            "Assigned": "D. Poston",
+            "Status": "Resolved"
+        },
+        {
+            "Area": "EnPower",
+            "Problem": "Curve managers do not launch",
+            "Assigned": "D. Poston",
+            "Status": "Resolved"
+        },
+        {
+            "Area": "EOL bridge to EnPower",
+            "Problem": "EOL Physical Deal Entry (ORA-03114 not connected to oracle)",
+            "Assigned": "D. Poston & EOL",
+            "Status": "Resolved"
+        },
+        {
+            "Area": "Gas",
+            "Problem": "Sitara to Unify - IM PB E 8 desk missing in Unify",
+            "Assigned": "Pena",
+            "Status": "Resolved"
+        },
+        {
+            "Area": "Gas",
+            "Problem": "FTP Server down for EDI (Cross roads)",
+            "Assigned": "M. Barber",
+            "Status": "Resolved"
+        },
+        {
+            "Area": "Infrastructure",
+            "Problem": "StartUp Script - (Tagg/ ERMS) RunM application needed to be added to startup script",
+            "Assigned": "Justin",
+            "Status": "Resolved"
+        },
+        {
+            "Area": "Infrastructure",
+            "Problem": "Terminal Server - not connecting to the NetCo platform.",
+            "Assigned": null,
+            "Status": "Resolved"
+        },
+        {
+            "Area": "Tagg/ Erms",
+            "Problem": "Tagg settlement report - cannot connect to database (ORA-12154)",
+            "Assigned": "Francis Lim",
+            "Status": "Fri 5:15pm; In progress"
+        },
+        {
+            "Area": "Tagg/ Erms",
+            "Problem": "Tagg settlement report - does not run (error behind scene?)",
+            "Assigned": "Francis Lim",
+            "Status": null
+        },
+        {
+            "Area": "Infrastructure",
+            "Problem": "Our RisktRAC application does not recognize network IDs that are greater than 10 characters in length.",
+            "Assigned": "Champion, Andrew",
+            "Status": "Resolved"
+        },
+        {
+            "Area": "Infrastructure",
+            "Problem": "When she attempted to run the RisktRAC application (Start/Programs/Business Applications/RisktRAC) she ran into script error messages indicating access was denied to a folder or directory, which means her ID was missing a network group for a directory that the install script is dependent on",
+            "Assigned": "Champion, Andrew",
+            "Status": "Resolved"
+        }
+    ]
+}

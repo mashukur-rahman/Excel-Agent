@@ -1,0 +1,121 @@
+{
+  "Sheet4": [
+    {
+      "Deal ID": "447459.2",
+      "Counterparty": "Eugene Water & Electric Board",
+      "Deal Date": "2000-10-30 13:52:00",
+      "Deal Start Date": "2001-10-01",
+      "Deal End Date": "2002-03-31",
+      "Contract Document No.": 95001154,
+      "Buy/Sell": "B",
+      "Portfolio": "WEST",
+      "Fixed Price": 0,
+      "From Delivery Point": "MID COLUMBIA",
+      "Volume": 25
+    },
+    {
+      "Deal ID": "447459.4",
+      "Counterparty": "Eugene Water & Electric Board",
+      "Deal Date": "2000-10-30 14:04:00",
+      "Deal Start Date": "2002-04-01",
+      "Deal End Date": "2002-12-31",
+      "Contract Document No.": 95001154,
+      "Buy/Sell": "B",
+      "Portfolio": "WEST",
+      "Fixed Price": 0,
+      "From Delivery Point": "MID COLUMBIA",
+      "Volume": 25
+    },
+    {
+      "Deal ID": "447459.5",
+      "Counterparty": "Eugene Water & Electric Board",
+      "Deal Date": "2000-10-30 14:09:00",
+      "Deal Start Date": "2001-10-01",
+      "Deal End Date": "2002-03-31",
+      "Contract Document No.": 95001154,
+      "Buy/Sell": "B",
+      "Portfolio": "WEST",
+      "Fixed Price": 0,
+      "From Delivery Point": "MID COLUMBIA",
+      "Volume": 25
+    },
+    {
+      "Deal ID": "447459.6",
+      "Counterparty": "Eugene Water & Electric Board",
+      "Deal Date": "2000-10-30 14:12:00",
+      "Deal Start Date": "2001-10-01",
+      "Deal End Date": "2002-03-31",
+      "Contract Document No.": 95001154,
+      "Buy/Sell": "B",
+      "Portfolio": "WEST",
+      "Fixed Price": 0,
+      "From Delivery Point": "MID COLUMBIA",
+      "Volume": 25
+    },
+    {
+      "Deal ID": "447459.7",
+      "Counterparty": "Eugene Water & Electric Board",
+      "Deal Date": "2000-10-30 14:20:00",
+      "Deal Start Date": "2002-04-01",
+      "Deal End Date": "2002-12-31",
+      "Contract Document No.": 95001154,
+      "Buy/Sell": "B",
+      "Portfolio": "WEST",
+      "Fixed Price": 0,
+      "From Delivery Point": "MID COLUMBIA",
+      "Volume": 25
+    },
+    {
+      "Deal ID": "447459.8",
+      "Counterparty": "Eugene Water & Electric Board",
+      "Deal Date": "2000-10-30 14:23:00",
+      "Deal Start Date": "2002-04-01",
+      "Deal End Date": "2002-12-31",
+      "Contract Document No.": 95001154,
+      "Buy/Sell": "B",
+      "Portfolio": "WEST",
+      "Fixed Price": 0,
+      "From Delivery Point": "MID COLUMBIA",
+      "Volume": 25
+    },
+    {
+      "Deal ID": "580175.1",
+      "Counterparty": "Eugene Water & Electric Board",
+      "Deal Date": "2001-04-12 13:05:26",
+      "Deal Start Date": "2001-10-01",
+      "Deal End Date": "2001-12-31",
+      "Contract Document No.": 95001154,
+      "Buy/Sell": "S",
+      "Portfolio": "WEST",
+      "Fixed Price": 325,
+      "From Delivery Point": "MID COLUMBIA",
+      "Volume": 25
+    },
+    {
+      "Deal ID": "644139.1",
+      "Counterparty": "Eugene Water & Electric Board",
+      "Deal Date": "2001-06-12 12:23:32",
+      "Deal Start Date": "2002-10-01",
+      "Deal End Date": "2002-12-31",
+      "Contract Document No.": 95001154,
+      "Buy/Sell": "S",
+      "Portfolio": "WEST",
+      "Fixed Price": 70,
+      "From Delivery Point": "MID COLUMBIA",
+      "Volume": 25
+    },
+    {
+      "Deal ID": "730642.1",
+      "Counterparty": "Eugene Water & Electric Board",
+      "Deal Date": "2001-08-14 11:02:23",
+      "Deal Start Date": "2002-04-01",
+      "Deal End Date": "2002-06-30",
+      "Contract Document No.": 95001154,
+      "Buy/Sell": "B",
+      "Portfolio": "WEST",
+      "Fixed Price": 32.5,
+      "From Delivery Point": "MID COLUMBIA",
+      "Volume": 50
+    }
+  ]
+}

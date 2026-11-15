@@ -1,0 +1,608 @@
+
+{
+  "cas group name": [
+    {
+      "Grp#": 1,
+      "Group Name - Visible to CAS and TMS Allocations": "THOREAU EAST SYSTEM",
+      "R/D": "D",
+      "TCI Grp #": 5000000,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "EAST FLOW FROM THOREAU PT.",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 1,
+      "Group Name - Visible to CAS and TMS Allocations": "THOREAU EAST SYSTEM",
+      "R/D": "R",
+      "TCI Grp #": 5000000,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "WEST FLOW TO THOREAU PT.",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 2,
+      "Group Name - Visible to CAS and TMS Allocations": "STATION 9",
+      "R/D": "D",
+      "TCI Grp #": 5000001,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "THOREAU EAST THRU COMP. STA. 9",
+      "Posted on Unsubscribed Rpt": "Y",
+      "RPT Seq No": 5
+    },
+    {
+      "Grp#": 2,
+      "Group Name - Visible to CAS and TMS Allocations": "STATION 9",
+      "R/D": "R",
+      "TCI Grp #": 5000001,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "COMP. STA. 9 WEST TO THOREAU",
+      "Posted on Unsubscribed Rpt": "Y",
+      "RPT Seq No": 6
+    },
+    {
+      "Grp#": 3,
+      "Group Name - Visible to CAS and TMS Allocations": "PANHANDLE LATERAL",
+      "R/D": "D",
+      "TCI Grp #": 5000002,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "COMP. STA. 9 EAST ON PANHANDLE LAT.",
+      "Posted on Unsubscribed Rpt": "Y",
+      "RPT Seq No": 1
+    },
+    {
+      "Grp#": 3,
+      "Group Name - Visible to CAS and TMS Allocations": "PANHANDLE LATERAL",
+      "R/D": "R",
+      "TCI Grp #": 5000002,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "PANHANDLE LATERAL WEST  TO COMP. STA. 9",
+      "Posted on Unsubscribed Rpt": "Y",
+      "RPT Seq No": 2
+    },
+    {
+      "Grp#": 4,
+      "Group Name - Visible to CAS and TMS Allocations": "P-1 COMP.STA.",
+      "R/D": "D",
+      "TCI Grp #": null,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "EAST FLOW THRU P-1 COMP. STA.",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 4,
+      "Group Name - Visible to CAS and TMS Allocations": "P-1 COMP.STA.",
+      "R/D": "R",
+      "TCI Grp #": null,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "PANHANDLE LAT. WEST TO COMP. STA. 9",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 5,
+      "Group Name - Visible to CAS and TMS Allocations": "P-2 COMP.STA.",
+      "R/D": "D",
+      "TCI Grp #": null,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "EAST FLOW THRU P-2 COMP. STA.",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 5,
+      "Group Name - Visible to CAS and TMS Allocations": "P-2 COMP.STA.",
+      "R/D": "R",
+      "TCI Grp #": null,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "WEST FLOW THRU P-2 COMP. STA.",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 6,
+      "Group Name - Visible to CAS and TMS Allocations": "P-3 COMP.STA.",
+      "R/D": "D",
+      "TCI Grp #": null,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "EAST FLOW THRU P-3 COMP. STA.",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 6,
+      "Group Name - Visible to CAS and TMS Allocations": "P-3 COMP.STA.",
+      "R/D": "R",
+      "TCI Grp #": null,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "WEST FLOW THRU P-3 COMP. STA.",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 7,
+      "Group Name - Visible to CAS and TMS Allocations": "GUYMAN LATERAL",
+      "R/D": "D",
+      "TCI Grp #": 5000019,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "GUYMON NORTH SYSTEM",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 7,
+      "Group Name - Visible to CAS and TMS Allocations": "GUYMAN LATERAL",
+      "R/D": "R",
+      "TCI Grp #": 5000019,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "GUYMON SOUTH SYSTEM",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 8,
+      "Group Name - Visible to CAS and TMS Allocations": "LEFORS LATERAL",
+      "R/D": "D",
+      "TCI Grp #": 5000020,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "LEFORS SOUTH SYSTEM",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 8,
+      "Group Name - Visible to CAS and TMS Allocations": "LEFORS LATERAL",
+      "R/D": "R",
+      "TCI Grp #": 5000020,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "LEFORS NORTH SYSTEM",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 9,
+      "Group Name - Visible to CAS and TMS Allocations": "FELDMAN SYSTEM",
+      "R/D": "D",
+      "TCI Grp #": null,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "FELDMAN EAST SYSTEM",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 9,
+      "Group Name - Visible to CAS and TMS Allocations": "FELDMAN SYSTEM",
+      "R/D": "R",
+      "TCI Grp #": null,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "FELDMAN WEST SYSTEM",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 10,
+      "Group Name - Visible to CAS and TMS Allocations": "LIPSCOMB/MOCANE LATERAL",
+      "R/D": "D",
+      "TCI Grp #": 5000003,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "LIPSCOMB NORTH SYSTEM",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 10,
+      "Group Name - Visible to CAS and TMS Allocations": "LIPSCOMB/MOCANE LATERAL",
+      "R/D": "R",
+      "TCI Grp #": 5000003,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "LIPSCOMB SOUTH SYSTEM",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 11,
+      "Group Name - Visible to CAS and TMS Allocations": "IVANHOE NORTH SYSTEM",
+      "R/D": "D",
+      "TCI Grp #": null,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "IVANHOE NORTH SYSTEM",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 11,
+      "Group Name - Visible to CAS and TMS Allocations": "IVANHOE NORTH SYSTEM",
+      "R/D": "R",
+      "TCI Grp #": null,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "IVANHOE SOUTH SYSTEM",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 12,
+      "Group Name - Visible to CAS and TMS Allocations": "LEEDY SYSTEM",
+      "R/D": "D",
+      "TCI Grp #": null,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "LEEDY EAST SYSTEM",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 12,
+      "Group Name - Visible to CAS and TMS Allocations": "LEEDY SYSTEM",
+      "R/D": "R",
+      "TCI Grp #": null,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "LEEDY WW SYSTEM",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 13,
+      "Group Name - Visible to CAS and TMS Allocations": "WEST TEXAS LATERAL",
+      "R/D": "D",
+      "TCI Grp #": 5000004,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "COMP. STA. 9 EAST THRU WT-1 COMP",
+      "Posted on Unsubscribed Rpt": "Y",
+      "RPT Seq No": 3
+    },
+    {
+      "Grp#": 13,
+      "Group Name - Visible to CAS and TMS Allocations": "WEST TEXAS LATERAL",
+      "R/D": "R",
+      "TCI Grp #": 5000004,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "WEST TEXAS LAT. WEST SYSTEM",
+      "Posted on Unsubscribed Rpt": "Y",
+      "RPT Seq No": 4
+    },
+    {
+      "Grp#": 14,
+      "Group Name - Visible to CAS and TMS Allocations": "ATOKA 2 SYSTEM",
+      "R/D": "D",
+      "TCI Grp #": 5000005,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "ATOKA #2 WEST SYSTEM",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 14,
+      "Group Name - Visible to CAS and TMS Allocations": "ATOKA 2 SYSTEM",
+      "R/D": "R",
+      "TCI Grp #": 5000005,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "ATOKA #2 EAST SYSTEM",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 15,
+      "Group Name - Visible to CAS and TMS Allocations": "ATOKA 1 SYSTEM",
+      "R/D": "D",
+      "TCI Grp #": 5000006,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "ATOKA #1 WEST SYSTEM",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 15,
+      "Group Name - Visible to CAS and TMS Allocations": "ATOKA 1 SYSTEM",
+      "R/D": "R",
+      "TCI Grp #": 5000006,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "ATOKA #1 EAST SYSTEM",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 16,
+      "Group Name - Visible to CAS and TMS Allocations": "ATOKA 3 SYSTEM",
+      "R/D": "D",
+      "TCI Grp #": 5000007,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "ATOKA #3 WEST SYSTEM",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 16,
+      "Group Name - Visible to CAS and TMS Allocations": "ATOKA 3 SYSTEM",
+      "R/D": "R",
+      "TCI Grp #": 5000007,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "ATOKA #3 EAST SYSTEM",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 17,
+      "Group Name - Visible to CAS and TMS Allocations": "WT-1 SYSTEM",
+      "R/D": "D",
+      "TCI Grp #": 5000008,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "COMP. STA. 9 EAST THRU WT-1 C/S",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 17,
+      "Group Name - Visible to CAS and TMS Allocations": "WT-1 SYSTEM",
+      "R/D": "R",
+      "TCI Grp #": 5000008,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "WEST TEXAS LATERAL  WEST TO COMP. STA. 9",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 18,
+      "Group Name - Visible to CAS and TMS Allocations": "MONUMENT LATERAL",
+      "R/D": "D",
+      "TCI Grp #": 5000009,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "MONUMENT LAT. EAST SYSTEM",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 18,
+      "Group Name - Visible to CAS and TMS Allocations": "MONUMENT LATERAL",
+      "R/D": "R",
+      "TCI Grp #": 5000009,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "MONUMENT LAT. WEST SYSTEM",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 19,
+      "Group Name - Visible to CAS and TMS Allocations": "KEYSTONE LATERAL",
+      "R/D": "D",
+      "TCI Grp #": 5000011,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "KEYSTONE LAT. EAST SYSTEM",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 19,
+      "Group Name - Visible to CAS and TMS Allocations": "KEYSTONE LATERAL",
+      "R/D": "R",
+      "TCI Grp #": 5000011,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "KEYSTONE LAT. WEST SYSTEM",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 20,
+      "Group Name - Visible to CAS and TMS Allocations": "WT-2 SYSTEM",
+      "R/D": "D",
+      "TCI Grp #": 5000010,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "WT-1 C/S EAST THRU WT-2 C/S",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 20,
+      "Group Name - Visible to CAS and TMS Allocations": "WT-2 SYSTEM",
+      "R/D": "R",
+      "TCI Grp #": 5000010,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "WEST FLOW THRU WT-2 C/S",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 21,
+      "Group Name - Visible to CAS and TMS Allocations": "OASIS LATERAL",
+      "R/D": "D",
+      "TCI Grp #": 5000012,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "OASIS LAT. WEST SYSTEM",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 21,
+      "Group Name - Visible to CAS and TMS Allocations": "OASIS LATERAL",
+      "R/D": "R",
+      "TCI Grp #": 5000012,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "OASIS LAT. EAST SYSTEM",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 22,
+      "Group Name - Visible to CAS and TMS Allocations": "PYOTE LATERAL",
+      "R/D": "D",
+      "TCI Grp #": 5000013,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "PYOTE SOUTH SYSTEM",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 22,
+      "Group Name - Visible to CAS and TMS Allocations": "PYOTE LATERAL",
+      "R/D": "R",
+      "TCI Grp #": 5000013,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "PYOTE NORTH SYSTEM",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 23,
+      "Group Name - Visible to CAS and TMS Allocations": "THOREAU/SJ WEST SYSTEM",
+      "R/D": "D",
+      "TCI Grp #": null,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "THOREAU PT. WEST TO COMP. STA. 4",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 23,
+      "Group Name - Visible to CAS and TMS Allocations": "THOREAU/SJ WEST SYSTEM",
+      "R/D": "R",
+      "TCI Grp #": null,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "COMP. STA. 4 EAST TO THOREAU PT.",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 24,
+      "Group Name - Visible to CAS and TMS Allocations": "M/L THOREAU WEST SYSTEM",
+      "R/D": "D",
+      "TCI Grp #": 5000015,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "THOREAU WEST",
+      "Posted on Unsubscribed Rpt": "Y",
+      "RPT Seq No": 7
+    },
+    {
+      "Grp#": 24,
+      "Group Name - Visible to CAS and TMS Allocations": "M/L THOREAU WEST SYSTEM",
+      "R/D": "R",
+      "TCI Grp #": 5000015,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "EAST FLOW THRU COMP. STA. 4",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 25,
+      "Group Name - Visible to CAS and TMS Allocations": "NEEDLES",
+      "R/D": "D",
+      "TCI Grp #": null,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "THOREAU WEST TO SOCAL NEEDLES",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 25,
+      "Group Name - Visible to CAS and TMS Allocations": "NEEDLES",
+      "R/D": "R",
+      "TCI Grp #": null,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "EAST FLOW FROM SOCAL NEEDLES AREA",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 26,
+      "Group Name - Visible to CAS and TMS Allocations": "SAN JUAN LATERAL",
+      "R/D": "D",
+      "TCI Grp #": 5000017,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "SJ LAT. NORTH FROM THOREAU PT.",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 26,
+      "Group Name - Visible to CAS and TMS Allocations": "SAN JUAN LATERAL",
+      "R/D": "R",
+      "TCI Grp #": 5000017,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "SJ LAT. SOUTH THROUGH BLOOMFIELD CMPR.STA. TO THOREAU",
+      "Posted on Unsubscribed Rpt": "Y",
+      "RPT Seq No": 9
+    },
+    {
+      "Grp#": 27,
+      "Group Name - Visible to CAS and TMS Allocations": "BLOOMFIELD",
+      "R/D": "D",
+      "TCI Grp #": null,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "SJ LAT NORTH THRU BLOOMFIELD C/S",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 27,
+      "Group Name - Visible to CAS and TMS Allocations": "BLOOMFIELD",
+      "R/D": "R",
+      "TCI Grp #": null,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "SJ LAT SOUTH THRU BLOOMFIELD C/S",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 28,
+      "Group Name - Visible to CAS and TMS Allocations": "I/B LINK",
+      "R/D": "D",
+      "TCI Grp #": 5000021,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "BLOOMFIELD NORTH TO LA PLATA",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 28,
+      "Group Name - Visible to CAS and TMS Allocations": "I/B LINK",
+      "R/D": "R",
+      "TCI Grp #": 5000021,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "SJ LAT SOUTH OF LA PLATA TO BLANCO (I/B)",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 29,
+      "Group Name - Visible to CAS and TMS Allocations": "LA PLATA/IGNACIO",
+      "R/D": "D",
+      "TCI Grp #": 5000018,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "NORTH FLOW THRU LA PLATA \"A\" C/S",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 29,
+      "Group Name - Visible to CAS and TMS Allocations": "LA PLATA/IGNACIO",
+      "R/D": "R",
+      "TCI Grp #": 5000018,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "SJ LAT SOUTH THRU LA PLATA \"A\" COMP. STA TO BLANCO HUB",
+      "Posted on Unsubscribed Rpt": "Y",
+      "RPT Seq No": 8
+    },
+    {
+      "Grp#": 30,
+      "Group Name - Visible to CAS and TMS Allocations": "PECOS LATERAL",
+      "R/D": "D",
+      "TCI Grp #": 5000014,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "SOUTH THRU LONE STAR/VALERO C/S",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 30,
+      "Group Name - Visible to CAS and TMS Allocations": "PECOS LATERAL",
+      "R/D": "R",
+      "TCI Grp #": 5000014,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "SOUTH THRU LONE STAR/VALERO C/S",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 31,
+      "Group Name - Visible to CAS and TMS Allocations": "TOPOCK LATERAL",
+      "R/D": "D",
+      "TCI Grp #": 5000016,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "THOREAU WEST ON TOPOCK LAT.",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 31,
+      "Group Name - Visible to CAS and TMS Allocations": "TOPOCK LATERAL",
+      "R/D": "R",
+      "TCI Grp #": 5000016,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "THOREAU WEST ON TOPOCK LAT.",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 32,
+      "Group Name - Visible to CAS and TMS Allocations": "PNR POINTS",
+      "R/D": "D",
+      "TCI Grp #": 5000023,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "PNR POINTS",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 32,
+      "Group Name - Visible to CAS and TMS Allocations": "PNR POINTS",
+      "R/D": "R",
+      "TCI Grp #": 5000023,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "PNR POINTS",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 33,
+      "Group Name - Visible to CAS and TMS Allocations": "CRAWFORD LATERAL",
+      "R/D": "D",
+      "TCI Grp #": 5000022,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "CRAWFORD LATERAL",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 33,
+      "Group Name - Visible to CAS and TMS Allocations": "CRAWFORD LATERAL",
+      "R/D": "R",
+      "TCI Grp #": 5000022,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "CRAWFORD LATERAL",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    },
+    {
+      "Grp#": 44,
+      "Group Name - Visible to CAS and TMS Allocations": "WT-1 CS UNITS",
+      "R/D": "R",
+      "TCI Grp #": null,
+      "Secondary Group Name - Visible on Unsubscribed Capacity Report": "WT-1 CS UNITS",
+      "Posted on Unsubscribed Rpt": null,
+      "RPT Seq No": null
+    }
+  ]
+}

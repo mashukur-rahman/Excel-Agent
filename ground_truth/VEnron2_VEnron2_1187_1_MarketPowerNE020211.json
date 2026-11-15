@@ -1,0 +1,100 @@
+{
+    "Sheet1": [
+        {
+            "col_0": 1,
+            "Year": 2003,
+            "Capacity ($/Mw)": 1.5,
+            "Energy ($/Mwhr)": 32,
+            "Ancilary Service": 500000,
+            "Comments": "Flat fee from ISO no market yet developed"
+        },
+        {
+            "col_0": 2,
+            "Year": 2004,
+            "Capacity ($/Mw)": 1.45,
+            "Energy ($/Mwhr)": 30,
+            "Ancilary Service": 500000,
+            "Comments": null
+        },
+        {
+            "col_0": 3,
+            "Year": 2005,
+            "Capacity ($/Mw)": 1.5,
+            "Energy ($/Mwhr)": 31,
+            "Ancilary Service": 500000,
+            "Comments": null
+        },
+        {
+            "col_0": 4,
+            "Year": 2006,
+            "Capacity ($/Mw)": 1.6,
+            "Energy ($/Mwhr)": 32,
+            "Ancilary Service": 500000,
+            "Comments": null
+        },
+        {
+            "col_0": 5,
+            "Year": 2007,
+            "Capacity ($/Mw)": 1.65,
+            "Energy ($/Mwhr)": 33,
+            "Ancilary Service": 507500,
+            "Comments": "Market developed"
+        },
+        {
+            "col_0": 6,
+            "Year": 2008,
+            "Capacity ($/Mw)": 1.65,
+            "Energy ($/Mwhr)": 35,
+            "Ancilary Service": 507500,
+            "Comments": null
+        },
+        {
+            "col_0": 7,
+            "Year": 2009,
+            "Capacity ($/Mw)": 1.7,
+            "Energy ($/Mwhr)": 36,
+            "Ancilary Service": 507500,
+            "Comments": null
+        },
+        {
+            "col_0": 8,
+            "Year": 2010,
+            "Capacity ($/Mw)": 1.8,
+            "Energy ($/Mwhr)": 37,
+            "Ancilary Service": 507500,
+            "Comments": null
+        },
+        {
+            "col_0": 9,
+            "Year": 2011,
+            "Capacity ($/Mw)": 1.9,
+            "Energy ($/Mwhr)": 38,
+            "Ancilary Service": 507500,
+            "Comments": null
+        },
+        {
+            "col_0": 10,
+            "Year": 2012,
+            "Capacity ($/Mw)": 2,
+            "Energy ($/Mwhr)": 39,
+            "Ancilary Service": 507500,
+            "Comments": null
+        },
+        {
+            "col_0": 11,
+            "Year": 2013,
+            "Capacity ($/Mw)": 2.1,
+            "Energy ($/Mwhr)": 40,
+            "Ancilary Service": 507500,
+            "Comments": null
+        },
+        {
+            "col_0": "Escalation after 2013",
+            "Year": 0.02,
+            "Capacity ($/Mw)": 0.03,
+            "Energy ($/Mwhr)": 0.015,
+            "Ancilary Service": null,
+            "Comments": null
+        }
+    ]
+}

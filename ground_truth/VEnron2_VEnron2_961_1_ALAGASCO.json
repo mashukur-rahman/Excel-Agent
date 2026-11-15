@@ -1,0 +1,104 @@
+{
+    "Sheet1": [
+        {
+            "K#": 96029227,
+            "K Type (Global)": "Master Sale Firm & Spot",
+            "K Title": "Natural Gas Sales Term Agreement",
+            "K Date": "1990-12-01",
+            "Term Start": "1990-12-01",
+            "Term End": "2000-11-30",
+            "MDQ": "20,000/Day",
+            "MISC": "Demand Fee ($180,000.00/yr escalated 5% each yr after 12/1/91)",
+            "Status": "Pending termination per CP notice (Suspended to prevent future deals from attaching)"
+        },
+        {
+            "K#": 96029226,
+            "K Type (Global)": "Master Sale Firm & Spot",
+            "K Title": "Natural Gas Sales Term Agreement",
+            "K Date": "1992-11-01",
+            "Term Start": "1992-11-01",
+            "Term End": "2002-10-31",
+            "MDQ": "10,000/Day",
+            "MISC": "Demand Fee ($15,250.00/month escalated 5% each yr after 11/1/93)",
+            "Status": "Active (Suspended to prevent future deals from attaching)"
+        },
+        {
+            "K#": 96029224,
+            "K Type (Global)": "Master Sale Firm & Spot",
+            "K Title": "Natural Gas Sales Term Agreement",
+            "K Date": "1991-11-01",
+            "Term Start": "1991-11-01",
+            "Term End": "2001-10-31",
+            "MDQ": "5,216/Day",
+            "MISC": "Demand Fee ($58,460.00/yr escalated 5% each yr after 11/1/92)",
+            "Status": "Active (Suspended to prevent future deals from attaching)"
+        },
+        {
+            "K#": 96029223,
+            "K Type (Global)": "Master Sale Firm & Spot",
+            "K Title": "Natural Gas Sales Term Agreement",
+            "K Date": "1991-01-01",
+            "Term Start": "1991-01-01",
+            "Term End": "2000-12-31",
+            "MDQ": "20,000/Day",
+            "MISC": "Demand Fee ($360,000.00/yr escalated 5% each yr after 1/1/92)",
+            "Status": "Pending termination per CP notice (Suspended to prevent future deals from attaching)"
+        }
+    ],
+    "OUTSTANDING DEALS": [
+        {
+            "Deal #": 242653,
+            "Transaction Term": "8/1/00 - 3/31/01",
+            "Daily Volume": "10,000/Day (8/1/00 - 10/31/00)",
+            "Demand Fee": "No Demand Fees noted on deal",
+            "Misc Notes": null,
+            "K linked to in Sitara": 96029223,
+            "Correct K": null
+        },
+        {
+            "Deal #": null,
+            "Transaction Term": null,
+            "Daily Volume": "15,000/Day (11/1/00 - 3/31/01)",
+            "Demand Fee": null,
+            "Misc Notes": null,
+            "K linked to in Sitara": null,
+            "Correct K": null
+        },
+        {
+            "Deal #": 250042,
+            "Transaction Term": "5/1/00 - 12/31/00",
+            "Daily Volume": "24,471/Day",
+            "Demand Fee": "Demand Fee",
+            "Misc Notes": "Noted as a CES deal",
+            "K linked to in Sitara": 96029223,
+            "Correct K": "96029223 (?) - - - If so, Volume constraint issue"
+        },
+        {
+            "Deal #": 250050,
+            "Transaction Term": "5/1/00 - 11/30/00",
+            "Daily Volume": "10,000/Day",
+            "Demand Fee": "Demand Fee",
+            "Misc Notes": "Noted as a CES deal",
+            "K linked to in Sitara": 96029223,
+            "Correct K": "96029227 (?)"
+        },
+        {
+            "Deal #": 250196,
+            "Transaction Term": "5/1/00 - 10/31/01",
+            "Daily Volume": "10,000/Day",
+            "Demand Fee": "Demand Fee",
+            "Misc Notes": "Noted as a CES deal",
+            "K linked to in Sitara": 96029223,
+            "Correct K": "96029224 (?)  - - - If so, Volume constraint issue"
+        },
+        {
+            "Deal #": 271301,
+            "Transaction Term": "6/01/00 - 3/31/00",
+            "Daily Volume": "10,000/Day",
+            "Demand Fee": "No Demand Fees noted on deal",
+            "Misc Notes": null,
+            "K linked to in Sitara": 96029226,
+            "Correct K": null
+        }
+    ]
+}

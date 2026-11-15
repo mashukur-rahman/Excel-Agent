@@ -1,0 +1,60 @@
+{
+  "Sheet1": [
+    {
+      "Month": "Jan",
+      "# Deals": 152,
+      "# MWhs": 309625,
+      "Notional Value": 42479645,
+      "Avg Price": 137.1971,
+      "Pool Price": 131.22
+    },
+    {
+      "Month": "Feb",
+      "# Deals": 119,
+      "# MWhs": 661230,
+      "Notional Value": 74501565,
+      "Avg Price": 112.6706,
+      "Pool Price": 116.75
+    },
+    {
+      "Month": "Mar",
+      "# Deals": 57,
+      "# MWhs": 826828,
+      "Notional Value": 86788942,
+      "Avg Price": 104.9661,
+      "Pool Price": 97.23
+    },
+    {
+      "Month": "Apr",
+      "# Deals": 213,
+      "# MWhs": 1192040,
+      "Notional Value": 126847065,
+      "Avg Price": 106.4118,
+      "Pool Price": 114.82
+    },
+    {
+      "Month": "May",
+      "# Deals": 204,
+      "# MWhs": 1054240,
+      "Notional Value": 95564140,
+      "Avg Price": 90.64742,
+      "Pool Price": 88.34
+    },
+    {
+      "Month": "Jun",
+      "# Deals": 269,
+      "# MWhs": 1593375,
+      "Notional Value": 100250056,
+      "Avg Price": 62.9168,
+      "Pool Price": 63.59
+    },
+    {
+      "Month": "Jul",
+      "# Deals": 320,
+      "# MWhs": 1238995,
+      "Notional Value": 61249623,
+      "Avg Price": 49.43492,
+      "Pool Price": 53.47
+    }
+  ]
+}

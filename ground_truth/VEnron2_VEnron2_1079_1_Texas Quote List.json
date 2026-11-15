@@ -1,0 +1,81 @@
+{
+  "Quotes": [
+    {
+      "Region": "TEXAS",
+      "Curve Type": "BASIS",
+      "Curve Code": "IF-AGUA DULCE",
+      "Quotes > Have": null,
+      "Quotes > Need": null
+    },
+    {
+      "Region": "TEXAS",
+      "Curve Type": "BASIS",
+      "Curve Code": "IF-A-S EAST OFF",
+      "Quotes > Have": null,
+      "Quotes > Need": null
+    },
+    {
+      "Region": "TEXAS",
+      "Curve Type": "BASIS",
+      "Curve Code": "IF-CARTHAGE",
+      "Quotes > Have": null,
+      "Quotes > Need": null
+    },
+    {
+      "Region": "TEXAS",
+      "Curve Type": "BASIS",
+      "Curve Code": "IF-HPL-SHPCHAN",
+      "Quotes > Have": null,
+      "Quotes > Need": null
+    },
+    {
+      "Region": "TEXAS",
+      "Curve Type": "BASIS",
+      "Curve Code": "IF-KATY-TAIL",
+      "Quotes > Have": null,
+      "Quotes > Need": null
+    },
+    {
+      "Region": "TEXAS",
+      "Curve Type": "BASIS",
+      "Curve Code": "IF-VALERO-TX",
+      "Quotes > Have": null,
+      "Quotes > Need": null
+    },
+    {
+      "Region": "TEXAS",
+      "Curve Type": "BASIS",
+      "Curve Code": "KATY_TX-GD",
+      "Quotes > Have": null,
+      "Quotes > Need": null
+    },
+    {
+      "Region": "TEXAS",
+      "Curve Type": "BASIS",
+      "Curve Code": "T-STX-VAL-AVG",
+      "Quotes > Have": null,
+      "Quotes > Need": null
+    },
+    {
+      "Region": "TEXAS",
+      "Curve Type": "INDEX",
+      "Curve Code": "IF-HPL/SHPCHAN",
+      "Quotes > Have": null,
+      "Quotes > Need": null
+    },
+    {
+      "Region": "TEXAS",
+      "Curve Type": "INDEX",
+      "Curve Code": "IF-KATY/TAIL",
+      "Quotes > Have": null,
+      "Quotes > Need": null
+    },
+    {
+      "Region": "TEXAS",
+      "Curve Type": "INDEX",
+      "Curve Code": "IF-KATY/WOFLEX",
+      "Quotes > Have": null,
+      "Quotes > Need": null
+    }
+  ]
+}

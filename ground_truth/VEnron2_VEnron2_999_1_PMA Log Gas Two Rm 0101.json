@@ -1,0 +1,229 @@
+{
+    "As of January 2001": [
+        {
+            "Resp": "Errol McLaughlin",
+            "Bookcode": "FPL Hedge (G&)",
+            "Month": 2000,
+            "Code": "RM",
+            "Type": "E",
+            "Description": "One Liquidation came through for Aug NT4811; Not in DPR",
+            "Risk": -159803
+        },
+        {
+            "Resp": "Errol McLaughlin",
+            "Bookcode": "FPL Hedge (G&)",
+            "Month": 2000,
+            "Code": "RM",
+            "Type": "E",
+            "Description": "Access Differences",
+            "Risk": 1099.77
+        },
+        {
+            "Resp": "Errol McLaughlin",
+            "Bookcode": "FPL Hedge (G&)",
+            "Month": 2000,
+            "Code": "RM",
+            "Type": "E",
+            "Description": "MTM Variance",
+            "Risk": 117313
+        },
+        {
+            "Resp": null,
+            "Bookcode": null,
+            "Month": null,
+            "Code": null,
+            "Type": null,
+            "Description": null,
+            "Risk": -41390.23
+        },
+        {
+            "Resp": "Errol McLaughlin",
+            "Bookcode": "NG Canadian (W*)",
+            "Month": 2000,
+            "Code": "RM",
+            "Type": "E",
+            "Description": "Value of deals changed per Canada. NH6815.3, NH6815.4, NH6815.5, Q19197.6, Q19198.6",
+            "Risk": 5040.96
+        },
+        {
+            "Resp": null,
+            "Bookcode": null,
+            "Month": null,
+            "Code": null,
+            "Type": null,
+            "Description": null,
+            "Risk": 5040.96
+        },
+        {
+            "Resp": "Cheryl Dawes",
+            "Bookcode": "FT Canada - P7",
+            "Month": "Jan",
+            "Code": "RM",
+            "Type": "E",
+            "Description": "Rounding",
+            "Risk": 1098
+        },
+        {
+            "Resp": null,
+            "Bookcode": null,
+            "Month": null,
+            "Code": null,
+            "Type": null,
+            "Description": null,
+            "Risk": 1098
+        },
+        {
+            "Resp": "Errol McLaughlin",
+            "Bookcode": "FT Enron Online (AA)",
+            "Month": "Jan",
+            "Code": "RM",
+            "Type": "O",
+            "Description": "Rounding",
+            "Risk": -149
+        },
+        {
+            "Resp": "Errol McLaughlin",
+            "Bookcode": "FT Enron Online (AA)",
+            "Month": 2000,
+            "Code": "RM",
+            "Type": "O",
+            "Description": "Gas Daily Variances",
+            "Risk": 2095
+        },
+        {
+            "Resp": null,
+            "Bookcode": null,
+            "Month": null,
+            "Code": null,
+            "Type": null,
+            "Description": null,
+            "Risk": 1946
+        },
+        {
+            "Resp": "Errol McLaughlin",
+            "Bookcode": "JS-Executive Spec  (GY)",
+            "Month": 2000,
+            "Code": "RM",
+            "Type": "E",
+            "Description": "DPR adj taken twice",
+            "Risk": -1564
+        },
+        {
+            "Resp": "Errol McLaughlin",
+            "Bookcode": "JS-Executive Spec  (GY)",
+            "Month": 2000,
+            "Code": "RM",
+            "Type": "E",
+            "Description": "DPR adj taken twice",
+            "Risk": 112148
+        },
+        {
+            "Resp": null,
+            "Bookcode": null,
+            "Month": null,
+            "Code": null,
+            "Type": null,
+            "Description": null,
+            "Risk": 110584
+        },
+        {
+            "Resp": "Kori Loibl",
+            "Bookcode": "NG Gas Hedge (QN, W( )",
+            "Month": "Jan",
+            "Code": "RM",
+            "Type": "E",
+            "Description": "Rounding",
+            "Risk": 1909
+        },
+        {
+            "Resp": "Kori Loibl",
+            "Bookcode": "NG Gas Hedge (QN, W( )",
+            "Month": "Jan",
+            "Code": "RM",
+            "Type": "E",
+            "Description": "Gas Daily Roll Error, Should not have been a liquidation value for Jan 01.",
+            "Risk": -1888674.51
+        },
+        {
+            "Resp": null,
+            "Bookcode": null,
+            "Month": null,
+            "Code": null,
+            "Type": null,
+            "Description": null,
+            "Risk": -1886765.51
+        },
+        {
+            "Resp": "Errol McLaughlin",
+            "Bookcode": "NG PRICE ( PG )",
+            "Month": 2000,
+            "Code": "RM",
+            "Type": "E",
+            "Description": "NQ6582.1 not in DPR, August 2000 deal.",
+            "Risk": -2370000
+        },
+        {
+            "Resp": "Errol McLaughlin",
+            "Bookcode": "NG PRICE ( PG )",
+            "Month": "Jan",
+            "Code": "RM",
+            "Type": "E",
+            "Description": "Broker Fees",
+            "Risk": -222872
+        },
+        {
+            "Resp": "Errol McLaughlin",
+            "Bookcode": "NG PRICE ( PG )",
+            "Month": "Jan",
+            "Code": "RM",
+            "Type": "E",
+            "Description": "Tudor BVI Global Deals not in DPR(QB2444,QB6318,QC2198,QC9875)",
+            "Risk": 1177500.1
+        },
+        {
+            "Resp": "Errol McLaughlin",
+            "Bookcode": "NG PRICE ( PG )",
+            "Month": "Jan",
+            "Code": "RM",
+            "Type": "E",
+            "Description": "Rounding",
+            "Risk": -365
+        },
+        {
+            "Resp": null,
+            "Bookcode": null,
+            "Month": null,
+            "Code": null,
+            "Type": null,
+            "Description": null,
+            "Risk": -1415736.9
+        },
+        {
+            "Resp": "Susan Scott",
+            "Bookcode": "Options (GN)",
+            "Month": 2000,
+            "Code": "RM",
+            "Type": "E",
+            "Description": "Post ID 994810 Variance from DPR, Remaining balance.",
+            "Risk": -1171796
+        },
+        {
+            "Resp": "Susan Scott",
+            "Bookcode": "Options (GN)",
+            "Month": "Jan",
+            "Code": "RM",
+            "Type": "E",
+            "Description": "Rounding",
+            "Risk": 81.29
+        },
+        {
+            "Resp": "Susan Scott",
+            "Bookcode": "Options (GN)",
+            "Month": "Jan",
+            "Code": "RM",
+            "Type": "E",
+            "Description": "Broker Fees 0101",
+            "Risk": -15388
+        }
+    ]
+}
