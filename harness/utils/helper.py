@@ -18,6 +18,26 @@ def dict2dataframe(data):
     
     return true_tables
 
+def clean_df(df: pd.DataFrame) -> pd.DataFrame:
+    """Bulletproof cleaning function that converts all forms of None, NaN,
+
+    and blank values into a uniform empty string '' before comparison.
+    """
+    df_cleaned = df.copy()
+
+    for col in df_cleaned.columns:
+        df_cleaned[col] = df_cleaned[col].apply(
+            lambda x: (
+                ""
+                if x is None
+                or pd.isna(x)
+                or str(x).strip().lower() in ["nan", "none", "nat", ""]
+                else str(x).strip()
+            )
+        )
+
+    return df_cleaned.astype(str)
+
 
 def matching_dataframe(gt_dfs, llm_dfs):
     table_mappings = {}

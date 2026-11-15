@@ -3,9 +3,12 @@ from pathlib import Path
 import pandas as pd
 import numpy as np
 
+from openpyxl.utils import range_boundaries
+
 from harness.utils.groundTruth import GroundTruth
-from harness.utils.helper import dict2dataframe, matching_dataframe
+from harness.utils.helper import dict2dataframe, matching_dataframe, clean_df
 from harness.utils.saveData import Save2File
+
 
 
 
@@ -14,39 +17,110 @@ class EvalutaionMetric():
     def __init__(self):
         pass
 
-    def _counts_to_tp_fp_fn(self, actual_count: int, predicted_count: int) -> tuple[int, int, int]:
-        """
-        For pure count comparisons (no identity per item), e.g.:
-        - actual_count = 3 tables, predicted_count = 5 tables
-        - actual_count = 20 rows,  predicted_count = 18 rows
+    def normalize_ranges(self,val):
+        """Ensures inputs are safely converted to a list, handling None or strings."""
+        if val is None:
+            return []
+        if isinstance(val, str):
+            return [val]
+        return list(val)
 
-        TP = the overlap — how many of the predicted count are "accounted for"
-        FP = predicted more than actual (hallucinated/over-detected)
-        FN = actual more than predicted (missed/under-detected)
-        TN has no meaning here — leave at 0.
-        """
-        print('Calculating confusion matrix')
-        self.tp = min(actual_count, predicted_count)
-        self.fp = max(0, predicted_count - actual_count)
-        self.fn = max(0, actual_count - predicted_count)
-        self.tn = 0 # requires to calculate accuracy,
-        #return tp, fp, fn
 
-    def _from_sets_tp_fp(self, actual: set, predicted: set) :
-        """
-        Use for unordered label comparisons: column names, global headers, etc.
-        Normalize casing/whitespace BEFORE passing in, e.g.:
-            {c.strip().lower() for c in columns}
-        """
-        actual, predicted = set(actual), set(predicted)
-        self.tp = len(actual & predicted)
-        self.fp = len(predicted - actual)   
-        self.fn = len(actual - predicted)   
+    def calculate_eob(self, gt_range: str, pred_range: str) -> int:
+        """Calculates the Error-of-Boundary (EoB) between two table ranges."""
+        gt_col_min, gt_row_min, gt_col_max, gt_row_max = range_boundaries(gt_range)
+        pred_col_min, pred_row_min, pred_col_max, pred_row_max = range_boundaries(pred_range)
+
+        return max(
+            abs(pred_row_min - gt_row_min),
+            abs(pred_row_max - gt_row_max),
+            abs(pred_col_min - gt_col_min),
+            abs(pred_col_max - gt_col_max),
+        )
+
+
+    def evaluate_sheet(self, gt_list, pred_list, threshold=2):
+        """Evaluates matches between multiple GT tables and Predicted tables on a single sheet."""
+        gt_list = self.normalize_ranges(gt_list)
+        pred_list = self.normalize_ranges(pred_list)
+
+        tp, fp, fn = 0, 0, 0
+
+        if not gt_list and not pred_list:
+            return tp, fp, fn, True  # Perfect match on an empty sheet
+        if not pred_list:
+            return 0, 0, len(gt_list), False
+        if not gt_list:
+            return 0, len(pred_list), 0, False
+
+        pairs = []
+        for i, gt in enumerate(gt_list):
+            for j, pred in enumerate(pred_list):
+                eob = self.calculate_eob(gt, pred)
+                pairs.append((eob, i, j))
+
+        pairs.sort(key=lambda x: x[0])
+
+        matched_gt = set()
+        matched_pred = set()
+
+        for eob, gt_idx, pred_idx in pairs:
+            if gt_idx in matched_gt or pred_idx in matched_pred:
+                continue
+            if eob <= threshold:
+                tp += 1
+                matched_gt.add(gt_idx)
+                matched_pred.add(pred_idx)
+
+        fn = len(gt_list) - len(matched_gt)
+        fp = len(pred_list) - len(matched_pred)
+
+        # Sheet is perfectly accurate if all tables matched with 0 errors and no FPs/FNs
+        is_exact_sheet_match = (fn == 0) and (fp == 0) and (tp == len(gt_list))
+
+        return tp, fp, fn, is_exact_sheet_match
+
+
+    def evaluate_regions(self,table_pairs, threshold=2):
+        """Aggregates metrics and computes Sheet-Level Accuracy across the dataset."""
+        total_tp = 0
+        total_fp = 0
+        total_fn = 0
+        perfect_sheets = 0
+        total_sheets = len(table_pairs)
+
+        for gt_ranges, pred_ranges in table_pairs:
+            tp, fp, fn, is_perfect = self.evaluate_sheet(gt_ranges, pred_ranges, threshold)
+            total_tp += tp
+            total_fp += fp
+            total_fn += fn
+            if is_perfect:
+                perfect_sheets += 1
+
+        # Global Detection Metrics
+        precision = (total_tp / (total_tp + total_fp) if (total_tp + total_fp) > 0 else 0.0)
+        recall = total_tp / (total_tp + total_fn) if (total_tp + total_fn) > 0 else 0.0
+        f1 = (
+            (2 * precision * recall) / (precision + recall)
+            if (precision + recall) > 0
+            else 0.0
+        )
+
+        # Sheet-Level Exact Match Accuracy
+        sheet_accuracy = perfect_sheets / total_sheets if total_sheets > 0 else 0.0
+
+        return round(precision, 4), round(recall, 4),round(f1, 4),  round(sheet_accuracy, 4), total_sheets, perfect_sheets
+
+
+ 
 
     def evaluate_response_tables(self,df_gt: pd.DataFrame, df_llm: pd.DataFrame) -> dict:
+
         df_gt = df_gt.copy()
         df_llm = df_llm.copy()
-
+        
+        df_gt = clean_df(df_gt)
+        df_llm = clean_df(df_llm)
         # 1. Normalize column names (strip whitespace and lowercase for comparison)
         gt_cols_normalized = [str(c).strip().lower() for c in df_gt.columns]
         llm_cols_normalized = [str(c).strip().lower() for c in df_llm.columns]
@@ -124,33 +198,13 @@ class EvalutaionMetric():
         }
     
 
-    def __call__(self, predicted, actual):
-        self._counts_to_tp_fp_fn(actual, predicted)
-        p = self.precision()
-        r = self.recall()
-        f1 = self.f1score()
-        acc = self.accuracy()
-
-        return p, r, f1, acc
-
-
+    def __call__(self, pairs): # First one Ground Truth, Second One is predicted
         
+        p, r, f1, acc, tt, cpt  =self.evaluate_regions(pairs) #optional paramets threshold is set to by default 2, 0 for more accurate 
+        return p, r, f1, acc, tt, cpt
 
-    def precision(self) -> float:
-        denom = self.tp + self.fp
-        return self.tp / denom if denom else 0.0
 
-    def recall(self) -> float:
-        denom = self.tp + self.fn
-        return self.tp / denom if denom else 0.0
-
-    def f1score(self) -> float:
-        p, r = self.precision(), self.recall()
-        return 2 * p * r / (p + r) if (p + r) else 0.0
-
-    def accuracy(self) -> float:
-        denom = self.tp + self.fp + self.fn + self.tn
-        return (self.tp + self.tn) / denom if denom else 0.0
+    
 
 
 
@@ -158,11 +212,12 @@ class TableResultAdapter(GroundTruth):
 
     # Per file
 
-    def __init__(self, file_name, model_response, model_history = None, prefix =  None):
-        print('Evaluating Response')
+    def __init__(self, file_name, model_response, table_regions, model_history = None, prefix =  None):
+        #print('Evaluating Response')
         super().__init__(file_name)
         #self.file_name = file_name
-        self.response = model_response  
+        self.response = model_response 
+        self.detected_table_regions  = table_regions
         self.model_history = model_history 
         self.metric = EvalutaionMetric()  
         self.save =  Save2File()
@@ -180,18 +235,23 @@ class TableResultAdapter(GroundTruth):
 
     def tableDetectionPerformance(self):  
         '''Number of tables detected'''
-        detected_table = len(self.response)
-        actual_table = self.number_of_tables()
-        p, r, f1, acc = self.metric(detected_table, actual_table)
+        #detected_table = len(self.response) self.detected_table_regions
+        actual_table_regions = self.ground_truth_of_table_regions()
+        combined = [(actual_table_regions, self.detected_table_regions)]
+        #print(combined)
+        p, r, f1, acc, tt, cpt = self.metric(combined)
+
         self.tabledetection = {
-            'Actual Tables' : actual_table,
-            'Identified Tables' : detected_table,
+            'TrueRegions' : actual_table_regions,
+            'PredictedRegions' : self.detected_table_regions,
             'Precision':p,
             'Recall' : r,
             'F1Score' : f1,
-            'Accuracy' : acc
+            'Sheet Accuracy' : acc,
+            'True Tables': tt,
+            'Correctly Identified Table': cpt
         }
-        print(self.tabledetection)
+        #print(self.tabledetection)
 
         
 
@@ -214,7 +274,7 @@ class TableResultAdapter(GroundTruth):
             'Output Token' : total_out,
             'Total' : total_in + total_out
         }
-        print(self.token_cost)
+        #print(self.token_cost)
 
 
 
@@ -228,7 +288,7 @@ class TableResultAdapter(GroundTruth):
             return {'status': 'NO JSON RESULT',}
         llm_dfs = dict2dataframe(self.response)
         pairs = matching_dataframe(gt_dfs, llm_dfs)
-        print(pairs)
+        #print(pairs)
         self.json_results = {}
         total_gt_rows_all = 0
         total_llm_rows_all = 0
@@ -285,7 +345,7 @@ class TableResultAdapter(GroundTruth):
                 "total_gt_cells": total_gt_cells_all,
                 "total_cell_mismatches": total_cell_mismatches_all,
             }
-        print(self.json_results)
+        #print(self.json_results)
 
     # def columnNameIdentificationPerformance(self):
     #     ''' number of accuratly return column name'''
