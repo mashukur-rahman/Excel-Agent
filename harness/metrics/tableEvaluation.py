@@ -63,7 +63,7 @@ class EvalutaionMetric():
 
         matched_gt = set()
         matched_pred = set()
-
+        #print(pairs)
         for eob, gt_idx, pred_idx in pairs:
             if gt_idx in matched_gt or pred_idx in matched_pred:
                 continue
@@ -71,7 +71,6 @@ class EvalutaionMetric():
                 tp += 1
                 matched_gt.add(gt_idx)
                 matched_pred.add(pred_idx)
-
         fn = len(gt_list) - len(matched_gt)
         fp = len(pred_list) - len(matched_pred)
 
@@ -87,9 +86,11 @@ class EvalutaionMetric():
         total_fp = 0
         total_fn = 0
         perfect_sheets = 0
-        total_sheets = len(table_pairs)
+        total_sheets = sum([len(first_list) for first_list, second_list in table_pairs])
+ 
 
         for gt_ranges, pred_ranges in table_pairs:
+            #print(gt_ranges, pred_ranges)
             tp, fp, fn, is_perfect = self.evaluate_sheet(gt_ranges, pred_ranges, threshold)
             total_tp += tp
             total_fp += fp
@@ -118,7 +119,7 @@ class EvalutaionMetric():
 
         df_gt = df_gt.copy()
         df_llm = df_llm.copy()
-        
+
         df_gt = clean_df(df_gt)
         df_llm = clean_df(df_llm)
         # 1. Normalize column names (strip whitespace and lowercase for comparison)
