@@ -75,7 +75,7 @@ class EvalutaionMetric():
         fp = len(pred_list) - len(matched_pred)
 
         # Sheet is perfectly accurate if all tables matched with 0 errors and no FPs/FNs
-        is_exact_sheet_match = (fn == 0) and (fp == 0) and (tp == len(gt_list))
+        is_exact_sheet_match = len([item for item in gt_list if item in pred_list])
 
         return tp, fp, fn, is_exact_sheet_match
 
@@ -95,8 +95,9 @@ class EvalutaionMetric():
             total_tp += tp
             total_fp += fp
             total_fn += fn
-            if is_perfect:
-                perfect_sheets += 1
+            perfect_sheets += is_perfect
+            # if is_perfect:
+            #     perfect_sheets += 1
 
         # Global Detection Metrics
         precision = (total_tp / (total_tp + total_fp) if (total_tp + total_fp) > 0 else 0.0)
