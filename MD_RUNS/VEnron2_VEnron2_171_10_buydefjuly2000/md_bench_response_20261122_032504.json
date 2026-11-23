@@ -1,0 +1,52 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:I56",
+            "A61:J114"
+        ],
+        "PredictedRegions": [
+            "A3:I55",
+            "A61:J113"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 2,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 10392,
+        "Output Token": 20059,
+        "Total": 30451
+    },
+    "Data Integrity": {
+        "July 2000_July 2000 Buyback and Deficiency Deals": {
+            "status": "SUCCESS",
+            "data_integrity_score": 69.72,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 51,
+            "total_llm_rows": 51,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 139
+        },
+        "July 2001_July 2001 Buyback and Deficiency Deals": {
+            "status": "SUCCESS",
+            "data_integrity_score": 99.56,
+            "row_match_percentage": 96.08,
+            "total_gt_rows": 51,
+            "total_llm_rows": 51,
+            "matching_rows_count": 49,
+            "cell_mismatches_count": 2
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 84.64,
+            "overall_row_match_percentage": 48.04,
+            "total_gt_rows": 102,
+            "total_llm_rows": 102,
+            "total_matching_rows": 49,
+            "total_gt_cells": 918,
+            "total_cell_mismatches": 141
+        }
+    }
+}

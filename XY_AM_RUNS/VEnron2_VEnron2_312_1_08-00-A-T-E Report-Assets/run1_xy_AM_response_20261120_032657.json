@@ -1,0 +1,42 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:K34"
+        ],
+        "PredictedRegions": [
+            "A4:K22",
+            "A4:K34"
+        ],
+        "Precision": 0.5,
+        "Recall": 1.0,
+        "F1Score": 0.6667,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 15375,
+        "Output Token": 1118,
+        "Total": 16493
+    },
+    "Data Integrity": {
+        "GLOBAL ASSETS CONTRACTS - Assignments / Expirations / Terminations_GLOBAL ASSETS CONTRACTS - Assignments / Expirations": {
+            "status": "SUCCESS",
+            "data_integrity_score": 60.71,
+            "row_match_percentage": 60.71,
+            "total_gt_rows": 28,
+            "total_llm_rows": 17,
+            "matching_rows_count": 17,
+            "cell_mismatches_count": 121
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 60.71,
+            "overall_row_match_percentage": 60.71,
+            "total_gt_rows": 28,
+            "total_llm_rows": 17,
+            "total_matching_rows": 17,
+            "total_gt_cells": 308,
+            "total_cell_mismatches": 121
+        }
+    }
+}

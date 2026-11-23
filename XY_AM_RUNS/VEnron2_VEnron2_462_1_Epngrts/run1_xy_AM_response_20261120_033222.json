@@ -1,0 +1,45 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A7:F29"
+        ],
+        "PredictedRegions": [
+            "A7:F17",
+            "A19:F23",
+            "A1:F25",
+            "A1:F27",
+            "A1:F29"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 15294,
+        "Output Token": 1752,
+        "Total": 17046
+    },
+    "Data Integrity": {
+        "El Paso Natural Gas Rates_Fixed and Variable Rates San Juan": {
+            "status": "SUCCESS",
+            "data_integrity_score": 19.05,
+            "row_match_percentage": 26.67,
+            "total_gt_rows": 15,
+            "total_llm_rows": 9,
+            "matching_rows_count": 4,
+            "cell_mismatches_count": 55
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 47.62,
+            "overall_row_match_percentage": 26.67,
+            "total_gt_rows": 15,
+            "total_llm_rows": 9,
+            "total_matching_rows": 4,
+            "total_gt_cells": 105,
+            "total_cell_mismatches": 55
+        }
+    }
+}

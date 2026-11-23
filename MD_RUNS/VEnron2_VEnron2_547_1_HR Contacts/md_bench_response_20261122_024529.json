@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:D24"
+        ],
+        "PredictedRegions": [
+            "A3:D23"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 1368,
+        "Output Token": 2559,
+        "Total": 3927
+    },
+    "Data Integrity": {
+        "HR Contacts_HR Contacts": {
+            "status": "SUCCESS",
+            "data_integrity_score": 96.43,
+            "row_match_percentage": 85.71,
+            "total_gt_rows": 21,
+            "total_llm_rows": 21,
+            "matching_rows_count": 18,
+            "cell_mismatches_count": 3
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 96.43,
+            "overall_row_match_percentage": 85.71,
+            "total_gt_rows": 21,
+            "total_llm_rows": 21,
+            "total_matching_rows": 18,
+            "total_gt_cells": 84,
+            "total_cell_mismatches": 3
+        }
+    }
+}

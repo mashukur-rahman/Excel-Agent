@@ -1,0 +1,54 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:H91"
+        ],
+        "PredictedRegions": [
+            "A3:H78",
+            "A81:H86",
+            "A88:B90"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 4360,
+        "Output Token": 12472,
+        "Total": 16832
+    },
+    "Data Integrity": {
+        "Active Books without Post Id's_Exceptions and Not Exceptions": {
+            "status": "SUCCESS",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 8.7,
+            "total_gt_rows": 6,
+            "total_llm_rows": 69,
+            "matching_rows_count": 6,
+            "cell_mismatches_count": 378
+        },
+        "NOT EXCEPTIONS": "No matched table has found",
+        "OPEN ISSUES FROM 10/22/01_Open Issues": {
+            "status": "SUCCESS",
+            "data_integrity_score": 66.67,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 2,
+            "total_llm_rows": 2,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 2
+        },
+        "PENDING ISSUES FROM CREDIT LIST  10/22/01": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 8.45,
+            "total_gt_rows": 8,
+            "total_llm_rows": 71,
+            "total_matching_rows": 6,
+            "total_gt_cells": 60,
+            "total_cell_mismatches": 380
+        }
+    }
+}

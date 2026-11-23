@@ -1,0 +1,42 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:F18"
+        ],
+        "PredictedRegions": [
+            "A2:C18",
+            "A2:F18"
+        ],
+        "Precision": 0.5,
+        "Recall": 1.0,
+        "F1Score": 0.6667,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 14357,
+        "Output Token": 281,
+        "Total": 14638
+    },
+    "Data Integrity": {
+        "Sheet1_1st Two Weeks: Q3, 2001": {
+            "status": "SUCCESS",
+            "data_integrity_score": 20.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 16,
+            "total_llm_rows": 16,
+            "matching_rows_count": 16,
+            "cell_mismatches_count": 0
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 100.0,
+            "overall_row_match_percentage": 100.0,
+            "total_gt_rows": 16,
+            "total_llm_rows": 16,
+            "total_matching_rows": 16,
+            "total_gt_cells": 80,
+            "total_cell_mismatches": 0
+        }
+    }
+}

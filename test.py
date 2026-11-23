@@ -113,6 +113,7 @@ if not is_directory:
         response = running_model(target_path)
         #return json.dumps(response["output"], indent=2, ensure_ascii=False)
         print(json.dumps(response["output"], indent=2, ensure_ascii=False))
+        print(response['token_usage'])
     else:
         response = running_model(target_path)
         log.info(f'Performing Evaluation for \t : {response['file_path'].name}')

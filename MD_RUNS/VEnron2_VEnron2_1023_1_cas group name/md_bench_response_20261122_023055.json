@@ -1,0 +1,56 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:G100"
+        ],
+        "PredictedRegions": [
+            "A1:G99"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 4039,
+        "Output Token": 8212,
+        "Total": 12251
+    },
+    "Data Integrity": {
+        "cas group name_CAS Group Data": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "grp#",
+                "group name - visible to cas and tms allocations",
+                "r/d",
+                "tci grp #",
+                "secondary group name - visible on unsubscribed capacity report",
+                "posted on unsubscribed rpt",
+                "rpt seq no"
+            ],
+            "extra_columns_in_llm": [
+                "id",
+                "name",
+                "direction",
+                "code",
+                "description",
+                "flag",
+                "value"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 469,
+            "total_cell_mismatches": 469
+        }
+    }
+}

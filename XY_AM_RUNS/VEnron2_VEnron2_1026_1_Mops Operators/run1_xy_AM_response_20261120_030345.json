@@ -1,0 +1,55 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B8:J38"
+        ],
+        "PredictedRegions": [
+            "B9:J38"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 11250,
+        "Output Token": 965,
+        "Total": 12215
+    },
+    "Data Integrity": {
+        "MATAGORDA  OFFSHORE PIPELINE  SYSTEM (MOPS)_Contact List": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "poi name",
+                "poi",
+                "operator",
+                "contact name",
+                "phone",
+                "col_4"
+            ],
+            "extra_columns_in_llm": [
+                "name",
+                "col_2",
+                "col_3",
+                "company",
+                "col_5",
+                "name > col_7",
+                "phone number"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 168,
+            "total_cell_mismatches": 168
+        }
+    }
+}

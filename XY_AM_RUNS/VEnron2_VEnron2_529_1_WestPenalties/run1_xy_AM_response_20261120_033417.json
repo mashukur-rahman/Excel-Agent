@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A6:E18"
+        ],
+        "PredictedRegions": [
+            "A6:E17"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 5875,
+        "Output Token": 909,
+        "Total": 6784
+    },
+    "Data Integrity": {
+        "Non Delivery Penalties Charged by Customer West Desk_Penalty": {
+            "status": "SUCCESS",
+            "data_integrity_score": 54.55,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 11,
+            "total_llm_rows": 10,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 14
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 74.55,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 11,
+            "total_llm_rows": 10,
+            "total_matching_rows": 0,
+            "total_gt_cells": 55,
+            "total_cell_mismatches": 14
+        }
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A8:G26"
+        ],
+        "PredictedRegions": [
+            "A9:G25"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 1213,
+        "Output Token": 1376,
+        "Total": 2589
+    },
+    "Data Integrity": {
+        "Enron Global Assets and Services_2002 Plan Meeting Schedule": {
+            "status": "SUCCESS",
+            "data_integrity_score": 90.91,
+            "row_match_percentage": 63.64,
+            "total_gt_rows": 11,
+            "total_llm_rows": 11,
+            "matching_rows_count": 7,
+            "cell_mismatches_count": 4
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 90.91,
+            "overall_row_match_percentage": 63.64,
+            "total_gt_rows": 11,
+            "total_llm_rows": 11,
+            "total_matching_rows": 7,
+            "total_gt_cells": 44,
+            "total_cell_mismatches": 4
+        }
+    }
+}

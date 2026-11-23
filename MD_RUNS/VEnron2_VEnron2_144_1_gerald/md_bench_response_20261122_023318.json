@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B7:D43"
+        ],
+        "PredictedRegions": [
+            "B5:D42"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 1388,
+        "Output Token": 2960,
+        "Total": 4348
+    },
+    "Data Integrity": {
+        "._Well Meter Data": {
+            "status": "SUCCESS",
+            "data_integrity_score": 51.32,
+            "row_match_percentage": 2.63,
+            "total_gt_rows": 38,
+            "total_llm_rows": 38,
+            "matching_rows_count": 1,
+            "cell_mismatches_count": 37
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 51.32,
+            "overall_row_match_percentage": 2.63,
+            "total_gt_rows": 38,
+            "total_llm_rows": 38,
+            "total_matching_rows": 1,
+            "total_gt_cells": 76,
+            "total_cell_mismatches": 37
+        }
+    }
+}

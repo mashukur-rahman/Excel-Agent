@@ -1,0 +1,57 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:C51"
+        ],
+        "PredictedRegions": [
+            "B1:C10",
+            "A17:C47"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 11674,
+        "Output Token": 1238,
+        "Total": 12912
+    },
+    "Data Integrity": {
+        "11/29/01 Payday_11/29/01 Payday Tax Company Gross": {
+            "status": "SUCCESS",
+            "data_integrity_score": 66.67,
+            "row_match_percentage": 66.67,
+            "total_gt_rows": 6,
+            "total_llm_rows": 4,
+            "matching_rows_count": 4,
+            "cell_mismatches_count": 4
+        },
+        "11/30/01 Payday_11/30/01 Payday Tax Company Gross": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "tax company",
+                "gross"
+            ],
+            "extra_columns_in_llm": [
+                "11/30/01 payday",
+                "col_1",
+                "amount"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 10.81,
+            "overall_row_match_percentage": 66.67,
+            "total_gt_rows": 6,
+            "total_llm_rows": 4,
+            "total_matching_rows": 4,
+            "total_gt_cells": 74,
+            "total_cell_mismatches": 66
+        }
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:K34"
+        ],
+        "PredictedRegions": [
+            "A3:K33"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 3155,
+        "Output Token": 7218,
+        "Total": 10373
+    },
+    "Data Integrity": {
+        "GLOBAL ASSETS CONTRACTS - Assignments / Expirations / Terminations_Purchase, Sale and Service Contracts": {
+            "status": "SUCCESS",
+            "data_integrity_score": 73.7,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 28,
+            "total_llm_rows": 28,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 81
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 73.7,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 28,
+            "total_llm_rows": 28,
+            "total_matching_rows": 0,
+            "total_gt_cells": 308,
+            "total_cell_mismatches": 81
+        }
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A7:J115"
+        ],
+        "PredictedRegions": [
+            "A7:J115"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 10722,
+        "Output Token": 151,
+        "Total": 10873
+    },
+    "Data Integrity": {
+        "PIP Master List_PIP Master List": {
+            "status": "SUCCESS",
+            "data_integrity_score": 85.83,
+            "row_match_percentage": 71.3,
+            "total_gt_rows": 108,
+            "total_llm_rows": 108,
+            "matching_rows_count": 77,
+            "cell_mismatches_count": 45
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 95.83,
+            "overall_row_match_percentage": 71.3,
+            "total_gt_rows": 108,
+            "total_llm_rows": 108,
+            "total_matching_rows": 77,
+            "total_gt_cells": 1080,
+            "total_cell_mismatches": 45
+        }
+    }
+}

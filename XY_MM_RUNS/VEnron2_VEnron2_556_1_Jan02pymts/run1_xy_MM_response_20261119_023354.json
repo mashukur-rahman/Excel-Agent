@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A6:F38"
+        ],
+        "PredictedRegions": [
+            "A6:F32"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 9665,
+        "Output Token": 164,
+        "Total": 9829
+    },
+    "Data Integrity": {
+        "Transwestern Pipeline January transportation Outstanding shipper invoices_Shipper Unpaid Amounts": {
+            "status": "SUCCESS",
+            "data_integrity_score": 87.93,
+            "row_match_percentage": 86.21,
+            "total_gt_rows": 29,
+            "total_llm_rows": 26,
+            "matching_rows_count": 25,
+            "cell_mismatches_count": 7
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 87.93,
+            "overall_row_match_percentage": 86.21,
+            "total_gt_rows": 29,
+            "total_llm_rows": 26,
+            "total_matching_rows": 25,
+            "total_gt_cells": 58,
+            "total_cell_mismatches": 7
+        }
+    }
+}

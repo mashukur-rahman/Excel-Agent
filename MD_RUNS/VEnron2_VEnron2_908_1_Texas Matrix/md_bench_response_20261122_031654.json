@@ -1,0 +1,82 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:C29"
+        ],
+        "PredictedRegions": [
+            "A1:C28",
+            "A1:C73",
+            "A1:C68"
+        ],
+        "Precision": 0.3333,
+        "Recall": 1.0,
+        "F1Score": 0.5,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 3368,
+        "Output Token": 8839,
+        "Total": 12207
+    },
+    "Data Integrity": {
+        "EFSC_EFSC Personnel": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "user id",
+                "user name",
+                "role"
+            ],
+            "extra_columns_in_llm": [
+                "id",
+                "name",
+                "department"
+            ]
+        },
+        "HPLC_HPLC Personnel": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "user id",
+                "user name",
+                "role"
+            ],
+            "extra_columns_in_llm": [
+                "id",
+                "name",
+                "department"
+            ]
+        },
+        "Texas_Texas Personnel": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "user id",
+                "user name",
+                "role"
+            ],
+            "extra_columns_in_llm": [
+                "id",
+                "name",
+                "department"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 489,
+            "total_cell_mismatches": 489
+        }
+    }
+}

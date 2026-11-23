@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A8:G26"
+        ],
+        "PredictedRegions": [
+            "A8:G26"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 5572,
+        "Output Token": 922,
+        "Total": 6494
+    },
+    "Data Integrity": {
+        "Enron Global Assets and Services_Enron Global Assets and Services 2002 Plan September 10 - 14 Meeting": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 11,
+            "total_llm_rows": 11,
+            "matching_rows_count": 11,
+            "cell_mismatches_count": 0
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 100.0,
+            "overall_row_match_percentage": 100.0,
+            "total_gt_rows": 11,
+            "total_llm_rows": 11,
+            "total_matching_rows": 11,
+            "total_gt_cells": 44,
+            "total_cell_mismatches": 0
+        }
+    }
+}

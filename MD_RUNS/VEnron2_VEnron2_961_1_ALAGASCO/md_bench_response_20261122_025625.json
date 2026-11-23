@@ -1,0 +1,44 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A11:I17",
+            "A1:I5"
+        ],
+        "PredictedRegions": [
+            "A1:I4",
+            "A11:I16"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 2,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 1721,
+        "Output Token": 2575,
+        "Total": 4296
+    },
+    "Data Integrity": {
+        "Sheet1": "No matched table has found",
+        "OUTSTANDING DEALS_Outstanding Deals": {
+            "status": "SUCCESS",
+            "data_integrity_score": 66.67,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 6,
+            "total_llm_rows": 6,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 14
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 66.67,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 6,
+            "total_llm_rows": 6,
+            "total_matching_rows": 0,
+            "total_gt_cells": 42,
+            "total_cell_mismatches": 14
+        }
+    }
+}

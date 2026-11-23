@@ -1,0 +1,50 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:D5"
+        ],
+        "PredictedRegions": [
+            "A1:D4"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 497,
+        "Output Token": 612,
+        "Total": 1109
+    },
+    "Data Integrity": {
+        "Sheet1_Financial Data": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "date",
+                "hsc",
+                "tenn zone 0",
+                "spread"
+            ],
+            "extra_columns_in_llm": [
+                "period",
+                "value_1",
+                "value_2",
+                "value_3"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 16,
+            "total_cell_mismatches": 16
+        }
+    }
+}

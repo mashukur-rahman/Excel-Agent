@@ -1,0 +1,56 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:G38"
+        ],
+        "PredictedRegions": [
+            "A2:G37"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 2937,
+        "Output Token": 5566,
+        "Total": 8503
+    },
+    "Data Integrity": {
+        "Sheet1_Gas Price Data": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "month",
+                "nymex",
+                "basis and index to malin",
+                "malin fixed price",
+                "basis and index to pg&e",
+                "pg&e fixed price",
+                "atm pg&e option"
+            ],
+            "extra_columns_in_llm": [
+                "date",
+                "b",
+                "c",
+                "d",
+                "e",
+                "f",
+                "($ pv / nominal mmbtu)"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 252,
+            "total_cell_mismatches": 252
+        }
+    }
+}

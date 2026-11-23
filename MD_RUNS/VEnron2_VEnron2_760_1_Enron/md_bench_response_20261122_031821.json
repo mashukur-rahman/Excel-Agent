@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:G231"
+        ],
+        "PredictedRegions": [
+            "A2:G228"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 22945,
+        "Output Token": 42007,
+        "Total": 64952
+    },
+    "Data Integrity": {
+        "Enron Trades to be switched from HSR ISDA to HSES ISDA_Trade Data": {
+            "status": "SUCCESS",
+            "data_integrity_score": 33.63,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 226,
+            "total_llm_rows": 226,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 1050
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 33.63,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 226,
+            "total_llm_rows": 226,
+            "total_matching_rows": 0,
+            "total_gt_cells": 1582,
+            "total_cell_mismatches": 1050
+        }
+    }
+}

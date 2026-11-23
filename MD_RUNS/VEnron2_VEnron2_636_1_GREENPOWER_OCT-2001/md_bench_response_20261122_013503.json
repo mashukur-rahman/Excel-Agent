@@ -1,0 +1,52 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:E5"
+        ],
+        "PredictedRegions": [
+            "A1:E4"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 573,
+        "Output Token": 717,
+        "Total": 1290
+    },
+    "Data Integrity": {
+        "GreenPower - 10-2001_GreenPower Data": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "rate_schedule_type",
+                "credit_month",
+                "customer_count",
+                "usage",
+                "credit_amount"
+            ],
+            "extra_columns_in_llm": [
+                "type",
+                "date",
+                "value1",
+                "value2",
+                "value3"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 20,
+            "total_cell_mismatches": 20
+        }
+    }
+}

@@ -1,0 +1,43 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:L16"
+        ],
+        "PredictedRegions": [
+            "A1:L11",
+            "A12:L15",
+            "A16:K16"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 7885,
+        "Output Token": 1270,
+        "Total": 9155
+    },
+    "Data Integrity": {
+        "Power Projects_Power Projects": {
+            "status": "SUCCESS",
+            "data_integrity_score": 57.14,
+            "row_match_percentage": 66.67,
+            "total_gt_rows": 15,
+            "total_llm_rows": 10,
+            "matching_rows_count": 10,
+            "cell_mismatches_count": 60
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 71.43,
+            "overall_row_match_percentage": 66.67,
+            "total_gt_rows": 15,
+            "total_llm_rows": 10,
+            "total_matching_rows": 10,
+            "total_gt_cells": 210,
+            "total_cell_mismatches": 60
+        }
+    }
+}

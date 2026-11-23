@@ -4,6 +4,8 @@ import numpy as np
 
 def dict2dataframe(data):
     true_tables = {}
+    print("convert")
+    print(data)
     for item, table in data.items():
         df = pd.DataFrame(table)
         df = df.replace({np.nan: None})

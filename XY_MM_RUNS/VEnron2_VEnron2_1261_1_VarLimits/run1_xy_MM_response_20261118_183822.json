@@ -1,0 +1,62 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B4:J45"
+        ],
+        "PredictedRegions": [
+            "B6:J20",
+            "C22:J32",
+            "C34:G45"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 22643,
+        "Output Token": 376,
+        "Total": 23019
+    },
+    "Data Integrity": {
+        "Sheet1_Canada Gas": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "var portfolio",
+                "commodity",
+                "trader",
+                "book",
+                "instrument",
+                "location",
+                "tenor",
+                "liquidity (volume/day)",
+                "best risk mitigator"
+            ],
+            "extra_columns_in_llm": [
+                "canada gas",
+                "ng",
+                "mike cowan",
+                "im-canadawest",
+                "physical gas for daily index",
+                "aeco",
+                "day",
+                "0.2 bcf/day",
+                "n/a"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 342,
+            "total_cell_mismatches": 342
+        }
+    }
+}

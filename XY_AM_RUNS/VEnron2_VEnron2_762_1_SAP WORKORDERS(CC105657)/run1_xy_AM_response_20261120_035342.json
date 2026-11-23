@@ -1,0 +1,44 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:F38"
+        ],
+        "PredictedRegions": [
+            "A1:F27",
+            "A3:F29",
+            "A3:F36",
+            "A3:F38"
+        ],
+        "Precision": 0.25,
+        "Recall": 1.0,
+        "F1Score": 0.4,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 9805,
+        "Output Token": 1430,
+        "Total": 11235
+    },
+    "Data Integrity": {
+        "Work Order - Project Mapping_Work Order - Project Mapping": {
+            "status": "SUCCESS",
+            "data_integrity_score": 37.5,
+            "row_match_percentage": 75.0,
+            "total_gt_rows": 32,
+            "total_llm_rows": 24,
+            "matching_rows_count": 24,
+            "cell_mismatches_count": 24
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 87.5,
+            "overall_row_match_percentage": 75.0,
+            "total_gt_rows": 32,
+            "total_llm_rows": 24,
+            "total_matching_rows": 24,
+            "total_gt_cells": 192,
+            "total_cell_mismatches": 24
+        }
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A7:E9"
+        ],
+        "PredictedRegions": [
+            "A6:E8"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 639,
+        "Output Token": 468,
+        "Total": 1107
+    },
+    "Data Integrity": {
+        "NORTHERN NATURAL GAS_NORTHERN NATURAL GAS": {
+            "status": "SUCCESS",
+            "data_integrity_score": 70.0,
+            "row_match_percentage": 50.0,
+            "total_gt_rows": 2,
+            "total_llm_rows": 2,
+            "matching_rows_count": 1,
+            "cell_mismatches_count": 1
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 90.0,
+            "overall_row_match_percentage": 50.0,
+            "total_gt_rows": 2,
+            "total_llm_rows": 2,
+            "total_matching_rows": 1,
+            "total_gt_cells": 10,
+            "total_cell_mismatches": 1
+        }
+    }
+}

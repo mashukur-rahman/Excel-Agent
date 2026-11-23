@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A2:F27"
+        ],
+        "PredictedRegions": [
+            "A2:F27"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 8201,
+        "Output Token": 152,
+        "Total": 8353
+    },
+    "Data Integrity": {
+        "Enron - Japan Team_Enron - Japan Team": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 25,
+            "total_llm_rows": 25,
+            "matching_rows_count": 25,
+            "cell_mismatches_count": 0
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 100.0,
+            "overall_row_match_percentage": 100.0,
+            "total_gt_rows": 25,
+            "total_llm_rows": 25,
+            "total_matching_rows": 25,
+            "total_gt_cells": 150,
+            "total_cell_mismatches": 0
+        }
+    }
+}

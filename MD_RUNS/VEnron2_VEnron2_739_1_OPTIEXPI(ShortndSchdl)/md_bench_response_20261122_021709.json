@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:G42"
+        ],
+        "PredictedRegions": [
+            "A3:G41"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 1716,
+        "Output Token": 1412,
+        "Total": 3128
+    },
+    "Data Integrity": {
+        "OPTION EXPIRATION PROCESSING CLEARING MEMBER PROCEDURE SUMMARY_CLEARING MEMBER PROCEDURE SUMMARY": {
+            "status": "SUCCESS",
+            "data_integrity_score": 97.92,
+            "row_match_percentage": 91.67,
+            "total_gt_rows": 12,
+            "total_llm_rows": 12,
+            "matching_rows_count": 11,
+            "cell_mismatches_count": 1
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 97.92,
+            "overall_row_match_percentage": 91.67,
+            "total_gt_rows": 12,
+            "total_llm_rows": 12,
+            "total_matching_rows": 11,
+            "total_gt_cells": 48,
+            "total_cell_mismatches": 1
+        }
+    }
+}

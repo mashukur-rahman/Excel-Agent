@@ -1,0 +1,53 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A7:E31",
+            "I7:M31"
+        ],
+        "PredictedRegions": [
+            "A2:B5",
+            "A6:E31",
+            "A6:M31"
+        ],
+        "Precision": 0.3333,
+        "Recall": 0.5,
+        "F1Score": 0.4,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 2,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 10770,
+        "Output Token": 366,
+        "Total": 11136
+    },
+    "Data Integrity": {
+        "ONPEAK_ONPEAK SOUTHEAST Prices": {
+            "status": "SUCCESS",
+            "data_integrity_score": 80.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 22,
+            "total_llm_rows": 22,
+            "matching_rows_count": 22,
+            "cell_mismatches_count": 0
+        },
+        "OFFPEAK_OFFPEAK SOUTHEAST Prices": {
+            "status": "SUCCESS",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 22,
+            "total_llm_rows": 22,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 88
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 60.0,
+            "overall_row_match_percentage": 50.0,
+            "total_gt_rows": 44,
+            "total_llm_rows": 44,
+            "total_matching_rows": 22,
+            "total_gt_cells": 220,
+            "total_cell_mismatches": 88
+        }
+    }
+}

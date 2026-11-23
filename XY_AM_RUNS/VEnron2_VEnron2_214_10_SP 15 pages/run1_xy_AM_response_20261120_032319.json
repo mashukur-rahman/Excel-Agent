@@ -1,0 +1,55 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B9:I42"
+        ],
+        "PredictedRegions": [
+            "D9:I42"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 7949,
+        "Output Token": 938,
+        "Total": 8887
+    },
+    "Data Integrity": {
+        "DJ SP15_DJ SP15 Data": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "date",
+                "firm on peak",
+                "volume mwhs",
+                "firm off peak",
+                "volume mwhs > col_5",
+                "sun & nerc 24 hour",
+                "volume mwhs > col_7"
+            ],
+            "extra_columns_in_llm": [
+                "firm > on peak",
+                "volume > mwhs",
+                "firm > off peak",
+                "volume > mwhs > col_6",
+                "sun & nerc > 24 hour",
+                "volume > mwhs > col_8"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 217,
+            "total_cell_mismatches": 217
+        }
+    }
+}

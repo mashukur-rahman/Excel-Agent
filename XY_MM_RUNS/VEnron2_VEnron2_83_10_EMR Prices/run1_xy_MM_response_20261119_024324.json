@@ -1,0 +1,56 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:F39"
+        ],
+        "PredictedRegions": [
+            "A4:F15",
+            "A16:F27",
+            "A28:F39"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 25951,
+        "Output Token": 672,
+        "Total": 26623
+    },
+    "Data Integrity": {
+        "Sheet1_Energy Data 2001-12-27": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "region",
+                "delivery date",
+                "peak > low",
+                "peak > high",
+                "off-peak > low",
+                "off-peak > high"
+            ],
+            "extra_columns_in_llm": [
+                "col_0",
+                "date",
+                "price",
+                "col_3",
+                "col_4",
+                "col_5"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 198,
+            "total_cell_mismatches": 198
+        }
+    }
+}

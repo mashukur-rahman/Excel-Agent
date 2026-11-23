@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A5:G41"
+        ],
+        "PredictedRegions": [
+            "A4:G40"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 1697,
+        "Output Token": 2653,
+        "Total": 4350
+    },
+    "Data Integrity": {
+        "2001 Accomplishments Marketer:  Michelle Lokay_Customer Contracts": {
+            "status": "SUCCESS",
+            "data_integrity_score": 81.58,
+            "row_match_percentage": 15.79,
+            "total_gt_rows": 19,
+            "total_llm_rows": 18,
+            "matching_rows_count": 3,
+            "cell_mismatches_count": 21
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 81.58,
+            "overall_row_match_percentage": 15.79,
+            "total_gt_rows": 19,
+            "total_llm_rows": 18,
+            "total_matching_rows": 3,
+            "total_gt_cells": 114,
+            "total_cell_mismatches": 21
+        }
+    }
+}

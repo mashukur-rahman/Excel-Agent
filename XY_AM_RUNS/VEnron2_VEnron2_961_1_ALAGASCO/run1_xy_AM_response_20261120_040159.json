@@ -1,0 +1,54 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A11:I17",
+            "A1:I5"
+        ],
+        "PredictedRegions": [
+            "A1:I5",
+            "A11:I17",
+            "G11:I12",
+            "G14:I17"
+        ],
+        "Precision": 0.5,
+        "Recall": 1.0,
+        "F1Score": 0.6667,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 2,
+        "Correctly Identified Table": 2
+    },
+    "Used Token": {
+        "Input Token": 17176,
+        "Output Token": 1418,
+        "Total": 18594
+    },
+    "Data Integrity": {
+        "Sheet1_K# Records": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 4,
+            "total_llm_rows": 4,
+            "matching_rows_count": 4,
+            "cell_mismatches_count": 0
+        },
+        "OUTSTANDING DEALS_Outstanding Deals": {
+            "status": "SUCCESS",
+            "data_integrity_score": 66.67,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 6,
+            "total_llm_rows": 6,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 14
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 82.05,
+            "overall_row_match_percentage": 40.0,
+            "total_gt_rows": 10,
+            "total_llm_rows": 10,
+            "total_matching_rows": 4,
+            "total_gt_cells": 78,
+            "total_cell_mismatches": 14
+        }
+    }
+}

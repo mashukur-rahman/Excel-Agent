@@ -1,0 +1,43 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:H49"
+        ],
+        "PredictedRegions": [
+            "A3:H48",
+            "A3:H56"
+        ],
+        "Precision": 0.5,
+        "Recall": 1.0,
+        "F1Score": 0.6667,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 8112,
+        "Output Token": 18584,
+        "Total": 26696
+    },
+    "Data Integrity": {
+        "TECHNICAL RISK REPORT_Technical Risk Report": {
+            "status": "SUCCESS",
+            "data_integrity_score": 7.22,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 45,
+            "total_llm_rows": 54,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 244
+        },
+        "No Risk": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 32.22,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 45,
+            "total_llm_rows": 54,
+            "total_matching_rows": 0,
+            "total_gt_cells": 360,
+            "total_cell_mismatches": 244
+        }
+    }
+}

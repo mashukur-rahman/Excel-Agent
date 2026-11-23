@@ -163,7 +163,20 @@ class EvalutaionMetric():
         llm_clean = llm_aligned.replace({np.nan: None}).astype(str)
 
         # 6. Calculate Difference Matrix (cell-by-cell comparison)
-        diff_matrix = gt_clean != llm_clean
+        try:
+            diff_matrix = gt_clean != llm_clean
+        except ValueError as e:
+            return {
+                'status': 'FAILED',
+                'error': (
+                    'No overlapping columns found between Ground Truth and LLM'
+                    ' table.'
+                ),
+                'data_integrity_score': 0.0,
+                'row_match_percentage': 0.0,
+                'missing_columns_in_llm': missing_cols,
+                'extra_columns_in_llm': extra_cols_llm,
+            }
 
         # --- METRIC 1: ROW LEVEL MATCHING ---
         # A row matches if 0 cells differ across all common columns
@@ -288,6 +301,7 @@ class TableResultAdapter(GroundTruth):
         #print(gt_dfs)
         if not gt_dfs:
             return {'status': 'NO JSON RESULT',}
+        print(self.response)
         llm_dfs = dict2dataframe(self.response)
         pairs = matching_dataframe(gt_dfs, llm_dfs)
         #print(pairs)

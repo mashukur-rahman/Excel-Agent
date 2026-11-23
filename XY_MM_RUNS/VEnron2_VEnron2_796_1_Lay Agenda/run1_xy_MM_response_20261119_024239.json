@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A7:C13"
+        ],
+        "PredictedRegions": [
+            "A1:C13"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 8087,
+        "Output Token": 161,
+        "Total": 8248
+    },
+    "Data Integrity": {
+        "PROPOSED AGENDA FOR LAY REVIEWS_Schedule": {
+            "status": "SUCCESS",
+            "data_integrity_score": 50.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 7,
+            "total_llm_rows": 7,
+            "matching_rows_count": 7,
+            "cell_mismatches_count": 0
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 100.0,
+            "overall_row_match_percentage": 100.0,
+            "total_gt_rows": 7,
+            "total_llm_rows": 7,
+            "total_matching_rows": 7,
+            "total_gt_cells": 14,
+            "total_cell_mismatches": 0
+        }
+    }
+}

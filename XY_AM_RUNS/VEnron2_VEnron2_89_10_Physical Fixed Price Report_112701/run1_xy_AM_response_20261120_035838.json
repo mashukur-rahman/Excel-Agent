@@ -1,0 +1,48 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:K94"
+        ],
+        "PredictedRegions": [
+            "A3:K14",
+            "A3:K18",
+            "A3:K29",
+            "A3:K47",
+            "A3:K62",
+            "A3:K76",
+            "A3:K84",
+            "A3:K93"
+        ],
+        "Precision": 0.125,
+        "Recall": 1.0,
+        "F1Score": 0.2222,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 23759,
+        "Output Token": 2053,
+        "Total": 25812
+    },
+    "Data Integrity": {
+        "11_27_01_ENA - IM Denver Transactions": {
+            "status": "SUCCESS",
+            "data_integrity_score": 13.1,
+            "row_match_percentage": 13.1,
+            "total_gt_rows": 84,
+            "total_llm_rows": 11,
+            "matching_rows_count": 11,
+            "cell_mismatches_count": 803
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 13.1,
+            "overall_row_match_percentage": 13.1,
+            "total_gt_rows": 84,
+            "total_llm_rows": 11,
+            "total_matching_rows": 11,
+            "total_gt_cells": 924,
+            "total_cell_mismatches": 803
+        }
+    }
+}

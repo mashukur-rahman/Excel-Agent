@@ -1,0 +1,61 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:K30"
+        ],
+        "PredictedRegions": [
+            "A1:K12"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 18630,
+        "Output Token": 193,
+        "Total": 18823
+    },
+    "Data Integrity": {
+        "BUYBACK/DEFICIENCY DEALS > Jan99_Jan99 Data": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "counterparty",
+                "base deal",
+                "swing sale",
+                "buyback",
+                "term",
+                "meter",
+                "comments"
+            ],
+            "extra_columns_in_llm": [
+                "buyback/deficiency deals",
+                "buyback/deficiency deals > col_1",
+                "buyback/deficiency deals > col_2",
+                "buyback/deficiency deals > col_3",
+                "buyback/deficiency deals > col_4",
+                "buyback/deficiency deals > col_5",
+                "buyback/deficiency deals > col_6",
+                "buyback/deficiency deals > col_7",
+                "buyback/deficiency deals > col_8",
+                "buyback/deficiency deals > col_9",
+                "notes"
+            ]
+        },
+        "BUYBACK/DEFICIENCY DEALS > Dec99": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 175,
+            "total_cell_mismatches": 175
+        }
+    }
+}

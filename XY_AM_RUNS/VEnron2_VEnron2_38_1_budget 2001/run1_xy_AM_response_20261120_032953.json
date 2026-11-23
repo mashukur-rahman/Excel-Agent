@@ -1,0 +1,52 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A19:P32",
+            "A3:P16"
+        ],
+        "PredictedRegions": [
+            "A3:P14",
+            "A19:P30"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 2,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 15100,
+        "Output Token": 1342,
+        "Total": 16442
+    },
+    "Data Integrity": {
+        "Initial Budget_Initial Budget": {
+            "status": "SUCCESS",
+            "data_integrity_score": 71.35,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 12,
+            "total_llm_rows": 11,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 55
+        },
+        "Proposed Budget_Proposed Budget": {
+            "status": "SUCCESS",
+            "data_integrity_score": 52.88,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 13,
+            "total_llm_rows": 11,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 98
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 61.75,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 25,
+            "total_llm_rows": 22,
+            "total_matching_rows": 0,
+            "total_gt_cells": 400,
+            "total_cell_mismatches": 153
+        }
+    }
+}

@@ -1,0 +1,45 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:C32"
+        ],
+        "PredictedRegions": [
+            "A1:C5",
+            "A1:C9",
+            "A1:C12",
+            "A1:C22",
+            "A1:C29"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 32788,
+        "Output Token": 596,
+        "Total": 33384
+    },
+    "Data Integrity": {
+        "Sheet1_Employees - Not Sure": {
+            "status": "SUCCESS",
+            "data_integrity_score": 20.0,
+            "row_match_percentage": 20.0,
+            "total_gt_rows": 20,
+            "total_llm_rows": 4,
+            "matching_rows_count": 4,
+            "cell_mismatches_count": 48
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 20.0,
+            "overall_row_match_percentage": 20.0,
+            "total_gt_rows": 20,
+            "total_llm_rows": 4,
+            "total_matching_rows": 4,
+            "total_gt_cells": 60,
+            "total_cell_mismatches": 48
+        }
+    }
+}
