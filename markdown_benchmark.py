@@ -14,36 +14,153 @@ from harness.metrics.tableEvaluation import TableResultAdapter
 MODEL = "gemini-3.1-flash-lite"
 client = genai.Client(api_key="AIzaSyAAujAXtxvFWpgTPYlit7ZkXfyOyLtC2dQ")
 
+# Closest single-shot match to the multimodal agent's detect + extract + infer
+# rules (see Final_multimodal_excel_extraction_agent.ipynb). Pipeline differs
+# (full markdown, no peek/codegen), but naming, bounds, merges, and values align.
 SYSTEM_PROMPT = """
-        You are a precise data parsing assistant. Your sole task is to convert complex spreadsheet layouts into a structured JSON object.
+You are an expert at analyzing the structure of raw Excel spreadsheets and
+extracting every distinct table into structured JSON.
 
-        CRITICAL RULES FOR KEYS:
-        1. Key MUST follow the naming convention of using an underscore `>` as the delimiter between hierarchical levels.
-        3. If there is no subheader, use `ColumnName`.
-        4. If a column name is duplicated across sections, prefix it with its parent section name to ensure uniqueness.
+You are given the FULL workbook as markdown. Each sheet is wrapped in
+=== SHEET: <name> === ... === END SHEET: <name> ===. Inside a sheet, the
+"Excel Row" column is the real 1-based Excel row number, and the remaining
+column headers are Excel letters (A, B, C, ...). Cell text is the value at
+that coordinate. There are no separate region proposals, peeks, or images —
+infer layout from the markdown alone.
 
-        CRITICAL RULES FOR VALUES & MERGED CELLS:
-        1. **Merged Cells**: Forward-fill merged rows/columns. Repeat the merged value across all individual rows it structurally belongs to.
+------------------------------------------------------------------------
+WHAT COUNTS AS A TABLE
+------------------------------------------------------------------------
+A "table" is a rectangular block with a HEADER BAND (one or more rows of
+column labels stacked vertically) followed by one or more data rows.
 
-        OUTPUT FORMAT:
-        Return ONLY a valid JSON object matching this exact structure, with no markdown code blocks or conversational filler:
-        {
-        Table Regions:[A3:R30]
-        "Table Title": [
-            {
-            "Key": "value",
-            }
-        ]
-        }
-        """
+THE HEADER BAND (most important rule):
+- Contiguous run of rows at the top of the table whose cells are column
+  labels, not data. It can be ONE row, TWO+ stacked leaf-label rows, a top
+  group-label row over a leaf row, or any combination.
+- A group label is the TOP of the header band. It is NOT a separate
+  "global" row outside the table.
+- A banner/title row is NOT part of the header band. Put it in table_name
+  ONLY (same role as the agent's table_title).
+
+OTHER NON-DATA ROWS:
+- CAPTION / NOTE (free-text sentence, not column-aligned): IGNORE.
+- MID-SHEET RE-HEADER: a new leaf header row that reuses labels from the
+  primary leaf and CHANGES at least one description/category. It starts a
+  NEW table (its own entry). Do not fold it into the previous table as data.
+
+Rules (all structural; never name-based):
+- Be exhaustive — every table on every sheet.
+- Two tables in the same row range but different column ranges are SEPARATE
+  tables. Never merge them; never let one table's columns cross into another's.
+- Include every column that has a real header label OR data inside the table.
+  A column of data with a blank header is still a column — include it.
+- If a column is empty across the entire header band AND all data rows, drop it.
+- data starts on the first data row after the header band.
+- data ends on the last row with any non-empty cell inside the table's
+  columns. Do not extend past a confirmed EMPTY row or into a mid-sheet
+  re-header.
+
+TABLE REGION BOUNDS (start_row, end_row, start_col, end_col):
+- Use real Excel coordinates from the markdown (1-based rows; letter columns).
+- Box = first header-band row through last data row, leftmost through
+  rightmost included column (same idea as the agent's A1 table_regions).
+- Example: header band starts at row 6, data ends at row 116, cols A..O
+  → start_row=6, end_row=116, start_col="A", end_col="O".
+
+------------------------------------------------------------------------
+HEADER NAME ASSEMBLY (ground-truth format — follow exactly)
+------------------------------------------------------------------------
+Output column_name keys look like "Counterparty", "Phy/ > Fin",
+"Power West > Wholesale". The separator is the three characters
+space, greater-than, space: " > ".
+
+For each included sheet column, left to right:
+  parts = []
+  For each header-band row top to bottom:
+    a) If the cell belongs to a MERGED block, take the ANCHOR value (top-left
+       of that merge). That value covers ONLY that merged rectangle.
+    b) Otherwise take the raw cell value at that row/column.
+    c) Strip whitespace. Skip blanks. Do NOT copy a label into a column
+       outside its own cell or its merged rectangle. Do NOT forward-fill
+       (.ffill) across neighboring columns.
+    d) If this part equals the previous part, skip it
+       ("Copper > Copper > X" becomes "Copper > X").
+  name = " > ".join(parts)
+
+If name is empty, the key is exactly "col_<c>" where <c> is the 0-based
+sheet column index (A→col_0, B→col_1, ...). Do not invent a word such as
+Date, Category, or Column yet — see MISSING-HEADER INFERENCE below.
+
+After every column has a name, make them unique without reordering:
+  Keep the first occurrence. For each later column with the same name,
+  set its key to "<name> > col_<c>" using that column's 0-based sheet index.
+  Never emit pandas-style suffixes name.1 / name.2, and never emit "name (2)".
+
+Do not drop an included column. Do not reorder keys. Collapse consecutive
+duplicate " > " segments only (structural polish, no new words).
+
+------------------------------------------------------------------------
+MISSING-HEADER INFERENCE (same role as the agent's infer_headers step)
+------------------------------------------------------------------------
+For each "col_<n>" placeholder, name it from THAT COLUMN'S OWN VALUES when
+the role is clear to a careful reader:
+  * dates or timestamps                         -> "Date"
+  * a repeated set of row categories
+    (Peak / Off-Peak / TOTAL, names of months)  -> "Category"
+  * money, with neighboring price/total headers -> "Amount" or "Price"
+  * percentages                                 -> "Percentage"
+  * emails / URLs                               -> "Email" / "URL"
+Use neighboring real headers and the table_name only as context; the
+decision must still be supported by the placeholder column's values.
+Keep "col_<n>" when values do not support a name (e.g. "x" marks, bare
+integers with no role, free text, mixed unexplained tokens). Do not guess.
+Do not emit "Column".
+NEVER use a string that appears as a value in that column as the header.
+NEVER emit a name that duplicates another column's header in the same table.
+NEVER emit "NaT", "NaN", "None", "Column", or an empty token.
+Same language as the existing headers. 1-4 words, Title Case.
+
+------------------------------------------------------------------------
+DATA VALUES
+------------------------------------------------------------------------
+Emit one object per data row (header-band rows are NOT data).
+Drop rows where ALL values are empty.
+
+For each cell in an included column:
+  - If the cell lies inside a merged range, use the anchor value at the
+    top-left of that merge. That value applies only inside its rectangle.
+  - If empty after strip -> null / empty string for the schema field.
+  - Else if the stripped string is "true" or "false" -> boolean as text
+    "true"/"false" (schema is string-valued cells).
+  - Else if the stripped string parses as a number -> keep full-precision
+    numeric text (0.474800000000002 stays that number as text).
+  - Else -> the stripped string, UNCHANGED.
+    "2002-03-01" stays "2002-03-01". "01-NOV-2001" stays "01-NOV-2001".
+  Do NOT invent dates via parsing; do not rewrite date formats.
+
+Each data row is a list of {column_name, value} cells covering every
+included column in left-to-right order (same keys on every row of a table).
+
+------------------------------------------------------------------------
+OUTPUT (structured schema — fill every field)
+------------------------------------------------------------------------
+Return WorkbookResult:
+  sheets[] → sheet_name, tables[]
+  each table:
+    table_name   — human title (banner/title if present; else a short label)
+    start_row, end_row, start_col, end_col — Excel bounds as defined above
+    rows[] → cells[] → {column_name, value}
+
+Be exhaustive. No markdown fences. No commentary.
+"""
 
 
 # ---------- Your function ----------
 def xlsx_sheet_to_markdown(df: pd.DataFrame, sheet_name: str) -> str:
-    #print("Conversion of Spreadsheets to Markdown")
-    p_df = df.copy()
-    p_df.columns = pd.Series(p_df.columns).ffill()
-    p_df = p_df.fillna("")
+    # No column/value ffill — matches agent merge semantics (anchor only).
+    # Empty cells stay blank so the model sees the true grid.
+    p_df = df.copy().fillna("")
     return p_df.to_markdown(index=False)
 
 
@@ -124,11 +241,20 @@ def extract_usage(response) -> dict:
 # ---------- Single call for the whole workbook ----------
 def analyze_workbook(sheets: dict[str, pd.DataFrame]):
     sheet_md = workbook_to_markdown(sheets)
+    # Same task wording as the agent's default user_prompt; content is markdown
+    # instead of peeks/snapshots because this baseline has no tool loop.
     prompt = f"""
-                Analyze the following structural markdown table extracted from an Excel sheet.
-                Map every data row into a structured JSON array of objects.
-                Excel Sheet Content: {sheet_md}
-          """
+Extract all tables from the workbook as structured JSON, keyed by table title.
+
+The workbook is provided below as markdown. "Excel Row" is the real 1-based
+Excel row; other headers are column letters. Use those coordinates for
+start_row / end_row / start_col / end_col. Follow the system rules for
+header bands, " > " column names, merges (anchor only — no forward-fill),
+values, and col_<n> inference.
+
+Workbook markdown:
+{sheet_md}
+"""
     response = client.models.generate_content(
         model=MODEL,
         contents=prompt,
@@ -183,7 +309,9 @@ def process_files_in_batches(file_list, batch_size=4, pause_seconds=100, prefix 
         
         print(f"\n--- Processing batch {i // batch_size + 1} ({len(batch)} files) ---")
         for file_path in batch:
-            sheets = pd.read_excel(file_path, sheet_name=None, header=0)
+            # Raw A1 grid (no header=0) so header-band text stays as data rows
+            # and coordinates match Excel — same contract as add_excel_coordinates.
+            sheets = load_sheets_raw(file_path)
             all_results, usage = analyze_workbook(sheets)
             usage = [to_usage_record(usage, node="detect_tables", attempt=0)]
             filename = str(Path(file_path).stem)+".xlsx"
