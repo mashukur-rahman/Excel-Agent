@@ -1,0 +1,70 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:H15",
+            "A18:H25",
+            "A35:H54",
+            "A57:H58",
+            "A28:H32",
+            "A67:H71"
+        ],
+        "PredictedRegions": [
+            "A3:H10",
+            "A18:H25",
+            "A28:H36",
+            "A35:H50"
+        ],
+        "Precision": 0.25,
+        "Recall": 0.1667,
+        "F1Score": 0.2,
+        "Sheet Accuracy": 0.1667,
+        "True Tables": 6,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 18545,
+        "Output Token": 4803,
+        "Total": 23348
+    },
+    "Data Integrity": {
+        "Generation Assets_E&P": {
+            "status": "SUCCESS",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 12,
+            "total_llm_rows": 15,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 93
+        },
+        "Turbines_Turbines": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 7,
+            "total_llm_rows": 7,
+            "matching_rows_count": 7,
+            "cell_mismatches_count": 0
+        },
+        "Merchant Investments_Merchant Investments": {
+            "status": "SUCCESS",
+            "data_integrity_score": 3.57,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 4,
+            "total_llm_rows": 1,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 23
+        },
+        "E&P": "No matched table has found",
+        "Other Assets": "No matched table has found",
+        "Enron Industrial Markets Assets": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 32.95,
+            "overall_row_match_percentage": 30.43,
+            "total_gt_rows": 23,
+            "total_llm_rows": 23,
+            "total_matching_rows": 7,
+            "total_gt_cells": 173,
+            "total_cell_mismatches": 116
+        }
+    }
+}

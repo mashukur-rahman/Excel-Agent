@@ -1,0 +1,52 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A11:I17",
+            "A1:I5"
+        ],
+        "PredictedRegions": [
+            "A1:I5",
+            "A11:I17"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 2,
+        "Correctly Identified Table": 2
+    },
+    "Used Token": {
+        "Input Token": 3431,
+        "Output Token": 2817,
+        "Total": 6248
+    },
+    "Data Integrity": {
+        "Sheet1_Sheet1": {
+            "status": "SUCCESS",
+            "data_integrity_score": 66.67,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 4,
+            "total_llm_rows": 4,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 12
+        },
+        "OUTSTANDING DEALS_OUTSTANDING DEALS": {
+            "status": "SUCCESS",
+            "data_integrity_score": 76.19,
+            "row_match_percentage": 16.67,
+            "total_gt_rows": 6,
+            "total_llm_rows": 6,
+            "matching_rows_count": 1,
+            "cell_mismatches_count": 10
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 71.79,
+            "overall_row_match_percentage": 10.0,
+            "total_gt_rows": 10,
+            "total_llm_rows": 10,
+            "total_matching_rows": 1,
+            "total_gt_cells": 78,
+            "total_cell_mismatches": 22
+        }
+    }
+}

@@ -1,0 +1,69 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "E2:G11",
+            "A26:D36",
+            "E14:G23",
+            "A14:C23",
+            "A2:C11"
+        ],
+        "PredictedRegions": [
+            "A2:C11",
+            "E2:G11",
+            "A14:C23",
+            "E14:G23",
+            "A26:D36"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 5,
+        "Correctly Identified Table": 5
+    },
+    "Used Token": {
+        "Input Token": 4248,
+        "Output Token": 3548,
+        "Total": 7796
+    },
+    "Data Integrity": {
+        "EOL Deals (5/1/2001 - 5/9/2001)_EOL Deals": {
+            "status": "SUCCESS",
+            "data_integrity_score": 33.33,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 7,
+            "total_llm_rows": 7,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 14
+        },
+        "EnPower Deals (5/1/2001 - 5/9/2001)_EnPower Deals": {
+            "status": "SUCCESS",
+            "data_integrity_score": 33.33,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 7,
+            "total_llm_rows": 7,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 14
+        },
+        "EOL Deals (5/9/2001 - 5/9/2001)": "No matched table has found",
+        "EnPower Deals (5/9/2001 - 5/9/2001)": "No matched table has found",
+        "ICE VOLUMES (5/9/2001 - 5/9/2001)_ICE VOLUMES": {
+            "status": "SUCCESS",
+            "data_integrity_score": 81.25,
+            "row_match_percentage": 25.0,
+            "total_gt_rows": 8,
+            "total_llm_rows": 8,
+            "matching_rows_count": 2,
+            "cell_mismatches_count": 6
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 54.05,
+            "overall_row_match_percentage": 9.09,
+            "total_gt_rows": 22,
+            "total_llm_rows": 22,
+            "total_matching_rows": 2,
+            "total_gt_cells": 74,
+            "total_cell_mismatches": 34
+        }
+    }
+}

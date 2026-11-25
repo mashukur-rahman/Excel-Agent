@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:O7"
+        ],
+        "PredictedRegions": [
+            "A1:O7"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 2709,
+        "Output Token": 2293,
+        "Total": 5002
+    },
+    "Data Integrity": {
+        "Sheet1_Enron Trading Counterparty Exposure": {
+            "status": "SUCCESS",
+            "data_integrity_score": 95.56,
+            "row_match_percentage": 33.33,
+            "total_gt_rows": 6,
+            "total_llm_rows": 6,
+            "matching_rows_count": 2,
+            "cell_mismatches_count": 4
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 95.56,
+            "overall_row_match_percentage": 33.33,
+            "total_gt_rows": 6,
+            "total_llm_rows": 6,
+            "total_matching_rows": 2,
+            "total_gt_cells": 90,
+            "total_cell_mismatches": 4
+        }
+    }
+}

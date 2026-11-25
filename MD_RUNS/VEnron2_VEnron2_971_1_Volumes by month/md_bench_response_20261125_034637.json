@@ -1,0 +1,43 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A8:E178",
+            "A4:E6"
+        ],
+        "PredictedRegions": [
+            "A4:E6",
+            "A8:F152"
+        ],
+        "Precision": 0.5,
+        "Recall": 0.5,
+        "F1Score": 0.5,
+        "Sheet Accuracy": 0.5,
+        "True Tables": 2,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 30769,
+        "Output Token": 29988,
+        "Total": 60757
+    },
+    "Data Integrity": {
+        "Volumes by Month_Volumes by Month": {
+            "status": "SUCCESS",
+            "data_integrity_score": 19.76,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 170,
+            "total_llm_rows": 144,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 682
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 19.76,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 170,
+            "total_llm_rows": 144,
+            "total_matching_rows": 0,
+            "total_gt_cells": 850,
+            "total_cell_mismatches": 682
+        }
+    }
+}

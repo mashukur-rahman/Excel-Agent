@@ -1,0 +1,46 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:B60"
+        ],
+        "PredictedRegions": [
+            "A4:B60"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 15035,
+        "Output Token": 3410,
+        "Total": 18445
+    },
+    "Data Integrity": {
+        "TW On-Call Schedule 2001_TW On-Call Schedule 2001": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "weekend",
+                "on-call"
+            ],
+            "extra_columns_in_llm": [
+                "weekend > dec 30 - jan 1",
+                "on-call > k hyatt"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 112,
+            "total_cell_mismatches": 112
+        }
+    }
+}

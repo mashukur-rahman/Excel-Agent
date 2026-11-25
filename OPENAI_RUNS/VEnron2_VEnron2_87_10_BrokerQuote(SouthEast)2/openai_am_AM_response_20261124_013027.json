@@ -1,0 +1,35 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A7:E31",
+            "I7:M31"
+        ],
+        "PredictedRegions": [
+            "A2:M31"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 2,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 14957,
+        "Output Token": 3299,
+        "Total": 18256
+    },
+    "Data Integrity": {
+        "ONPEAK": "No matched table has found",
+        "OFFPEAK": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 0,
+            "total_cell_mismatches": 0
+        }
+    }
+}

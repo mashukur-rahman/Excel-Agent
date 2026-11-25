@@ -1,0 +1,74 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A5:E9",
+            "A12:E22"
+        ],
+        "PredictedRegions": [
+            "A4:E22",
+            "A11:E21"
+        ],
+        "Precision": 0.5,
+        "Recall": 0.5,
+        "F1Score": 0.5,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 2,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 14344,
+        "Output Token": 3987,
+        "Total": 18331
+    },
+    "Data Integrity": {
+        "DEAL ORIGINATION REPORT_DEAL ORIGINATION REPORT": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "counterparty",
+                "deal\nnumber",
+                "deal type",
+                "comm",
+                "contact/action needed"
+            ],
+            "extra_columns_in_llm": [
+                "rebook items > counterparty",
+                "rebook items > deal\nnumber",
+                "rebook items > deal type",
+                "rebook items > comm",
+                "rebook items > contact/action needed"
+            ]
+        },
+        "REBOOK ITEMS_REBOOK ITEMS": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "counterparty",
+                "deal\nnumber",
+                "deal type",
+                "comm",
+                "rebook to--"
+            ],
+            "extra_columns_in_llm": [
+                "rebook items > counterparty",
+                "rebook items > deal\nnumber",
+                "rebook items > deal type",
+                "rebook items > comm",
+                "rebook items > rebook to--"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 70,
+            "total_cell_mismatches": 70
+        }
+    }
+}

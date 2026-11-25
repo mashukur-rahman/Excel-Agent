@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:D32"
+        ],
+        "PredictedRegions": [
+            "A4:D32"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 5248,
+        "Output Token": 4134,
+        "Total": 9382
+    },
+    "Data Integrity": {
+        "Midwest Energy Hub L.L.C. > Business Items_Midwest Energy Hub L.L.C. Business Items": {
+            "status": "SUCCESS",
+            "data_integrity_score": 9.0,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 25,
+            "total_llm_rows": 28,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 91
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 9.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 25,
+            "total_llm_rows": 28,
+            "total_matching_rows": 0,
+            "total_gt_cells": 100,
+            "total_cell_mismatches": 91
+        }
+    }
+}

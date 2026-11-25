@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B1:J35"
+        ],
+        "PredictedRegions": [
+            "A1:J35"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 3656,
+        "Output Token": 7212,
+        "Total": 10868
+    },
+    "Data Integrity": {
+        "Deals_Deals": {
+            "status": "SUCCESS",
+            "data_integrity_score": 89.41,
+            "row_match_percentage": 97.06,
+            "total_gt_rows": 34,
+            "total_llm_rows": 34,
+            "matching_rows_count": 33,
+            "cell_mismatches_count": 2
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 99.41,
+            "overall_row_match_percentage": 97.06,
+            "total_gt_rows": 34,
+            "total_llm_rows": 34,
+            "total_matching_rows": 33,
+            "total_gt_cells": 340,
+            "total_cell_mismatches": 2
+        }
+    }
+}

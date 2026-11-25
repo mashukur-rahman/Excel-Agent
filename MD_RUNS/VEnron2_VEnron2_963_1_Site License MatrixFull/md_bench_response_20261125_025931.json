@@ -1,0 +1,58 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "C25:M34",
+            "C4:M13",
+            "C38:M47",
+            "C15:M24"
+        ],
+        "PredictedRegions": [
+            "C6:M13",
+            "C17:M24",
+            "C27:M34",
+            "C40:M47"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 4,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 5585,
+        "Output Token": 7662,
+        "Total": 13247
+    },
+    "Data Integrity": {
+        "Total License Fees for One Office": "No matched table has found",
+        "Total License Fees for Two Offices": "No matched table has found",
+        "Total License Fees for Three Offices_Total License Fees for Three Offices": {
+            "status": "SUCCESS",
+            "data_integrity_score": 3.03,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 6,
+            "total_llm_rows": 6,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 22
+        },
+        "Total License Fees for Enterprise-Wide_Total License Fees for Enterprise-Wide": {
+            "status": "SUCCESS",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 5,
+            "total_llm_rows": 6,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 24
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 61.98,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 11,
+            "total_llm_rows": 12,
+            "total_matching_rows": 0,
+            "total_gt_cells": 121,
+            "total_cell_mismatches": 46
+        }
+    }
+}

@@ -1,0 +1,51 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:C51"
+        ],
+        "PredictedRegions": [
+            "B1:C13",
+            "B17:C51"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 3184,
+        "Output Token": 2973,
+        "Total": 6157
+    },
+    "Data Integrity": {
+        "11/29/01 Payday_11/29/01 Payday": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 6,
+            "total_llm_rows": 6,
+            "matching_rows_count": 6,
+            "cell_mismatches_count": 0
+        },
+        "11/30/01 Payday_11/30/01 Payday": {
+            "status": "SUCCESS",
+            "data_integrity_score": 96.77,
+            "row_match_percentage": 93.55,
+            "total_gt_rows": 31,
+            "total_llm_rows": 31,
+            "matching_rows_count": 29,
+            "cell_mismatches_count": 2
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 97.3,
+            "overall_row_match_percentage": 94.59,
+            "total_gt_rows": 37,
+            "total_llm_rows": 37,
+            "total_matching_rows": 35,
+            "total_gt_cells": 74,
+            "total_cell_mismatches": 2
+        }
+    }
+}

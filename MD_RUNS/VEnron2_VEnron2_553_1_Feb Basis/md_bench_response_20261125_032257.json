@@ -1,0 +1,42 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:I10"
+        ],
+        "PredictedRegions": [
+            "A4:I10"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 2551,
+        "Output Token": 1112,
+        "Total": 3663
+    },
+    "Data Integrity": {
+        "Basis": "No matched table has found",
+        "Corresponding Fixed-Price_Basis and Corresponding Fixed-Price": {
+            "status": "SUCCESS",
+            "data_integrity_score": 20.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 3,
+            "total_llm_rows": 3,
+            "matching_rows_count": 3,
+            "cell_mismatches_count": 0
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 100.0,
+            "overall_row_match_percentage": 100.0,
+            "total_gt_rows": 3,
+            "total_llm_rows": 3,
+            "total_matching_rows": 3,
+            "total_gt_cells": 15,
+            "total_cell_mismatches": 0
+        }
+    }
+}

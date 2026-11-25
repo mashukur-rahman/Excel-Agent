@@ -7,6 +7,7 @@ def dict2dataframe(data):
     print("convert")
     print(data)
     for item, table in data.items():
+        print()
         df = pd.DataFrame(table)
         df = df.replace({np.nan: None})
         date_cols = df.select_dtypes(include=['datetime', 'datetime64']).columns

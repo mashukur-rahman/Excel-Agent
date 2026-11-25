@@ -326,7 +326,7 @@ def process_files_in_batches(file_list, batch_size=4, pause_seconds=100, prefix 
         
         # If there are still files remaining, pause to respect rate limits
         if i + batch_size < total_files:
-            log.info(f"Batch completed. Pausing for {pause_seconds} seconds to avoid rate limits...")
+            print(f"Batch completed. Pausing for {pause_seconds} seconds to avoid rate limits...")
             time.sleep(pause_seconds)
 
 

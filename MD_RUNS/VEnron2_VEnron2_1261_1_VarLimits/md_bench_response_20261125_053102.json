@@ -1,0 +1,43 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B4:J45"
+        ],
+        "PredictedRegions": [
+            "B4:J20",
+            "B22:J32",
+            "B34:J45"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 4556,
+        "Output Token": 8132,
+        "Total": 12688
+    },
+    "Data Integrity": {
+        "Sheet1_VaR Portfolio": {
+            "status": "SUCCESS",
+            "data_integrity_score": 39.47,
+            "row_match_percentage": 39.47,
+            "total_gt_rows": 38,
+            "total_llm_rows": 15,
+            "matching_rows_count": 15,
+            "cell_mismatches_count": 207
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 39.47,
+            "overall_row_match_percentage": 39.47,
+            "total_gt_rows": 38,
+            "total_llm_rows": 15,
+            "total_matching_rows": 15,
+            "total_gt_cells": 342,
+            "total_cell_mismatches": 207
+        }
+    }
+}

@@ -1,0 +1,74 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:F18",
+            "A20:F38",
+            "A40:E46",
+            "A48:E52"
+        ],
+        "PredictedRegions": [
+            "A1:F18",
+            "A20:F38",
+            "A40:E46",
+            "A48:E52"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 4,
+        "Correctly Identified Table": 4
+    },
+    "Used Token": {
+        "Input Token": 4547,
+        "Output Token": 7212,
+        "Total": 11759
+    },
+    "Data Integrity": {
+        "Full-Time Associates_Full-Time Associates": {
+            "status": "SUCCESS",
+            "data_integrity_score": 71.43,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 17,
+            "total_llm_rows": 17,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 17
+        },
+        "Full-time Analysts_Full-time Analysts": {
+            "status": "SUCCESS",
+            "data_integrity_score": 83.33,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 18,
+            "total_llm_rows": 18,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 18
+        },
+        "Intern Associates_Intern Associates": {
+            "status": "SUCCESS",
+            "data_integrity_score": 80.0,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 6,
+            "total_llm_rows": 6,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 6
+        },
+        "Summer Analysts_Summer Analysts": {
+            "status": "SUCCESS",
+            "data_integrity_score": 80.0,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 4,
+            "total_llm_rows": 4,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 4
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 83.75,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 45,
+            "total_llm_rows": 45,
+            "total_matching_rows": 0,
+            "total_gt_cells": 277,
+            "total_cell_mismatches": 45
+        }
+    }
+}

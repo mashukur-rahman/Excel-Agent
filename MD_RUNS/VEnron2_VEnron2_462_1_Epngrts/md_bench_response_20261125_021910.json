@@ -1,0 +1,55 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A7:F29"
+        ],
+        "PredictedRegions": [
+            "A7:F29"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 3359,
+        "Output Token": 3482,
+        "Total": 6841
+    },
+    "Data Integrity": {
+        "El Paso Natural Gas Rates_El Paso Natural Gas Rates": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "rate type",
+                "description",
+                "2001",
+                "2002",
+                "2003",
+                "2004",
+                "2005"
+            ],
+            "extra_columns_in_llm": [
+                "col_0",
+                "2001.0",
+                "2002.0",
+                "2003.0",
+                "2004.0",
+                "2005.0"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 105,
+            "total_cell_mismatches": 105
+        }
+    }
+}

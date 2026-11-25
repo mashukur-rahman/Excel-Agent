@@ -1,0 +1,36 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B24:G37",
+            "B3:G17"
+        ],
+        "PredictedRegions": [
+            "B3:G21",
+            "B24:G39"
+        ],
+        "Precision": 0.5,
+        "Recall": 0.5,
+        "F1Score": 0.5,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 2,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 16599,
+        "Output Token": 4463,
+        "Total": 21062
+    },
+    "Data Integrity": {
+        "Natural Gas Straddles": "No matched table has found",
+        "Crude Oil Straddles": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 0,
+            "total_cell_mismatches": 0
+        }
+    }
+}

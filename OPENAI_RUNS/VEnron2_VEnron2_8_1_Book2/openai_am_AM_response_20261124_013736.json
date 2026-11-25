@@ -1,0 +1,71 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A82:L155",
+            "A3:L76",
+            "A162:L235"
+        ],
+        "PredictedRegions": [
+            "A3:L76",
+            "A82:L124"
+        ],
+        "Precision": 0.5,
+        "Recall": 0.3333,
+        "F1Score": 0.4,
+        "Sheet Accuracy": 0.3333,
+        "True Tables": 3,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 33082,
+        "Output Token": 4188,
+        "Total": 37270
+    },
+    "Data Integrity": {
+        "price": "No matched table has found",
+        "basis_": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "counterparty",
+                "deal num",
+                "phy/ fin",
+                "pub code",
+                "period",
+                "monthly quantity",
+                "pv quantity",
+                "discount factor",
+                "mid price",
+                "fixed price",
+                "cash",
+                "mid value"
+            ],
+            "extra_columns_in_llm": [
+                "> counterparty",
+                "> deal num",
+                "phy/ > fin",
+                "> pub code",
+                "> period",
+                "monthly > quantity",
+                "pv > quantity",
+                "discount > factor",
+                "mid > price",
+                "fixed > price",
+                "> cash",
+                "mid > value"
+            ]
+        },
+        "index": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 864,
+            "total_cell_mismatches": 864
+        }
+    }
+}
