@@ -71,7 +71,7 @@ class GroundTruth:
             return None
         true_tables = []
         log.info(f'ground Truth file \t: {self.ground_truth_file}')
-        with open(self.ground_truth_file, 'r') as file:
+        with open(self.ground_truth_file, 'r', encoding='utf-8') as file:
             data = json.load(file)
 
         return dict2dataframe(data) ### Returning as dataframes inside a list

@@ -50,11 +50,17 @@ def benchmark_file_list(resume: bool):
     if not BENCH_STEMS_DIR.is_dir():
         raise FileNotFoundError(f"Benchmark stem folder missing: {BENCH_STEMS_DIR}")
     stems = sorted(p.name for p in BENCH_STEMS_DIR.iterdir() if p.is_dir())
+    # Result folders were saved with "'" replaced by "_" (e.g. "Post-id_s" for
+    # "Post-id's.xlsx"). Map that sanitized name back to the real data file so
+    # the ground-truth lookup (which uses the real name) still matches.
+    data_by_key = {p.stem.replace("'", "_"): p for p in DATA_DIR.glob("*.xlsx")}
     files = []
     missing = []
     for stem in stems:
         path = DATA_DIR / f"{stem}.xlsx"
-        if path.is_file():
+        if not path.is_file():
+            path = data_by_key.get(stem)
+        if path is not None and path.is_file():
             files.append(path)
         else:
             missing.append(stem)
