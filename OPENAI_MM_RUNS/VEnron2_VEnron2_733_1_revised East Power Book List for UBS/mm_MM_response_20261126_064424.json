@@ -1,0 +1,51 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:E24",
+            "A27:E34"
+        ],
+        "PredictedRegions": [
+            "A1:E24",
+            "A27:E35"
+        ],
+        "Precision": 0.5,
+        "Recall": 0.5,
+        "F1Score": 0.5,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 2,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 63611,
+        "Output Token": 259,
+        "Total": 63870
+    },
+    "Data Integrity": {
+        "Netco POWER Book Name_Netco East Power": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "original trader name",
+                "netco power book name",
+                "power book change"
+            ],
+            "extra_columns_in_llm": [
+                "netco east power > book organization",
+                "category",
+                "col_4"
+            ]
+        },
+        "Netco GAS Book Name": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 60,
+            "total_cell_mismatches": 60
+        }
+    }
+}

@@ -1,0 +1,70 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:K30"
+        ],
+        "PredictedRegions": [
+            "A1:K33",
+            "A1:K30"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 94496,
+        "Output Token": 212,
+        "Total": 94708
+    },
+    "Data Integrity": {
+        "BUYBACK/DEFICIENCY DEALS > Jan99_BUYBACK/DEFICIENCY DEALS": {
+            "status": "SUCCESS",
+            "data_integrity_score": 12.57,
+            "row_match_percentage": 88.46,
+            "total_gt_rows": 25,
+            "total_llm_rows": 26,
+            "matching_rows_count": 23,
+            "cell_mismatches_count": 3
+        },
+        "BUYBACK/DEFICIENCY DEALS > Dec99_BUYBACK/DEFICIENCY DEALS (2)": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "counterparty",
+                "base deal",
+                "swing sale",
+                "buyback",
+                "term",
+                "meter",
+                "comments"
+            ],
+            "extra_columns_in_llm": [
+                "buyback/deficiency deals > 1999-12-01 > counterparty",
+                "buyback/deficiency deals > base deal",
+                "buyback/deficiency deals",
+                "buyback/deficiency deals > swing sale",
+                "buyback/deficiency deals > col_4",
+                "buyback/deficiency deals > buyback",
+                "buyback/deficiency deals > col_6",
+                "buyback/deficiency deals > term",
+                "buyback/deficiency deals > col_8",
+                "buyback/deficiency deals > meter",
+                "col_10"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 49.14,
+            "overall_row_match_percentage": 88.46,
+            "total_gt_rows": 25,
+            "total_llm_rows": 26,
+            "total_matching_rows": 23,
+            "total_gt_cells": 350,
+            "total_cell_mismatches": 178
+        }
+    }
+}

@@ -1,0 +1,43 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:J64"
+        ],
+        "PredictedRegions": [
+            "A1:J15",
+            "A16:J36",
+            "A40:J64"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 6361,
+        "Output Token": 14558,
+        "Total": 20919
+    },
+    "Data Integrity": {
+        "Gas Available_Gas Available": {
+            "status": "SUCCESS",
+            "data_integrity_score": 17.63,
+            "row_match_percentage": 22.03,
+            "total_gt_rows": 59,
+            "total_llm_rows": 13,
+            "matching_rows_count": 13,
+            "cell_mismatches_count": 368
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 37.63,
+            "overall_row_match_percentage": 22.03,
+            "total_gt_rows": 59,
+            "total_llm_rows": 13,
+            "total_matching_rows": 13,
+            "total_gt_cells": 590,
+            "total_cell_mismatches": 368
+        }
+    }
+}

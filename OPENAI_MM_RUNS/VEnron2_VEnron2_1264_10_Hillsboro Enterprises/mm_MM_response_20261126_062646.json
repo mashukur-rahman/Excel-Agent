@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B13:G28"
+        ],
+        "PredictedRegions": [
+            "A3:O28"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 75665,
+        "Output Token": 139,
+        "Total": 75804
+    },
+    "Data Integrity": {
+        "Enron Direct Deal Sheet_Enron Direct Deal Sheet": {
+            "status": "SUCCESS",
+            "data_integrity_score": 45.83,
+            "row_match_percentage": 92.31,
+            "total_gt_rows": 12,
+            "total_llm_rows": 13,
+            "matching_rows_count": 12,
+            "cell_mismatches_count": 3
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 95.83,
+            "overall_row_match_percentage": 92.31,
+            "total_gt_rows": 12,
+            "total_llm_rows": 13,
+            "total_matching_rows": 12,
+            "total_gt_cells": 72,
+            "total_cell_mismatches": 3
+        }
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B6:I23"
+        ],
+        "PredictedRegions": [
+            "B6:I22"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 35647,
+        "Output Token": 113,
+        "Total": 35760
+    },
+    "Data Integrity": {
+        "SCS  OPTION  DATA_SCS OPTION DATA": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "ticker",
+                "strike",
+                "str bid",
+                "str ask",
+                "b vol",
+                "a vol",
+                "m std/day",
+                "when"
+            ],
+            "extra_columns_in_llm": [
+                "ticker > hu h2",
+                "strike > 58",
+                "str bid > 500",
+                "str ask > 600",
+                "b vol > 46.2",
+                "a vol > 55.5",
+                "m std/day > 1.85",
+                "when > 2002-02-05 10:21:00"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 128,
+            "total_cell_mismatches": 128
+        }
+    }
+}

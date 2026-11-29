@@ -1,0 +1,54 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A2:F18"
+        ],
+        "PredictedRegions": [
+            "A1:F16"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 35247,
+        "Output Token": 109,
+        "Total": 35356
+    },
+    "Data Integrity": {
+        "Database Reorgs_Database Reorgs": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "databases",
+                "current file size (gb)",
+                "actual segment size (gb)",
+                "future size",
+                "space saved",
+                "estimated time"
+            ],
+            "extra_columns_in_llm": [
+                "database reorgs > databases",
+                "database reorgs > current file size (gb)",
+                "database reorgs > actual segment size (gb)",
+                "database reorgs > future size",
+                "database reorgs > space saved",
+                "database reorgs > estimated time"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 84,
+            "total_cell_mismatches": 84
+        }
+    }
+}

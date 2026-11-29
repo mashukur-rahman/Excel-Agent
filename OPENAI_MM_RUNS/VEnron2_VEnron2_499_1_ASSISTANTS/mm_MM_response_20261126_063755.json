@@ -1,0 +1,56 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A11:F44",
+            "A58:F91"
+        ],
+        "PredictedRegions": [
+            "A3:F62"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 2,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 60390,
+        "Output Token": 125,
+        "Total": 60515
+    },
+    "Data Integrity": {
+        "Enron Serviços do Brasil Ltda. SÃO PAULO OFFICE_Enron Serviços do Brasil Ltda. \nSÃO PAULO OFFICE": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "boss",
+                "ext.",
+                "assistant",
+                "ext. > col_3",
+                "department",
+                "floor"
+            ],
+            "extra_columns_in_llm": [
+                "enron serviços do brasil ltda. > são paulo office > av. das nações unidas, 11.541 - 6º andar - 04578-000 - são paulo - sp - brasil -tel. 55 11 5503 -1399 - fax. 55 11 5507-3090 > secretarial support > boss",
+                "enron serviços do brasil ltda. > são paulo office > av. das nações unidas, 11.541 - 6º andar - 04578-000 - são paulo - sp - brasil -tel. 55 11 5503 -1399 - fax. 55 11 5507-3090 > secretarial support > ext.",
+                "enron serviços do brasil ltda. > são paulo office > av. das nações unidas, 11.541 - 6º andar - 04578-000 - são paulo - sp - brasil -tel. 55 11 5503 -1399 - fax. 55 11 5507-3090 > secretarial support > assistant",
+                "enron serviços do brasil ltda. > são paulo office > av. das nações unidas, 11.541 - 6º andar - 04578-000 - são paulo - sp - brasil -tel. 55 11 5503 -1399 - fax. 55 11 5507-3090 > secretarial support > ext. > col_3",
+                "enron serviços do brasil ltda. > são paulo office > av. das nações unidas, 11.541 - 6º andar - 04578-000 - são paulo - sp - brasil -tel. 55 11 5503 -1399 - fax. 55 11 5507-3090 > secretarial support > department",
+                "enron serviços do brasil ltda. > são paulo office > av. das nações unidas, 11.541 - 6º andar - 04578-000 - são paulo - sp - brasil -tel. 55 11 5503 -1399 - fax. 55 11 5507-3090 > secretarial support > floor"
+            ]
+        },
+        "Enron Serviços do Brasil Ltda. SÃO PAULO OFFICE > col_0": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 198,
+            "total_cell_mismatches": 198
+        }
+    }
+}

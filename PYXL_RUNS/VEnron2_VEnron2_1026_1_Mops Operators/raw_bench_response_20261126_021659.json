@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B8:J38"
+        ],
+        "PredictedRegions": [
+            "B8:J38"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 4379,
+        "Output Token": 5998,
+        "Total": 10377
+    },
+    "Data Integrity": {
+        "MATAGORDA  OFFSHORE PIPELINE  SYSTEM (MOPS)_MATAGORDA OFFSHORE PIPELINE SYSTEM (MOPS) OPERATOR PHONE LISTING": {
+            "status": "SUCCESS",
+            "data_integrity_score": 62.5,
+            "row_match_percentage": 78.57,
+            "total_gt_rows": 28,
+            "total_llm_rows": 28,
+            "matching_rows_count": 22,
+            "cell_mismatches_count": 7
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 95.83,
+            "overall_row_match_percentage": 78.57,
+            "total_gt_rows": 28,
+            "total_llm_rows": 28,
+            "total_matching_rows": 22,
+            "total_gt_cells": 168,
+            "total_cell_mismatches": 7
+        }
+    }
+}

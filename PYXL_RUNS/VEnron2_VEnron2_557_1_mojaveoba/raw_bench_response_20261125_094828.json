@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A5:B114"
+        ],
+        "PredictedRegions": [
+            "A6:B113"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 4859,
+        "Output Token": 8773,
+        "Total": 13632
+    },
+    "Data Integrity": {
+        "Transwestern Pipeline Mojave OBA Monthly summary_Transwestern Pipeline Mojave OBA Monthly summary": {
+            "status": "SUCCESS",
+            "data_integrity_score": 49.54,
+            "row_match_percentage": 99.07,
+            "total_gt_rows": 108,
+            "total_llm_rows": 107,
+            "matching_rows_count": 107,
+            "cell_mismatches_count": 1
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 99.54,
+            "overall_row_match_percentage": 99.07,
+            "total_gt_rows": 108,
+            "total_llm_rows": 107,
+            "total_matching_rows": 107,
+            "total_gt_cells": 216,
+            "total_cell_mismatches": 1
+        }
+    }
+}
