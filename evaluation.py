@@ -10,7 +10,7 @@ def parse_arguments():
         description="Evalutaion of  responses of all the methods.")
     parser.add_argument(
          "--method",
-        choices=["XY_AM", "XY_MM", "AM", "MM", "xy_mm",'xy_am','am','mm','MD','md','OPENAI','QWEN','QWEN_AM','QWEN_MM','PYXL'],
+        choices=["XY_AM", "XY_MM", "AM", "MM", "xy_mm",'xy_am','am','mm','MD','md','OPENAI','QWEN','QWEN_AM','QWEN_MM','OPENAI_MM','PYXL'],
          default= 'XY_MM',
          help="Method Name")
     return parser.parse_args()
@@ -121,7 +121,7 @@ def bechmark_score(method):
 
 
 args = parse_arguments()
-if args.method in ('MD', 'OPENAI', 'QWEN', 'QWEN_AM', 'QWEN_MM', 'PYXL'):
+if args.method in ('MD', 'OPENAI', 'OPENAI_MM', 'QWEN', 'QWEN_AM', 'QWEN_MM', 'PYXL'):
     bechmark_score(args.method)
 else:
     total_performance_metric(args.method)
