@@ -1,0 +1,61 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A30:D39",
+            "A21:D28",
+            "A13:D19",
+            "A2:D6",
+            "A8:D11"
+        ],
+        "PredictedRegions": [
+            "A2:D6",
+            "A8:D11",
+            "A13:D19",
+            "A21:D28",
+            "A30:D39"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 5,
+        "Correctly Identified Table": 5
+    },
+    "Used Token": {
+        "Input Token": 16032,
+        "Output Token": 12093,
+        "Total": 28125
+    },
+    "Data Integrity": {
+        "Market Brief_Market Brief": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 4,
+            "total_llm_rows": 4,
+            "matching_rows_count": 4,
+            "cell_mismatches_count": 0
+        },
+        "Market Vols_": {
+            "status": "SUCCESS",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 3,
+            "total_llm_rows": 9,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 27
+        },
+        "Commodities": "No matched table has found",
+        "Dollar US $": "No matched table has found",
+        "Foreign Indices": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 3.57,
+            "overall_row_match_percentage": 30.77,
+            "total_gt_rows": 7,
+            "total_llm_rows": 13,
+            "total_matching_rows": 4,
+            "total_gt_cells": 28,
+            "total_cell_mismatches": 27
+        }
+    }
+}
