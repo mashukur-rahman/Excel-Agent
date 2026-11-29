@@ -1,0 +1,54 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B2:G14"
+        ],
+        "PredictedRegions": [
+            "B2:G14"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 35344,
+        "Output Token": 110,
+        "Total": 35454
+    },
+    "Data Integrity": {
+        "Natural Gas Straddles_Natural Gas Straddles": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "month",
+                "strike",
+                "bid",
+                "offer",
+                "mid-pt. vol",
+                "net change"
+            ],
+            "extra_columns_in_llm": [
+                "month > m",
+                "strike > 4.65",
+                "bid > 0.455",
+                "offer > 0.463",
+                "mid-pt. vol > 0.474800000000002",
+                "net change > 0.00809999999999911"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 72,
+            "total_cell_mismatches": 72
+        }
+    }
+}

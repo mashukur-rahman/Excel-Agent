@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B9:J41"
+        ],
+        "PredictedRegions": [
+            "B9:J39"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 4956,
+        "Output Token": 3347,
+        "Total": 8303
+    },
+    "Data Integrity": {
+        "DJ PJM Electricity Index_DJ PJM Electricity Index": {
+            "status": "SUCCESS",
+            "data_integrity_score": 66.13,
+            "row_match_percentage": 32.26,
+            "total_gt_rows": 31,
+            "total_llm_rows": 31,
+            "matching_rows_count": 10,
+            "cell_mismatches_count": 42
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 66.13,
+            "overall_row_match_percentage": 32.26,
+            "total_gt_rows": 31,
+            "total_llm_rows": 31,
+            "total_matching_rows": 10,
+            "total_gt_cells": 124,
+            "total_cell_mismatches": 42
+        }
+    }
+}

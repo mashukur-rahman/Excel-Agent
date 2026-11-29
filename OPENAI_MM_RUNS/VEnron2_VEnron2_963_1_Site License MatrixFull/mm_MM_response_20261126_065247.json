@@ -1,0 +1,39 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "C25:M34",
+            "C4:M13",
+            "C38:M47",
+            "C15:M24"
+        ],
+        "PredictedRegions": [
+            "C6:M47"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 4,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 60542,
+        "Output Token": 184,
+        "Total": 60726
+    },
+    "Data Integrity": {
+        "Total License Fees for One Office": "No matched table has found",
+        "Total License Fees for Two Offices": "No matched table has found",
+        "Total License Fees for Three Offices": "No matched table has found",
+        "Total License Fees for Enterprise-Wide": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 0,
+            "total_cell_mismatches": 0
+        }
+    }
+}

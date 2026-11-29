@@ -1,0 +1,43 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:I56",
+            "A61:J114"
+        ],
+        "PredictedRegions": [
+            "A3:I65"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 2,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 107866,
+        "Output Token": 177,
+        "Total": 108043
+    },
+    "Data Integrity": {
+        "July 2000_BUYBACK & DEFICIENCY DEALS": {
+            "status": "SUCCESS",
+            "data_integrity_score": 48.37,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 51,
+            "total_llm_rows": 57,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 135
+        },
+        "July 2001": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 70.59,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 51,
+            "total_llm_rows": 57,
+            "total_matching_rows": 0,
+            "total_gt_cells": 459,
+            "total_cell_mismatches": 135
+        }
+    }
+}

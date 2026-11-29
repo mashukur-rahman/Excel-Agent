@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:G62"
+        ],
+        "PredictedRegions": [
+            "A1:H62"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 5622,
+        "Output Token": 12463,
+        "Total": 18085
+    },
+    "Data Integrity": {
+        "Contacts_Sunday 01/13 schedule testers": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 61,
+            "total_llm_rows": 61,
+            "matching_rows_count": 61,
+            "cell_mismatches_count": 0
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 100.0,
+            "overall_row_match_percentage": 100.0,
+            "total_gt_rows": 61,
+            "total_llm_rows": 61,
+            "total_matching_rows": 61,
+            "total_gt_cells": 427,
+            "total_cell_mismatches": 0
+        }
+    }
+}

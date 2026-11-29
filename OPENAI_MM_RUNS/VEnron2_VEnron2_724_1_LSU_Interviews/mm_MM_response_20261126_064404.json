@@ -1,0 +1,87 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A2:H7"
+        ],
+        "PredictedRegions": [
+            "A1:I45",
+            "A1:H7"
+        ],
+        "Precision": 0.5,
+        "Recall": 1.0,
+        "F1Score": 0.6667,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 93238,
+        "Output Token": 232,
+        "Total": 93470
+    },
+    "Data Integrity": {
+        "Louisiana State University_Louisiana State University": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "candidate",
+                "address",
+                "city",
+                "state",
+                "zip",
+                "2nd round",
+                "super saturday",
+                "phone",
+                "email"
+            ],
+            "extra_columns_in_llm": [
+                "louisiana state university > candidate",
+                "louisiana state university > address",
+                "louisiana state university > city",
+                "louisiana state university > state",
+                "louisiana state university > zip",
+                "louisiana state university > 2nd round",
+                "louisiana state university > super saturday",
+                "louisiana state university > phone",
+                "louisiana state university > email"
+            ]
+        },
+        "LSU-Tax_Louisiana State University (2)": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "candidate",
+                "address",
+                "city",
+                "state",
+                "zip",
+                "super saturday",
+                "phone",
+                "email"
+            ],
+            "extra_columns_in_llm": [
+                "louisiana state university > candidate",
+                "louisiana state university > address",
+                "louisiana state university > city",
+                "louisiana state university > state",
+                "louisiana state university > zip",
+                "louisiana state university > super saturday",
+                "louisiana state university > phone",
+                "louisiana state university > email"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 427,
+            "total_cell_mismatches": 427
+        }
+    }
+}

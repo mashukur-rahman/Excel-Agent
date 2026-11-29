@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:M195"
+        ],
+        "PredictedRegions": [
+            "A4:M195"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 21492,
+        "Output Token": 54148,
+        "Total": 75640
+    },
+    "Data Integrity": {
+        "East Power Group Done Deals/ Hot List_East Power Group Done Deals/ Hot List": {
+            "status": "SUCCESS",
+            "data_integrity_score": 27.98,
+            "row_match_percentage": 3.68,
+            "total_gt_rows": 190,
+            "total_llm_rows": 176,
+            "matching_rows_count": 7,
+            "cell_mismatches_count": 1779
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 27.98,
+            "overall_row_match_percentage": 3.68,
+            "total_gt_rows": 190,
+            "total_llm_rows": 176,
+            "total_matching_rows": 7,
+            "total_gt_cells": 2470,
+            "total_cell_mismatches": 1779
+        }
+    }
+}

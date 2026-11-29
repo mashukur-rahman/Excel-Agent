@@ -1,0 +1,74 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A7:E31",
+            "I7:M31"
+        ],
+        "PredictedRegions": [
+            "A6:E31",
+            "I6:M31"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 2,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 4098,
+        "Output Token": 6521,
+        "Total": 10619
+    },
+    "Data Integrity": {
+        "ONPEAK_ONPEAK PRICE": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "price",
+                "southeast > soco > bid",
+                "southeast > soco > offer",
+                "southeast > entergy > bid",
+                "southeast > entergy > offer"
+            ],
+            "extra_columns_in_llm": [
+                "onpeak > price > col_0",
+                "onpeak > price > soco > bid",
+                "onpeak > price > soco > offer",
+                "onpeak > price > entergy > bid",
+                "onpeak > price > entergy > offer"
+            ]
+        },
+        "OFFPEAK_OFFPEAK PRICE": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "price",
+                "southeast > soco > bid",
+                "southeast > soco > offer",
+                "southeast > entergy > bid",
+                "southeast > entergy > offer"
+            ],
+            "extra_columns_in_llm": [
+                "offpeak > price > col_8",
+                "offpeak > price > soco > bid",
+                "offpeak > price > soco > offer",
+                "offpeak > price > entergy > bid",
+                "offpeak > price > entergy > offer"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 220,
+            "total_cell_mismatches": 220
+        }
+    }
+}
