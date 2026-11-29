@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B6:E9"
+        ],
+        "PredictedRegions": [
+            "B6:E9"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 4507,
+        "Output Token": 2156,
+        "Total": 6663
+    },
+    "Data Integrity": {
+        "NYMEX Futures / Option Log_NYMEX Futures / Option Log": {
+            "status": "SUCCESS",
+            "data_integrity_score": 50.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 2,
+            "total_llm_rows": 2,
+            "matching_rows_count": 2,
+            "cell_mismatches_count": 0
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 100.0,
+            "overall_row_match_percentage": 100.0,
+            "total_gt_rows": 2,
+            "total_llm_rows": 2,
+            "total_matching_rows": 2,
+            "total_gt_cells": 8,
+            "total_cell_mismatches": 0
+        }
+    }
+}

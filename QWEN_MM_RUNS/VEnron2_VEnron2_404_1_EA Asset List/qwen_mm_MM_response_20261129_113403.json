@@ -1,0 +1,96 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:H15",
+            "A18:H25",
+            "A35:H54",
+            "A57:H58",
+            "A28:H32",
+            "A67:H71"
+        ],
+        "PredictedRegions": [
+            "A3:H15",
+            "A18:H25",
+            "A28:H32",
+            "A35:H54",
+            "A57:H58",
+            "A61:H71"
+        ],
+        "Precision": 0.8333,
+        "Recall": 0.8333,
+        "F1Score": 0.8333,
+        "Sheet Accuracy": 0.8333,
+        "True Tables": 6,
+        "Correctly Identified Table": 5
+    },
+    "Used Token": {
+        "Input Token": 10711,
+        "Output Token": 4625,
+        "Total": 15336
+    },
+    "Data Integrity": {
+        "Generation Assets_Generation Assets": {
+            "status": "SUCCESS",
+            "data_integrity_score": 87.5,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 12,
+            "total_llm_rows": 12,
+            "matching_rows_count": 12,
+            "cell_mismatches_count": 0
+        },
+        "Turbines_Turbines": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 7,
+            "total_llm_rows": 7,
+            "matching_rows_count": 7,
+            "cell_mismatches_count": 0
+        },
+        "Merchant Investments_Merchant Investments": {
+            "status": "SUCCESS",
+            "data_integrity_score": 85.71,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 4,
+            "total_llm_rows": 4,
+            "matching_rows_count": 4,
+            "cell_mismatches_count": 0
+        },
+        "E&P_E&P": {
+            "status": "SUCCESS",
+            "data_integrity_score": 87.5,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 19,
+            "total_llm_rows": 19,
+            "matching_rows_count": 19,
+            "cell_mismatches_count": 0
+        },
+        "Other Assets_Other Assets": {
+            "status": "SUCCESS",
+            "data_integrity_score": 87.5,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 1,
+            "total_llm_rows": 1,
+            "matching_rows_count": 1,
+            "cell_mismatches_count": 0
+        },
+        "Enron Industrial Markets Assets_Enron Industrial Markets Assets": {
+            "status": "SUCCESS",
+            "data_integrity_score": 87.5,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 10,
+            "total_llm_rows": 10,
+            "matching_rows_count": 10,
+            "cell_mismatches_count": 0
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 100.0,
+            "overall_row_match_percentage": 100.0,
+            "total_gt_rows": 53,
+            "total_llm_rows": 53,
+            "total_matching_rows": 53,
+            "total_gt_cells": 413,
+            "total_cell_mismatches": 0
+        }
+    }
+}

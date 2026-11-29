@@ -21,7 +21,15 @@ log = logging.getLogger(__name__)
 # Same 199-file slice as Gemini AM / OpenAI AM.
 BENCH_STEMS_DIR = ROOT_DIR / "AM_RUNS"
 DATA_DIR = ROOT_DIR / "data"
-OUT_DIR = ROOT_DIR / "QWEN_AM_RUNS"
+
+
+def output_dir_for(method_arg: str) -> Path:
+    """Results folder per method: AM -> QWEN_AM_RUNS, MM -> QWEN_MM_RUNS, XY_MM -> QWEN_XY_MM_RUNS."""
+    return ROOT_DIR / f"QWEN_{method_arg}_RUNS"
+
+
+# Set after argument parsing (see below); functions read it at call time.
+OUT_DIR = None
 
 
 def doesFileExist(file):
@@ -106,6 +114,7 @@ def process_files_in_batches(file_list, method, batch_size=4, pause_seconds=100,
 args = parse_arguments()
 target_path = args.file if args.file else args.directory
 is_directory = args.directory is not None
+OUT_DIR = output_dir_for(args.method)
 log.info(f"Root Directory \t\t: \t \t{ROOT_DIR}")
 log.info(f"Qwen outputs → {OUT_DIR}")
 
