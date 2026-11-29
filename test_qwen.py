@@ -1,0 +1,164 @@
+import os
+import json
+import time
+import logging
+import config
+config.SET_XY_CUT = True   # Default
+config.SET_VISION = False  # Reset to False
+config.SET_CODEGEN = False # Reset to False
+import pandas as pd
+from pathlib import Path
+from harness.metrics.tableEvaluation import TableResultAdapter
+from harness.utils.config import ROOT_DIR
+from parser import parse_arguments
+
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s [%(levelname)s] %(message)s",
+)
+log = logging.getLogger(__name__)
+
+# Same 199-file slice as Gemini AM / OpenAI AM.
+BENCH_STEMS_DIR = ROOT_DIR / "AM_RUNS"
+DATA_DIR = ROOT_DIR / "data"
+OUT_DIR = ROOT_DIR / "QWEN_AM_RUNS"
+
+
+def doesFileExist(file):
+    file_path = Path(file)
+    if file_path.is_file():
+        return True
+    raise FileNotFoundError(f"The specified file does not exist: {file}")
+
+
+def running_model(file):
+    doesFileExist(file)
+    log.info(f"Processing \t : {file}")
+    return model.run_agent(file)
+
+
+def benchmark_file_list(resume: bool):
+    """Resolve the 199 AM_RUNS stems to xlsx paths under data/."""
+    if not BENCH_STEMS_DIR.is_dir():
+        raise FileNotFoundError(f"Benchmark stem folder missing: {BENCH_STEMS_DIR}")
+    stems = sorted(p.name for p in BENCH_STEMS_DIR.iterdir() if p.is_dir())
+    files = []
+    missing = []
+    for stem in stems:
+        path = DATA_DIR / f"{stem}.xlsx"
+        if path.is_file():
+            files.append(path)
+        else:
+            missing.append(stem)
+    if missing:
+        log.warning("Missing %d / %d data files (skipped): %s",
+                    len(missing), len(stems), missing[:10])
+    if resume and OUT_DIR.is_dir():
+        done = {p.name for p in OUT_DIR.iterdir() if p.is_dir()}
+        before = len(files)
+        files = [p for p in files if p.stem not in done]
+        log.info("Resume: skipping %d already in %s", before - len(files), OUT_DIR.name)
+    return files
+
+
+def process_files_in_batches(file_list, method, batch_size=4, pause_seconds=100, prefix=None):
+    total_files = len(file_list)
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+
+    for i in range(0, total_files, batch_size):
+        batch = file_list[i:i + batch_size]
+        print(f"\n--- Processing batch {i // batch_size + 1} ({len(batch)} files) ---")
+        for file_path in batch:
+            filename = f"{Path(file_path).stem}.xlsx"
+            try:
+                response = running_model(str(file_path))
+                json_data = (response.get("output") or {}).get("tables")
+                if json_data is None:
+                    log.warning("Null tables for %s; saving empty extract.", filename)
+                    json_data = {}
+                if isinstance(json_data, dict) and "format" in json_data:
+                    json_data = json_data["format"]
+                if not isinstance(json_data, dict):
+                    json_data = {}
+                regions = (response.get("output") or {}).get("table_regions") or []
+                usage = response.get("token_usage") or []
+                log.info(f"Performing Evaluation for \t : {filename}")
+                ev = TableResultAdapter(
+                    filename,
+                    json_data,
+                    regions,
+                    usage,
+                    f"{prefix}_{method}",
+                    save_root=OUT_DIR,
+                )
+                ev()
+            except Exception as exc:
+                log.exception("Failed on %s (%s); continuing batch.", filename, exc)
+
+        if i + batch_size < total_files:
+            log.info(
+                "Batch completed. Pausing for %s seconds to avoid rate limits...",
+                pause_seconds,
+            )
+            time.sleep(pause_seconds)
+
+
+args = parse_arguments()
+target_path = args.file if args.file else args.directory
+is_directory = args.directory is not None
+log.info(f"Root Directory \t\t: \t \t{ROOT_DIR}")
+log.info(f"Qwen outputs → {OUT_DIR}")
+
+methods_to_run = args.method
+method = methods_to_run.split("_")
+log.info(f"Method {method} , Args Method: {args.method}")
+
+import model_qwen as model
+
+if method[0] == "XY":
+    model.USE_XY_CUT = True
+    model.USE_CODEGEN = method[1] == "AM"
+    model.USE_VISION = method[1] == "MM"
+    methods_to_run = method[1]
+else:
+    model.USE_XY_CUT = False
+    model.USE_CODEGEN = method[0] == "AM"
+    model.USE_VISION = method[0] == "MM"
+    methods_to_run = method[0]
+
+
+if not is_directory:
+    if args.mode.lower() == "test":
+        response = running_model(target_path)
+        print(json.dumps(response["output"], indent=2, ensure_ascii=False))
+        print(response["token_usage"])
+    else:
+        response = running_model(target_path)
+        name = Path(response.get("file_path") or target_path).name
+        if not str(name).endswith(".xlsx"):
+            name = f"{Path(name).stem}.xlsx"
+        log.info(f"Performing Evaluation for \t : {name}")
+        ev = TableResultAdapter(
+            name,
+            response["output"]["tables"],
+            response["output"]["table_regions"],
+            response["token_usage"],
+            args.tag + "_" + methods_to_run,
+            save_root=OUT_DIR,
+        )
+        ev()
+        log.info(f"\t\t\t Processed File {name}")
+else:
+    # Directory mode: ignore the path contents; always use the 199 AM_RUNS slice
+    # from data/, writing into QWEN_AM_RUNS/.
+    resume = args.data.lower() == "new"
+    file_list = benchmark_file_list(resume=resume)
+    log.info(f"Number of files to process \t\t : {len(file_list)}")
+    process_files_in_batches(
+        file_list,
+        method=methods_to_run,
+        batch_size=4,
+        pause_seconds=100,
+        prefix=args.tag,
+    )
+    log.info(f"\t\t\t Completed {len(file_list)} files → {OUT_DIR}")

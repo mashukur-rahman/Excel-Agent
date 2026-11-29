@@ -1,0 +1,45 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A153:F202",
+            "A2:F82",
+            "A84:F150"
+        ],
+        "PredictedRegions": [
+            "A2:F202"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 3,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 11170,
+        "Output Token": 6023,
+        "Total": 17193
+    },
+    "Data Integrity": {
+        "Contact list of VP Interviewers_Contact list of VP Interviewers": {
+            "status": "SUCCESS",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 40.2,
+            "total_gt_rows": 80,
+            "total_llm_rows": 199,
+            "matching_rows_count": 80,
+            "cell_mismatches_count": 714
+        },
+        "Contact list of Director interviewers": "No matched table has found",
+        "Contact list of Managers interviewers": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 40.2,
+            "total_gt_rows": 80,
+            "total_llm_rows": 199,
+            "total_matching_rows": 80,
+            "total_gt_cells": 480,
+            "total_cell_mismatches": 714
+        }
+    }
+}

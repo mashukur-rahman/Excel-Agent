@@ -227,7 +227,7 @@ class TableResultAdapter(GroundTruth):
 
     # Per file
 
-    def __init__(self, file_name, model_response, table_regions, model_history = None, prefix =  None):
+    def __init__(self, file_name, model_response, table_regions, model_history = None, prefix =  None, save_root=None):
         #print('Evaluating Response')
         super().__init__(file_name)
         #self.file_name = file_name
@@ -235,7 +235,7 @@ class TableResultAdapter(GroundTruth):
         self.detected_table_regions  = table_regions
         self.model_history = model_history 
         self.metric = EvalutaionMetric()  
-        self.save =  Save2File()
+        self.save =  Save2File(root_dir=save_root)
         self.prefix = prefix  
         self.tabledetection = {}
         self.token_cost = {}
@@ -302,6 +302,24 @@ class TableResultAdapter(GroundTruth):
         if not gt_dfs:
             return {'status': 'NO JSON RESULT',}
         print(self.response)
+        if not isinstance(self.response, dict) or not self.response:
+            # Agent failed extraction (result None / empty). Keep detection
+            # metrics and record a content failure instead of crashing the batch.
+            self.json_results = {
+                'overall_summary': {
+                    'overall_data_integrity_score': 0.0,
+                    'overall_row_match_percentage': 0.0,
+                    'total_gt_rows': 0,
+                    'total_llm_rows': 0,
+                    'total_matching_rows': 0,
+                    'total_gt_cells': 0,
+                    'total_cell_mismatches': 0,
+                    'error': 'LLM returned no tables (null/empty result).',
+                }
+            }
+            for gt_name in gt_dfs:
+                self.json_results[gt_name] = 'No matched table has found'
+            return self.json_results
         llm_dfs = dict2dataframe(self.response)
         pairs = matching_dataframe(gt_dfs, llm_dfs)
         #print(pairs)

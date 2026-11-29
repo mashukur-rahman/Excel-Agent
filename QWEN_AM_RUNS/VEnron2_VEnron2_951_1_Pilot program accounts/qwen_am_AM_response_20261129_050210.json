@@ -1,0 +1,50 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:D35"
+        ],
+        "PredictedRegions": [
+            "A2:D35",
+            "A2:D8"
+        ],
+        "Precision": 0.5,
+        "Recall": 1.0,
+        "F1Score": 0.6667,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 13479,
+        "Output Token": 21726,
+        "Total": 35205
+    },
+    "Data Integrity": {
+        "Target": "No matched table has found",
+        "Packaged Ice, Inc._Benchmark": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "serial",
+                "benchmark bundled rate",
+                "account number"
+            ],
+            "extra_columns_in_llm": [
+                "col_0",
+                "bundled > rate",
+                "account > number"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 15,
+            "total_cell_mismatches": 15
+        }
+    }
+}

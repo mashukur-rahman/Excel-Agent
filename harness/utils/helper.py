@@ -6,8 +6,12 @@ def dict2dataframe(data):
     true_tables = {}
     print("convert")
     print(data)
+    if not isinstance(data, dict):
+        return true_tables
     for item, table in data.items():
         print()
+        if not isinstance(table, list):
+            continue
         df = pd.DataFrame(table)
         df = df.replace({np.nan: None})
         date_cols = df.select_dtypes(include=['datetime', 'datetime64']).columns

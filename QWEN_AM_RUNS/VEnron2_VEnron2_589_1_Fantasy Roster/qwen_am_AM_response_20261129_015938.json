@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:K18"
+        ],
+        "PredictedRegions": [
+            "A3:K18"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 6830,
+        "Output Token": 8472,
+        "Total": 15302
+    },
+    "Data Integrity": {
+        "The Round Mounds of Rebound_The Round Mounds of Rebound": {
+            "status": "SUCCESS",
+            "data_integrity_score": 98.18,
+            "row_match_percentage": 93.33,
+            "total_gt_rows": 15,
+            "total_llm_rows": 15,
+            "matching_rows_count": 14,
+            "cell_mismatches_count": 3
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 98.18,
+            "overall_row_match_percentage": 93.33,
+            "total_gt_rows": 15,
+            "total_llm_rows": 15,
+            "total_matching_rows": 14,
+            "total_gt_cells": 165,
+            "total_cell_mismatches": 3
+        }
+    }
+}

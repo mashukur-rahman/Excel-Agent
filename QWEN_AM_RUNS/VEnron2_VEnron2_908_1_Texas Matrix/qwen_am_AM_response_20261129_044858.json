@@ -1,0 +1,45 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:C29"
+        ],
+        "PredictedRegions": [
+            "A1:C29",
+            "A1:C74",
+            "A1:C69"
+        ],
+        "Precision": 0.3333,
+        "Recall": 1.0,
+        "F1Score": 0.5,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 16389,
+        "Output Token": 11056,
+        "Total": 27445
+    },
+    "Data Integrity": {
+        "EFSC_": {
+            "status": "SUCCESS",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 26,
+            "total_llm_rows": 66,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 179
+        },
+        "HPLC": "No matched table has found",
+        "Texas": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 26,
+            "total_llm_rows": 66,
+            "total_matching_rows": 0,
+            "total_gt_cells": 78,
+            "total_cell_mismatches": 179
+        }
+    }
+}
