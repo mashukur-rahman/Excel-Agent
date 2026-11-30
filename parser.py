@@ -4,7 +4,9 @@ from pathlib import Path
 
 
 
-def parse_arguments():
+def parse_arguments(extra_methods=()):
+    """extra_methods: additional --method values a specific runner supports
+    (e.g. test_qwen.py). Default callers are unaffected."""
     parser = argparse.ArgumentParser(
         description="Process files or directories using AM, MM, or both methods."
     )
@@ -31,7 +33,7 @@ def parse_arguments():
     )
     method_group.add_argument(
         "--method", 
-        choices=["XY_AM", "XY_MM", "AM", "MM"], 
+        choices=["XY_AM", "XY_MM", "AM", "MM", *extra_methods], 
         help="Run a single specified method (AM or MM) with or without XY cut."
     )
     parser.add_argument(

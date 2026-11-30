@@ -1,0 +1,60 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B7:J39"
+        ],
+        "PredictedRegions": [
+            "B7:J39"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 14895,
+        "Output Token": 21238,
+        "Total": 36133
+    },
+    "Data Integrity": {
+        "Power Swaps/Forwards_POWER VOLUME": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "description",
+                "strip",
+                "low price",
+                "high price",
+                "weighted average price",
+                "last price",
+                "last price date",
+                "volume",
+                "unit"
+            ],
+            "extra_columns_in_llm": [
+                "description > firm-ld peak",
+                "strip > firm-ld peak",
+                "low price > firm-ld peak",
+                "high price > firm-ld peak",
+                "weighted > average price > firm-ld peak",
+                "last price > firm-ld peak",
+                "last price date > firm-ld peak",
+                "volume > firm-ld peak",
+                "firm-ld peak"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 270,
+            "total_cell_mismatches": 270
+        }
+    }
+}

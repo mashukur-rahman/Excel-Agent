@@ -117,7 +117,12 @@ def process_files_in_batches(file_list, method, batch_size=4, pause_seconds=100,
             time.sleep(pause_seconds)
 
 
-args = parse_arguments()
+# Methods (variant token, optionally prefixed with XY_ for XY-cut):
+#   AM   = text only,   codegen
+#   MM   = multimodal,  deterministic extraction
+#   MMCG = multimodal,  codegen
+QWEN_EXTRA_METHODS = ("MMCG", "XY_MMCG")
+args = parse_arguments(extra_methods=QWEN_EXTRA_METHODS)
 target_path = args.file if args.file else args.directory
 is_directory = args.directory is not None
 OUT_DIR = output_dir_for(args.method)
@@ -130,16 +135,16 @@ log.info(f"Method {method} , Args Method: {args.method}")
 
 import model_qwen as model
 
-if method[0] == "XY":
-    model.USE_XY_CUT = True
-    model.USE_CODEGEN = method[1] == "AM"
-    model.USE_VISION = method[1] == "MM"
-    methods_to_run = method[1]
-else:
-    model.USE_XY_CUT = False
-    model.USE_CODEGEN = method[0] == "AM"
-    model.USE_VISION = method[0] == "MM"
-    methods_to_run = method[0]
+use_xy = method[0] == "XY"
+variant = method[1] if use_xy else method[0]
+model.USE_XY_CUT = use_xy
+model.USE_CODEGEN = variant in ("AM", "MMCG")
+model.USE_VISION = variant in ("MM", "MMCG")
+methods_to_run = variant
+log.info(
+    f"Flags → XY_CUT={model.USE_XY_CUT}, VISION={model.USE_VISION}, "
+    f"CODEGEN={model.USE_CODEGEN}"
+)
 
 
 if not is_directory:

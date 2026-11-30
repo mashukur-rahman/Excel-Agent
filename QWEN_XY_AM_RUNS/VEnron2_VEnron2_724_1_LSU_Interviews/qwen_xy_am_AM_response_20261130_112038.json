@@ -1,0 +1,43 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A2:H7"
+        ],
+        "PredictedRegions": [
+            "A2:I45",
+            "A2:H7"
+        ],
+        "Precision": 0.5,
+        "Recall": 1.0,
+        "F1Score": 0.6667,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 19625,
+        "Output Token": 16586,
+        "Total": 36211
+    },
+    "Data Integrity": {
+        "Louisiana State University_Louisiana State University": {
+            "status": "SUCCESS",
+            "data_integrity_score": 88.37,
+            "row_match_percentage": 89.58,
+            "total_gt_rows": 43,
+            "total_llm_rows": 48,
+            "matching_rows_count": 43,
+            "cell_mismatches_count": 45
+        },
+        "LSU-Tax": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 88.37,
+            "overall_row_match_percentage": 89.58,
+            "total_gt_rows": 43,
+            "total_llm_rows": 48,
+            "total_matching_rows": 43,
+            "total_gt_cells": 387,
+            "total_cell_mismatches": 45
+        }
+    }
+}

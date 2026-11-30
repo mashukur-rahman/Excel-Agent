@@ -1,0 +1,85 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A30:D39",
+            "A21:D28",
+            "A13:D19",
+            "A2:D6",
+            "A8:D11"
+        ],
+        "PredictedRegions": [
+            "A2:D6",
+            "A8:D11",
+            "A13:D19",
+            "A21:D28",
+            "A30:D39"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 5,
+        "Correctly Identified Table": 5
+    },
+    "Used Token": {
+        "Input Token": 29293,
+        "Output Token": 25234,
+        "Total": 54527
+    },
+    "Data Integrity": {
+        "Market Brief_Market Brief": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 4,
+            "total_llm_rows": 4,
+            "matching_rows_count": 4,
+            "cell_mismatches_count": 0
+        },
+        "Market Vols_Market Vols": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 3,
+            "total_llm_rows": 3,
+            "matching_rows_count": 3,
+            "cell_mismatches_count": 0
+        },
+        "Commodities_Commodities": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 6,
+            "total_llm_rows": 6,
+            "matching_rows_count": 6,
+            "cell_mismatches_count": 0
+        },
+        "Dollar US $_Dollar US $": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 7,
+            "total_llm_rows": 7,
+            "matching_rows_count": 7,
+            "cell_mismatches_count": 0
+        },
+        "Foreign Indices_Foreign Indices": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 9,
+            "total_llm_rows": 9,
+            "matching_rows_count": 9,
+            "cell_mismatches_count": 0
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 100.0,
+            "overall_row_match_percentage": 100.0,
+            "total_gt_rows": 29,
+            "total_llm_rows": 29,
+            "total_matching_rows": 29,
+            "total_gt_cells": 116,
+            "total_cell_mismatches": 0
+        }
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B5:I30"
+        ],
+        "PredictedRegions": [
+            "B5:I30"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 19322,
+        "Output Token": 26113,
+        "Total": 45435
+    },
+    "Data Integrity": {
+        "People's HUB Deals_People's HUB Deals": {
+            "status": "SUCCESS",
+            "data_integrity_score": 25.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 24,
+            "total_llm_rows": 24,
+            "matching_rows_count": 24,
+            "cell_mismatches_count": 0
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 100.0,
+            "overall_row_match_percentage": 100.0,
+            "total_gt_rows": 24,
+            "total_llm_rows": 24,
+            "total_matching_rows": 24,
+            "total_gt_cells": 192,
+            "total_cell_mismatches": 0
+        }
+    }
+}
