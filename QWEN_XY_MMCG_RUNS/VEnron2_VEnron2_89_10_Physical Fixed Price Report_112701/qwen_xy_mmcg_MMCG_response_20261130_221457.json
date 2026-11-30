@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:K94"
+        ],
+        "PredictedRegions": [
+            "A3:K15",
+            "A3:K19",
+            "A3:K30",
+            "A3:K48",
+            "A3:K63",
+            "A3:K77",
+            "A3:K85",
+            "A3:K94"
+        ],
+        "Precision": 0.125,
+        "Recall": 1.0,
+        "F1Score": 0.2222,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 53876,
+        "Output Token": 60682,
+        "Total": 114558
+    },
+    "Data Integrity": {
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 0,
+            "total_cell_mismatches": 0,
+            "error": "LLM returned no tables (null/empty result)."
+        },
+        "11_27_01": "No matched table has found"
+    }
+}

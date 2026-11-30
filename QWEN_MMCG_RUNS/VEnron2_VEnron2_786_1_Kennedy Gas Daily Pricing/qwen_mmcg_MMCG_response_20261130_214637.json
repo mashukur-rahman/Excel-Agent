@@ -1,0 +1,46 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A5:B37"
+        ],
+        "PredictedRegions": [
+            "A5:B37"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 17900,
+        "Output Token": 26308,
+        "Total": 44208
+    },
+    "Data Integrity": {
+        "Kennedy Oil_Kennedy Oil Gas Daily Pricing for October 2001": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "date",
+                "gas daily pricing"
+            ],
+            "extra_columns_in_llm": [
+                "col_0",
+                "gas daily > pricing"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 62,
+            "total_cell_mismatches": 62
+        }
+    }
+}

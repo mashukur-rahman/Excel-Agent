@@ -1,0 +1,58 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A6:I11"
+        ],
+        "PredictedRegions": [
+            "A6:I11"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 16354,
+        "Output Token": 29244,
+        "Total": 45598
+    },
+    "Data Integrity": {
+        "EOL New England Trades_EOL New England Trades": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "location",
+                "april > fixed",
+                "april > efp",
+                "may > fixed",
+                "may > efp",
+                "jun > fixed",
+                "jun > efp",
+                "total"
+            ],
+            "extra_columns_in_llm": [
+                "col_0",
+                "april",
+                "april > col_3",
+                "may",
+                "may > col_5",
+                "jun",
+                "jun > col_7",
+                "col_8"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 32,
+            "total_cell_mismatches": 32
+        }
+    }
+}
