@@ -18,8 +18,8 @@ logging.basicConfig(
 )
 log = logging.getLogger(__name__)
 
-# Same 199-file slice as Gemini AM / OpenAI AM.
-BENCH_STEMS_DIR = ROOT_DIR / "AM_RUNS"
+# Same file set as Qwen AM (200 stems under QWEN_AM_RUNS/).
+BENCH_STEMS_DIR = ROOT_DIR / "QWEN_AM_RUNS"
 DATA_DIR = ROOT_DIR / "data"
 
 
@@ -46,7 +46,7 @@ def running_model(file):
 
 
 def benchmark_file_list(resume: bool):
-    """Resolve the 199 AM_RUNS stems to xlsx paths under data/."""
+    """Resolve QWEN_AM_RUNS stems to xlsx paths under data/."""
     if not BENCH_STEMS_DIR.is_dir():
         raise FileNotFoundError(f"Benchmark stem folder missing: {BENCH_STEMS_DIR}")
     stems = sorted(p.name for p in BENCH_STEMS_DIR.iterdir() if p.is_dir())
@@ -164,8 +164,8 @@ if not is_directory:
         ev()
         log.info(f"\t\t\t Processed File {name}")
 else:
-    # Directory mode: ignore the path contents; always use the 199 AM_RUNS slice
-    # from data/, writing into QWEN_AM_RUNS/.
+    # Directory mode: ignore the path contents; always use the QWEN_AM_RUNS
+    # stem list from data/, writing into QWEN_{method}_RUNS/.
     resume = args.data.lower() == "new"
     file_list = benchmark_file_list(resume=resume)
     log.info(f"Number of files to process \t\t : {len(file_list)}")

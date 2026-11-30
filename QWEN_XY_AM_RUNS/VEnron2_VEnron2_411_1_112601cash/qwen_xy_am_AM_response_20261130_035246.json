@@ -1,0 +1,52 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A2:H28",
+            "A32:H38"
+        ],
+        "PredictedRegions": [
+            "A2:H28",
+            "A32:H38"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 2,
+        "Correctly Identified Table": 2
+    },
+    "Used Token": {
+        "Input Token": 10480,
+        "Output Token": 9941,
+        "Total": 20421
+    },
+    "Data Integrity": {
+        "ENA_ENA": {
+            "status": "SUCCESS",
+            "data_integrity_score": 96.15,
+            "row_match_percentage": 96.15,
+            "total_gt_rows": 26,
+            "total_llm_rows": 25,
+            "matching_rows_count": 25,
+            "cell_mismatches_count": 5
+        },
+        "ENA Upstream_ENA Upstream": {
+            "status": "SUCCESS",
+            "data_integrity_score": 83.33,
+            "row_match_percentage": 83.33,
+            "total_gt_rows": 6,
+            "total_llm_rows": 5,
+            "matching_rows_count": 5,
+            "cell_mismatches_count": 5
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 93.75,
+            "overall_row_match_percentage": 93.75,
+            "total_gt_rows": 32,
+            "total_llm_rows": 30,
+            "total_matching_rows": 30,
+            "total_gt_cells": 160,
+            "total_cell_mismatches": 10
+        }
+    }
+}
