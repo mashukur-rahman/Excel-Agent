@@ -1,0 +1,65 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "E2:G11",
+            "A26:D36",
+            "E14:G23",
+            "A14:C23",
+            "A2:C11"
+        ],
+        "PredictedRegions": [
+            "A2:C9",
+            "A2:G9",
+            "A14:C15",
+            "A14:G15",
+            "A16:C21",
+            "A16:G21",
+            "A26:D27",
+            "A28:D34"
+        ],
+        "Precision": 0.375,
+        "Recall": 0.6,
+        "F1Score": 0.4615,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 5,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 21360,
+        "Output Token": 6632,
+        "Total": 27992
+    },
+    "Data Integrity": {
+        "EOL Deals (5/1/2001 - 5/9/2001)": "No matched table has found",
+        "EnPower Deals (5/1/2001 - 5/9/2001)": "No matched table has found",
+        "EOL Deals (5/9/2001 - 5/9/2001)": "No matched table has found",
+        "EnPower Deals (5/9/2001 - 5/9/2001)": "No matched table has found",
+        "ICE VOLUMES (5/9/2001 - 5/9/2001)_Mid-Columbia (Jun-01)": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "delivery point",
+                "total mwh",
+                "epmi mwh",
+                "price"
+            ],
+            "extra_columns_in_llm": [
+                "mid-columbia (jun-01)",
+                "10400",
+                "0",
+                "340"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 32,
+            "total_cell_mismatches": 32
+        }
+    }
+}

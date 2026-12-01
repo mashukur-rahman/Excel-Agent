@@ -1,0 +1,25 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A10:C129"
+        ],
+        "PredictedRegions": [
+            "A8:C144",
+            "A8:C152",
+            "A8:C153",
+            "A5:C142"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 35755,
+        "Output Token": 1545,
+        "Total": 37300
+    },
+    "Data Integrity": {}
+}

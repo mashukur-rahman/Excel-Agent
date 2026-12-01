@@ -1,0 +1,27 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A69:C83",
+            "E44:G63",
+            "E20:G38",
+            "A20:C38",
+            "A44:C63"
+        ],
+        "PredictedRegions": [
+            "A19:H38",
+            "A43:G63"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 5,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 11992,
+        "Output Token": 1158,
+        "Total": 13150
+    },
+    "Data Integrity": {}
+}

@@ -1,0 +1,27 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:O104"
+        ],
+        "PredictedRegions": [
+            "A1:H5",
+            "A4:O104",
+            "A5:O317",
+            "A4:O16",
+            "A4:O5",
+            "A1:D12"
+        ],
+        "Precision": 0.1667,
+        "Recall": 1.0,
+        "F1Score": 0.2857,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 52725,
+        "Output Token": 1637,
+        "Total": 54362
+    },
+    "Data Integrity": {}
+}

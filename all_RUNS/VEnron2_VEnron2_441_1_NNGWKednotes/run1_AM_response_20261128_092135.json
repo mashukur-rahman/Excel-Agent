@@ -1,0 +1,46 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B89:F122",
+            "B51:F85",
+            "B7:F47"
+        ],
+        "PredictedRegions": [
+            "A7:F122",
+            "A7:G78",
+            "A7:H121",
+            "A7:G79",
+            "A7:H80",
+            "A7:F79",
+            "A7:F108",
+            "A7:F82",
+            "A7:H78",
+            "A7:I81",
+            "A7:F68",
+            "A7:F67",
+            "A7:F73",
+            "A7:I78",
+            "A7:H81",
+            "A7:F107",
+            "A7:H89",
+            "B7:H63",
+            "B7:H43",
+            "A7:H85",
+            "A7:J82",
+            "A7:H84",
+            "A7:H145"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 3,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 52490,
+        "Output Token": 8735,
+        "Total": 61225
+    },
+    "Data Integrity": {}
+}

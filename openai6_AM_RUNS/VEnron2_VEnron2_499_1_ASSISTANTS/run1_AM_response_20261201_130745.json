@@ -1,0 +1,43 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A11:F44",
+            "A58:F91"
+        ],
+        "PredictedRegions": [
+            "A11:F91"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 2,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 11339,
+        "Output Token": 2942,
+        "Total": 14281
+    },
+    "Data Integrity": {
+        "Enron Serviços do Brasil Ltda. SÃO PAULO OFFICE_SECRETARIAL SUPPORT": {
+            "status": "SUCCESS",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 46.48,
+            "total_gt_rows": 33,
+            "total_llm_rows": 71,
+            "matching_rows_count": 33,
+            "cell_mismatches_count": 228
+        },
+        "Enron Serviços do Brasil Ltda. SÃO PAULO OFFICE > col_0": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 46.48,
+            "total_gt_rows": 33,
+            "total_llm_rows": 71,
+            "total_matching_rows": 33,
+            "total_gt_cells": 198,
+            "total_cell_mismatches": 228
+        }
+    }
+}

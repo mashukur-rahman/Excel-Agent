@@ -1,0 +1,42 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:P66"
+        ],
+        "PredictedRegions": [
+            "A1:A66",
+            "A1:P36"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 66301,
+        "Output Token": 4835,
+        "Total": 71136
+    },
+    "Data Integrity": {
+        "NewPower2001_02P_Sitara Data": {
+            "status": "SUCCESS",
+            "data_integrity_score": 44.26,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 65,
+            "total_llm_rows": 35,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 471
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 44.26,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 65,
+            "total_llm_rows": 35,
+            "total_matching_rows": 0,
+            "total_gt_cells": 845,
+            "total_cell_mismatches": 471
+        }
+    }
+}

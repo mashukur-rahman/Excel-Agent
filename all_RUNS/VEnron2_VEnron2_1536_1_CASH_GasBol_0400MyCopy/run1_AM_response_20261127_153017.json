@@ -1,0 +1,27 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "AC6:AF14",
+            "H60:L64",
+            "H68:L72",
+            "H74:L76",
+            "N50:R57",
+            "H39:L43"
+        ],
+        "PredictedRegions": [
+            "A6:AF90"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 6,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 79012,
+        "Output Token": 1231,
+        "Total": 80243
+    },
+    "Data Integrity": {}
+}

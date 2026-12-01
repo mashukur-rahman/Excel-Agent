@@ -1,0 +1,28 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A53:M98",
+            "A4:M49",
+            "A102:M147",
+            "A249:M294",
+            "A151:M196",
+            "A298:M340",
+            "A200:M245"
+        ],
+        "PredictedRegions": [
+            "A4:M345"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 7,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 10474,
+        "Output Token": 1046,
+        "Total": 11520
+    },
+    "Data Integrity": {}
+}

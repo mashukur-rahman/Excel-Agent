@@ -1,0 +1,33 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:K51"
+        ],
+        "PredictedRegions": [
+            "A1:K50",
+            "A14:C20",
+            "A22:E31",
+            "A33:G42",
+            "A44:I47",
+            "A3:AE120",
+            "A1:F127",
+            "B11:L51",
+            "A2:C24",
+            "A2:C4",
+            "A1:B18",
+            "A1:J48"
+        ],
+        "Precision": 0.0833,
+        "Recall": 1.0,
+        "F1Score": 0.1538,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 181573,
+        "Output Token": 4783,
+        "Total": 186356
+    },
+    "Data Integrity": {}
+}

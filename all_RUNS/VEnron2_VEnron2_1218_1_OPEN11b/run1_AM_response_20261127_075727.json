@@ -1,0 +1,26 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:AW230"
+        ],
+        "PredictedRegions": [
+            "A1:AW230",
+            "A1:BG282",
+            "A2:P30",
+            "A1:BT220",
+            "A1:I31"
+        ],
+        "Precision": 0.2,
+        "Recall": 1.0,
+        "F1Score": 0.3333,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 32031,
+        "Output Token": 2467,
+        "Total": 34498
+    },
+    "Data Integrity": {}
+}

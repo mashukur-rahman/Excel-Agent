@@ -1,0 +1,28 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A14:H20",
+            "A24:H30",
+            "A34:I43",
+            "A6:H10"
+        ],
+        "PredictedRegions": [
+            "A6:H10",
+            "A14:H20",
+            "A24:H30",
+            "A34:I43"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 4,
+        "Correctly Identified Table": 4
+    },
+    "Used Token": {
+        "Input Token": 9897,
+        "Output Token": 1386,
+        "Total": 11283
+    },
+    "Data Integrity": {}
+}

@@ -1,0 +1,30 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A2:D48"
+        ],
+        "PredictedRegions": [
+            "A2:D31",
+            "A8:Q363",
+            "A1:T14",
+            "A8:AC363",
+            "A5:C292",
+            "A8:BA368",
+            "A8:AE350",
+            "A3:AW9",
+            "A3:I17349"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 72227,
+        "Output Token": 3461,
+        "Total": 75688
+    },
+    "Data Integrity": {}
+}

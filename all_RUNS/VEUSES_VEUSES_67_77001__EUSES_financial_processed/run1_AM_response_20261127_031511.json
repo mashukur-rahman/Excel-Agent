@@ -1,0 +1,32 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A25:F41",
+            "A6:E23",
+            "A43:E47",
+            "A54:C56",
+            "A58:C63",
+            "A49:E52"
+        ],
+        "PredictedRegions": [
+            "A6:E23",
+            "A25:F41",
+            "A43:E47",
+            "A49:F52",
+            "A54:C56",
+            "A58:C63"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.8333,
+        "True Tables": 6,
+        "Correctly Identified Table": 5
+    },
+    "Used Token": {
+        "Input Token": 14924,
+        "Output Token": 1648,
+        "Total": 16572
+    },
+    "Data Integrity": {}
+}

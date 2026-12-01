@@ -1,0 +1,29 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:J23"
+        ],
+        "PredictedRegions": [
+            "A7:O79",
+            "A4:J23",
+            "A7:O58",
+            "A25:V91",
+            "A25:V88",
+            "A22:O73",
+            "A13:L41",
+            "A9:R33"
+        ],
+        "Precision": 0.125,
+        "Recall": 1.0,
+        "F1Score": 0.2222,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 16898,
+        "Output Token": 2591,
+        "Total": 19489
+    },
+    "Data Integrity": {}
+}

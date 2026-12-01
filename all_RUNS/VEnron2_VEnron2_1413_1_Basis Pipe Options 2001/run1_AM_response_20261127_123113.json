@@ -1,0 +1,30 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A2:P266"
+        ],
+        "PredictedRegions": [
+            "A2:P266",
+            "A2:P312",
+            "A2:P103",
+            "A2:P107",
+            "A2:P127",
+            "A2:R189",
+            "A2:R193",
+            "A2:R123",
+            "A2:R197"
+        ],
+        "Precision": 0.1111,
+        "Recall": 1.0,
+        "F1Score": 0.2,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 62519,
+        "Output Token": 2674,
+        "Total": 65193
+    },
+    "Data Integrity": {}
+}

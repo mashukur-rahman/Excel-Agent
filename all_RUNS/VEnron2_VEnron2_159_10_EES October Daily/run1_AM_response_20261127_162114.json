@@ -1,0 +1,32 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B45:AA52",
+            "B11:AA18",
+            "B28:AA35",
+            "B6:E9",
+            "B23:E26",
+            "B40:E43"
+        ],
+        "PredictedRegions": [
+            "B11:AA18",
+            "B28:AA35",
+            "B45:AA52",
+            "B11:AA17",
+            "B27:AA35",
+            "B45:AA51"
+        ],
+        "Precision": 0.5,
+        "Recall": 0.5,
+        "F1Score": 0.5,
+        "Sheet Accuracy": 0.5,
+        "True Tables": 6,
+        "Correctly Identified Table": 3
+    },
+    "Used Token": {
+        "Input Token": 36880,
+        "Output Token": 7286,
+        "Total": 44166
+    },
+    "Data Integrity": {}
+}

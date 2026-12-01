@@ -1,0 +1,24 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "C9:AF103"
+        ],
+        "PredictedRegions": [
+            "C9:AF103",
+            "C9:M47",
+            "A8:Q510"
+        ],
+        "Precision": 0.3333,
+        "Recall": 1.0,
+        "F1Score": 0.5,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 46403,
+        "Output Token": 1461,
+        "Total": 47864
+    },
+    "Data Integrity": {}
+}

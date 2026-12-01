@@ -1,0 +1,22 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:X371"
+        ],
+        "PredictedRegions": [
+            "A1:X370"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 11235,
+        "Output Token": 1031,
+        "Total": 12266
+    },
+    "Data Integrity": {}
+}

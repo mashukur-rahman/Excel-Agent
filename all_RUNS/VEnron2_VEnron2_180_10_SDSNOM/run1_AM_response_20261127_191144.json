@@ -1,0 +1,24 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A13:G30",
+            "L7:P16",
+            "L19:P33"
+        ],
+        "PredictedRegions": [
+            "A13:P30"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 3,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 8682,
+        "Output Token": 1099,
+        "Total": 9781
+    },
+    "Data Integrity": {}
+}

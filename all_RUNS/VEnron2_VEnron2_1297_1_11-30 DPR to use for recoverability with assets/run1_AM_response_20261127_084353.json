@@ -1,0 +1,23 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A2:W24"
+        ],
+        "PredictedRegions": [
+            "A4:AG130",
+            "A2:W23"
+        ],
+        "Precision": 0.5,
+        "Recall": 1.0,
+        "F1Score": 0.6667,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 22392,
+        "Output Token": 1530,
+        "Total": 23922
+    },
+    "Data Integrity": {}
+}

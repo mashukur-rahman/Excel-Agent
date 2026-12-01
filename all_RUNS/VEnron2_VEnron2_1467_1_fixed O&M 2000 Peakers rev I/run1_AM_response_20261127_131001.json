@@ -1,0 +1,30 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "C3:I14",
+            "C17:I26",
+            "C29:I40",
+            "K4:L11"
+        ],
+        "PredictedRegions": [
+            "C3:L14",
+            "C17:L26",
+            "C29:L40",
+            "C3:L13",
+            "C16:L25",
+            "C28:L40"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 4,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 24700,
+        "Output Token": 2257,
+        "Total": 26957
+    },
+    "Data Integrity": {}
+}

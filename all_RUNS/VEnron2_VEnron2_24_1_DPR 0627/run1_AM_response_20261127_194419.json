@@ -1,0 +1,25 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B9:R42"
+        ],
+        "PredictedRegions": [
+            "A9:R16",
+            "A9:R25",
+            "A9:R36",
+            "A9:R42"
+        ],
+        "Precision": 0.25,
+        "Recall": 1.0,
+        "F1Score": 0.4,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 14361,
+        "Output Token": 1752,
+        "Total": 16113
+    },
+    "Data Integrity": {}
+}

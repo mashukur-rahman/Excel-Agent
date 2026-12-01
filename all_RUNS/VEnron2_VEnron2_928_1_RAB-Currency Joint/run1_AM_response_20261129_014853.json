@@ -1,0 +1,28 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B4:H14",
+            "B7:H17",
+            "B30:H40",
+            "B43:H53"
+        ],
+        "PredictedRegions": [
+            "B6:H14",
+            "B20:H27",
+            "B33:H40",
+            "B46:H53"
+        ],
+        "Precision": 0.25,
+        "Recall": 0.25,
+        "F1Score": 0.25,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 4,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 7954,
+        "Output Token": 1419,
+        "Total": 9373
+    },
+    "Data Integrity": {}
+}

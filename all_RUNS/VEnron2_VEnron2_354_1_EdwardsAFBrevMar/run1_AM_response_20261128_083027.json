@@ -1,0 +1,25 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A14:AF48",
+            "A50:AF84",
+            "A85:AF119"
+        ],
+        "PredictedRegions": [
+            "A13:AF45",
+            "A50:AF140"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 3,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 23252,
+        "Output Token": 1639,
+        "Total": 24891
+    },
+    "Data Integrity": {}
+}

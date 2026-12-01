@@ -1,0 +1,24 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:C38"
+        ],
+        "PredictedRegions": [
+            "A3:C52",
+            "A3:C39",
+            "A3:B56"
+        ],
+        "Precision": 0.3333,
+        "Recall": 1.0,
+        "F1Score": 0.5,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 24411,
+        "Output Token": 1450,
+        "Total": 25861
+    },
+    "Data Integrity": {}
+}

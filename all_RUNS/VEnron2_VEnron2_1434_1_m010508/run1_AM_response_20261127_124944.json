@@ -1,0 +1,33 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A2:K132"
+        ],
+        "PredictedRegions": [
+            "A3:K139",
+            "A2:K132",
+            "A3:K101",
+            "A7:H16",
+            "A22:H31",
+            "A37:H46",
+            "A52:H61",
+            "C9:H18",
+            "C25:H34",
+            "C40:H49",
+            "C55:H66",
+            "A3:M62"
+        ],
+        "Precision": 0.0833,
+        "Recall": 1.0,
+        "F1Score": 0.1538,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 22339,
+        "Output Token": 2756,
+        "Total": 25095
+    },
+    "Data Integrity": {}
+}

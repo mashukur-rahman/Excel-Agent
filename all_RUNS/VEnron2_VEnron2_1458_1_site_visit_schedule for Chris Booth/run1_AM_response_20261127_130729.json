@@ -1,0 +1,29 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A5:H30"
+        ],
+        "PredictedRegions": [
+            "A7:H30",
+            "C2:D16",
+            "C28:D48",
+            "C24:D40",
+            "C26:D49",
+            "C26:D42",
+            "C2:G22",
+            "C27:D43"
+        ],
+        "Precision": 0.125,
+        "Recall": 1.0,
+        "F1Score": 0.2222,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 12134,
+        "Output Token": 2479,
+        "Total": 14613
+    },
+    "Data Integrity": {}
+}

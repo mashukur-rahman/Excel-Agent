@@ -1,0 +1,25 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A66:AB123",
+            "AF5:EI44",
+            "A8:AB63"
+        ],
+        "PredictedRegions": [
+            "A8:EI123",
+            "A8:AC121"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 3,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 56771,
+        "Output Token": 3123,
+        "Total": 59894
+    },
+    "Data Integrity": {}
+}

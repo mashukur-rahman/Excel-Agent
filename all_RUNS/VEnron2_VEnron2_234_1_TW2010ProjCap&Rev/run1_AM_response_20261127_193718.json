@@ -1,0 +1,27 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:F6"
+        ],
+        "PredictedRegions": [
+            "A2:J51",
+            "A1:F6",
+            "A4:HY55",
+            "A4:ET22",
+            "B4:EI19",
+            "A8:HY43"
+        ],
+        "Precision": 0.1667,
+        "Recall": 1.0,
+        "F1Score": 0.2857,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 219222,
+        "Output Token": 6503,
+        "Total": 225725
+    },
+    "Data Integrity": {}
+}

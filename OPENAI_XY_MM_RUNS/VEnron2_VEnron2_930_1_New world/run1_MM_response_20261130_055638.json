@@ -1,0 +1,45 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:E21"
+        ],
+        "PredictedRegions": [
+            "A3:E13",
+            "A15:E16",
+            "A17:E18",
+            "A19:E20",
+            "A21:E21"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 38843,
+        "Output Token": 497,
+        "Total": 39340
+    },
+    "Data Integrity": {
+        "New World Products_Sheet1": {
+            "status": "SUCCESS",
+            "data_integrity_score": 8.89,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 9,
+            "total_llm_rows": 3,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 41
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 8.89,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 9,
+            "total_llm_rows": 3,
+            "total_matching_rows": 0,
+            "total_gt_cells": 45,
+            "total_cell_mismatches": 41
+        }
+    }
+}

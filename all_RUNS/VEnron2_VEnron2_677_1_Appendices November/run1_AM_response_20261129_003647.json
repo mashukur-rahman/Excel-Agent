@@ -1,0 +1,26 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:K12"
+        ],
+        "PredictedRegions": [
+            "A1:K10",
+            "A1:K12",
+            "A6:M290",
+            "A2:O26",
+            "A1:O48"
+        ],
+        "Precision": 0.2,
+        "Recall": 1.0,
+        "F1Score": 0.3333,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 32594,
+        "Output Token": 1586,
+        "Total": 34180
+    },
+    "Data Integrity": {}
+}

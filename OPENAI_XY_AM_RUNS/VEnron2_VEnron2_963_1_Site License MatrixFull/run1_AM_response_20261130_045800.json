@@ -1,0 +1,71 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "C25:M34",
+            "C4:M13",
+            "C38:M47",
+            "C15:M24"
+        ],
+        "PredictedRegions": [
+            "C4:M13",
+            "C15:M24",
+            "C25:M34",
+            "C36:M47"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.75,
+        "True Tables": 4,
+        "Correctly Identified Table": 3
+    },
+    "Used Token": {
+        "Input Token": 19124,
+        "Output Token": 5097,
+        "Total": 24221
+    },
+    "Data Integrity": {
+        "Total License Fees for One Office": "No matched table has found",
+        "Total License Fees for Two Offices": "No matched table has found",
+        "Total License Fees for Three Offices": "No matched table has found",
+        "Total License Fees for Enterprise-Wide_Total License Fees for Enterprise-Wide": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "serving four or more offices, up to:",
+                "total users",
+                "any one retainer",
+                "any two retainers",
+                "all three retainers",
+                "daily demand forecast",
+                "ngl market service",
+                "eng service",
+                "emis: sox/nox",
+                "emis: global warm.",
+                "emis: both svcs."
+            ],
+            "extra_columns_in_llm": [
+                "notes:",
+                "to serve two offices, add 10% to the base fee. > to serve three offices, add 15% to the base fee. > total license fees for enterprise-wide: > total",
+                "any one",
+                "any two",
+                "all three",
+                "additional services: > daily > demand",
+                "ngl market",
+                "eng",
+                "emis: > col_12"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 55,
+            "total_cell_mismatches": 55
+        }
+    }
+}

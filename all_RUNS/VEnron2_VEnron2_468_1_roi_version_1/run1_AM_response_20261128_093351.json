@@ -1,0 +1,40 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:F18"
+        ],
+        "PredictedRegions": [
+            "A1:F19",
+            "B4:J29",
+            "B3:E33",
+            "B2:E11",
+            "B15:D44",
+            "B3:D7",
+            "B2:D22",
+            "B2:F46",
+            "B2:F38",
+            "B2:F37",
+            "B2:F34",
+            "B2:F25",
+            "B2:F20",
+            "B4:G23",
+            "B4:G15",
+            "B4:G20",
+            "B4:G21",
+            "B4:G14",
+            "B4:G17"
+        ],
+        "Precision": 0.0526,
+        "Recall": 1.0,
+        "F1Score": 0.1,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 18790,
+        "Output Token": 3778,
+        "Total": 22568
+    },
+    "Data Integrity": {}
+}

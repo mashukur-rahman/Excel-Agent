@@ -1,0 +1,52 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B24:G37",
+            "B3:G17"
+        ],
+        "PredictedRegions": [
+            "B3:G18",
+            "B24:G37"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.5,
+        "True Tables": 2,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 15375,
+        "Output Token": 4046,
+        "Total": 19421
+    },
+    "Data Integrity": {
+        "Natural Gas Straddles_Table 1": {
+            "status": "SUCCESS",
+            "data_integrity_score": 45.24,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 14,
+            "total_llm_rows": 15,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 46
+        },
+        "Crude Oil Straddles_Table 2": {
+            "status": "SUCCESS",
+            "data_integrity_score": 91.03,
+            "row_match_percentage": 69.23,
+            "total_gt_rows": 13,
+            "total_llm_rows": 13,
+            "matching_rows_count": 9,
+            "cell_mismatches_count": 7
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 67.28,
+            "overall_row_match_percentage": 32.14,
+            "total_gt_rows": 27,
+            "total_llm_rows": 28,
+            "total_matching_rows": 9,
+            "total_gt_cells": 162,
+            "total_cell_mismatches": 53
+        }
+    }
+}

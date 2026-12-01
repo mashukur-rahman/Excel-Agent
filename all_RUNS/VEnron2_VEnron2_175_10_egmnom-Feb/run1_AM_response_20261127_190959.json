@@ -1,0 +1,31 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A13:H21",
+            "A23:H34"
+        ],
+        "PredictedRegions": [
+            "A13:H19",
+            "A23:H32",
+            "A7:E37",
+            "A13:K39",
+            "A43:K60",
+            "A13:D25",
+            "A29:D50",
+            "A13:H16",
+            "A20:H23"
+        ],
+        "Precision": 0.2222,
+        "Recall": 1.0,
+        "F1Score": 0.3636,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 2,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 56792,
+        "Output Token": 2185,
+        "Total": 58977
+    },
+    "Data Integrity": {}
+}

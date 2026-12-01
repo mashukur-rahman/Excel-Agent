@@ -1,0 +1,34 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A25:D57",
+            "A9:Q19",
+            "A3:Q7"
+        ],
+        "PredictedRegions": [
+            "A3:S19",
+            "A9:S19",
+            "A3:U11",
+            "A3:Q16",
+            "A19:S31",
+            "A3:Q9",
+            "A3:G6",
+            "A9:K12",
+            "A3:Q7",
+            "A3:Q13",
+            "A3:Q11"
+        ],
+        "Precision": 0.1818,
+        "Recall": 0.6667,
+        "F1Score": 0.2857,
+        "Sheet Accuracy": 0.3333,
+        "True Tables": 3,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 150874,
+        "Output Token": 2993,
+        "Total": 153867
+    },
+    "Data Integrity": {}
+}

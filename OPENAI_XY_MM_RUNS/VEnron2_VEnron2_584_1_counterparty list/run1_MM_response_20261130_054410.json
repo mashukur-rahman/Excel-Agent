@@ -1,0 +1,48 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:C120"
+        ],
+        "PredictedRegions": [
+            "A3:C62"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 60275,
+        "Output Token": 98,
+        "Total": 60373
+    },
+    "Data Integrity": {
+        "Counterparty Legal Names_Sheet1": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "counterparty legal names",
+                "fin/phy",
+                "short name"
+            ],
+            "extra_columns_in_llm": [
+                "adams resource marketing",
+                "all",
+                "adamsresmar"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 354,
+            "total_cell_mismatches": 354
+        }
+    }
+}

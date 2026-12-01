@@ -10,7 +10,7 @@ def parse_arguments():
         description="Evalutaion of  responses of all the methods.")
     parser.add_argument(
          "--method",
-        choices=["XY_AM", "XY_MM", "AM", "MM", "xy_mm",'xy_am','am','mm','MD','md','OPENAI','QWEN','QWEN_AM','PYXL'],
+        choices=["XY_AM", "XY_MM", "AM", "MM", "xy_mm",'xy_am','am','mm','MD','md','OPENAI','QWEN','QWEN_AM','PYXL','all', 'OPENAI_XY_AM', 'OPENAI_XY_MM', 'openai6_AM'],
          default= 'XY_MM',
          help="Method Name")
     return parser.parse_args()
@@ -21,7 +21,7 @@ def total_performance_metric(method):
     f = 0
     if len(method.split('_'))>1:
         print(f'Calling Method for  {method} with XY CUT')
-        method = method.split('_')[1]
+        method = method.split('_')[-1]
         f =1
     if f == 0:
         print(f'Calling Method for  plain {method}')
@@ -121,11 +121,7 @@ def bechmark_score(method):
 
 
 args = parse_arguments()
-<<<<<<< HEAD
-if args.method == 'MD' or args.method == 'OPENAI' or args.method == 'PYXL' or args.method =='OPENAI_MM':
-=======
-if args.method in ('MD', 'OPENAI', 'QWEN', 'QWEN_AM', 'PYXL'):
->>>>>>> e750716540c5d3e6c899ca5a93dc34a50d6e5f18
+if args.method in ('MD', 'OPENAI', 'QWEN', 'QWEN_AM', 'PYXL', 'all', 'OPENAI_XY_AM','OPENAI_XY_MM', 'openai6_AM'):
     bechmark_score(args.method)
 else:
     total_performance_metric(args.method)

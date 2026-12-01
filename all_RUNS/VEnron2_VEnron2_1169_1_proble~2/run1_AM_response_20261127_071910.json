@@ -1,0 +1,28 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "C75:H88",
+            "C15:H28",
+            "C133:H146",
+            "D111:H122",
+            "D51:H62",
+            "D169:H180"
+        ],
+        "PredictedRegions": [
+            "B15:H28",
+            "D51:H62"
+        ],
+        "Precision": 1.0,
+        "Recall": 0.3333,
+        "F1Score": 0.5,
+        "Sheet Accuracy": 0.1667,
+        "True Tables": 6,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 12135,
+        "Output Token": 1073,
+        "Total": 13208
+    },
+    "Data Integrity": {}
+}

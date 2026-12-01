@@ -1,0 +1,32 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A5:M43"
+        ],
+        "PredictedRegions": [
+            "A5:M43",
+            "A8:BV48",
+            "A8:BV44",
+            "A12:BV35",
+            "A38:BV43",
+            "A8:DR33",
+            "A8:BV47",
+            "A8:BV39",
+            "A12:BV29",
+            "A33:BV40",
+            "A8:DR26"
+        ],
+        "Precision": 0.0909,
+        "Recall": 1.0,
+        "F1Score": 0.1667,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 34532,
+        "Output Token": 5767,
+        "Total": 40299
+    },
+    "Data Integrity": {}
+}

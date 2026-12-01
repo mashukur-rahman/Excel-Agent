@@ -1,0 +1,37 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:D35"
+        ],
+        "PredictedRegions": [
+            "A1:B35",
+            "D2:D35",
+            "A1:B8",
+            "D2:D8"
+        ],
+        "Precision": 0.25,
+        "Recall": 1.0,
+        "F1Score": 0.4,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 17304,
+        "Output Token": 4191,
+        "Total": 21495
+    },
+    "Data Integrity": {
+        "Target": "No matched table has found",
+        "Packaged Ice, Inc.": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 0,
+            "total_cell_mismatches": 0
+        }
+    }
+}

@@ -1,0 +1,34 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:O6",
+            "A9:O14",
+            "A16:O21",
+            "A58:O63",
+            "A37:O42",
+            "A30:O35",
+            "A51:O56",
+            "A44:O49"
+        ],
+        "PredictedRegions": [
+            "A1:O6",
+            "A9:O14",
+            "A16:O21",
+            "A30:O35",
+            "A37:O42",
+            "A44:O49"
+        ],
+        "Precision": 1.0,
+        "Recall": 0.75,
+        "F1Score": 0.8571,
+        "Sheet Accuracy": 0.75,
+        "True Tables": 8,
+        "Correctly Identified Table": 6
+    },
+    "Used Token": {
+        "Input Token": 17932,
+        "Output Token": 1742,
+        "Total": 19674
+    },
+    "Data Integrity": {}
+}

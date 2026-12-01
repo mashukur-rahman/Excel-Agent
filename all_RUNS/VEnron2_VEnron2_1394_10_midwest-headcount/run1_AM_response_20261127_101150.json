@@ -1,0 +1,26 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A6:M59"
+        ],
+        "PredictedRegions": [
+            "A6:M16",
+            "A6:M26",
+            "A6:M36",
+            "A6:M47",
+            "A6:M57"
+        ],
+        "Precision": 0.2,
+        "Recall": 1.0,
+        "F1Score": 0.3333,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 19544,
+        "Output Token": 1795,
+        "Total": 21339
+    },
+    "Data Integrity": {}
+}

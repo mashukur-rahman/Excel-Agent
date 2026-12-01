@@ -1,0 +1,47 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:G37"
+        ],
+        "PredictedRegions": [
+            "A3:G8",
+            "A10:G14",
+            "A16:G18",
+            "A20:G22",
+            "A24:G26",
+            "A28:G32",
+            "A34:G37"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 19893,
+        "Output Token": 6623,
+        "Total": 26516
+    },
+    "Data Integrity": {
+        "As of January 2001_Resp": {
+            "status": "SUCCESS",
+            "data_integrity_score": 16.0,
+            "row_match_percentage": 16.0,
+            "total_gt_rows": 25,
+            "total_llm_rows": 4,
+            "matching_rows_count": 4,
+            "cell_mismatches_count": 147
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 16.0,
+            "overall_row_match_percentage": 16.0,
+            "total_gt_rows": 25,
+            "total_llm_rows": 4,
+            "total_matching_rows": 4,
+            "total_gt_cells": 175,
+            "total_cell_mismatches": 147
+        }
+    }
+}

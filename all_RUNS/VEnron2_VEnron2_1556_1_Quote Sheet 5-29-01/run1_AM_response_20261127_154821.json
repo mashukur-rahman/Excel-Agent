@@ -1,0 +1,28 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A16:B37",
+            "D16:E41",
+            "G16:H41",
+            "J16:K41",
+            "M16:N21",
+            "A8:L11"
+        ],
+        "PredictedRegions": [
+            "A16:N41",
+            "A16:E41"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 6,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 19940,
+        "Output Token": 1392,
+        "Total": 21332
+    },
+    "Data Integrity": {}
+}

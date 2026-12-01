@@ -1,0 +1,23 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A7:AJ55"
+        ],
+        "PredictedRegions": [
+            "A7:AJ55",
+            "A9:W334"
+        ],
+        "Precision": 0.5,
+        "Recall": 1.0,
+        "F1Score": 0.6667,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 17274,
+        "Output Token": 1079,
+        "Total": 18353
+    },
+    "Data Integrity": {}
+}

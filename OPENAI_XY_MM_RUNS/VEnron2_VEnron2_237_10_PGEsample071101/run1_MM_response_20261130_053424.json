@@ -1,0 +1,79 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:L80"
+        ],
+        "PredictedRegions": [
+            "J4:L16",
+            "A6:D7",
+            "A8:D9",
+            "A10:D11",
+            "A12:D13",
+            "A14:D15",
+            "A16:D17",
+            "A18:D19",
+            "A20:D21",
+            "A22:D23",
+            "A24:D25",
+            "A26:D27",
+            "A28:D29",
+            "A30:D31",
+            "A32:D33",
+            "A36:D37",
+            "A38:D39",
+            "A40:D41",
+            "A42:D43",
+            "A42:L55",
+            "A44:D45",
+            "A46:D47",
+            "A48:D49",
+            "A50:D51",
+            "A52:D53",
+            "A54:D55",
+            "A56:D57",
+            "A58:D59",
+            "A60:D61",
+            "A62:D63",
+            "A64:D65",
+            "A66:D67",
+            "A68:D69",
+            "A70:D71",
+            "A72:D73",
+            "A74:D75",
+            "A76:D77",
+            "A78:D79",
+            "A80:D80"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 59011,
+        "Output Token": 3382,
+        "Total": 62393
+    },
+    "Data Integrity": {
+        "Transwestern Pipeline and PG&E Samples and Analytical Results_PGE PCB": {
+            "status": "SUCCESS",
+            "data_integrity_score": 2.22,
+            "row_match_percentage": 13.33,
+            "total_gt_rows": 75,
+            "total_llm_rows": 10,
+            "matching_rows_count": 10,
+            "cell_mismatches_count": 130
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 85.56,
+            "overall_row_match_percentage": 13.33,
+            "total_gt_rows": 75,
+            "total_llm_rows": 10,
+            "total_matching_rows": 10,
+            "total_gt_cells": 900,
+            "total_cell_mismatches": 130
+        }
+    }
+}

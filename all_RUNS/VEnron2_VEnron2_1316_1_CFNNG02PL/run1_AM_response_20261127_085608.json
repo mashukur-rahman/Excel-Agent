@@ -1,0 +1,32 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A7:O98",
+            "A107:P151",
+            "A163:O208",
+            "AA7:AO98",
+            "AB107:AP151",
+            "AA163:AO208",
+            "BA7:BO98",
+            "CA7:CO98"
+        ],
+        "PredictedRegions": [
+            "A6:U523",
+            "A7:CO239",
+            "A6:AQ521",
+            "A6:AV68"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 8,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 70299,
+        "Output Token": 2693,
+        "Total": 72992
+    },
+    "Data Integrity": {}
+}

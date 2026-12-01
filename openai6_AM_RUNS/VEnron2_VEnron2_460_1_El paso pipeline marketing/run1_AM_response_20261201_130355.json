@@ -1,0 +1,42 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:E12",
+            "A34:E40",
+            "A14:E26",
+            "A28:E32"
+        ],
+        "PredictedRegions": [
+            "A3:E12",
+            "A14:E26",
+            "A28:E32",
+            "A34:E40"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 4,
+        "Correctly Identified Table": 4
+    },
+    "Used Token": {
+        "Input Token": 18025,
+        "Output Token": 9906,
+        "Total": 27931
+    },
+    "Data Integrity": {
+        "1) Producer Netback": "No matched table has found",
+        "2) Generation": "No matched table has found",
+        "3) Current EPNG Shippers": "No matched table has found",
+        "4) Industrial": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 0,
+            "total_cell_mismatches": 0
+        }
+    }
+}

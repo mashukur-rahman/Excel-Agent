@@ -1,0 +1,26 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A9:J114",
+            "A127:K157"
+        ],
+        "PredictedRegions": [
+            "A9:K135",
+            "A9:K149",
+            "A9:L248",
+            "A9:K132"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 2,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 21815,
+        "Output Token": 1456,
+        "Total": 23271
+    },
+    "Data Integrity": {}
+}

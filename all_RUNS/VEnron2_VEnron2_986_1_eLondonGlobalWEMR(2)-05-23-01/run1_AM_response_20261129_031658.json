@@ -1,0 +1,26 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:J8"
+        ],
+        "PredictedRegions": [
+            "A6:I8",
+            "A7:Q476",
+            "A7:Q470",
+            "A7:Q290",
+            "A7:Q450"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 54617,
+        "Output Token": 1982,
+        "Total": 56599
+    },
+    "Data Integrity": {}
+}

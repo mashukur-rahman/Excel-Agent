@@ -1,0 +1,52 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:F16",
+            "A19:C117"
+        ],
+        "PredictedRegions": [
+            "A1:F16",
+            "A18:C77"
+        ],
+        "Precision": 0.5,
+        "Recall": 0.5,
+        "F1Score": 0.5,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 2,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 76063,
+        "Output Token": 216,
+        "Total": 76279
+    },
+    "Data Integrity": {
+        "Basis_11/13/01 Gas Positions": {
+            "status": "SUCCESS",
+            "data_integrity_score": 83.33,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 13,
+            "total_llm_rows": 13,
+            "matching_rows_count": 13,
+            "cell_mismatches_count": 0
+        },
+        "Price_Price": {
+            "status": "SUCCESS",
+            "data_integrity_score": 39.46,
+            "row_match_percentage": 59.18,
+            "total_gt_rows": 98,
+            "total_llm_rows": 58,
+            "matching_rows_count": 58,
+            "cell_mismatches_count": 80
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 78.49,
+            "overall_row_match_percentage": 63.96,
+            "total_gt_rows": 111,
+            "total_llm_rows": 71,
+            "total_matching_rows": 71,
+            "total_gt_cells": 372,
+            "total_cell_mismatches": 80
+        }
+    }
+}

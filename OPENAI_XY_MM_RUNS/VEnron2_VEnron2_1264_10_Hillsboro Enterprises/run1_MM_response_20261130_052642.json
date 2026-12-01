@@ -1,0 +1,61 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B13:G28"
+        ],
+        "PredictedRegions": [
+            "N1:Q12",
+            "A3:B5",
+            "A6:G9",
+            "F6:G8",
+            "B13:G14",
+            "A15:G26",
+            "B28:G28"
+        ],
+        "Precision": 0.1429,
+        "Recall": 1.0,
+        "F1Score": 0.25,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 51585,
+        "Output Token": 626,
+        "Total": 52211
+    },
+    "Data Integrity": {
+        "Enron Direct Deal Sheet_Deal Sheet (6)": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "month",
+                "rate 11 volume",
+                "rate 13 volume",
+                "combined volume",
+                "fuel",
+                "total"
+            ],
+            "extra_columns_in_llm": [
+                "col_0",
+                "january",
+                "0",
+                "1558",
+                "1558 > col_4",
+                "24.32",
+                "1582"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 72,
+            "total_cell_mismatches": 72
+        }
+    }
+}

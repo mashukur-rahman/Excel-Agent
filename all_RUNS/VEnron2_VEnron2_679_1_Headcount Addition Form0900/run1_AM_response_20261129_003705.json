@@ -1,0 +1,22 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A11:L15"
+        ],
+        "PredictedRegions": [
+            "A11:L15"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 7440,
+        "Output Token": 977,
+        "Total": 8417
+    },
+    "Data Integrity": {}
+}

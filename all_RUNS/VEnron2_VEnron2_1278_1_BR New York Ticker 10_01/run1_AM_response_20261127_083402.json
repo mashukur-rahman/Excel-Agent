@@ -1,0 +1,35 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:F16",
+            "H1:I7",
+            "J1:M6"
+        ],
+        "PredictedRegions": [
+            "A1:M16",
+            "A1:CZ30",
+            "B2:CG25",
+            "A1:CZ32",
+            "B2:CG27",
+            "A1:CZ44",
+            "G17:CL42",
+            "A8:X41",
+            "A1:J108",
+            "A1:AK39",
+            "A1:AA41",
+            "A1:R49"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 3,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 118200,
+        "Output Token": 10150,
+        "Total": 128350
+    },
+    "Data Integrity": {}
+}

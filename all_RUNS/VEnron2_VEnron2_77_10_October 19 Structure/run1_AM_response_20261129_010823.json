@@ -1,0 +1,36 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A10:R21",
+            "A24:R35",
+            "A39:C41",
+            "D39:F41",
+            "G39:I41",
+            "J39:L41",
+            "M39:O41",
+            "P39:R41",
+            "I43:K45",
+            "I47:K49",
+            "L43:O49",
+            "P43:R49",
+            "D51:F53",
+            "G51:I53"
+        ],
+        "PredictedRegions": [
+            "A1:R8",
+            "A10:R21"
+        ],
+        "Precision": 0.5,
+        "Recall": 0.0714,
+        "F1Score": 0.125,
+        "Sheet Accuracy": 0.0714,
+        "True Tables": 14,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 13156,
+        "Output Token": 1064,
+        "Total": 14220
+    },
+    "Data Integrity": {}
+}

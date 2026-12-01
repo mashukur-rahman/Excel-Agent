@@ -1,0 +1,28 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B5:C29",
+            "B63:E67"
+        ],
+        "PredictedRegions": [
+            "B5:C13",
+            "B15:C29",
+            "B32:B42",
+            "B44:B47",
+            "B51:B56",
+            "B58:B61"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 2,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 10444,
+        "Output Token": 1440,
+        "Total": 11884
+    },
+    "Data Integrity": {}
+}

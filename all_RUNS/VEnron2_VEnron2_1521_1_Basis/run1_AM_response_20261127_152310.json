@@ -1,0 +1,25 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B11:AG135",
+            "B143:AG193",
+            "B204:AG294",
+            "B309:AG371"
+        ],
+        "PredictedRegions": [
+            "B11:AG371"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 4,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 20592,
+        "Output Token": 1252,
+        "Total": 21844
+    },
+    "Data Integrity": {}
+}

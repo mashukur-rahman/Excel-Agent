@@ -1,0 +1,26 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:N25"
+        ],
+        "PredictedRegions": [
+            "A3:N25",
+            "A3:N28",
+            "A30:N39",
+            "A3:N20",
+            "A36:N42"
+        ],
+        "Precision": 0.2,
+        "Recall": 1.0,
+        "F1Score": 0.3333,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 28089,
+        "Output Token": 1807,
+        "Total": 29896
+    },
+    "Data Integrity": {}
+}

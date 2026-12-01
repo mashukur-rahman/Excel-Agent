@@ -1,0 +1,22 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B5:AK27"
+        ],
+        "PredictedRegions": [
+            "B5:AK27"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 35170,
+        "Output Token": 2290,
+        "Total": 37460
+    },
+    "Data Integrity": {}
+}

@@ -1,0 +1,135 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "C25:M34",
+            "C4:M13",
+            "C38:M47",
+            "C15:M24"
+        ],
+        "PredictedRegions": [
+            "C5:M13",
+            "C16:M24",
+            "C26:M34",
+            "C39:M47"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 4,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 23782,
+        "Output Token": 1737,
+        "Total": 25519
+    },
+    "Data Integrity": {
+        "Total License Fees for One Office_Total License Fees for One Office": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "serving one office, up to:",
+                "total users",
+                "any one retainer",
+                "any two retainers",
+                "all three retainers",
+                "daily demand forecast",
+                "ngl market service",
+                "eng service",
+                "emis: sox/nox",
+                "emis: global warm.",
+                "emis: both svcs."
+            ],
+            "extra_columns_in_llm": [
+                "category",
+                "total license fees for one office: > total > users",
+                "any one > retainer",
+                "any two > retainer",
+                "all three > retainers",
+                "daily > demand > forecast",
+                "ngl market > service",
+                "eng > service",
+                "emis: > sox/nox",
+                "emis: > global warm.",
+                "emis: > both svcs."
+            ]
+        },
+        "Total License Fees for Two Offices_Total License Fees for Two Offices": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "serving two offices, up to:",
+                "total users",
+                "any one retainer",
+                "any two retainers",
+                "all three retainers",
+                "daily demand forecast",
+                "ngl market service",
+                "eng service",
+                "emis: sox/nox",
+                "emis: global warm.",
+                "emis: both svcs."
+            ],
+            "extra_columns_in_llm": [
+                "category",
+                "total license fees for two offices: > total > users",
+                "any one > retainer",
+                "any two > retainers",
+                "all three > retainers",
+                "daily > demand > forecast",
+                "ngl market > service",
+                "eng > service",
+                "emis: > sox/nox",
+                "emis: > global warm.",
+                "emis: > both svcs."
+            ]
+        },
+        "Total License Fees for Three Offices_Total License Fees for Three Offices": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "serving three offices, up to:",
+                "total users",
+                "any one retainer",
+                "any two retainers",
+                "all three retainers",
+                "daily demand forecast",
+                "ngl market service",
+                "eng service",
+                "emis: sox/nox",
+                "emis: global warm.",
+                "emis: both svcs."
+            ],
+            "extra_columns_in_llm": [
+                "category",
+                "total license fees for three offices: > total > users",
+                "any one > retainer",
+                "any two > retainers",
+                "all three > retainers",
+                "daily > demand > forecast",
+                "ngl market > service",
+                "eng > service",
+                "emis: > sox/nox",
+                "emis: > global warm.",
+                "emis: > both svcs."
+            ]
+        },
+        "Total License Fees for Enterprise-Wide": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 198,
+            "total_cell_mismatches": 198
+        }
+    }
+}

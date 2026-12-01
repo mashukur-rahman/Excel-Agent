@@ -1,0 +1,68 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:M195"
+        ],
+        "PredictedRegions": [
+            "A1:M161"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 164147,
+        "Output Token": 3880,
+        "Total": 168027
+    },
+    "Data Integrity": {
+        "East Power Group Done Deals/ Hot List_East Power Group Done Deals/ Hot List": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "deal type",
+                "commercial lead",
+                "customer",
+                "region",
+                "prob.(%)",
+                "deal description",
+                "term",
+                "size",
+                "price",
+                "status/ follow-up",
+                "date of last contact",
+                "completion date",
+                "value"
+            ],
+            "extra_columns_in_llm": [
+                "6/21/01 - 6/27/01 > deal type",
+                "6/21/01 - 6/27/01 > commercial lead",
+                "6/21/01 - 6/27/01 > customer",
+                "6/21/01 - 6/27/01 > region",
+                "6/21/01 - 6/27/01 > prob.(%)",
+                "6/21/01 - 6/27/01 > deal description",
+                "6/21/01 - 6/27/01 > term",
+                "6/21/01 - 6/27/01 > size",
+                "6/21/01 - 6/27/01 > price",
+                "6/21/01 - 6/27/01 > status/ follow-up",
+                "6/21/01 - 6/27/01 > date of last contact",
+                "6/21/01 - 6/27/01 > completion date",
+                "6/21/01 - 6/27/01 > value"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 2470,
+            "total_cell_mismatches": 2470
+        }
+    }
+}

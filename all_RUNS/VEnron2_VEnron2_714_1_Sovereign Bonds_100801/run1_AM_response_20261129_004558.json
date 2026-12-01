@@ -1,0 +1,31 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "C33:I45",
+            "C85:I90",
+            "C47:I59",
+            "C62:I69",
+            "C74:I80",
+            "A5:I30"
+        ],
+        "PredictedRegions": [
+            "A5:IM90",
+            "C32:I45",
+            "C46:I61",
+            "A3:V39",
+            "B2:BH201"
+        ],
+        "Precision": 0.4,
+        "Recall": 0.3333,
+        "F1Score": 0.3636,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 6,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 50484,
+        "Output Token": 2244,
+        "Total": 52728
+    },
+    "Data Integrity": {}
+}

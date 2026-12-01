@@ -1,0 +1,60 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:D62"
+        ],
+        "PredictedRegions": [
+            "A3:D13",
+            "A15:D18",
+            "A20:D25",
+            "A27:D30",
+            "A32:D35",
+            "A37:D39",
+            "A41:D44",
+            "A46:D48",
+            "A50:D52",
+            "A54:D57",
+            "A59:D60"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 68120,
+        "Output Token": 1201,
+        "Total": 69321
+    },
+    "Data Integrity": {
+        "OPTIONS SCHEDULE_FLORIDA": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "#",
+                "project location",
+                "acreage",
+                "optionee"
+            ],
+            "extra_columns_in_llm": [
+                "col_0",
+                "florida",
+                "area",
+                "company"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 148,
+            "total_cell_mismatches": 148
+        }
+    }
+}

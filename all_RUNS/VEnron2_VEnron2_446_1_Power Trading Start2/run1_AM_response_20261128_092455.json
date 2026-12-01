@@ -1,0 +1,26 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:K30",
+            "A31:K37"
+        ],
+        "PredictedRegions": [
+            "A1:J23",
+            "A1:K30",
+            "A31:K37",
+            "A1:J2"
+        ],
+        "Precision": 0.5,
+        "Recall": 1.0,
+        "F1Score": 0.6667,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 2,
+        "Correctly Identified Table": 2
+    },
+    "Used Token": {
+        "Input Token": 19034,
+        "Output Token": 1562,
+        "Total": 20596
+    },
+    "Data Integrity": {}
+}
