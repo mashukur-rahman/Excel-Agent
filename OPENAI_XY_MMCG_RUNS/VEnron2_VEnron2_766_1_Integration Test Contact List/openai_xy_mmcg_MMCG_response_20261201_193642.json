@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:G62"
+        ],
+        "PredictedRegions": [
+            "A1:H60"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 140471,
+        "Output Token": 3007,
+        "Total": 143478
+    },
+    "Data Integrity": {
+        "Contacts_Business/IT": {
+            "status": "SUCCESS",
+            "data_integrity_score": 96.72,
+            "row_match_percentage": 96.72,
+            "total_gt_rows": 61,
+            "total_llm_rows": 59,
+            "matching_rows_count": 59,
+            "cell_mismatches_count": 14
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 96.72,
+            "overall_row_match_percentage": 96.72,
+            "total_gt_rows": 61,
+            "total_llm_rows": 59,
+            "total_matching_rows": 59,
+            "total_gt_cells": 427,
+            "total_cell_mismatches": 14
+        }
+    }
+}

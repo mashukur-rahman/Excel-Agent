@@ -1,0 +1,43 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:W27",
+            "B31:D51"
+        ],
+        "PredictedRegions": [
+            "A1:W27",
+            "B31:D52"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.5,
+        "True Tables": 2,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 234730,
+        "Output Token": 3884,
+        "Total": 238614
+    },
+    "Data Integrity": {
+        "Brokerage Agreements List_No.": {
+            "status": "SUCCESS",
+            "data_integrity_score": 98.16,
+            "row_match_percentage": 76.92,
+            "total_gt_rows": 26,
+            "total_llm_rows": 26,
+            "matching_rows_count": 20,
+            "cell_mismatches_count": 11
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 98.16,
+            "overall_row_match_percentage": 76.92,
+            "total_gt_rows": 26,
+            "total_llm_rows": 26,
+            "total_matching_rows": 20,
+            "total_gt_cells": 598,
+            "total_cell_mismatches": 11
+        }
+    }
+}

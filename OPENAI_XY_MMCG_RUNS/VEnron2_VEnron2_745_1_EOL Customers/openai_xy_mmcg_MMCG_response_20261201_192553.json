@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:N233"
+        ],
+        "PredictedRegions": [
+            "A4:N65"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 187725,
+        "Output Token": 3653,
+        "Total": 191378
+    },
+    "Data Integrity": {
+        "NATURAL GAS PHASE 1 CUSTOMER LISTING_US Gas Rankings Data": {
+            "status": "SUCCESS",
+            "data_integrity_score": 18.48,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 228,
+            "total_llm_rows": 59,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 2146
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 32.77,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 228,
+            "total_llm_rows": 59,
+            "total_matching_rows": 0,
+            "total_gt_cells": 3192,
+            "total_cell_mismatches": 2146
+        }
+    }
+}

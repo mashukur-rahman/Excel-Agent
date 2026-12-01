@@ -1,0 +1,42 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:H10"
+        ],
+        "PredictedRegions": [
+            "A4:H10",
+            "A7:H10"
+        ],
+        "Precision": 0.5,
+        "Recall": 1.0,
+        "F1Score": 0.6667,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 196442,
+        "Output Token": 3768,
+        "Total": 200210
+    },
+    "Data Integrity": {
+        "Pipeline Contract Set-up_Trading Contact": {
+            "status": "SUCCESS",
+            "data_integrity_score": 50.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 4,
+            "total_llm_rows": 4,
+            "matching_rows_count": 4,
+            "cell_mismatches_count": 0
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 100.0,
+            "overall_row_match_percentage": 100.0,
+            "total_gt_rows": 4,
+            "total_llm_rows": 4,
+            "total_matching_rows": 4,
+            "total_gt_cells": 32,
+            "total_cell_mismatches": 0
+        }
+    }
+}
