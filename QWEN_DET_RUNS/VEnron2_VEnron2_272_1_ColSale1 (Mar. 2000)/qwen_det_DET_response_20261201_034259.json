@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:M19"
+        ],
+        "PredictedRegions": [
+            "A1:M19"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 6331,
+        "Output Token": 1612,
+        "Total": 7943
+    },
+    "Data Integrity": {
+        "ColSale1 (Mar_ColSale1 (Mar": {
+            "status": "SUCCESS",
+            "data_integrity_score": 99.15,
+            "row_match_percentage": 94.44,
+            "total_gt_rows": 18,
+            "total_llm_rows": 18,
+            "matching_rows_count": 17,
+            "cell_mismatches_count": 2
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 99.15,
+            "overall_row_match_percentage": 94.44,
+            "total_gt_rows": 18,
+            "total_llm_rows": 18,
+            "total_matching_rows": 17,
+            "total_gt_cells": 234,
+            "total_cell_mismatches": 2
+        }
+    }
+}

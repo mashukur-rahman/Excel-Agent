@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B8:J38"
+        ],
+        "PredictedRegions": [
+            "B9:J38"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 23928,
+        "Output Token": 139193,
+        "Total": 163121
+    },
+    "Data Integrity": {
+        "MATAGORDA  OFFSHORE PIPELINE  SYSTEM (MOPS)_Well Information": {
+            "status": "SUCCESS",
+            "data_integrity_score": 33.33,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 28,
+            "total_llm_rows": 28,
+            "matching_rows_count": 28,
+            "cell_mismatches_count": 0
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 100.0,
+            "overall_row_match_percentage": 100.0,
+            "total_gt_rows": 28,
+            "total_llm_rows": 28,
+            "total_matching_rows": 28,
+            "total_gt_cells": 168,
+            "total_cell_mismatches": 0
+        }
+    }
+}

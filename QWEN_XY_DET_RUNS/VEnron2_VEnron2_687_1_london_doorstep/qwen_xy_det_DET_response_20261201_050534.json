@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:E28"
+        ],
+        "PredictedRegions": [
+            "A3:E28"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 5674,
+        "Output Token": 1473,
+        "Total": 7147
+    },
+    "Data Integrity": {
+        "Project Doorstep - London_Sheet1": {
+            "status": "SUCCESS",
+            "data_integrity_score": 98.4,
+            "row_match_percentage": 92.0,
+            "total_gt_rows": 25,
+            "total_llm_rows": 25,
+            "matching_rows_count": 23,
+            "cell_mismatches_count": 2
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 98.4,
+            "overall_row_match_percentage": 92.0,
+            "total_gt_rows": 25,
+            "total_llm_rows": 25,
+            "total_matching_rows": 23,
+            "total_gt_cells": 125,
+            "total_cell_mismatches": 2
+        }
+    }
+}

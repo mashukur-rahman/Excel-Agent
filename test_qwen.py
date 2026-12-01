@@ -121,7 +121,8 @@ def process_files_in_batches(file_list, method, batch_size=4, pause_seconds=100,
 #   AM   = text only,   codegen
 #   MM   = multimodal,  deterministic extraction
 #   MMCG = multimodal,  codegen
-QWEN_EXTRA_METHODS = ("MMCG", "XY_MMCG")
+#   DET  = text only,   deterministic extraction
+QWEN_EXTRA_METHODS = ("MMCG", "XY_MMCG", "DET", "XY_DET")
 args = parse_arguments(extra_methods=QWEN_EXTRA_METHODS)
 target_path = args.file if args.file else args.directory
 is_directory = args.directory is not None
