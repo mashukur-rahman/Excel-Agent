@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A5:G41"
+        ],
+        "PredictedRegions": [
+            "A5:E39"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 104084,
+        "Output Token": 3416,
+        "Total": 107500
+    },
+    "Data Integrity": {
+        "2001 Accomplishments Marketer:  Michelle Lokay_Table Title": {
+            "status": "SUCCESS",
+            "data_integrity_score": 74.56,
+            "row_match_percentage": 89.47,
+            "total_gt_rows": 19,
+            "total_llm_rows": 17,
+            "matching_rows_count": 17,
+            "cell_mismatches_count": 10
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 91.23,
+            "overall_row_match_percentage": 89.47,
+            "total_gt_rows": 19,
+            "total_llm_rows": 17,
+            "total_matching_rows": 17,
+            "total_gt_cells": 114,
+            "total_cell_mismatches": 10
+        }
+    }
+}

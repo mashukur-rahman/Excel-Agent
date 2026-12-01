@@ -1,0 +1,69 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:H91"
+        ],
+        "PredictedRegions": [
+            "A4:G13",
+            "B17:G76"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 8215,
+        "Output Token": 221,
+        "Total": 8436
+    },
+    "Data Integrity": {
+        "Active Books without Post Id's_Post Information": {
+            "status": "SUCCESS",
+            "data_integrity_score": 77.78,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 6,
+            "total_llm_rows": 6,
+            "matching_rows_count": 6,
+            "cell_mismatches_count": 0
+        },
+        "NOT EXCEPTIONS_Financial Data": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "post id",
+                "book id",
+                "status",
+                "trade grp.",
+                "admin.",
+                "position",
+                "explanations",
+                "exceptions",
+                "resolution/current status"
+            ],
+            "extra_columns_in_llm": [
+                "oilspec-so2-inv-prc",
+                "active",
+                "us global prod",
+                "jbennet1",
+                "n",
+                "book has no forward positions, as a result, there are no post ids."
+            ]
+        },
+        "OPEN ISSUES FROM 10/22/01": "No matched table has found",
+        "PENDING ISSUES FROM CREDIT LIST  10/22/01": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 8.7,
+            "overall_row_match_percentage": 100.0,
+            "total_gt_rows": 6,
+            "total_llm_rows": 6,
+            "total_matching_rows": 6,
+            "total_gt_cells": 621,
+            "total_cell_mismatches": 567
+        }
+    }
+}

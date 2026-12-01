@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B2:G14"
+        ],
+        "PredictedRegions": [
+            "B1:G14"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 115621,
+        "Output Token": 3500,
+        "Total": 119121
+    },
+    "Data Integrity": {
+        "Natural Gas Straddles_Natural Gas Straddles": {
+            "status": "SUCCESS",
+            "data_integrity_score": 61.11,
+            "row_match_percentage": 91.67,
+            "total_gt_rows": 12,
+            "total_llm_rows": 11,
+            "matching_rows_count": 11,
+            "cell_mismatches_count": 4
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 94.44,
+            "overall_row_match_percentage": 91.67,
+            "total_gt_rows": 12,
+            "total_llm_rows": 11,
+            "total_matching_rows": 11,
+            "total_gt_cells": 72,
+            "total_cell_mismatches": 4
+        }
+    }
+}

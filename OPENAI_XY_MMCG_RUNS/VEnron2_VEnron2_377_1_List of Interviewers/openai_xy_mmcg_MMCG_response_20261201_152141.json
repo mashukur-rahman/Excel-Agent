@@ -1,0 +1,39 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A153:F202",
+            "A2:F82",
+            "A84:F150"
+        ],
+        "PredictedRegions": [
+            "A2:F150",
+            "A153:F202"
+        ],
+        "Precision": 0.5,
+        "Recall": 0.3333,
+        "F1Score": 0.4,
+        "Sheet Accuracy": 0.3333,
+        "True Tables": 3,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 241528,
+        "Output Token": 3575,
+        "Total": 245103
+    },
+    "Data Integrity": {
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 0,
+            "total_cell_mismatches": 0,
+            "error": "LLM returned no tables (null/empty result)."
+        },
+        "Contact list of VP Interviewers": "No matched table has found",
+        "Contact list of Director interviewers": "No matched table has found",
+        "Contact list of Managers interviewers": "No matched table has found"
+    }
+}

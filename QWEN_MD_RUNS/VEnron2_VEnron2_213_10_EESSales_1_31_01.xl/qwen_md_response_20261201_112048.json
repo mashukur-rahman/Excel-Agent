@@ -1,0 +1,63 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:E29",
+            "G4:K29",
+            "M4:Q29"
+        ],
+        "PredictedRegions": [
+            "A1:O29",
+            "G1:K29",
+            "M1:Q29"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 3,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 6580,
+        "Output Token": 18310,
+        "Total": 24890
+    },
+    "Data Integrity": {
+        "NP15_NP15 / SP15 / ZP26 Pricing Data": {
+            "status": "SUCCESS",
+            "data_integrity_score": 18.4,
+            "row_match_percentage": 3.85,
+            "total_gt_rows": 25,
+            "total_llm_rows": 26,
+            "matching_rows_count": 1,
+            "cell_mismatches_count": 52
+        },
+        "SP15_SP15 Pricing Data": {
+            "status": "SUCCESS",
+            "data_integrity_score": 37.6,
+            "row_match_percentage": 3.85,
+            "total_gt_rows": 25,
+            "total_llm_rows": 26,
+            "matching_rows_count": 1,
+            "cell_mismatches_count": 28
+        },
+        "ZP26_ZP26 Pricing Data": {
+            "status": "SUCCESS",
+            "data_integrity_score": 38.4,
+            "row_match_percentage": 3.85,
+            "total_gt_rows": 25,
+            "total_llm_rows": 26,
+            "matching_rows_count": 1,
+            "cell_mismatches_count": 27
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 71.47,
+            "overall_row_match_percentage": 3.85,
+            "total_gt_rows": 75,
+            "total_llm_rows": 78,
+            "total_matching_rows": 3,
+            "total_gt_cells": 375,
+            "total_cell_mismatches": 107
+        }
+    }
+}

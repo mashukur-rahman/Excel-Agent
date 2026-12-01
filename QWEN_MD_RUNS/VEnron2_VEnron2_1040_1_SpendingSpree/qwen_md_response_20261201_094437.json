@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:C242"
+        ],
+        "PredictedRegions": [
+            "A4:C229"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 11341,
+        "Output Token": 23975,
+        "Total": 35316
+    },
+    "Data Integrity": {
+        "Sheet1_Monthly Expenses": {
+            "status": "SUCCESS",
+            "data_integrity_score": 31.51,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 238,
+            "total_llm_rows": 225,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 251
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 64.85,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 238,
+            "total_llm_rows": 225,
+            "total_matching_rows": 0,
+            "total_gt_cells": 714,
+            "total_cell_mismatches": 251
+        }
+    }
+}

@@ -1,0 +1,42 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A6:I11"
+        ],
+        "PredictedRegions": [
+            "C6:I10",
+            "A14:A17"
+        ],
+        "Precision": 0.5,
+        "Recall": 1.0,
+        "F1Score": 0.6667,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 3771,
+        "Output Token": 200,
+        "Total": 3971
+    },
+    "Data Integrity": {
+        "EOL New England Trades_Sheet1": {
+            "status": "SUCCESS",
+            "data_integrity_score": 18.75,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 4,
+            "total_llm_rows": 3,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 18
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 43.75,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 4,
+            "total_llm_rows": 3,
+            "total_matching_rows": 0,
+            "total_gt_cells": 32,
+            "total_cell_mismatches": 18
+        }
+    }
+}

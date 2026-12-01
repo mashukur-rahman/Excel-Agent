@@ -1,0 +1,78 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:L80"
+        ],
+        "PredictedRegions": [
+            "J4:L16",
+            "A1:D6",
+            "A1:D8",
+            "A1:D10",
+            "A1:D12",
+            "A1:D14",
+            "A1:D16",
+            "A1:D18",
+            "A1:D20",
+            "A1:D22",
+            "A1:D24",
+            "A1:D26",
+            "A1:D28",
+            "A1:D30",
+            "A1:D32",
+            "A1:D36",
+            "A1:D38",
+            "A1:D40",
+            "L1:L42",
+            "A1:D44",
+            "A1:D46",
+            "A1:D48",
+            "A1:D50",
+            "A1:D52",
+            "A1:D54",
+            "A1:D56",
+            "A1:D58",
+            "A1:D60",
+            "A1:D62",
+            "A1:D64",
+            "A1:D66",
+            "A1:D68",
+            "A1:D70",
+            "A1:D72",
+            "A1:D74",
+            "A1:D76",
+            "A1:D78",
+            "A1:D80"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 259731,
+        "Output Token": 7847,
+        "Total": 267578
+    },
+    "Data Integrity": {
+        "Transwestern Pipeline and PG&E Samples and Analytical Results_PGE PCB": {
+            "status": "SUCCESS",
+            "data_integrity_score": 2.44,
+            "row_match_percentage": 14.67,
+            "total_gt_rows": 75,
+            "total_llm_rows": 11,
+            "matching_rows_count": 11,
+            "cell_mismatches_count": 128
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 85.78,
+            "overall_row_match_percentage": 14.67,
+            "total_gt_rows": 75,
+            "total_llm_rows": 11,
+            "total_matching_rows": 11,
+            "total_gt_cells": 900,
+            "total_cell_mismatches": 128
+        }
+    }
+}

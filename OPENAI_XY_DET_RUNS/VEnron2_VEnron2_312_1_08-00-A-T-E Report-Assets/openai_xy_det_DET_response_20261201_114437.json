@@ -1,0 +1,36 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:K34"
+        ],
+        "PredictedRegions": [
+            "A4:K22",
+            "A9:H22",
+            "A9:K22",
+            "A24:K34"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 10456,
+        "Output Token": 577,
+        "Total": 11033
+    },
+    "Data Integrity": {
+        "GLOBAL ASSETS CONTRACTS - Assignments / Expirations / Terminations": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 0,
+            "total_cell_mismatches": 0
+        }
+    }
+}

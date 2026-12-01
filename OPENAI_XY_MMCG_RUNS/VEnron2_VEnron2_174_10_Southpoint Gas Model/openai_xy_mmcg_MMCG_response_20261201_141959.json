@@ -1,0 +1,42 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A6:I34"
+        ],
+        "PredictedRegions": [
+            "D1:I31",
+            "D6:I31"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 147347,
+        "Output Token": 3948,
+        "Total": 151295
+    },
+    "Data Integrity": {
+        "Southpoint_Unit Data": {
+            "status": "SUCCESS",
+            "data_integrity_score": 71.35,
+            "row_match_percentage": 91.67,
+            "total_gt_rows": 24,
+            "total_llm_rows": 23,
+            "matching_rows_count": 22,
+            "cell_mismatches_count": 7
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 96.35,
+            "overall_row_match_percentage": 91.67,
+            "total_gt_rows": 24,
+            "total_llm_rows": 23,
+            "total_matching_rows": 22,
+            "total_gt_cells": 192,
+            "total_cell_mismatches": 7
+        }
+    }
+}

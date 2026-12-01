@@ -1,0 +1,60 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A7:E31",
+            "I7:M31"
+        ],
+        "PredictedRegions": [
+            "A2:E31",
+            "A6:M31"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 2,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 6424,
+        "Output Token": 245,
+        "Total": 6669
+    },
+    "Data Integrity": {
+        "ONPEAK_Sheet1 (2)": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "price",
+                "southeast > soco > bid",
+                "southeast > soco > offer",
+                "southeast > entergy > bid",
+                "southeast > entergy > offer"
+            ],
+            "extra_columns_in_llm": [
+                "onpeak > price",
+                "southeast > soco",
+                "southeast > soco > col_2",
+                "southeast > entergy",
+                "southeast > entergy > col_4",
+                "offpeak > price",
+                "southeast > soco > col_9",
+                "southeast > soco > col_10",
+                "southeast > entergy > col_11",
+                "southeast > entergy > col_12"
+            ]
+        },
+        "OFFPEAK": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 110,
+            "total_cell_mismatches": 110
+        }
+    }
+}

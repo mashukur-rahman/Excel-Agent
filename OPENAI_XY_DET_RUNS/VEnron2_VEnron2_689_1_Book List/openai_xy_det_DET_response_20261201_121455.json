@@ -1,0 +1,55 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:F35"
+        ],
+        "PredictedRegions": [
+            "A4:A9",
+            "A4:C9",
+            "A4:F9",
+            "A11:A20",
+            "A11:C20",
+            "A11:F20",
+            "A22:A25",
+            "A22:C25",
+            "A22:F25",
+            "A27:A30",
+            "A27:C30",
+            "A27:F30",
+            "A32:A35",
+            "A32:C35",
+            "A32:F35"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 8689,
+        "Output Token": 1230,
+        "Total": 9919
+    },
+    "Data Integrity": {
+        "Netco East Power Book Organization_Sheet1 (3)": {
+            "status": "SUCCESS",
+            "data_integrity_score": 13.89,
+            "row_match_percentage": 18.52,
+            "total_gt_rows": 27,
+            "total_llm_rows": 5,
+            "matching_rows_count": 5,
+            "cell_mismatches_count": 66
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 38.89,
+            "overall_row_match_percentage": 18.52,
+            "total_gt_rows": 27,
+            "total_llm_rows": 5,
+            "total_matching_rows": 5,
+            "total_gt_cells": 108,
+            "total_cell_mismatches": 66
+        }
+    }
+}

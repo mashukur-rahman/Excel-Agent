@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A2:Q42"
+        ],
+        "PredictedRegions": [
+            "A2:Q45"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 142088,
+        "Output Token": 2988,
+        "Total": 145076
+    },
+    "Data Integrity": {
+        "Market Data Publications and Real-time Applications_Market Data Publications and Real-time Applications": {
+            "status": "SUCCESS",
+            "data_integrity_score": 78.44,
+            "row_match_percentage": 19.51,
+            "total_gt_rows": 40,
+            "total_llm_rows": 41,
+            "matching_rows_count": 8,
+            "cell_mismatches_count": 138
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 78.44,
+            "overall_row_match_percentage": 19.51,
+            "total_gt_rows": 40,
+            "total_llm_rows": 41,
+            "total_matching_rows": 8,
+            "total_gt_cells": 640,
+            "total_cell_mismatches": 138
+        }
+    }
+}

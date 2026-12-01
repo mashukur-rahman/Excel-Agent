@@ -1,0 +1,66 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:G100"
+        ],
+        "PredictedRegions": [
+            "A1:G3",
+            "A5:G6",
+            "A8:G9",
+            "A11:E12",
+            "A14:E15",
+            "A17:E18",
+            "A20:E21",
+            "A23:E24",
+            "A26:E27",
+            "A29:E30",
+            "A32:E33",
+            "A35:E36",
+            "A38:G39",
+            "A41:E42",
+            "A44:E45",
+            "A47:E48",
+            "A50:E51",
+            "A53:E54",
+            "A56:E57",
+            "A59:E60",
+            "A62:E63",
+            "A65:E66",
+            "A68:E69",
+            "A71:G72",
+            "A74:E75",
+            "A77:G78",
+            "A80:E81",
+            "A83:E84",
+            "A86:G87",
+            "A89:E90",
+            "A92:E93",
+            "A95:E96",
+            "A98:E100"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 382721,
+        "Output Token": 12736,
+        "Total": 395457
+    },
+    "Data Integrity": {
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 0,
+            "total_cell_mismatches": 0,
+            "error": "LLM returned no tables (null/empty result)."
+        },
+        "cas group name": "No matched table has found"
+    }
+}

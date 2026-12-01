@@ -1,0 +1,71 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A11:I17",
+            "A1:I5"
+        ],
+        "PredictedRegions": [
+            "A1:I5",
+            "A11:I17"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 2,
+        "Correctly Identified Table": 2
+    },
+    "Used Token": {
+        "Input Token": 5296,
+        "Output Token": 316,
+        "Total": 5612
+    },
+    "Data Integrity": {
+        "Sheet1_K#": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "k#",
+                "k type (global)",
+                "k title",
+                "k date",
+                "term start",
+                "term end",
+                "mdq",
+                "misc",
+                "status"
+            ],
+            "extra_columns_in_llm": [
+                "k# > 96029227",
+                "k type (global) > master sale firm & spot",
+                "k title > natural gas sales term agreement",
+                "k date > 1990-12-01",
+                "term start > 1990-12-01",
+                "term end > 2000-11-30",
+                "mdq > 20,000/day",
+                "misc > demand fee ($180,000.00/yr escalated 5% each yr after 12/1/91)",
+                "status > pending termination per cp notice (suspended to prevent future deals from attaching)"
+            ]
+        },
+        "OUTSTANDING DEALS_OUTSTANDING DEALS": {
+            "status": "SUCCESS",
+            "data_integrity_score": 66.67,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 6,
+            "total_llm_rows": 6,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 14
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 35.9,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 6,
+            "total_llm_rows": 6,
+            "total_matching_rows": 0,
+            "total_gt_cells": 78,
+            "total_cell_mismatches": 50
+        }
+    }
+}

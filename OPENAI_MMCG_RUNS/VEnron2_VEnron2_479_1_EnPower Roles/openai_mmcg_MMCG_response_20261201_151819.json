@@ -1,0 +1,66 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:L46"
+        ],
+        "PredictedRegions": [
+            "A1:L46"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 140560,
+        "Output Token": 3140,
+        "Total": 143700
+    },
+    "Data Integrity": {
+        "User Group_Application User Group Permissions": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "application",
+                "exe",
+                "risk > read only",
+                "risk > read-write",
+                "scheduling > read only",
+                "scheduling > read-write",
+                "settlements > read only",
+                "settlements > read-write",
+                "credit > read only",
+                "credit > read-write",
+                "trading > read only",
+                "trading > read-write"
+            ],
+            "extra_columns_in_llm": [
+                "application > application > application",
+                "exe > exe > exe",
+                "user group > risk > read only",
+                "user group > risk > read-write",
+                "user group > scheduling > read only",
+                "user group > scheduling > read-write",
+                "user group > settlements > read only",
+                "user group > settlements > read-write",
+                "user group > credit > read only",
+                "user group > credit > read-write",
+                "user group > trading > read only",
+                "user group > trading > read-write"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 504,
+            "total_cell_mismatches": 504
+        }
+    }
+}

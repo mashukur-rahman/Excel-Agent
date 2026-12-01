@@ -1,0 +1,58 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:E12",
+            "A34:E40",
+            "A14:E26",
+            "A28:E32"
+        ],
+        "PredictedRegions": [
+            "A3:E12",
+            "A14:E24",
+            "A28:E38",
+            "A1:E40"
+        ],
+        "Precision": 0.5,
+        "Recall": 0.5,
+        "F1Score": 0.5,
+        "Sheet Accuracy": 0.25,
+        "True Tables": 4,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 6880,
+        "Output Token": 454,
+        "Total": 7334
+    },
+    "Data Integrity": {
+        "1) Producer Netback_Generation": {
+            "status": "SUCCESS",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 9,
+            "total_llm_rows": 10,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 28
+        },
+        "2) Generation_Current EPNG Shippers": {
+            "status": "SUCCESS",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 12,
+            "total_llm_rows": 4,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 36
+        },
+        "3) Current EPNG Shippers": "No matched table has found",
+        "4) Industrial": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 39.05,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 21,
+            "total_llm_rows": 14,
+            "total_matching_rows": 0,
+            "total_gt_cells": 105,
+            "total_cell_mismatches": 64
+        }
+    }
+}

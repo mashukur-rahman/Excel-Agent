@@ -10,7 +10,7 @@ def parse_arguments():
         description="Evalutaion of  responses of all the methods.")
     parser.add_argument(
          "--method",
-        choices=["XY_AM", "XY_MM", "AM", "MM", "xy_mm",'xy_am','am','mm','MD','md','OPENAI','QWEN','QWEN_AM','QWEN_MM','QWEN_XY_AM','QWEN_XY_MM','QWEN_MMCG','QWEN_XY_MMCG','QWEN_DET','QWEN_XY_DET','OPENAI_MM','PYXL'],
+        choices=["XY_AM", "XY_MM", "AM", "MM", "xy_mm",'xy_am','am','mm','MD','md','OPENAI','QWEN','QWEN_AM','QWEN_MM','QWEN_XY_AM','QWEN_XY_MM','QWEN_MMCG','QWEN_XY_MMCG','QWEN_DET','QWEN_XY_DET','QWEN_MD','QWEN_PYXL','OPENAI_MM','OPENAI_XY_AM','OPENAI_XY_MM','OPENAI_DET','OPENAI_XY_DET','OPENAI_MMCG','OPENAI_XY_MMCG','PYXL'],
          default= 'XY_MM',
          help="Method Name")
     return parser.parse_args()
@@ -121,7 +121,7 @@ def bechmark_score(method):
 
 
 args = parse_arguments()
-if args.method in ('MD', 'OPENAI', 'OPENAI_MM', 'QWEN', 'QWEN_AM', 'QWEN_MM', 'QWEN_XY_AM', 'QWEN_XY_MM', 'QWEN_MMCG', 'QWEN_XY_MMCG', 'QWEN_DET', 'QWEN_XY_DET', 'PYXL'):
+if args.method in ('MD', 'OPENAI', 'OPENAI_MM', 'OPENAI_XY_AM', 'OPENAI_XY_MM', 'OPENAI_DET', 'OPENAI_XY_DET', 'OPENAI_MMCG', 'OPENAI_XY_MMCG', 'QWEN', 'QWEN_AM', 'QWEN_MM', 'QWEN_XY_AM', 'QWEN_XY_MM', 'QWEN_MMCG', 'QWEN_XY_MMCG', 'QWEN_DET', 'QWEN_XY_DET', 'QWEN_MD', 'QWEN_PYXL', 'PYXL'):
     bechmark_score(args.method)
 else:
     total_performance_metric(args.method)

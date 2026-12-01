@@ -1,0 +1,56 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:G231"
+        ],
+        "PredictedRegions": [
+            "A3:G231"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 236886,
+        "Output Token": 711,
+        "Total": 237597
+    },
+    "Data Integrity": {
+        "Enron Trades to be switched from HSR ISDA to HSES ISDA_Enron Trades to be switched from HSR ISD": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "trade date",
+                "begin date",
+                "end date",
+                "hses pays",
+                "cp pays",
+                "mmbtu",
+                "m-to-m"
+            ],
+            "extra_columns_in_llm": [
+                "trade date > 2000-03-17",
+                "begin date > 2000-04-01",
+                "end date > 2000-10-31",
+                "hses pays > -0.2",
+                "cp pays > el paso (sj)",
+                "mmbtu > 10000",
+                "m-to-m > -66800"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 1582,
+            "total_cell_mismatches": 1582
+        }
+    }
+}

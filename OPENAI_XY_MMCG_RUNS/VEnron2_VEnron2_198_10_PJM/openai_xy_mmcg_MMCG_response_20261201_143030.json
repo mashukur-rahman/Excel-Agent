@@ -1,0 +1,45 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B9:J41"
+        ],
+        "PredictedRegions": [
+            "B11:B41",
+            "F14:F18",
+            "F14:H18",
+            "F14:J18",
+            "F21:F25",
+            "F21:H25",
+            "F21:J25",
+            "F28:F32",
+            "F28:H32",
+            "F28:J32",
+            "F35:F39",
+            "F35:H39",
+            "F35:J39"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 230293,
+        "Output Token": 6347,
+        "Total": 236640
+    },
+    "Data Integrity": {
+        "DJ PJM Electricity Index": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 0,
+            "total_cell_mismatches": 0
+        }
+    }
+}

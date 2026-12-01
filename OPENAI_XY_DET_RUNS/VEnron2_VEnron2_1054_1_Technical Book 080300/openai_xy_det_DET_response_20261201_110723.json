@@ -1,0 +1,44 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:H49"
+        ],
+        "PredictedRegions": [
+            "A3:H22",
+            "A24:G49",
+            "A3:H57"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 25337,
+        "Output Token": 429,
+        "Total": 25766
+    },
+    "Data Integrity": {
+        "TECHNICAL RISK REPORT": "No matched table has found",
+        "No Risk_ENRON NORTH AMERICA TECHNICAL RISK REPORT (2)": {
+            "status": "SUCCESS",
+            "data_integrity_score": 36.81,
+            "row_match_percentage": 98.15,
+            "total_gt_rows": 54,
+            "total_llm_rows": 53,
+            "matching_rows_count": 53,
+            "cell_mismatches_count": 3
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 99.31,
+            "overall_row_match_percentage": 98.15,
+            "total_gt_rows": 54,
+            "total_llm_rows": 53,
+            "total_matching_rows": 53,
+            "total_gt_cells": 432,
+            "total_cell_mismatches": 3
+        }
+    }
+}

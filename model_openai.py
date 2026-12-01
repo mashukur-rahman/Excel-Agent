@@ -25,6 +25,10 @@ from datetime import date, datetime
 from typing import TypedDict
 from config import OPENAI_API_KEY, OPENAI_MODEL
 
+# None -> OpenAI's own API. A runner may override this (plus OPENAI_API_KEY and
+# OPENAI_MODEL) to route through an OpenAI-compatible gateway such as OpenRouter.
+OPENAI_BASE_URL = None
+
 import numpy as np
 import pandas as pd
 from PIL import Image, ImageDraw, ImageFont
@@ -2324,6 +2328,7 @@ def run_agent(file_path, user_prompt="Extract all tables as JSON objects keyed b
         model_provider="openai",
         temperature=0,
         api_key=OPENAI_API_KEY,
+        base_url=OPENAI_BASE_URL,
     )
     state = build_graph(llm).invoke({
         "file_path": file_path, "user_prompt": user_prompt,

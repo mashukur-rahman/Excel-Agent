@@ -172,7 +172,7 @@ if not is_directory:
 else:
     # Directory mode: ignore the path contents; always use the QWEN_AM_RUNS
     # stem list from data/, writing into QWEN_{method}_RUNS/.
-    resume = args.data.lower() == "new"
+    resume = args.resume or args.data.lower() == "new"
     file_list = benchmark_file_list(resume=resume)
     log.info(f"Number of files to process \t\t : {len(file_list)}")
     process_files_in_batches(

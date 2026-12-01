@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:G38"
+        ],
+        "PredictedRegions": [
+            "A1:G38"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 5245,
+        "Output Token": 13286,
+        "Total": 18531
+    },
+    "Data Integrity": {
+        "Sheet1_Month NYMEX Basis and Index to Malin Malin Fixed Price Basis and Index to PG&E PG&E Fixed Price ATM PG&E Option ($ PV / Nominal MMBTU)": {
+            "status": "SUCCESS",
+            "data_integrity_score": 10.71,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 36,
+            "total_llm_rows": 37,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 153
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 39.29,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 36,
+            "total_llm_rows": 37,
+            "total_matching_rows": 0,
+            "total_gt_cells": 252,
+            "total_cell_mismatches": 153
+        }
+    }
+}

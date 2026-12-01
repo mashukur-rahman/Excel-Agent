@@ -1,0 +1,74 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "C25:M34",
+            "C4:M13",
+            "C38:M47",
+            "C15:M24"
+        ],
+        "PredictedRegions": [
+            "D6:M13",
+            "D17:M24",
+            "D27:M34",
+            "D40:M47"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 4,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 5918,
+        "Output Token": 22234,
+        "Total": 28152
+    },
+    "Data Integrity": {
+        "Total License Fees for One Office_Price Matrix For License Retainer Options": {
+            "status": "SUCCESS",
+            "data_integrity_score": 13.64,
+            "row_match_percentage": 16.67,
+            "total_gt_rows": 6,
+            "total_llm_rows": 6,
+            "matching_rows_count": 1,
+            "cell_mismatches_count": 45
+        },
+        "Total License Fees for Two Offices_Total License Fees for Two Offices": {
+            "status": "SUCCESS",
+            "data_integrity_score": 13.64,
+            "row_match_percentage": 16.67,
+            "total_gt_rows": 6,
+            "total_llm_rows": 6,
+            "matching_rows_count": 1,
+            "cell_mismatches_count": 45
+        },
+        "Total License Fees for Three Offices_Total License Fees for Three Offices": {
+            "status": "SUCCESS",
+            "data_integrity_score": 16.67,
+            "row_match_percentage": 16.67,
+            "total_gt_rows": 6,
+            "total_llm_rows": 6,
+            "matching_rows_count": 1,
+            "cell_mismatches_count": 43
+        },
+        "Total License Fees for Enterprise-Wide_Total License Fees for Enterprise-Wide": {
+            "status": "SUCCESS",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 5,
+            "total_llm_rows": 6,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 49
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 28.06,
+            "overall_row_match_percentage": 12.5,
+            "total_gt_rows": 23,
+            "total_llm_rows": 24,
+            "total_matching_rows": 3,
+            "total_gt_cells": 253,
+            "total_cell_mismatches": 182
+        }
+    }
+}

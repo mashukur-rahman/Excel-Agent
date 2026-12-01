@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:D12"
+        ],
+        "PredictedRegions": [
+            "A3:E27"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 6501,
+        "Output Token": 141,
+        "Total": 6642
+    },
+    "Data Integrity": {
+        "LM 6000 Turbine Allocation_Turbine Allocation": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 24,
+            "total_llm_rows": 24,
+            "matching_rows_count": 24,
+            "cell_mismatches_count": 0
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 100.0,
+            "overall_row_match_percentage": 100.0,
+            "total_gt_rows": 24,
+            "total_llm_rows": 24,
+            "total_matching_rows": 24,
+            "total_gt_cells": 120,
+            "total_cell_mismatches": 0
+        }
+    }
+}

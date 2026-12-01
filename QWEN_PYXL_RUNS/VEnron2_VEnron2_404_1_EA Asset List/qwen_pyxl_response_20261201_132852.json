@@ -1,0 +1,87 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:H15",
+            "A18:H25",
+            "A35:H54",
+            "A57:H58",
+            "A28:H32",
+            "A67:H71"
+        ],
+        "PredictedRegions": [
+            "A3:H15",
+            "A18:H25",
+            "A28:H32",
+            "A35:H54",
+            "A57:H71"
+        ],
+        "Precision": 0.8,
+        "Recall": 0.6667,
+        "F1Score": 0.7273,
+        "Sheet Accuracy": 0.6667,
+        "True Tables": 6,
+        "Correctly Identified Table": 4
+    },
+    "Used Token": {
+        "Input Token": 6324,
+        "Output Token": 18881,
+        "Total": 25205
+    },
+    "Data Integrity": {
+        "Generation Assets_Enron Americas Asset List": {
+            "status": "SUCCESS",
+            "data_integrity_score": 46.88,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 12,
+            "total_llm_rows": 12,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 39
+        },
+        "Turbines_Generation Assets": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 7,
+            "total_llm_rows": 7,
+            "matching_rows_count": 7,
+            "cell_mismatches_count": 0
+        },
+        "Merchant Investments_Turbines": {
+            "status": "SUCCESS",
+            "data_integrity_score": 57.14,
+            "row_match_percentage": 25.0,
+            "total_gt_rows": 4,
+            "total_llm_rows": 4,
+            "matching_rows_count": 1,
+            "cell_mismatches_count": 8
+        },
+        "E&P_Merchant Investments": {
+            "status": "SUCCESS",
+            "data_integrity_score": 67.76,
+            "row_match_percentage": 21.05,
+            "total_gt_rows": 19,
+            "total_llm_rows": 19,
+            "matching_rows_count": 4,
+            "cell_mismatches_count": 30
+        },
+        "Other Assets_E&P": {
+            "status": "SUCCESS",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 9.09,
+            "total_gt_rows": 1,
+            "total_llm_rows": 11,
+            "matching_rows_count": 1,
+            "cell_mismatches_count": 70
+        },
+        "Enron Industrial Markets Assets": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 55.86,
+            "overall_row_match_percentage": 24.53,
+            "total_gt_rows": 43,
+            "total_llm_rows": 53,
+            "total_matching_rows": 13,
+            "total_gt_cells": 333,
+            "total_cell_mismatches": 147
+        }
+    }
+}

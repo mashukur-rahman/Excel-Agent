@@ -52,4 +52,8 @@ def parse_arguments(extra_methods=()):
          "--tag", type=str,
          default= 'run',
          help="An title prefix for JSON response.")
+    parser.add_argument(
+        "--resume", action="store_true",
+        help="Directory runs: skip files that already have a result folder "
+             "(same as --data new).")
     return parser.parse_args()

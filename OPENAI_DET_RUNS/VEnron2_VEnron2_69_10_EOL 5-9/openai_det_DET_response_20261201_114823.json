@@ -1,0 +1,51 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "E2:G11",
+            "A26:D36",
+            "E14:G23",
+            "A14:C23",
+            "A2:C11"
+        ],
+        "PredictedRegions": [
+            "A1:Q11",
+            "A13:G23",
+            "A25:D36"
+        ],
+        "Precision": 0.3333,
+        "Recall": 0.2,
+        "F1Score": 0.25,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 5,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 6189,
+        "Output Token": 297,
+        "Total": 6486
+    },
+    "Data Integrity": {
+        "EOL Deals (5/1/2001 - 5/9/2001)": "No matched table has found",
+        "EnPower Deals (5/1/2001 - 5/9/2001)": "No matched table has found",
+        "EOL Deals (5/9/2001 - 5/9/2001)": "No matched table has found",
+        "EnPower Deals (5/9/2001 - 5/9/2001)": "No matched table has found",
+        "ICE VOLUMES (5/9/2001 - 5/9/2001)_ICE VOLUMES": {
+            "status": "SUCCESS",
+            "data_integrity_score": 25.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 8,
+            "total_llm_rows": 8,
+            "matching_rows_count": 8,
+            "cell_mismatches_count": 0
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 100.0,
+            "overall_row_match_percentage": 100.0,
+            "total_gt_rows": 8,
+            "total_llm_rows": 8,
+            "total_matching_rows": 8,
+            "total_gt_cells": 32,
+            "total_cell_mismatches": 0
+        }
+    }
+}
