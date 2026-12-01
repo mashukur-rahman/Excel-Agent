@@ -1,0 +1,42 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:B60"
+        ],
+        "PredictedRegions": [
+            "A1:B21",
+            "A23:B60"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 6668,
+        "Output Token": 203,
+        "Total": 6871
+    },
+    "Data Integrity": {
+        "TW_FT_Top_Twenty_Top Twenty Legal Entities": {
+            "status": "SUCCESS",
+            "data_integrity_score": 34.48,
+            "row_match_percentage": 34.48,
+            "total_gt_rows": 58,
+            "total_llm_rows": 20,
+            "matching_rows_count": 20,
+            "cell_mismatches_count": 76
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 34.48,
+            "overall_row_match_percentage": 34.48,
+            "total_gt_rows": 58,
+            "total_llm_rows": 20,
+            "total_matching_rows": 20,
+            "total_gt_cells": 116,
+            "total_cell_mismatches": 76
+        }
+    }
+}

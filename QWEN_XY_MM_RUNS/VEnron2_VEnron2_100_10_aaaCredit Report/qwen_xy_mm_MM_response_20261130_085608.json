@@ -1,0 +1,52 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A5:E9",
+            "A12:E22"
+        ],
+        "PredictedRegions": [
+            "A5:E9",
+            "A12:E22"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 2,
+        "Correctly Identified Table": 2
+    },
+    "Used Token": {
+        "Input Token": 5987,
+        "Output Token": 1148,
+        "Total": 7135
+    },
+    "Data Integrity": {
+        "DEAL ORIGINATION REPORT_PENDING CREDIT ITEMS": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 4,
+            "total_llm_rows": 4,
+            "matching_rows_count": 4,
+            "cell_mismatches_count": 0
+        },
+        "REBOOK ITEMS_REBOOK ITEMS": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 10,
+            "total_llm_rows": 10,
+            "matching_rows_count": 10,
+            "cell_mismatches_count": 0
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 100.0,
+            "overall_row_match_percentage": 100.0,
+            "total_gt_rows": 14,
+            "total_llm_rows": 14,
+            "total_matching_rows": 14,
+            "total_gt_cells": 70,
+            "total_cell_mismatches": 0
+        }
+    }
+}

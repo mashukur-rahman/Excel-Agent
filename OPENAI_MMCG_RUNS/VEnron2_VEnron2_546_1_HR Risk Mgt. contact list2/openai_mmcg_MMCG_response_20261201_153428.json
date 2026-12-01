@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:G22"
+        ],
+        "PredictedRegions": [
+            "A4:G22"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 126901,
+        "Output Token": 3615,
+        "Total": 130516
+    },
+    "Data Integrity": {
+        "HR Risk Management Group Contact List_HR Risk Management Group Contact List": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 17,
+            "total_llm_rows": 17,
+            "matching_rows_count": 17,
+            "cell_mismatches_count": 0
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 100.0,
+            "overall_row_match_percentage": 100.0,
+            "total_gt_rows": 17,
+            "total_llm_rows": 17,
+            "total_matching_rows": 17,
+            "total_gt_cells": 119,
+            "total_cell_mismatches": 0
+        }
+    }
+}

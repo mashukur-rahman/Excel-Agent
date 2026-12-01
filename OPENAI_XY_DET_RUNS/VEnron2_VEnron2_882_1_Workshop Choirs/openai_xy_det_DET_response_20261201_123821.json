@@ -1,0 +1,51 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:E13"
+        ],
+        "PredictedRegions": [
+            "A3:E19",
+            "A3:E13"
+        ],
+        "Precision": 0.5,
+        "Recall": 1.0,
+        "F1Score": 0.6667,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 5187,
+        "Output Token": 208,
+        "Total": 5395
+    },
+    "Data Integrity": {
+        "Workshop Choirs_Church Directory": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 16,
+            "total_llm_rows": 16,
+            "matching_rows_count": 16,
+            "cell_mismatches_count": 0
+        },
+        "Workshop Choirs > Sheet2_Church Directory (2)": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 10,
+            "total_llm_rows": 10,
+            "matching_rows_count": 10,
+            "cell_mismatches_count": 0
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 100.0,
+            "overall_row_match_percentage": 100.0,
+            "total_gt_rows": 26,
+            "total_llm_rows": 26,
+            "total_matching_rows": 26,
+            "total_gt_cells": 130,
+            "total_cell_mismatches": 0
+        }
+    }
+}

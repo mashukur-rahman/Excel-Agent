@@ -1,5 +1,7 @@
-# pip install google-genai pandas tabulate pydantic openpyxl
+# pip install google-genai pandas tabulate pydantic openpyxl langchain-openai
+import argparse
 import os
+import time
 import pandas as pd
 from pathlib import Path
 from openpyxl import load_workbook
@@ -7,12 +9,19 @@ from openpyxl.utils import get_column_letter
 from pydantic import BaseModel, Field
 from google import genai
 from google.genai import types
+from langchain_openai import ChatOpenAI
 
+from config import QWEN_API_KEY, QWEN_MODEL, QWEN_BASE_URL
 from harness.utils.config import ROOT_DIR
+from harness.utils.benchFiles import ground_truth_benchmark_files, record_failure
 from harness.metrics.tableEvaluation import TableResultAdapter
 
 MODEL = "gemini-3.1-flash-lite"
 client = genai.Client(api_key="AIzaSyAAujAXtxvFWpgTPYlit7ZkXfyOyLtC2dQ")
+
+# "gemini" (original baseline) or "qwen" (same OpenRouter model as the Qwen agent).
+# Set from --provider in __main__.
+PROVIDER = "gemini"
 
 # Closest single-shot match to the multimodal agent's detect + extract + infer
 # rules (see Final_multimodal_excel_extraction_agent.ipynb). Pipeline differs
@@ -238,6 +247,39 @@ def extract_usage(response) -> dict:
     }
 
 
+# ---------- Qwen (OpenRouter, OpenAI-compatible) ----------
+def call_qwen(prompt: str):
+    """Same system prompt and WorkbookResult schema as the Gemini call."""
+    if not QWEN_API_KEY:
+        raise RuntimeError("Set QWEN_API_KEY (or OPENROUTER_API_KEY) in .env")
+    llm = ChatOpenAI(
+        model=QWEN_MODEL,
+        api_key=QWEN_API_KEY,
+        base_url=QWEN_BASE_URL,
+        temperature=0,
+    )
+    structured = llm.with_structured_output(
+        WorkbookResult, method="function_calling", include_raw=True
+    )
+    out = structured.invoke([("system", SYSTEM_PROMPT), ("user", prompt)])
+    if out["parsed"] is None:
+        raw = out["raw"]
+        reason = (raw.response_metadata or {}).get("finish_reason")
+        raise RuntimeError(
+            f"Qwen output did not match schema: parsing_error={out['parsing_error']!r}, "
+            f"finish_reason={reason!r}, tool_calls={len(raw.tool_calls or [])}, "
+            f"content={str(raw.content)[:200]!r}"
+        )
+    u = out["raw"].usage_metadata or {}
+    usage = {
+        "input_tokens": u.get("input_tokens", 0),
+        "output_tokens": u.get("output_tokens", 0),
+        "thinking_tokens": 0,
+        "total_tokens": u.get("total_tokens", 0),
+    }
+    return out["parsed"].sheets, usage
+
+
 # ---------- Single call for the whole workbook ----------
 def analyze_workbook(sheets: dict[str, pd.DataFrame]):
     sheet_md = workbook_to_markdown(sheets)
@@ -255,6 +297,8 @@ values, and col_<n> inference.
 Workbook markdown:
 {sheet_md}
 """
+    if PROVIDER == "qwen":
+        return call_qwen(prompt)
     response = client.models.generate_content(
         model=MODEL,
         contents=prompt,
@@ -301,49 +345,79 @@ def to_usage_record(usage, node, attempt=0):
 
 
 
-def process_files_in_batches(file_list, batch_size=4, pause_seconds=100, prefix = 'md_benchmark'):
+def process_files_in_batches(file_list, batch_size=4, pause_seconds=100,
+                             prefix='md_benchmark', save_root=None,
+                             failures_path=None):
     total_files = len(file_list)
-    
+    failed = []
+
     for i in range(0, total_files, batch_size):
         batch = file_list[i:i + batch_size]
-        
+
         print(f"\n--- Processing batch {i // batch_size + 1} ({len(batch)} files) ---")
         for file_path in batch:
-            # Raw A1 grid (no header=0) so header-band text stays as data rows
-            # and coordinates match Excel — same contract as add_excel_coordinates.
-            sheets = load_sheets_raw(file_path)
-            all_results, usage = analyze_workbook(sheets)
-            usage = [to_usage_record(usage, node="detect_tables", attempt=0)]
-            filename = str(Path(file_path).stem)+".xlsx"
-            print(f'Performing Evaluation for \t : {filename}')
-            data = to_table_dict(all_results)
-            regions = results_to_regions(all_results)
-            response = {'tables':data, 'regions': regions, 'usage':usage }
-            ev = TableResultAdapter(filename, response['tables'], response['regions'],  response['usage'], prefix)
-            ev()
-            
+            # One bad file (schema miss, API error, ...) must not stop the run.
+            # Nothing is saved for it, so --resume retries it later.
+            try:
+                # Raw A1 grid (no header=0) so header-band text stays as data rows
+                # and coordinates match Excel — same contract as add_excel_coordinates.
+                sheets = load_sheets_raw(file_path)
+                all_results, usage = analyze_workbook(sheets)
+                usage = [to_usage_record(usage, node="detect_tables", attempt=0)]
+                filename = str(Path(file_path).stem)+".xlsx"
+                print(f'Performing Evaluation for \t : {filename}')
+                data = to_table_dict(all_results)
+                regions = results_to_regions(all_results)
+                response = {'tables':data, 'regions': regions, 'usage':usage }
+                ev = TableResultAdapter(filename, response['tables'], response['regions'],
+                                        response['usage'], prefix, save_root=save_root)
+                ev()
+            except Exception as exc:
+                print(f"FAILED \t\t : {Path(file_path).name} -> {type(exc).__name__}: {exc}")
+                record_failure(failures_path, file_path, exc)
+                failed.append(Path(file_path).name)
 
-        
         # If there are still files remaining, pause to respect rate limits
         if i + batch_size < total_files:
             print(f"Batch completed. Pausing for {pause_seconds} seconds to avoid rate limits...")
             time.sleep(pause_seconds)
 
+    print(f"Done: {total_files - len(failed)} succeeded, {len(failed)} failed out of {total_files}")
+    if failed:
+        print(f"Failed files logged to {failures_path}. Rerun with --resume to retry them.")
+
+
+def parse_args():
+    parser = argparse.ArgumentParser(
+        description="Markdown baseline over the 200 ground-truth workbooks."
+    )
+    parser.add_argument("--provider", choices=["gemini", "qwen"], default="gemini")
+    parser.add_argument(
+        "--resume", action="store_true",
+        help="Skip files that already have a result folder in the output directory.",
+    )
+    return parser.parse_args()
+
 
 if __name__ == "__main__":
+    args = parse_args()
+    PROVIDER = args.provider
 
-    target_path = Path('temp/')
-    save_dir =  ROOT_DIR / 'runs'
-    save_dir.mkdir(parents= True, exist_ok= True)
-    folder_paths = [
-                os.path.join(target_path, f) 
-                for f in os.listdir(os.path.join(ROOT_DIR, 'runs')) ] 
+    if PROVIDER == "qwen":
+        out_dir, prefix = ROOT_DIR / "QWEN_MD_RUNS", "qwen_md"
+    else:
+        out_dir, prefix = ROOT_DIR / "MD_RUNS", "md_bench"
+    out_dir.mkdir(parents=True, exist_ok=True)
 
-    file_list = [str(f) for f in target_path.iterdir() if f.is_file()]
+    file_list = ground_truth_benchmark_files()
+    if args.resume:
+        done = {p.name for p in out_dir.iterdir() if p.is_dir()}
+        file_list = [f for f in file_list if f.stem not in done]
 
-    folder_paths = [f"{item}.xlsx" for item in folder_paths]
-
-    file_list = list(set(file_list)-set(folder_paths))
-
+    print(f"Provider \t \t : {PROVIDER} -> {out_dir.name}")
     print(f'Number of files to process \t \t : {len(file_list)}')
-    process_files_in_batches(file_list, batch_size=4, pause_seconds=100, prefix ='md_bench')
+    process_files_in_batches(
+        file_list, batch_size=4, pause_seconds=100,
+        prefix=prefix, save_root=out_dir,
+        failures_path=ROOT_DIR / f"{out_dir.name}_failures.jsonl",
+    )

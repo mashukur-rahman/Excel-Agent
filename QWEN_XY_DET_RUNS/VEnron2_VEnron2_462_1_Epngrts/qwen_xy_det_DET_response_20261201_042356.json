@@ -1,0 +1,42 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A7:F29"
+        ],
+        "PredictedRegions": [
+            "A7:F17",
+            "A19:F23"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 8883,
+        "Output Token": 19803,
+        "Total": 28686
+    },
+    "Data Integrity": {
+        "El Paso Natural Gas Rates_Sheet1": {
+            "status": "SUCCESS",
+            "data_integrity_score": 1.9,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 15,
+            "total_llm_rows": 10,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 73
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 30.48,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 15,
+            "total_llm_rows": 10,
+            "total_matching_rows": 0,
+            "total_gt_cells": 105,
+            "total_cell_mismatches": 73
+        }
+    }
+}

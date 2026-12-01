@@ -1,0 +1,21 @@
+# Core data / Excel
+numpy
+pandas
+openpyxl
+pillow
+matplotlib
+tabulate          # required by pandas.DataFrame.to_markdown (markdown baseline)
+
+# Config
+python-dotenv
+
+# Schemas (markdown / raw baselines)
+pydantic
+
+# Agent graph + LLM clients
+langgraph
+langchain
+langchain-core
+langchain-openai          # init_chat_model(model_provider="openai")  -> OpenAI and Qwen (OpenRouter)
+langchain-google-genai    # init_chat_model(model_provider="google_genai") -> Gemini agent (model.py)
+google-genai              # direct Gemini SDK (markdown_benchmark.py, rawextract_benchmark.py)

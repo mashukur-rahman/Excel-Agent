@@ -1,0 +1,63 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A153:F202",
+            "A2:F82",
+            "A84:F150"
+        ],
+        "PredictedRegions": [
+            "A2:F62",
+            "A84:F122",
+            "A153:F182"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 3,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 22747,
+        "Output Token": 314,
+        "Total": 23061
+    },
+    "Data Integrity": {
+        "Contact list of VP Interviewers_Contact list of VP Interviewers": {
+            "status": "SUCCESS",
+            "data_integrity_score": 75.0,
+            "row_match_percentage": 75.0,
+            "total_gt_rows": 80,
+            "total_llm_rows": 60,
+            "matching_rows_count": 60,
+            "cell_mismatches_count": 120
+        },
+        "Contact list of Director interviewers_Contact list of Director interviewers": {
+            "status": "SUCCESS",
+            "data_integrity_score": 57.58,
+            "row_match_percentage": 57.58,
+            "total_gt_rows": 66,
+            "total_llm_rows": 38,
+            "matching_rows_count": 38,
+            "cell_mismatches_count": 168
+        },
+        "Contact list of Managers interviewers_Contact list of Managers interviewers": {
+            "status": "SUCCESS",
+            "data_integrity_score": 59.18,
+            "row_match_percentage": 59.18,
+            "total_gt_rows": 49,
+            "total_llm_rows": 29,
+            "matching_rows_count": 29,
+            "cell_mismatches_count": 120
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 65.13,
+            "overall_row_match_percentage": 65.13,
+            "total_gt_rows": 195,
+            "total_llm_rows": 127,
+            "total_matching_rows": 127,
+            "total_gt_cells": 1170,
+            "total_cell_mismatches": 408
+        }
+    }
+}

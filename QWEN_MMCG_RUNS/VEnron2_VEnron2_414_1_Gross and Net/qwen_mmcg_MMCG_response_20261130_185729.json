@@ -1,0 +1,42 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:C51"
+        ],
+        "PredictedRegions": [
+            "A1:C51"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 9459,
+        "Output Token": 11380,
+        "Total": 20839
+    },
+    "Data Integrity": {
+        "11/29/01 Payday_Tax Company": {
+            "status": "SUCCESS",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 6,
+            "total_llm_rows": 39,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 78
+        },
+        "11/30/01 Payday": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 6,
+            "total_llm_rows": 39,
+            "total_matching_rows": 0,
+            "total_gt_cells": 12,
+            "total_cell_mismatches": 78
+        }
+    }
+}

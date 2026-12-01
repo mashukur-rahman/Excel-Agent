@@ -1,0 +1,34 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B2:G14"
+        ],
+        "PredictedRegions": [
+            "B1:G14"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 115584,
+        "Output Token": 3455,
+        "Total": 119039
+    },
+    "Data Integrity": {
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 0,
+            "total_cell_mismatches": 0,
+            "error": "LLM returned no tables (null/empty result)."
+        },
+        "Natural Gas Straddles": "No matched table has found"
+    }
+}

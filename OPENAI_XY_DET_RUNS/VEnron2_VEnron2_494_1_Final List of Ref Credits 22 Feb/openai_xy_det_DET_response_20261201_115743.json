@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B2:I225"
+        ],
+        "PredictedRegions": [
+            "B2:I201"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 135355,
+        "Output Token": 798,
+        "Total": 136153
+    },
+    "Data Integrity": {
+        "Final List of Ref Credits_Energy Companies Data": {
+            "status": "SUCCESS",
+            "data_integrity_score": 78.08,
+            "row_match_percentage": 89.24,
+            "total_gt_rows": 223,
+            "total_llm_rows": 199,
+            "matching_rows_count": 199,
+            "cell_mismatches_count": 168
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 90.58,
+            "overall_row_match_percentage": 89.24,
+            "total_gt_rows": 223,
+            "total_llm_rows": 199,
+            "total_matching_rows": 199,
+            "total_gt_cells": 1784,
+            "total_cell_mismatches": 168
+        }
+    }
+}

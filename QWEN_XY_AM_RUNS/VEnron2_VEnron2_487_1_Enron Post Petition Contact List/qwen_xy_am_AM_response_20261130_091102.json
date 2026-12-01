@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:E50"
+        ],
+        "PredictedRegions": [
+            "A3:E50"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 10834,
+        "Output Token": 10386,
+        "Total": 21220
+    },
+    "Data Integrity": {
+        "Enron Post Petition Contact List_Sheet1": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 47,
+            "total_llm_rows": 47,
+            "matching_rows_count": 47,
+            "cell_mismatches_count": 0
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 100.0,
+            "overall_row_match_percentage": 100.0,
+            "total_gt_rows": 47,
+            "total_llm_rows": 47,
+            "total_matching_rows": 47,
+            "total_gt_cells": 235,
+            "total_cell_mismatches": 0
+        }
+    }
+}

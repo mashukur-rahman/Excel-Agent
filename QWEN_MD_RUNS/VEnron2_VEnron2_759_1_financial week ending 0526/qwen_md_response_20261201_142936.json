@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:R41"
+        ],
+        "PredictedRegions": [
+            "A2:R41"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 8659,
+        "Output Token": 35117,
+        "Total": 43776
+    },
+    "Data Integrity": {
+        "Sheet1_Buy/Sell Deal Register": {
+            "status": "SUCCESS",
+            "data_integrity_score": 83.19,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 40,
+            "total_llm_rows": 40,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 121
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 83.19,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 40,
+            "total_llm_rows": 40,
+            "total_matching_rows": 0,
+            "total_gt_cells": 720,
+            "total_cell_mismatches": 121
+        }
+    }
+}

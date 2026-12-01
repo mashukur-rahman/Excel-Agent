@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:F21"
+        ],
+        "PredictedRegions": [
+            "A4:F21"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 7120,
+        "Output Token": 7525,
+        "Total": 14645
+    },
+    "Data Integrity": {
+        "ON - NAT. GAS OPTS._Commodity: ON - NAT. GAS OPTS.": {
+            "status": "SUCCESS",
+            "data_integrity_score": 71.43,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 14,
+            "total_llm_rows": 14,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 24
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 71.43,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 14,
+            "total_llm_rows": 14,
+            "total_matching_rows": 0,
+            "total_gt_cells": 84,
+            "total_cell_mismatches": 24
+        }
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A6:I34"
+        ],
+        "PredictedRegions": [
+            "D6:I34"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 4171,
+        "Output Token": 11470,
+        "Total": 15641
+    },
+    "Data Integrity": {
+        "Southpoint_Southpoint - Transwestern's 24 hr Gas Control": {
+            "status": "SUCCESS",
+            "data_integrity_score": 60.94,
+            "row_match_percentage": 59.26,
+            "total_gt_rows": 24,
+            "total_llm_rows": 27,
+            "matching_rows_count": 16,
+            "cell_mismatches_count": 27
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 85.94,
+            "overall_row_match_percentage": 59.26,
+            "total_gt_rows": 24,
+            "total_llm_rows": 27,
+            "total_matching_rows": 16,
+            "total_gt_cells": 192,
+            "total_cell_mismatches": 27
+        }
+    }
+}

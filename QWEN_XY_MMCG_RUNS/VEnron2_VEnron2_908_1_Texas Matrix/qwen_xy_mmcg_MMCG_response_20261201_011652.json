@@ -1,0 +1,61 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:C29"
+        ],
+        "PredictedRegions": [
+            "A1:C27",
+            "A1:C74",
+            "A1:C69"
+        ],
+        "Precision": 0.3333,
+        "Recall": 1.0,
+        "F1Score": 0.5,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 16650,
+        "Output Token": 13308,
+        "Total": 29958
+    },
+    "Data Integrity": {
+        "EFSC_EFSC": {
+            "status": "SUCCESS",
+            "data_integrity_score": 96.15,
+            "row_match_percentage": 96.15,
+            "total_gt_rows": 26,
+            "total_llm_rows": 25,
+            "matching_rows_count": 25,
+            "cell_mismatches_count": 3
+        },
+        "HPLC_HPLC": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 71,
+            "total_llm_rows": 71,
+            "matching_rows_count": 71,
+            "cell_mismatches_count": 0
+        },
+        "Texas_Texas": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 66,
+            "total_llm_rows": 66,
+            "matching_rows_count": 66,
+            "cell_mismatches_count": 0
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 99.39,
+            "overall_row_match_percentage": 99.39,
+            "total_gt_rows": 163,
+            "total_llm_rows": 162,
+            "total_matching_rows": 162,
+            "total_gt_cells": 489,
+            "total_cell_mismatches": 3
+        }
+    }
+}

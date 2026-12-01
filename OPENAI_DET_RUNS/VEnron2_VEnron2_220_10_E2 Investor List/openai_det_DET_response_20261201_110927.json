@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:O92"
+        ],
+        "PredictedRegions": [
+            "A6:N50"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 68728,
+        "Output Token": 658,
+        "Total": 69386
+    },
+    "Data Integrity": {
+        "Sale of 2000 Power Plants/Sites: LV Cogen and Pastoria_Sale of 2000 Power Plants/Sites: LV Coge": {
+            "status": "SUCCESS",
+            "data_integrity_score": 57.89,
+            "row_match_percentage": 57.89,
+            "total_gt_rows": 38,
+            "total_llm_rows": 22,
+            "matching_rows_count": 22,
+            "cell_mismatches_count": 224
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 57.89,
+            "overall_row_match_percentage": 57.89,
+            "total_gt_rows": 38,
+            "total_llm_rows": 22,
+            "total_matching_rows": 22,
+            "total_gt_cells": 532,
+            "total_cell_mismatches": 224
+        }
+    }
+}

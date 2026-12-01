@@ -1,0 +1,55 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:E29",
+            "G4:K29",
+            "M4:Q29"
+        ],
+        "PredictedRegions": [
+            "A2:E29",
+            "A2:K29",
+            "A2:Q29"
+        ],
+        "Precision": 0.3333,
+        "Recall": 0.3333,
+        "F1Score": 0.3333,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 3,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 13296,
+        "Output Token": 5212,
+        "Total": 18508
+    },
+    "Data Integrity": {
+        "NP15_NP15": {
+            "status": "SUCCESS",
+            "data_integrity_score": 19.2,
+            "row_match_percentage": 96.0,
+            "total_gt_rows": 25,
+            "total_llm_rows": 25,
+            "matching_rows_count": 24,
+            "cell_mismatches_count": 1
+        },
+        "SP15_SP15": {
+            "status": "SUCCESS",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 25,
+            "total_llm_rows": 25,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 25
+        },
+        "ZP26": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 89.6,
+            "overall_row_match_percentage": 48.0,
+            "total_gt_rows": 50,
+            "total_llm_rows": 50,
+            "total_matching_rows": 24,
+            "total_gt_cells": 250,
+            "total_cell_mismatches": 26
+        }
+    }
+}

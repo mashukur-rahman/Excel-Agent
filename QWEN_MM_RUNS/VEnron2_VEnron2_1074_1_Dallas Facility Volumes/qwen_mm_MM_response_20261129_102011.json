@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "C7:D19"
+        ],
+        "PredictedRegions": [
+            "C5:F19"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 5924,
+        "Output Token": 4407,
+        "Total": 10331
+    },
+    "Data Integrity": {
+        "Rock Tenn Dallas, TX_Rock Tenn Dallas, TX - TX-Lone Star Gas-Plus Fifty-NA": {
+            "status": "SUCCESS",
+            "data_integrity_score": 50.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 13,
+            "total_llm_rows": 13,
+            "matching_rows_count": 13,
+            "cell_mismatches_count": 0
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 100.0,
+            "overall_row_match_percentage": 100.0,
+            "total_gt_rows": 13,
+            "total_llm_rows": 13,
+            "total_matching_rows": 13,
+            "total_gt_cells": 26,
+            "total_cell_mismatches": 0
+        }
+    }
+}

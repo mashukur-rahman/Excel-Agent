@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A2:I65"
+        ],
+        "PredictedRegions": [
+            "A2:I65"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 5280,
+        "Output Token": 15670,
+        "Total": 20950
+    },
+    "Data Integrity": {
+        "Unknown_Post ID / Book ID Status Report": {
+            "status": "SUCCESS",
+            "data_integrity_score": 85.28,
+            "row_match_percentage": 19.35,
+            "total_gt_rows": 62,
+            "total_llm_rows": 61,
+            "matching_rows_count": 12,
+            "cell_mismatches_count": 73
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 85.28,
+            "overall_row_match_percentage": 19.35,
+            "total_gt_rows": 62,
+            "total_llm_rows": 61,
+            "total_matching_rows": 12,
+            "total_gt_cells": 496,
+            "total_cell_mismatches": 73
+        }
+    }
+}

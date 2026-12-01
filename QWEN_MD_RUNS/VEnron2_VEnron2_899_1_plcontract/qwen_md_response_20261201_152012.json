@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:H10"
+        ],
+        "PredictedRegions": [
+            "A1:H10"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 3063,
+        "Output Token": 6060,
+        "Total": 9123
+    },
+    "Data Integrity": {
+        "Pipeline Contract Set-up_Pipeline Contract Set-up / Texas Region": {
+            "status": "SUCCESS",
+            "data_integrity_score": 75.0,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 4,
+            "total_llm_rows": 4,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 4
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 87.5,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 4,
+            "total_llm_rows": 4,
+            "total_matching_rows": 0,
+            "total_gt_cells": 32,
+            "total_cell_mismatches": 4
+        }
+    }
+}

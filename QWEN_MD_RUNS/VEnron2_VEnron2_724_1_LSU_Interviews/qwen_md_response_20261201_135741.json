@@ -1,0 +1,51 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A2:H7"
+        ],
+        "PredictedRegions": [
+            "A1:I45",
+            "A1:H7"
+        ],
+        "Precision": 0.5,
+        "Recall": 1.0,
+        "F1Score": 0.6667,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 6173,
+        "Output Token": 15106,
+        "Total": 21279
+    },
+    "Data Integrity": {
+        "Louisiana State University_Louisiana State University Candidate List": {
+            "status": "SUCCESS",
+            "data_integrity_score": 19.64,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 43,
+            "total_llm_rows": 45,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 311
+        },
+        "LSU-Tax_Louisiana State University Tax Candidates": {
+            "status": "SUCCESS",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 5,
+            "total_llm_rows": 7,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 48
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 15.93,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 48,
+            "total_llm_rows": 52,
+            "total_matching_rows": 0,
+            "total_gt_cells": 427,
+            "total_cell_mismatches": 359
+        }
+    }
+}

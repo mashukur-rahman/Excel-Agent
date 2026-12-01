@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:B181"
+        ],
+        "PredictedRegions": [
+            "A3:B62"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 99914,
+        "Output Token": 3238,
+        "Total": 103152
+    },
+    "Data Integrity": {
+        "AEC Purchase at OPAL_": {
+            "status": "SUCCESS",
+            "data_integrity_score": 16.29,
+            "row_match_percentage": 32.58,
+            "total_gt_rows": 178,
+            "total_llm_rows": 58,
+            "matching_rows_count": 58,
+            "cell_mismatches_count": 120
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 66.29,
+            "overall_row_match_percentage": 32.58,
+            "total_gt_rows": 178,
+            "total_llm_rows": 58,
+            "total_matching_rows": 58,
+            "total_gt_cells": 356,
+            "total_cell_mismatches": 120
+        }
+    }
+}

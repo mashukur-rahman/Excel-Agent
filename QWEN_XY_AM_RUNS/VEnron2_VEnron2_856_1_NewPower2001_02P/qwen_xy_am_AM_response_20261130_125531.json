@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:P66"
+        ],
+        "PredictedRegions": [
+            "A1:P66"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 17875,
+        "Output Token": 8604,
+        "Total": 26479
+    },
+    "Data Integrity": {
+        "NewPower2001_02P_The New Power Company": {
+            "status": "SUCCESS",
+            "data_integrity_score": 83.08,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 65,
+            "total_llm_rows": 65,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 143
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 83.08,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 65,
+            "total_llm_rows": 65,
+            "total_matching_rows": 0,
+            "total_gt_cells": 845,
+            "total_cell_mismatches": 143
+        }
+    }
+}

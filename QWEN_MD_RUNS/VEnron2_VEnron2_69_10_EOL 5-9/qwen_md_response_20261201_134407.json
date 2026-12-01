@@ -1,0 +1,67 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "E2:G11",
+            "A26:D36",
+            "E14:G23",
+            "A14:C23",
+            "A2:C11"
+        ],
+        "PredictedRegions": [
+            "A1:G11",
+            "A13:G23",
+            "A25:E36"
+        ],
+        "Precision": 0.3333,
+        "Recall": 0.2,
+        "F1Score": 0.25,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 5,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 4713,
+        "Output Token": 11040,
+        "Total": 15753
+    },
+    "Data Integrity": {
+        "EOL Deals (5/1/2001 - 5/9/2001)_EOL Deals From: 5/1/2001 To: 5/9/2001 EnPower Deals From: 5/1/2001 To: 5/9/2001": {
+            "status": "SUCCESS",
+            "data_integrity_score": 33.33,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 7,
+            "total_llm_rows": 7,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 14
+        },
+        "EnPower Deals (5/1/2001 - 5/9/2001)_EOL Deals From: 5/9/2001 To: 5/9/2001 EnPower Deals From: 5/9/2001 To: 5/9/2001": {
+            "status": "SUCCESS",
+            "data_integrity_score": 33.33,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 7,
+            "total_llm_rows": 7,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 14
+        },
+        "EOL Deals (5/9/2001 - 5/9/2001)": "No matched table has found",
+        "EnPower Deals (5/9/2001 - 5/9/2001)": "No matched table has found",
+        "ICE VOLUMES (5/9/2001 - 5/9/2001)_ICE VOLUMES From: 5/9/2001 To: 5/9/2001": {
+            "status": "SUCCESS",
+            "data_integrity_score": 81.25,
+            "row_match_percentage": 25.0,
+            "total_gt_rows": 8,
+            "total_llm_rows": 8,
+            "matching_rows_count": 2,
+            "cell_mismatches_count": 6
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 54.05,
+            "overall_row_match_percentage": 9.09,
+            "total_gt_rows": 22,
+            "total_llm_rows": 22,
+            "total_matching_rows": 2,
+            "total_gt_cells": 74,
+            "total_cell_mismatches": 34
+        }
+    }
+}

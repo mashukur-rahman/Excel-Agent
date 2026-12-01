@@ -1,0 +1,68 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:H15",
+            "A18:H25",
+            "A35:H54",
+            "A57:H58",
+            "A28:H32",
+            "A67:H71"
+        ],
+        "PredictedRegions": [
+            "A3:H51"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 6,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 27777,
+        "Output Token": 287,
+        "Total": 28064
+    },
+    "Data Integrity": {
+        "Generation Assets": "No matched table has found",
+        "Turbines": "No matched table has found",
+        "Merchant Investments": "No matched table has found",
+        "E&P_Enron Americas Asset List": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "asset",
+                "description",
+                "basis (millions)",
+                "current market value (millions)",
+                "p&l (millions)",
+                "cash to enron (millions)",
+                "sales timing (months)",
+                "market effect"
+            ],
+            "extra_columns_in_llm": [
+                "generation assets > east coast power > colstrip energy, lp > tenaska iv texas partners, ltd > michigan projects > saguaro power company > electrobolt > sundance b ppa > vitro > longview > emission credits > development sites > turbines > merchant investments > e&p",
+                "description > $336 million swap with el paso merchant l.p. (guaranteed by el paso) held $185 million in jedi ii and $151 million in ect trutta (whitewing). > $29 million sub debt from east coast power. > 25% ownership in 37 mw waste coal qf in billings, mt (wscc).  partners: rosebud/spruce. > 100% ownership (foe) of 258 mw gas-fired, combined cycle qf in cleburne, tx (ercot). > 50% ownership (foe) in (i) a 29 mw gas-fired, combined cycle qf in ada, mi (mecs).  partners: coned/delta power and (ii) a 123 mw gas-fired, combined cycle qf in ludington, mi (mecs).  partners: dynegy. > 15% ownership (foe) in 100 mw gas-fired, combined cycle qf in henderson, nv (wscc).  partners: nrg/magna. > 375 mw power plant in brazil. > 706 mw, 20-year power purchase arrangement (\"ppa\") with transalta corporation whereby enron pays variable o&m and fixed o&m in exchange for the right to receive capacity, energy and ancillary services. > 20% ownership in monterrey power project.  partner: tractebel. > development site in washington state. > california emission credits. > sites in florida, haywood, doyle, onadago. > description",
+                "basis (millions) > 336 > 29 > 26.5 > 243 > 63 > 20.5 > 285 > 234 > 10 > 3 > 30 > 20 > basis (millions)",
+                "current market value (millions) > 300 > 15 > 18 > 225 > 50 > 21 > 200 > 14 > 0 > 30 > 20 > current market value (millions)",
+                "p&l (millions) > -36 > -14 > -8.5 > -18 > -13 > 0.5 > -34 > 4 > -3 > 0 > p&l (millions)",
+                "cash to enron (millions) > 243.5 > 15 > 18 > 3 > -14.5 > 15 > 200 > 14 > -3 > 30 > 20 > cash to enron (millions)",
+                "sales timing (months) > 2 > 6 > 3 > 2 > 4 > 1 > restricted > 4 > restricted > 2 > 6 > 3 > sales timing (months)",
+                "market effect > no > yes > no > market effect"
+            ]
+        },
+        "Other Assets": "No matched table has found",
+        "Enron Industrial Markets Assets": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 152,
+            "total_cell_mismatches": 152
+        }
+    }
+}

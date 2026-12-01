@@ -1,0 +1,74 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:E12",
+            "A34:E40",
+            "A14:E26",
+            "A28:E32"
+        ],
+        "PredictedRegions": [
+            "A3:E12",
+            "A14:E26",
+            "A28:E32",
+            "A34:E40"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 4,
+        "Correctly Identified Table": 4
+    },
+    "Used Token": {
+        "Input Token": 8716,
+        "Output Token": 5239,
+        "Total": 13955
+    },
+    "Data Integrity": {
+        "1) Producer Netback_Marketing Target": {
+            "status": "SUCCESS",
+            "data_integrity_score": 80.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 9,
+            "total_llm_rows": 9,
+            "matching_rows_count": 9,
+            "cell_mismatches_count": 0
+        },
+        "2) Generation_2) Generation": {
+            "status": "SUCCESS",
+            "data_integrity_score": 60.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 12,
+            "total_llm_rows": 12,
+            "matching_rows_count": 12,
+            "cell_mismatches_count": 0
+        },
+        "3) Current EPNG Shippers_3) Current EPNG Shippers": {
+            "status": "SUCCESS",
+            "data_integrity_score": 60.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 4,
+            "total_llm_rows": 4,
+            "matching_rows_count": 4,
+            "cell_mismatches_count": 0
+        },
+        "4) Industrial_4) Industrial": {
+            "status": "SUCCESS",
+            "data_integrity_score": 60.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 6,
+            "total_llm_rows": 6,
+            "matching_rows_count": 6,
+            "cell_mismatches_count": 0
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 100.0,
+            "overall_row_match_percentage": 100.0,
+            "total_gt_rows": 31,
+            "total_llm_rows": 31,
+            "total_matching_rows": 31,
+            "total_gt_cells": 155,
+            "total_cell_mismatches": 0
+        }
+    }
+}

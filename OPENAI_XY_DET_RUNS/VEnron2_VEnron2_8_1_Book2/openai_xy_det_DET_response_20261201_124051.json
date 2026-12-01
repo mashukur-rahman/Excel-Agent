@@ -1,0 +1,113 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A82:L155",
+            "A3:L76",
+            "A162:L235"
+        ],
+        "PredictedRegions": [
+            "A3:L62",
+            "A81:L140",
+            "A161:L220"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 3,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 22436,
+        "Output Token": 315,
+        "Total": 22751
+    },
+    "Data Integrity": {
+        "price_Sheet1": {
+            "status": "SUCCESS",
+            "data_integrity_score": 33.56,
+            "row_match_percentage": 80.56,
+            "total_gt_rows": 72,
+            "total_llm_rows": 58,
+            "matching_rows_count": 58,
+            "cell_mismatches_count": 70
+        },
+        "basis_Sheet1 (2)": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "counterparty",
+                "deal num",
+                "phy/ fin",
+                "pub code",
+                "period",
+                "monthly quantity",
+                "pv quantity",
+                "discount factor",
+                "mid price",
+                "fixed price",
+                "cash",
+                "mid value"
+            ],
+            "extra_columns_in_llm": [
+                "basis",
+                "col_1",
+                "phy/",
+                "col_3",
+                "col_4",
+                "monthly",
+                "pv",
+                "discount",
+                "mid",
+                "fixed",
+                "col_10",
+                "mid > col_11"
+            ]
+        },
+        "index_Sheet1 (3)": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "counterparty",
+                "deal num",
+                "phy/ fin",
+                "pub code",
+                "period",
+                "monthly quantity",
+                "pv quantity",
+                "discount factor",
+                "mid price",
+                "fixed price",
+                "cash",
+                "mid value"
+            ],
+            "extra_columns_in_llm": [
+                "index",
+                "col_1",
+                "phy/",
+                "col_3",
+                "col_4",
+                "monthly",
+                "pv",
+                "discount",
+                "mid",
+                "fixed",
+                "col_10",
+                "mid > col_11"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 30.63,
+            "overall_row_match_percentage": 80.56,
+            "total_gt_rows": 72,
+            "total_llm_rows": 58,
+            "total_matching_rows": 58,
+            "total_gt_cells": 2592,
+            "total_cell_mismatches": 1798
+        }
+    }
+}

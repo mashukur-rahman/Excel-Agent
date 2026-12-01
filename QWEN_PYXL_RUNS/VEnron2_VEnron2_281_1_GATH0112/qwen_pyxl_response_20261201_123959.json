@@ -1,0 +1,42 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A2:O104"
+        ],
+        "PredictedRegions": [
+            "A1:O98",
+            "A102:O104"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 14258,
+        "Output Token": 40183,
+        "Total": 54441
+    },
+    "Data Integrity": {
+        "GATHERCO ACTUALS FOR ENRON   12/2001_GATHERCO ACTUALS FOR ENRON   12/2001": {
+            "status": "SUCCESS",
+            "data_integrity_score": 0.26,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 101,
+            "total_llm_rows": 3,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 1511
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.26,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 101,
+            "total_llm_rows": 3,
+            "total_matching_rows": 0,
+            "total_gt_cells": 1515,
+            "total_cell_mismatches": 1511
+        }
+    }
+}

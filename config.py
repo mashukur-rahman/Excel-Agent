@@ -12,6 +12,10 @@ OPENAI_MODEL = os.environ.get('OPENAI_MODEL')
 QWEN_API_KEY = os.environ.get("QWEN_API_KEY") or os.environ.get("OPENROUTER_API_KEY")
 QWEN_MODEL = os.environ.get("QWEN_MODEL", "qwen/qwen3.7-flash")
 QWEN_BASE_URL = os.environ.get("QWEN_BASE_URL", "https://openrouter.ai/api/v1")
+
+# OpenAI model through OpenRouter (reuses the QWEN_API_KEY / QWEN_BASE_URL above).
+# Used by test_openai.py; model_openai.py still talks to OpenAI directly by default.
+OPENROUTER_OPENAI_MODEL = os.environ.get("OPENROUTER_OPENAI_MODEL", "openai/gpt-4o-mini")
 # Ablation switches — flip these for experiments; pipeline stays intact.
 # False → no empty-row/col splits; each sheet is one content bounding box.
 SET_XY_CUT = True

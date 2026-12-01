@@ -1,0 +1,66 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A21:C32",
+            "A2:C15"
+        ],
+        "PredictedRegions": [
+            "A2:C15",
+            "A21:C32"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 2,
+        "Correctly Identified Table": 2
+    },
+    "Used Token": {
+        "Input Token": 10252,
+        "Output Token": 8346,
+        "Total": 18598
+    },
+    "Data Integrity": {
+        "Volume Management-On System_Volume Management-On System": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "name:",
+                "phone#",
+                "location"
+            ],
+            "extra_columns_in_llm": [
+                "name",
+                "phone number",
+                "location code"
+            ]
+        },
+        "Settlements- On System_Settlements- On System": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "name:",
+                "phone#",
+                "location"
+            ],
+            "extra_columns_in_llm": [
+                "name",
+                "phone number",
+                "location code"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 78,
+            "total_cell_mismatches": 78
+        }
+    }
+}

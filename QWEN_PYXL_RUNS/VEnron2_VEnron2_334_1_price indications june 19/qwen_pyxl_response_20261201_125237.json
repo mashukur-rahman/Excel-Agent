@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:E16"
+        ],
+        "PredictedRegions": [
+            "A1:E16"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 3276,
+        "Output Token": 6722,
+        "Total": 9998
+    },
+    "Data Integrity": {
+        "Swap Prices_Swap Prices": {
+            "status": "SUCCESS",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 12,
+            "total_llm_rows": 13,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 13
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 63.89,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 12,
+            "total_llm_rows": 13,
+            "total_matching_rows": 0,
+            "total_gt_cells": 36,
+            "total_cell_mismatches": 13
+        }
+    }
+}

@@ -1,0 +1,44 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B8:J38"
+        ],
+        "PredictedRegions": [
+            "B11:F38",
+            "B11:H38",
+            "J14:J30",
+            "J32:J38"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 8440,
+        "Output Token": 358,
+        "Total": 8798
+    },
+    "Data Integrity": {
+        "MATAGORDA  OFFSHORE PIPELINE  SYSTEM (MOPS)_Sheet1 (2)": {
+            "status": "SUCCESS",
+            "data_integrity_score": 14.29,
+            "row_match_percentage": 85.71,
+            "total_gt_rows": 28,
+            "total_llm_rows": 27,
+            "matching_rows_count": 24,
+            "cell_mismatches_count": 4
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 97.62,
+            "overall_row_match_percentage": 85.71,
+            "total_gt_rows": 28,
+            "total_llm_rows": 27,
+            "total_matching_rows": 24,
+            "total_gt_cells": 168,
+            "total_cell_mismatches": 4
+        }
+    }
+}

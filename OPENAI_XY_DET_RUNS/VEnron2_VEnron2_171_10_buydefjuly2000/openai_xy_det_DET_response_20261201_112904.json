@@ -1,0 +1,52 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:I56",
+            "A61:J114"
+        ],
+        "PredictedRegions": [
+            "A3:I56",
+            "A61:I114"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.5,
+        "True Tables": 2,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 14194,
+        "Output Token": 268,
+        "Total": 14462
+    },
+    "Data Integrity": {
+        "July 2000_BUYBACK & DEFICIENCY DEALS": {
+            "status": "SUCCESS",
+            "data_integrity_score": 77.78,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 51,
+            "total_llm_rows": 51,
+            "matching_rows_count": 51,
+            "cell_mismatches_count": 0
+        },
+        "July 2001_BUYBACK & DEFICIENCY DEALS (2)": {
+            "status": "SUCCESS",
+            "data_integrity_score": 77.34,
+            "row_match_percentage": 96.08,
+            "total_gt_rows": 51,
+            "total_llm_rows": 51,
+            "matching_rows_count": 49,
+            "cell_mismatches_count": 2
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 99.78,
+            "overall_row_match_percentage": 98.04,
+            "total_gt_rows": 102,
+            "total_llm_rows": 102,
+            "total_matching_rows": 100,
+            "total_gt_cells": 918,
+            "total_cell_mismatches": 2
+        }
+    }
+}

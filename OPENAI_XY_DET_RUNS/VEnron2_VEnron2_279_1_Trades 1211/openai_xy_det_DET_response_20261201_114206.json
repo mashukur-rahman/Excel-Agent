@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A2:H43"
+        ],
+        "PredictedRegions": [
+            "A1:H43"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 7948,
+        "Output Token": 127,
+        "Total": 8075
+    },
+    "Data Integrity": {
+        "Trades_Trades": {
+            "status": "SUCCESS",
+            "data_integrity_score": 50.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 40,
+            "total_llm_rows": 40,
+            "matching_rows_count": 40,
+            "cell_mismatches_count": 0
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 100.0,
+            "overall_row_match_percentage": 100.0,
+            "total_gt_rows": 40,
+            "total_llm_rows": 40,
+            "total_matching_rows": 40,
+            "total_gt_cells": 320,
+            "total_cell_mismatches": 0
+        }
+    }
+}

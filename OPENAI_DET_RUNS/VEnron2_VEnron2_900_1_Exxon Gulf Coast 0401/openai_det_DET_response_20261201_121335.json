@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:J64"
+        ],
+        "PredictedRegions": [
+            "A1:J40"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 12123,
+        "Output Token": 134,
+        "Total": 12257
+    },
+    "Data Integrity": {
+        "Gas Available_BID Pipeline Data": {
+            "status": "SUCCESS",
+            "data_integrity_score": 47.46,
+            "row_match_percentage": 59.32,
+            "total_gt_rows": 59,
+            "total_llm_rows": 35,
+            "matching_rows_count": 35,
+            "cell_mismatches_count": 192
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 67.46,
+            "overall_row_match_percentage": 59.32,
+            "total_gt_rows": 59,
+            "total_llm_rows": 35,
+            "total_matching_rows": 35,
+            "total_gt_cells": 590,
+            "total_cell_mismatches": 192
+        }
+    }
+}

@@ -1,0 +1,65 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:L35"
+        ],
+        "PredictedRegions": [
+            "C2:L35",
+            "A1:L35"
+        ],
+        "Precision": 0.5,
+        "Recall": 1.0,
+        "F1Score": 0.6667,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 216765,
+        "Output Token": 3700,
+        "Total": 220465
+    },
+    "Data Integrity": {
+        "Page 1_Table Title": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "date",
+                "location of sample",
+                "type of pig",
+                "solvent injected",
+                "solvent volume",
+                "lateral volume",
+                "sample i.d.",
+                "liquid volume collected",
+                "analytical result",
+                "units",
+                "comments"
+            ],
+            "extra_columns_in_llm": [
+                "col_0",
+                "col_2",
+                "col_3",
+                "col_4",
+                "col_5",
+                "col_6",
+                "col_7",
+                "liquid",
+                "col_9",
+                "col_10",
+                "col_11"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 352,
+            "total_cell_mismatches": 352
+        }
+    }
+}

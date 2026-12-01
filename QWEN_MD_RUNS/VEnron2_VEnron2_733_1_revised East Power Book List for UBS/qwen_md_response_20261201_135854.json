@@ -1,0 +1,52 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:E24",
+            "A27:E34"
+        ],
+        "PredictedRegions": [
+            "A1:G24",
+            "A27:G34"
+        ],
+        "Precision": 0.5,
+        "Recall": 0.5,
+        "F1Score": 0.5,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 2,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 3600,
+        "Output Token": 5784,
+        "Total": 9384
+    },
+    "Data Integrity": {
+        "Netco POWER Book Name_Netco East Power - Book Organization": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 20,
+            "total_llm_rows": 20,
+            "matching_rows_count": 20,
+            "cell_mismatches_count": 0
+        },
+        "Netco GAS Book Name_Netco GAS Book Name": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 7,
+            "total_llm_rows": 7,
+            "matching_rows_count": 7,
+            "cell_mismatches_count": 0
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 100.0,
+            "overall_row_match_percentage": 100.0,
+            "total_gt_rows": 27,
+            "total_llm_rows": 27,
+            "total_matching_rows": 27,
+            "total_gt_cells": 81,
+            "total_cell_mismatches": 0
+        }
+    }
+}

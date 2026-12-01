@@ -18,10 +18,18 @@ logging.basicConfig(
 )
 log = logging.getLogger(__name__)
 
-# Same 199-file slice as Gemini AM / OpenAI AM.
-BENCH_STEMS_DIR = ROOT_DIR / "AM_RUNS"
+# Same file set as Qwen AM (200 stems under QWEN_AM_RUNS/).
+BENCH_STEMS_DIR = ROOT_DIR / "QWEN_AM_RUNS"
 DATA_DIR = ROOT_DIR / "data"
-OUT_DIR = ROOT_DIR / "QWEN_AM_RUNS"
+
+
+def output_dir_for(method_arg: str) -> Path:
+    """Results folder per method: AM -> QWEN_AM_RUNS, MM -> QWEN_MM_RUNS, XY_MM -> QWEN_XY_MM_RUNS."""
+    return ROOT_DIR / f"QWEN_{method_arg}_RUNS"
+
+
+# Set after argument parsing (see below); functions read it at call time.
+OUT_DIR = None
 
 
 def doesFileExist(file):
@@ -38,15 +46,21 @@ def running_model(file):
 
 
 def benchmark_file_list(resume: bool):
-    """Resolve the 199 AM_RUNS stems to xlsx paths under data/."""
+    """Resolve QWEN_AM_RUNS stems to xlsx paths under data/."""
     if not BENCH_STEMS_DIR.is_dir():
         raise FileNotFoundError(f"Benchmark stem folder missing: {BENCH_STEMS_DIR}")
     stems = sorted(p.name for p in BENCH_STEMS_DIR.iterdir() if p.is_dir())
+    # Result folders were saved with "'" replaced by "_" (e.g. "Post-id_s" for
+    # "Post-id's.xlsx"). Map that sanitized name back to the real data file so
+    # the ground-truth lookup (which uses the real name) still matches.
+    data_by_key = {p.stem.replace("'", "_"): p for p in DATA_DIR.glob("*.xlsx")}
     files = []
     missing = []
     for stem in stems:
         path = DATA_DIR / f"{stem}.xlsx"
-        if path.is_file():
+        if not path.is_file():
+            path = data_by_key.get(stem)
+        if path is not None and path.is_file():
             files.append(path)
         else:
             missing.append(stem)
@@ -103,9 +117,16 @@ def process_files_in_batches(file_list, method, batch_size=4, pause_seconds=100,
             time.sleep(pause_seconds)
 
 
-args = parse_arguments()
+# Methods (variant token, optionally prefixed with XY_ for XY-cut):
+#   AM   = text only,   codegen
+#   MM   = multimodal,  deterministic extraction
+#   MMCG = multimodal,  codegen
+#   DET  = text only,   deterministic extraction
+QWEN_EXTRA_METHODS = ("MMCG", "XY_MMCG", "DET", "XY_DET")
+args = parse_arguments(extra_methods=QWEN_EXTRA_METHODS)
 target_path = args.file if args.file else args.directory
 is_directory = args.directory is not None
+OUT_DIR = output_dir_for(args.method)
 log.info(f"Root Directory \t\t: \t \t{ROOT_DIR}")
 log.info(f"Qwen outputs → {OUT_DIR}")
 
@@ -115,16 +136,16 @@ log.info(f"Method {method} , Args Method: {args.method}")
 
 import model_qwen as model
 
-if method[0] == "XY":
-    model.USE_XY_CUT = True
-    model.USE_CODEGEN = method[1] == "AM"
-    model.USE_VISION = method[1] == "MM"
-    methods_to_run = method[1]
-else:
-    model.USE_XY_CUT = False
-    model.USE_CODEGEN = method[0] == "AM"
-    model.USE_VISION = method[0] == "MM"
-    methods_to_run = method[0]
+use_xy = method[0] == "XY"
+variant = method[1] if use_xy else method[0]
+model.USE_XY_CUT = use_xy
+model.USE_CODEGEN = variant in ("AM", "MMCG")
+model.USE_VISION = variant in ("MM", "MMCG")
+methods_to_run = variant
+log.info(
+    f"Flags → XY_CUT={model.USE_XY_CUT}, VISION={model.USE_VISION}, "
+    f"CODEGEN={model.USE_CODEGEN}"
+)
 
 
 if not is_directory:
@@ -149,9 +170,9 @@ if not is_directory:
         ev()
         log.info(f"\t\t\t Processed File {name}")
 else:
-    # Directory mode: ignore the path contents; always use the 199 AM_RUNS slice
-    # from data/, writing into QWEN_AM_RUNS/.
-    resume = args.data.lower() == "new"
+    # Directory mode: ignore the path contents; always use the QWEN_AM_RUNS
+    # stem list from data/, writing into QWEN_{method}_RUNS/.
+    resume = args.resume or args.data.lower() == "new"
     file_list = benchmark_file_list(resume=resume)
     log.info(f"Number of files to process \t\t : {len(file_list)}")
     process_files_in_batches(

@@ -1,0 +1,33 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B6:E9"
+        ],
+        "PredictedRegions": [
+            "B2:E9"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 89020,
+        "Output Token": 3020,
+        "Total": 92040
+    },
+    "Data Integrity": {
+        "NYMEX Futures / Option Log": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 0,
+            "total_cell_mismatches": 0
+        }
+    }
+}
