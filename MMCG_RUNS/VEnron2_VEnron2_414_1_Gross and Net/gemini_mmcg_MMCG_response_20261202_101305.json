@@ -1,0 +1,51 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:C51"
+        ],
+        "PredictedRegions": [
+            "B1:C13",
+            "B1:C51"
+        ],
+        "Precision": 0.5,
+        "Recall": 1.0,
+        "F1Score": 0.6667,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 31779,
+        "Output Token": 4432,
+        "Total": 36211
+    },
+    "Data Integrity": {
+        "11/29/01 Payday_11/29/01 Payday Tax Company Gross": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 6,
+            "total_llm_rows": 6,
+            "matching_rows_count": 6,
+            "cell_mismatches_count": 0
+        },
+        "11/30/01 Payday_11/30/01 Payday Tax Company Gross": {
+            "status": "SUCCESS",
+            "data_integrity_score": 98.39,
+            "row_match_percentage": 96.77,
+            "total_gt_rows": 31,
+            "total_llm_rows": 31,
+            "matching_rows_count": 30,
+            "cell_mismatches_count": 1
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 98.65,
+            "overall_row_match_percentage": 97.3,
+            "total_gt_rows": 37,
+            "total_llm_rows": 37,
+            "total_matching_rows": 36,
+            "total_gt_cells": 74,
+            "total_cell_mismatches": 1
+        }
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A6:I34"
+        ],
+        "PredictedRegions": [
+            "A6:I31"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 7558,
+        "Output Token": 179,
+        "Total": 7737
+    },
+    "Data Integrity": {
+        "Southpoint_Gas Usage Data": {
+            "status": "SUCCESS",
+            "data_integrity_score": 74.48,
+            "row_match_percentage": 95.83,
+            "total_gt_rows": 24,
+            "total_llm_rows": 24,
+            "matching_rows_count": 23,
+            "cell_mismatches_count": 1
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 99.48,
+            "overall_row_match_percentage": 95.83,
+            "total_gt_rows": 24,
+            "total_llm_rows": 24,
+            "total_matching_rows": 23,
+            "total_gt_cells": 192,
+            "total_cell_mismatches": 1
+        }
+    }
+}

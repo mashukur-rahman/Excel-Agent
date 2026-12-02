@@ -39,6 +39,12 @@ from datetime import date, datetime
 from typing import TypedDict
 
 from config import API_KEY
+
+# None -> Google GenAI directly (AM, MM, XY_AM, XY_MM).
+# test.py sets these for DET / MMCG / XY_DET / XY_MMCG so only the gateway changes.
+GEMINI_MODEL = "gemini-3.1-flash-lite"
+GEMINI_BASE_URL = None
+GEMINI_API_KEY = None
 import config
 import numpy as np
 import pandas as pd
@@ -2325,13 +2331,26 @@ def run_agent(file_path, user_prompt="Extract all tables as JSON objects keyed b
     if target_schema is None:
         target_schema = {"format": {"Table Title": [{"key": "value"}]},
                          "min_tables": 1, "min_rows_per_table": 1}
-    llm = init_chat_model(
-        model="gemini-3.1-flash-lite",
-        model_provider="google_genai",
-        temperature=0,
-        google_api_key=os.environ.get("GOOGLE_API_KEY")
-        or "AIzaSyAAujAXtxvFWpgTPYlit7ZkXfyOyLtC2dQ",
-    )
+    if GEMINI_BASE_URL:
+        if not GEMINI_API_KEY:
+            raise RuntimeError(
+                "Set QWEN_API_KEY (or OPENROUTER_API_KEY) before routing Gemini through OpenRouter."
+            )
+        llm = init_chat_model(
+            model=GEMINI_MODEL,
+            model_provider="openai",
+            temperature=0,
+            api_key=GEMINI_API_KEY,
+            base_url=GEMINI_BASE_URL,
+        )
+    else:
+        llm = init_chat_model(
+            model=GEMINI_MODEL,
+            model_provider="google_genai",
+            temperature=0,
+            google_api_key=os.environ.get("GOOGLE_API_KEY")
+            or "AIzaSyAAujAXtxvFWpgTPYlit7ZkXfyOyLtC2dQ",
+        )
     state = build_graph(llm).invoke({
         "file_path": file_path, "user_prompt": user_prompt,
         "target_schema": target_schema, "inspection": None,

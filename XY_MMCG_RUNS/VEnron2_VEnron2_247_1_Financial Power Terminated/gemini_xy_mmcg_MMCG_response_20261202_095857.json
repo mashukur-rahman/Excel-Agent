@@ -1,0 +1,46 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:B25"
+        ],
+        "PredictedRegions": [
+            "A1:B25"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 10969,
+        "Output Token": 857,
+        "Total": 11826
+    },
+    "Data Integrity": {
+        "Financial Power Transactions Terminated_List of Companies and Trades": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "counterparty",
+                "description"
+            ],
+            "extra_columns_in_llm": [
+                "company name",
+                "trade identifier"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 44,
+            "total_cell_mismatches": 44
+        }
+    }
+}

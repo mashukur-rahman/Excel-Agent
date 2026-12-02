@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:C16"
+        ],
+        "PredictedRegions": [
+            "A1:C16"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 10539,
+        "Output Token": 879,
+        "Total": 11418
+    },
+    "Data Integrity": {
+        "Enron America's Projected Cost Savings_Enron America's Projected Cost Savings": {
+            "status": "SUCCESS",
+            "data_integrity_score": 50.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 10,
+            "total_llm_rows": 10,
+            "matching_rows_count": 10,
+            "cell_mismatches_count": 0
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 100.0,
+            "overall_row_match_percentage": 100.0,
+            "total_gt_rows": 10,
+            "total_llm_rows": 10,
+            "total_matching_rows": 10,
+            "total_gt_cells": 20,
+            "total_cell_mismatches": 0
+        }
+    }
+}

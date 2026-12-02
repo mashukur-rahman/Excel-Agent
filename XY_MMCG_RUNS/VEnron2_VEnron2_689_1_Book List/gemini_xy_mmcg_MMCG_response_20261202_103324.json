@@ -1,0 +1,45 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:F35"
+        ],
+        "PredictedRegions": [
+            "A4:F9",
+            "A11:F20",
+            "A22:F25",
+            "A27:F30",
+            "A32:F35"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 48119,
+        "Output Token": 1522,
+        "Total": 49641
+    },
+    "Data Integrity": {
+        "Netco East Power Book Organization_Trader Book Mapping": {
+            "status": "SUCCESS",
+            "data_integrity_score": 18.52,
+            "row_match_percentage": 18.52,
+            "total_gt_rows": 27,
+            "total_llm_rows": 5,
+            "matching_rows_count": 5,
+            "cell_mismatches_count": 88
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 18.52,
+            "overall_row_match_percentage": 18.52,
+            "total_gt_rows": 27,
+            "total_llm_rows": 5,
+            "total_matching_rows": 5,
+            "total_gt_cells": 108,
+            "total_cell_mismatches": 88
+        }
+    }
+}

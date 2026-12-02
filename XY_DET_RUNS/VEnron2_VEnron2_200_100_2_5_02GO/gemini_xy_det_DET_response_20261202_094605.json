@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B6:I23"
+        ],
+        "PredictedRegions": [
+            "B6:I18"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 4788,
+        "Output Token": 154,
+        "Total": 4942
+    },
+    "Data Integrity": {
+        "SCS  OPTION  DATA_Ticker Data": {
+            "status": "SUCCESS",
+            "data_integrity_score": 42.97,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 16,
+            "total_llm_rows": 11,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 73
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 42.97,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 16,
+            "total_llm_rows": 11,
+            "total_matching_rows": 0,
+            "total_gt_cells": 128,
+            "total_cell_mismatches": 73
+        }
+    }
+}

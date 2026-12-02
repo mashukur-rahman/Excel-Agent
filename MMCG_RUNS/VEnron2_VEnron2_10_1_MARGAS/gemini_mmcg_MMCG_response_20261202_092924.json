@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:M35"
+        ],
+        "PredictedRegions": [
+            "A4:M15"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 12716,
+        "Output Token": 973,
+        "Total": 13689
+    },
+    "Data Integrity": {
+        "Sheet1_Purchased/Sold Data": {
+            "status": "SUCCESS",
+            "data_integrity_score": 26.61,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 31,
+            "total_llm_rows": 11,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 273
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 26.61,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 31,
+            "total_llm_rows": 11,
+            "total_matching_rows": 0,
+            "total_gt_cells": 372,
+            "total_cell_mismatches": 273
+        }
+    }
+}

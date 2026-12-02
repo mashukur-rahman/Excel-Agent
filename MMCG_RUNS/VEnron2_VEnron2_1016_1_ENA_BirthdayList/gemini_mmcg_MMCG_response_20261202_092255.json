@@ -1,0 +1,78 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A20:F34",
+            "A1:F13"
+        ],
+        "PredictedRegions": [
+            "A1:F6",
+            "A20:F34"
+        ],
+        "Precision": 0.5,
+        "Recall": 0.5,
+        "F1Score": 0.5,
+        "Sheet Accuracy": 0.5,
+        "True Tables": 2,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 18429,
+        "Output Token": 1074,
+        "Total": 19503
+    },
+    "Data Integrity": {
+        "Table 1_January-June Data": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "january 105657",
+                "february 105656",
+                "march 107061",
+                "april 105658",
+                "may 105657",
+                "june 105659"
+            ],
+            "extra_columns_in_llm": [
+                "january > 105657",
+                "february > 105656",
+                "march > 107061",
+                "april > 105658",
+                "may > 105657",
+                "june > 105659"
+            ]
+        },
+        "Table 2_July-December Data": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "july 107062",
+                "august 105654",
+                "september 105659",
+                "october 105653",
+                "november 105658",
+                "december 105653"
+            ],
+            "extra_columns_in_llm": [
+                "july > 107062",
+                "august > 105654",
+                "september > 105659",
+                "october > 105653",
+                "november > 105658",
+                "december > 105653"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 144,
+            "total_cell_mismatches": 144
+        }
+    }
+}

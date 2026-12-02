@@ -1,0 +1,43 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:BB17"
+        ],
+        "PredictedRegions": [
+            "A4:BB13",
+            "A4:BB15",
+            "A4:BB17"
+        ],
+        "Precision": 0.3333,
+        "Recall": 1.0,
+        "F1Score": 0.5,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 19228,
+        "Output Token": 2134,
+        "Total": 21362
+    },
+    "Data Integrity": {
+        "Downtime Statistics Source: Valois_World Downtime": {
+            "status": "SUCCESS",
+            "data_integrity_score": 57.45,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 8,
+            "total_llm_rows": 6,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 169
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 59.38,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 8,
+            "total_llm_rows": 6,
+            "total_matching_rows": 0,
+            "total_gt_cells": 416,
+            "total_cell_mismatches": 169
+        }
+    }
+}

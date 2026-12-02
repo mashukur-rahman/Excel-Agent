@@ -1,0 +1,43 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:L80"
+        ],
+        "PredictedRegions": [
+            "A4:L16",
+            "A4:L54",
+            "A4:L80"
+        ],
+        "Precision": 0.3333,
+        "Recall": 1.0,
+        "F1Score": 0.5,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 28469,
+        "Output Token": 1269,
+        "Total": 29738
+    },
+    "Data Integrity": {
+        "Transwestern Pipeline and PG&E Samples and Analytical Results_PG&E Samples 2001-06-12": {
+            "status": "SUCCESS",
+            "data_integrity_score": 7.89,
+            "row_match_percentage": 6.67,
+            "total_gt_rows": 75,
+            "total_llm_rows": 11,
+            "matching_rows_count": 5,
+            "cell_mismatches_count": 454
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 49.56,
+            "overall_row_match_percentage": 6.67,
+            "total_gt_rows": 75,
+            "total_llm_rows": 11,
+            "total_matching_rows": 5,
+            "total_gt_cells": 900,
+            "total_cell_mismatches": 454
+        }
+    }
+}

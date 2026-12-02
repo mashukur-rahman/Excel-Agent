@@ -1,0 +1,43 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:F39"
+        ],
+        "PredictedRegions": [
+            "A1:F15",
+            "A1:F27",
+            "A1:F39"
+        ],
+        "Precision": 0.3333,
+        "Recall": 1.0,
+        "F1Score": 0.5,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 20621,
+        "Output Token": 1239,
+        "Total": 21860
+    },
+    "Data Integrity": {
+        "Sheet1_Electricity Prices 2001-12-27": {
+            "status": "SUCCESS",
+            "data_integrity_score": 22.22,
+            "row_match_percentage": 33.33,
+            "total_gt_rows": 33,
+            "total_llm_rows": 11,
+            "matching_rows_count": 11,
+            "cell_mismatches_count": 88
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 55.56,
+            "overall_row_match_percentage": 33.33,
+            "total_gt_rows": 33,
+            "total_llm_rows": 11,
+            "total_matching_rows": 11,
+            "total_gt_cells": 198,
+            "total_cell_mismatches": 88
+        }
+    }
+}

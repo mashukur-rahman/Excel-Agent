@@ -1,0 +1,69 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:I10"
+        ],
+        "PredictedRegions": [
+            "A4:I10"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 10343,
+        "Output Token": 884,
+        "Total": 11227
+    },
+    "Data Integrity": {
+        "Basis_Basis": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "#",
+                "volume",
+                "price",
+                "date"
+            ],
+            "extra_columns_in_llm": [
+                "col_0",
+                "basis > volume",
+                "basis > price",
+                "basis > date"
+            ]
+        },
+        "Corresponding Fixed-Price_Corresponding Fixed-Price": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "#",
+                "volume",
+                "price",
+                "date",
+                "confirm #"
+            ],
+            "extra_columns_in_llm": [
+                "corresponding fixed-price > volume",
+                "corresponding fixed-price > price",
+                "corresponding fixed-price > date",
+                "corresponding fixed-price > confirm #"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 27,
+            "total_cell_mismatches": 27
+        }
+    }
+}

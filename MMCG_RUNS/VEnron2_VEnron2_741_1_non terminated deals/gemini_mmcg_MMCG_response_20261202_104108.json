@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:O7"
+        ],
+        "PredictedRegions": [
+            "A1:O7"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 9742,
+        "Output Token": 908,
+        "Total": 10650
+    },
+    "Data Integrity": {
+        "Sheet1_Counterparty Exposure": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 6,
+            "total_llm_rows": 6,
+            "matching_rows_count": 6,
+            "cell_mismatches_count": 0
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 100.0,
+            "overall_row_match_percentage": 100.0,
+            "total_gt_rows": 6,
+            "total_llm_rows": 6,
+            "total_matching_rows": 6,
+            "total_gt_cells": 90,
+            "total_cell_mismatches": 0
+        }
+    }
+}

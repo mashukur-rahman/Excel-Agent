@@ -1,0 +1,81 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:K30"
+        ],
+        "PredictedRegions": [
+            "A5:K33",
+            "A5:K30"
+        ],
+        "Precision": 0.5,
+        "Recall": 1.0,
+        "F1Score": 0.6667,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 29917,
+        "Output Token": 556,
+        "Total": 30473
+    },
+    "Data Integrity": {
+        "BUYBACK/DEFICIENCY DEALS > Jan99_Jan99 Data": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "counterparty",
+                "base deal",
+                "swing sale",
+                "buyback",
+                "term",
+                "meter",
+                "comments"
+            ],
+            "extra_columns_in_llm": [
+                "company name",
+                "col_1",
+                "col_3",
+                "col_5",
+                "date",
+                "col_9",
+                "notes"
+            ]
+        },
+        "BUYBACK/DEFICIENCY DEALS > Dec99_Dec99 Data": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "counterparty",
+                "base deal",
+                "swing sale",
+                "buyback",
+                "term",
+                "meter",
+                "comments"
+            ],
+            "extra_columns_in_llm": [
+                "company name",
+                "col_1",
+                "col_3",
+                "col_5",
+                "date",
+                "col_9",
+                "notes"
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 350,
+            "total_cell_mismatches": 350
+        }
+    }
+}

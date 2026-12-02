@@ -1,0 +1,48 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:G37"
+        ],
+        "PredictedRegions": [
+            "A3:G7",
+            "A3:G10",
+            "A3:G13",
+            "A3:G17",
+            "A3:G21",
+            "A3:G25",
+            "A3:G31",
+            "A3:G36"
+        ],
+        "Precision": 0.125,
+        "Recall": 1.0,
+        "F1Score": 0.2222,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 21044,
+        "Output Token": 2071,
+        "Total": 23115
+    },
+    "Data Integrity": {
+        "As of January 2001_Errol McLaughlin FPL Hedge (G&)": {
+            "status": "SUCCESS",
+            "data_integrity_score": 12.0,
+            "row_match_percentage": 12.0,
+            "total_gt_rows": 25,
+            "total_llm_rows": 3,
+            "matching_rows_count": 3,
+            "cell_mismatches_count": 154
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 12.0,
+            "overall_row_match_percentage": 12.0,
+            "total_gt_rows": 25,
+            "total_llm_rows": 3,
+            "total_matching_rows": 3,
+            "total_gt_cells": 175,
+            "total_cell_mismatches": 154
+        }
+    }
+}

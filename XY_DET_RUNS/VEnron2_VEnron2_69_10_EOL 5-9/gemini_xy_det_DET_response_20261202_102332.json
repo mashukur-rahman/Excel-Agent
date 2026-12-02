@@ -1,0 +1,85 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "E2:G11",
+            "A26:D36",
+            "E14:G23",
+            "A14:C23",
+            "A2:C11"
+        ],
+        "PredictedRegions": [
+            "A2:C9",
+            "A2:G9",
+            "A14:C21",
+            "A14:G21",
+            "A26:D34"
+        ],
+        "Precision": 0.6,
+        "Recall": 0.6,
+        "F1Score": 0.6,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 5,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 12217,
+        "Output Token": 486,
+        "Total": 12703
+    },
+    "Data Integrity": {
+        "EOL Deals (5/1/2001 - 5/9/2001)_EOL Deals": {
+            "status": "SUCCESS",
+            "data_integrity_score": 85.71,
+            "row_match_percentage": 85.71,
+            "total_gt_rows": 7,
+            "total_llm_rows": 6,
+            "matching_rows_count": 6,
+            "cell_mismatches_count": 3
+        },
+        "EnPower Deals (5/1/2001 - 5/9/2001)_EOL Deals (2)": {
+            "status": "SUCCESS",
+            "data_integrity_score": 28.57,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 7,
+            "total_llm_rows": 6,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 15
+        },
+        "EOL Deals (5/9/2001 - 5/9/2001)_EnPower Deals (2)": {
+            "status": "SUCCESS",
+            "data_integrity_score": 85.71,
+            "row_match_percentage": 85.71,
+            "total_gt_rows": 7,
+            "total_llm_rows": 6,
+            "matching_rows_count": 6,
+            "cell_mismatches_count": 3
+        },
+        "EnPower Deals (5/9/2001 - 5/9/2001)_EnPower Deals": {
+            "status": "SUCCESS",
+            "data_integrity_score": 28.57,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 7,
+            "total_llm_rows": 6,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 15
+        },
+        "ICE VOLUMES (5/9/2001 - 5/9/2001)_ICE VOLUMES": {
+            "status": "SUCCESS",
+            "data_integrity_score": 87.5,
+            "row_match_percentage": 87.5,
+            "total_gt_rows": 8,
+            "total_llm_rows": 7,
+            "matching_rows_count": 7,
+            "cell_mismatches_count": 4
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 65.52,
+            "overall_row_match_percentage": 52.78,
+            "total_gt_rows": 36,
+            "total_llm_rows": 31,
+            "total_matching_rows": 19,
+            "total_gt_cells": 116,
+            "total_cell_mismatches": 40
+        }
+    }
+}

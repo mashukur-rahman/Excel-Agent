@@ -1,0 +1,42 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:J64"
+        ],
+        "PredictedRegions": [
+            "A1:J36",
+            "A1:J64"
+        ],
+        "Precision": 0.5,
+        "Recall": 1.0,
+        "F1Score": 0.6667,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 9530,
+        "Output Token": 290,
+        "Total": 9820
+    },
+    "Data Integrity": {
+        "Gas Available_Gas Available - MIDCON": {
+            "status": "SUCCESS",
+            "data_integrity_score": 46.1,
+            "row_match_percentage": 57.63,
+            "total_gt_rows": 59,
+            "total_llm_rows": 34,
+            "matching_rows_count": 34,
+            "cell_mismatches_count": 200
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 66.1,
+            "overall_row_match_percentage": 57.63,
+            "total_gt_rows": 59,
+            "total_llm_rows": 34,
+            "total_matching_rows": 34,
+            "total_gt_cells": 590,
+            "total_cell_mismatches": 200
+        }
+    }
+}

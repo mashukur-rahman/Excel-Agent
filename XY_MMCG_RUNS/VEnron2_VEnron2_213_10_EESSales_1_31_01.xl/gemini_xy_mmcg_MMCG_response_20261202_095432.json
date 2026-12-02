@@ -1,0 +1,63 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:E29",
+            "G4:K29",
+            "M4:Q29"
+        ],
+        "PredictedRegions": [
+            "A4:E28",
+            "A4:K28",
+            "A4:Q28"
+        ],
+        "Precision": 0.3333,
+        "Recall": 0.3333,
+        "F1Score": 0.3333,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 3,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 16810,
+        "Output Token": 1256,
+        "Total": 18066
+    },
+    "Data Integrity": {
+        "NP15_NP15": {
+            "status": "SUCCESS",
+            "data_integrity_score": 57.6,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 25,
+            "total_llm_rows": 24,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 53
+        },
+        "SP15_SP15": {
+            "status": "SUCCESS",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 25,
+            "total_llm_rows": 24,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 125
+        },
+        "ZP26_ZP26": {
+            "status": "SUCCESS",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 25,
+            "total_llm_rows": 24,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 125
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 19.2,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 75,
+            "total_llm_rows": 72,
+            "total_matching_rows": 0,
+            "total_gt_cells": 375,
+            "total_cell_mismatches": 303
+        }
+    }
+}

@@ -16,6 +16,12 @@ QWEN_BASE_URL = os.environ.get("QWEN_BASE_URL", "https://openrouter.ai/api/v1")
 # OpenAI model through OpenRouter (reuses the QWEN_API_KEY / QWEN_BASE_URL above).
 # Used by test_openai.py; model_openai.py still talks to OpenAI directly by default.
 OPENROUTER_OPENAI_MODEL = os.environ.get("OPENROUTER_OPENAI_MODEL", "openai/gpt-4o-mini")
+
+# Same Gemini model as model.py (gemini-3.1-flash-lite), OpenRouter slug.
+# Used only when a runner sets model.GEMINI_BASE_URL. Direct Google calls are unchanged.
+OPENROUTER_GEMINI_MODEL = os.environ.get(
+    "OPENROUTER_GEMINI_MODEL", "google/gemini-3.1-flash-lite"
+)
 # Ablation switches — flip these for experiments; pipeline stays intact.
 # False → no empty-row/col splits; each sheet is one content bounding box.
 SET_XY_CUT = True

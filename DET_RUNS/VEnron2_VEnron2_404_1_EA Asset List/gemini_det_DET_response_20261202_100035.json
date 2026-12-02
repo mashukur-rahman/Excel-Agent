@@ -1,0 +1,78 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:H15",
+            "A18:H25",
+            "A35:H54",
+            "A57:H58",
+            "A28:H32",
+            "A67:H71"
+        ],
+        "PredictedRegions": [
+            "A3:H15",
+            "A18:H25",
+            "A28:H32",
+            "A35:H71"
+        ],
+        "Precision": 0.75,
+        "Recall": 0.5,
+        "F1Score": 0.6,
+        "Sheet Accuracy": 0.5,
+        "True Tables": 6,
+        "Correctly Identified Table": 3
+    },
+    "Used Token": {
+        "Input Token": 9741,
+        "Output Token": 421,
+        "Total": 10162
+    },
+    "Data Integrity": {
+        "Generation Assets_Generation Assets": {
+            "status": "SUCCESS",
+            "data_integrity_score": 87.5,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 12,
+            "total_llm_rows": 12,
+            "matching_rows_count": 12,
+            "cell_mismatches_count": 0
+        },
+        "Turbines_Turbines": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 7,
+            "total_llm_rows": 7,
+            "matching_rows_count": 7,
+            "cell_mismatches_count": 0
+        },
+        "Merchant Investments_Merchant Investments": {
+            "status": "SUCCESS",
+            "data_integrity_score": 85.71,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 4,
+            "total_llm_rows": 4,
+            "matching_rows_count": 4,
+            "cell_mismatches_count": 0
+        },
+        "E&P_E&P": {
+            "status": "SUCCESS",
+            "data_integrity_score": 7.89,
+            "row_match_percentage": 12.5,
+            "total_gt_rows": 19,
+            "total_llm_rows": 32,
+            "matching_rows_count": 4,
+            "cell_mismatches_count": 121
+        },
+        "Other Assets": "No matched table has found",
+        "Enron Industrial Markets Assets": "No matched table has found",
+        "overall_summary": {
+            "overall_data_integrity_score": 62.77,
+            "overall_row_match_percentage": 49.09,
+            "total_gt_rows": 42,
+            "total_llm_rows": 55,
+            "total_matching_rows": 27,
+            "total_gt_cells": 325,
+            "total_cell_mismatches": 121
+        }
+    }
+}
