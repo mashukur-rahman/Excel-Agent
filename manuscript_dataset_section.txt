@@ -1,0 +1,263 @@
+================================================================================
+Dataset section draft — VLDB Experimental Analysis & Benchmarking (EA&B) track
+Status: DRAFT for author revision. Bracketed [TODO] markers flag facts that are
+not verified from the repository and must be filled from lab notes / annotation
+logs before camera-ready.
+Computed corpus stats below were measured on the current 200-file release
+(ground_truth/*.json + data/*.xlsx + TableSense region file) on 2026-12-08.
+================================================================================
+
+
+X. Dataset
+
+
+X.1 Motivation and design goals
+
+Enterprise spreadsheets are a primary carrier of operational data, yet they
+rarely conform to a single relational schema. A single workbook may mix title
+banners, multi-level and merged headers, side-by-side blocks, stacked tables
+that reuse leaf labels, and free-text notes. Existing spreadsheet benchmarks
+have advanced table *localization* (finding A1 bounding boxes), but end-to-end
+*extraction*—recovering every data row under a canonical header naming
+contract—remains under-evaluated. We therefore release a compact, fully
+annotated extraction benchmark whose ground truth is usable both for region
+detection and for cell-/row-level content scoring.
+
+
+X.2 Source corpus
+
+We start from the full Enron spreadsheet collection as published on Hugging
+Face [TODO: insert exact Hugging Face dataset URL / citation]. From that
+corpus, one annotator randomly selected 200 workbooks. The sample size is a
+deliberate trade-off: each file must be converted into our full JSON extraction
+format (every table, header string, and data row), which is far more expensive
+than region-only labeling. Filenames in our release retain the VEnron2-style
+stem used in the downloaded collection (for example,
+VEnron2_VEnron2_10_1_MARGAS.xlsx).
+
+Where a selected workbook also appears in the TableSense annotation release, we
+reuse TableSense A1 regions for detection scoring. Content extraction scoring
+uses the JSON annotations described below. Detection evaluation therefore rests
+on TableSense boxes; extraction evaluation rests on our content JSON.
+
+[TODO: Confirm whether all 200 selected files have TableSense regions (the
+current repo slice does), and cite TableSense. If a few selected files lacked
+regions, state how those cases were handled.]
+
+
+X.3 What is annotated
+
+Each workbook has two linked layers of ground truth.
+
+(1) Table regions (detection).
+For every benchmark file we store one or more TableSense-style A1 ranges
+(e.g., A3:D25). These ranges are read from the TableSense annotation file
+shipped with the release (ground_truth/Tablesense/tablesense_annotations.jsonl)
+and are matched to each workbook by filename. On the current 200-file set,
+every file has at least one region. In aggregate there are 244 annotated
+regions (minimum 1, median 1, maximum 6 per workbook; 25 files have more than
+one region). Region annotations are the reference for table-detection metrics
+(Error-of-Boundary matching; formal definition in the metrics section).
+
+(2) Table contents (extraction).
+For every workbook we also ship a JSON file under ground_truth/<stem>.json.
+We first define the annotation mathematically, then give the exact serialized
+form.
+
+Formalization.
+Let a workbook’s content annotation be a finite map
+
+  G = { (t_i , R_i) | i = 1..T },
+
+where each table name t_i is a unique string and R_i = (r_{i,1}, ..., r_{i,n_i})
+is an ordered sequence of n_i ≥ 1 data rows. Fix, for table i, an ordered
+header tuple
+
+  H_i = (h_{i,1}, ..., h_{i,m_i}),   m_i ≥ 1,
+
+with distinct header strings h_{i,j}. Every row is a total function from that
+header set into a typed value domain:
+
+  r_{i,k} : {h_{i,1}, ..., h_{i,m_i}} → V ,
+  r_{i,k}(h_{i,j}) = v_{i,k,j} ,
+
+and all rows of the same table use the same H_i in the same left-to-right order.
+Equivalently, table i is the relation
+
+  Rel_i ⊆ V^{m_i} ,   Rel_i = { (v_{i,k,1}, ..., v_{i,k,m_i}) | k = 1..n_i },
+
+together with the name t_i and the header labeling H_i. The value domain is
+
+  V = Strings ∪ Integers ∪ Reals ∪ {true, false} ∪ {null} ∪ DateTimes,
+
+with the serialization rules of the annotation protocol (empty → null; midnight
+dates as "YYYY-MM-DD"; etc.; see appendix). Header strings themselves are built
+by a deterministic assembly function over the header-band cells of the sheet:
+
+  h = join(" > ", parts(c)) ,
+
+where parts(c) collects non-empty labels from the top of the header band down
+to the leaf in column c, using merge anchors only (no cross-column
+forward-fill). If parts(c) is empty, h = "col_<c>" for 0-based sheet column
+index c; duplicate names are rewritten as "<name> > col_<c>".
+
+A predicted extraction for the same workbook is well-formed only if it obeys
+the same schema (named tables; row lists; per-table constant header order).
+Content metrics in the metrics section compare predicted Rel_i against ground-
+truth Rel_i after table matching; detection metrics compare A1 regions and are
+independent of this JSON layer.
+
+Header / value contract (same as the annotation prompt):
+
+  - Multi-level headers use the three-character separator " > ".
+  - No forward-fill of group labels outside their cell or merged rectangle.
+  - Merged cells contribute only the anchor (top-left) value inside the merge.
+  - Empty cells are null; dates, numbers, and booleans follow the appendix table.
+
+Exact serialized format.
+The map G serializes as one JSON object per workbook:
+
+  G  ↔  { t_i ↦ [ { h_{i,j} ↦ v_{i,k,j} }_j ]_k }_i
+
+i.e. table name → ordered list of row objects; each row object maps
+column name → cell value:
+
+  { "<table_name>": [ { "<col>": <value>, ... }, ... ], ... }
+
+Short real fragment:
+
+  { "Sheet1": [
+      { "Date": "2002-03-01", "Purchased": 25000, "Sold": null,
+        "price": 2.55, "Purchased > col_8": 20000 },
+      { "Date": "2002-03-02", ... } ] }
+
+On the current release the content layer contains 256 tables and 9,023 data
+rows across 200 files (1–6 tables per file, median 1; 1–348 rows per table,
+median 18; 1–85 columns per table, median 6). Thirty-four files contain more
+than one extracted table. Twenty-eight tables (10.9%) use at least one
+multi-level header name (depth 2 or 3); the header-depth distribution is
+228 / 25 / 3 for depths 1 / 2 / 3. Eight tables still contain at least one
+unresolved col_<n> placeholder key after annotation.
+
+
+X.4 How the extraction ground truth was built
+
+Selection and roles.
+One annotator randomly sampled the 200 workbooks from the Hugging Face Enron
+spreadsheet dump. A single supervisor then annotated all 200 files for content
+extraction. Region boxes, when used for detection metrics, are taken from
+TableSense and were not redrawn for this paper.
+
+Assisted drafting, then mandatory human review.
+Content JSON was drafted with the help of the DeepSeek model under a fixed
+extraction protocol (full prompt in the appendix; working copy in the repository
+as prompts/ground_truth_prompt.md). The protocol enumerates what counts as a
+table (including side-by-side and stacked blocks), what to exclude (banners,
+captions, footnotes), how to assemble headers with the " > " contract, how to
+treat totals and mid-sheet re-headers, and how to serialize values. Inputs to
+the drafting step were raw cell dumps that preserve Excel coordinates and list
+merged ranges, so merge-anchor and no-forward-fill rules can be checked against
+the sheet rather than against a screenshot.
+
+After each automated extraction, the human supervisor reviewed the JSON against
+the workbook. Format mismatches, missing or extra tables, incorrect headers,
+wrong bounds, and value errors were corrected manually before the file entered
+the released ground truth. DeepSeek was used only as an annotation aid. It was
+not used as an evaluated system, and it does not appear in any metric table in
+this paper, so that annotation assistance cannot be confused with benchmark
+performance.
+
+Why 200 files.
+Full cell-level JSON labeling is the bottleneck. Two hundred workbooks is large
+enough for multi-system comparison and ablation, yet small enough that every
+file can receive supervisor review under one protocol.
+
+[TODO — optional but strengthens EA&B reviews:]
+  - If a second annotator later double-labeled a subset, report agreement
+    (exact-match on headers / rows, or Cohen’s κ on table segmentation).
+  - If not, keep the limitation explicit: single-supervisor review of
+    model-assisted drafts (already stated in X.7).
+  - Note residual cases such as the eight tables that still contain col_<n>
+    placeholder keys after review, if those are intentional.
+
+
+X.5 Corpus statistics and layout typology
+
+Physical spreadsheet statistics (openpyxl, content bounding box of non-empty
+cells):
+
+  Workbooks                         200
+  Non-empty sheets per workbook     min 1, median 1, max 3 (mean ≈ 1.0)
+  Empty sheet tabs in the corpus    236 (many VEnron2 books keep blank sheets)
+  Max used rows per workbook        min 3, median 33, p90 114, max 349
+  Max used columns per workbook     min 2, median 8, p90 15, max 85
+  Files containing ≥1 merged range  47 / 200 (205 merge ranges in total)
+
+Layout phenomena covered by the content annotations (and exercised by the
+benchmark):
+
+  - Merged header and label cells (47 files).
+  - Multi-level headers encoded with " > " (28 tables).
+  - Multiple tables per workbook (34 files; up to 6).
+  - Stacked / re-headered blocks and side-by-side blocks (protocol-defined;
+    [TODO: add counts if you have a layout tag file]).
+  - Wide and tall tables (up to 85 columns and 348 data rows in the JSON layer;
+    sheets up to 349 used rows).
+
+We deliberately keep the benchmark small (200 files) relative to web-scale
+corpora. The EA&B goal is not scale for its own sake, but a carefully labeled
+extraction contract against which agentic systems, prompt-only baselines, and
+ablations can be compared under identical scoring. All main experiments in this
+paper use the full 200-file set unless a table footnote states otherwise.
+
+
+X.6 Release format and licensing
+
+The public artifact will include: (i) the 200 .xlsx workbooks under data/,
+(ii) per-file content JSON under ground_truth/, (iii) the TableSense region
+JSONL used for detection, (iv) the annotation protocol and prompts, and
+(v) evaluation scripts that recompute detection and content metrics from saved
+system outputs. [TODO: state the license for redistributing VEnron2-derived
+files and TableSense annotations; confirm whether you redistribute the xlsx
+binaries or only stems + download instructions.]
+
+Filename hygiene note for reproducibility: a small number of stems contain
+apostrophes (e.g., Post-id's). Result folders produced by earlier runs
+sometimes sanitized "'" to "_". Evaluators and analysis scripts must normalize
+this character when joining systems by stem; the ground-truth JSON and data
+files use the real apostrophe.
+
+
+X.7 Limitations of the dataset (preview; expanded in Conclusion)
+
+The corpus is English, finance- and operations-heavy Enron spreadsheets; it does
+not claim coverage of scientific tables, Asian-language sheets, or modern
+.xlsx features such as dynamic arrays. Region boxes inherit TableSense’s
+definition of a table and may disagree with a stricter “header+data only”
+view on banner-inclusive ranges. Content labels were produced by one supervisor
+reviewing DeepSeek drafts under a written protocol; we did not run a second
+independent annotator over the full set, so residual judgment calls on ambiguous
+banners and mid-sheet re-headers remain possible. DeepSeek’s absence from the
+evaluated systems avoids direct contamination of the leaderboard, but does not
+remove the need for human review—which we required on every file. Finally, 200
+files is large enough for system comparison and ablation, but too small for
+training large extractors; we position the resource as an evaluation and
+analysis benchmark, consistent with the EA&B track.
+
+
+--------------------------------------------------------------------------------
+Author checklist before pasting into the manuscript
+--------------------------------------------------------------------------------
+[ ] Insert Hugging Face Enron dataset URL / citation.
+[ ] Cite TableSense (and VEnron2 if cited separately).
+[ ] Decide whether to report 244 TableSense regions, 256 content tables, or
+    both, and explain the small gap in one sentence.
+[ ] Add a small Table 1: corpus summary (files, regions, tables, rows, merges,
+    multi-level headers).
+[ ] Add a Figure: one real sheet screenshot with region boxes and the
+    corresponding JSON fragment.
+[ ] Confirm license / redistribution plan for the Hugging Face source and for
+    redistributing the 200 xlsx files.
+[ ] Optional: double-annotate a small subset and report agreement.
+[ ] Sync any “199-file” wording elsewhere in the draft to “200-file”.
+================================================================================

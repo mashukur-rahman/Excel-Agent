@@ -1,0 +1,60 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B7:L115"
+        ],
+        "PredictedRegions": [
+            "C7:L33",
+            "I36:L48",
+            "I51:L57",
+            "B60:L61",
+            "B63:L64",
+            "B66:L67",
+            "B69:E70",
+            "B72:E73",
+            "B75:E76",
+            "I78:L79",
+            "I81:L82",
+            "B89:F91",
+            "I90:L91",
+            "I93:L94",
+            "B95:F103",
+            "I96:L97",
+            "I99:L100",
+            "I102:L103",
+            "I105:L106",
+            "I114:L115"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 36233,
+        "Output Token": 12419,
+        "Total": 48652
+    },
+    "Data Integrity": {
+        "Jun00 Adjustment Log_PMA Log Data": {
+            "status": "SUCCESS",
+            "data_integrity_score": 37.63,
+            "row_match_percentage": 24.32,
+            "total_gt_rows": 36,
+            "total_llm_rows": 37,
+            "matching_rows_count": 9,
+            "cell_mismatches_count": 211
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 46.72,
+            "overall_row_match_percentage": 24.32,
+            "total_gt_rows": 36,
+            "total_llm_rows": 37,
+            "total_matching_rows": 9,
+            "total_gt_cells": 396,
+            "total_cell_mismatches": 211
+        }
+    }
+}
