@@ -124,12 +124,68 @@ column name → cell value:
 
   { "<table_name>": [ { "<col>": <value>, ... }, ... ], ... }
 
-Short real fragment:
+In JSON syntax this is { t : [ { h_1 : v_1, ..., h_m : v_m }, ... ], ... },
+i.e. the fixed schema
 
-  { "Sheet1": [
-      { "Date": "2002-03-01", "Purchased": 25000, "Sold": null,
-        "price": 2.55, "Purchased > col_8": 20000 },
-      { "Date": "2002-03-02", ... } ] }
+  { "Table Title": [ { "Column": value, ... }, ... ] }
+
+where "Table Title" is the table name t_i, each "Column" is a header name
+h_{i,j}, and value is the cell v_{i,k,j}.
+
+
+Plain-English reading of the same contract.
+In words: each workbook JSON is a dictionary of tables. The table name is the
+dictionary key. Under that key sits a list of data rows. Each row is itself a
+dictionary whose keys are the header / column names and whose values are the
+cell contents. Every row of a table uses the same column names in the same
+left-to-right order.
+
+Table names come from a banner or section label above the block when one
+exists; otherwise from the sheet name. Header names are the leaf column labels;
+when a group label sits above a leaf, the two are joined with " > " (for
+example, group Quantity over leaf Buy becomes "Quantity > Buy"). A blank
+header becomes col_<n>; a repeated header becomes "name > col_<n>". Empty
+cells are null.
+
+The figure below shows how a small sheet fragment becomes that representation.
+The banner is the table name; the two header rows become column names; each
+data row becomes one JSON object.
+
+Sheet fragment:
+
+  +----------------------------------------------------------+
+  | NYMEX Futures / Option Log   (banner = table name)       |
+  +------------------+------------------+--------------------+
+  |     Quantity     | Delivery Month   | Futures Price      |
+  |  Buy   |  Sell   |                  |                    |
+  +--------+---------+------------------+--------------------+
+  |  ---   |    5    |        V         |      4.995         |
+  |  ---   |    6    |        V         |      4.985         |
+  +--------+---------+------------------+--------------------+
+
+Ground-truth JSON (same content):
+
+  { "NYMEX Futures / Option Log": [
+      { "Quantity > Buy": null,
+        "Quantity > Sell": 5,
+        "Delivery Month": "V",
+        "Futures Price": 4.995 },
+      { "Quantity > Buy": null,
+        "Quantity > Sell": 6,
+        "Delivery Month": "V",
+        "Futures Price": 4.985 } ] }
+
+Mapping:
+
+  Piece          In the sheet                         In the JSON
+  -------------  -----------------------------------  ---------------------------------
+  Table name     banner "NYMEX Futures / Option Log"  top-level key
+  Header names   Quantity/Buy, Quantity/Sell, ...     "Quantity > Buy", "Quantity > Sell", ...
+  Columns/rows   two data rows × four columns         list of two objects with those four keys
+
+Exact normal format: table name, header names, and column values. Multi-level
+headers are flattened with the separator " > "; empty cells become null.
+
 
 On the current release the content layer contains 256 tables and 9,023 data
 rows across 200 files (1–6 tables per file, median 1; 1–348 rows per table,

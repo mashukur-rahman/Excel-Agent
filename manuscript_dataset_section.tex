@@ -1,50 +1,6 @@
-% Dataset section draft for PVLDB / VLDB EA&B track.
-% Standalone preview: compile this file with pdflatex (or latexmk).
-% For the camera-ready paper: copy everything between
-%   %%% BEGIN SECTION BODY
-% and
-%   %%% END SECTION BODY
-% into the official PVLDB template
-%   \documentclass[sigconf, nonacm]{acmart}
-%   \usepackage{pvldb}
-% and replace \section/\subsection with the template's heading style if needed.
-%
-% Source prose: manuscript_dataset_section.txt
-% Stats measured on the 200-file release (2026-12-08).
-
-\documentclass[11pt]{article}
-
-\usepackage[margin=1in]{geometry}
-\usepackage{amsmath,amssymb}
-\usepackage{booktabs}
-\usepackage{enumitem}
-\usepackage{hyperref}
-\usepackage{xcolor}
-\usepackage{xspace}
-
-\newcommand{\todo}[1]{\textcolor{red}{\textbf{[TODO:} #1\textbf{]}}}
-
-\title{Dataset Section Draft\\
-\large PVLDB Experimental Analysis \& Benchmarking (EA\&B)}
-\author{Excel Extraction Agent --- draft only}
-\date{}
-
-\begin{document}
-\maketitle
-
-\begin{center}
-\small\textit{Draft for author revision. Red \texttt{[TODO]} markers must be resolved before submission.}
-\end{center}
-
-%%% BEGIN SECTION BODY %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
 \section{Dataset}
-\label{sec:dataset}
 
-\subsection{Motivation and design goals}
-\label{sec:dataset-motivation}
-
-Enterprise spreadsheets are a primary carrier of operational data, yet they
+Spreadsheets are a primary carrier of operational enterprise data, yet they
 rarely conform to a single relational schema. A single workbook may mix title
 banners, multi-level and merged headers, side-by-side blocks, stacked tables
 that reuse leaf labels, and free-text notes. Existing spreadsheet benchmarks
@@ -53,52 +9,26 @@ end-to-end \emph{extraction}---recovering every data row under a canonical
 header naming contract---remains under-evaluated. We therefore release a
 compact, fully annotated extraction benchmark whose ground truth is usable both
 for region detection and for cell-/row-level content scoring.
+\subsection{Source Corpus}
+We start from the full Enron spreadsheet collection as published on HuggingFace. From that corpus,
+one annotator randomly selected 200 workbooks. The smaller sample subset is a deliberate choice as each file must be converted into our full JSON extraction format (every table, header string, and data row), which is far more expensive than region-only labeling. Filenames in our release retain the VEnron style stem used in the downloaded collection (for example, \texttt{VEnron2\_VEnron2\_10\_1\_MARGAS.json}).
 
-\subsection{Source corpus}
-\label{sec:dataset-source}
-
-We start from the full Enron spreadsheet collection as published on Hugging
-Face~\todo{insert exact Hugging Face dataset URL / citation}. From that corpus,
-one annotator randomly selected 200~workbooks. The sample size is a deliberate
-trade-off: each file must be converted into our full JSON extraction format
-(every table, header string, and data row), which is far more expensive than
-region-only labeling. Filenames in our release retain the VEnron2-style stem
-used in the downloaded collection (for example,
-\texttt{VEnron2\_VEnron2\_10\_1\_MARGAS.xlsx}).
-
-Where a selected workbook also appears in the TableSense annotation
-release~\todo{cite TableSense}, we reuse TableSense A1 regions for detection
-scoring. Content extraction scoring uses the JSON annotations described below.
-Detection evaluation therefore rests on TableSense boxes; extraction evaluation
-rests on our content JSON.
-
-\todo{Confirm that all 200 selected files have TableSense regions (the current
-repository slice does). If any lacked regions, state how those cases were
-handled.}
-
-\subsection{What is annotated}
+We reuse TableSense A1 regions for table detection scoring. Content extraction scoring uses the JSON annotations described below.
+\subsection{Annotation Method}
 \label{sec:dataset-annotations}
+The dataset was annotated with the assistance of the DeepSeek-V4-Pro AI under human supervision. DeepSeek-V4-Pro was excluded from the benchmarking process to avoid potential overfitting and training bias. The extraction prompt is provided in Appendix X. After each file was processed, a human annotator manually compared the extracted output against the target schema and made the necessary corrections to ensure annotation accuracy.
+
+\paragraph{Quality assurance.}
+Every workbook was reviewed in full by a single human supervisor: the draft JSON was checked against the spreadsheet for table inventory, titles, header strings, row bounds, and cell values. Corrections were applied whenever the draft disagreed with the written protocol. Ambiguous cases (banner vs.\ header, mid-sheet re-headers, totals, side-by-side blocks) were resolved by that protocol. Residual \texttt{col\_$n$} placeholders were kept only when no reliable leaf label existed. There was no second independent annotator and no agreement study. We required well-formed JSON matching the schema below, but did not run a separate automated validator; correctness rests on this exhaustive single-supervisor review.
 
 Each workbook has two linked layers of ground truth.
-
-\paragraph{Table regions (detection).}
 For every benchmark file we store one or more TableSense-style A1 ranges
 (e.g., \texttt{A3:D25}). These ranges are read from the TableSense annotation
-file shipped with the release
-(\texttt{ground\_truth/Tablesense/tablesense\_annotations.jsonl}) and are
-matched to each workbook by filename. On the current 200-file set, every file
-has at least one region. In aggregate there are 244 annotated regions (minimum~1,
-median~1, maximum~6 per workbook; 25 files have more than one region). Region
-annotations are the reference for table-detection metrics (Error-of-Boundary
-matching; formal definition in the metrics section).
+file shipped with the release and are matched to each workbook by filename. On the current 200-file set, every file has at least one region. In aggregate there are 244 annotated regions. Region annotations are the reference for table-detection metrics.
 
-\paragraph{Table contents (extraction).}
-For every workbook we also ship a JSON file under
-\texttt{ground\_truth/\textlangle stem\textrangle.json}.
-We first define the annotation mathematically, then give the exact serialized
-form.
+For every workbook we also provide a JSON file.
+To define the annotation mathematically,
 
-\paragraph{Formalization.}
 Let a workbook's content annotation be a finite map
 \begin{equation}
   G \;=\; \bigl\{\,(t_i,\, R_i) \;\big|\; i = 1,\ldots,T\,\bigr\},
@@ -113,12 +43,14 @@ rows. Fix, for table~$i$, an ordered header tuple
   \label{eq:headers}
 \end{equation}
 with distinct header strings $h_{i,j}$. Every row is a total function from that
-header set into a typed value domain:
-\begin{align}
-  r_{i,k} &\colon \{h_{i,1},\ldots,h_{i,m_i}\} \to V,
-  \label{eq:row-fn}\\
-  r_{i,k}(h_{i,j}) &= v_{i,k,j}.
-\end{align}
+header set into a typed value domain.
+\begin{equation}
+\begin{aligned}
+& r_{i,k} \colon \{h_{i,1},\ldots,h_{i,m_i}\} \to V,\\
+& r_{i,k}(h_{i,j}) = v_{i,k,j}.
+\end{aligned}
+\label{eq:row-fn}
+\end{equation}
 All rows of the same table use the same $H_i$ in the same left-to-right order.
 Equivalently, table~$i$ is the relation
 \begin{equation}
@@ -143,8 +75,41 @@ together with the name $t_i$ and the header labeling $H_i$. The value domain is
   \label{eq:value-domain}
 \end{equation}
 with the serialization rules of the annotation protocol
-(empty~$\mapsto$~\texttt{null}; midnight dates as \texttt{YYYY-MM-DD}; see
-appendix).
+(Table~\ref{tab:serialization-rules}).
+Empty and missing cells are both \texttt{null} (never an empty string).
+Integers and decimals stay JSON numbers; midnight dates are \texttt{YYYY-MM-DD};
+datetimes with a time are \texttt{YYYY-MM-DD HH:MM:SS}; booleans are
+\texttt{true}/\texttt{false}. Formula cells use the cached calculated value, not
+the formula text. Merged headers/labels use only the top-left merge-anchor value.
+Duplicate headers keep the first name and rewrite later ones as
+\texttt{name > col\_$c$}. Completely empty (all-\texttt{null}) rows are discarded;
+total and section-label rows are kept as data.
+
+\begin{table}[t]
+  \centering
+  \caption{Annotation serialization rules for cell values and headers.}
+  \label{tab:serialization-rules}
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{@{}p{0.40\columnwidth}r@{}}
+    \toprule
+    \multicolumn{1}{@{}l}{Spreadsheet content} & \multicolumn{1}{r@{}}{Annotation treatment} \\
+    \midrule
+    Empty / missing cell & \texttt{null} \\
+    Integer / decimal & Integer / real \\
+    Date (midnight) & \texttt{YYYY-MM-DD} \\
+    Date with time & \texttt{YYYY-MM-DD HH:MM:SS} \\
+    Boolean & \texttt{true} / \texttt{false} \\
+    Formula cell & Calculated value \\
+    Merged header/label & Merge-anchor; join with \texttt{" > "} \\
+    Blank leaf header & \texttt{col\_$c$} \\
+    Duplicate header & later $\mapsto$ \texttt{name > col\_$c$} \\
+    Multi-level header & join with \texttt{" > "} \\
+    All-null row & Discarded \\
+    Total / section-label row & Kept as data \\
+    \bottomrule
+  \end{tabular}
+\end{table}
 
 Header strings are built by a deterministic assembly over header-band cells.
 For 0-based sheet column index~$c$,
@@ -155,194 +120,96 @@ For 0-based sheet column index~$c$,
   \label{eq:header-join}
 \end{equation}
 where $\mathrm{parts}(c)$ collects non-empty labels from the top of the header
-band to the leaf in column~$c$, using merge anchors only (no cross-column
-forward-fill). If $\mathrm{parts}(c)=\emptyset$, then
-$h(c)=\texttt{col\_}c$; duplicate names become
-$\texttt{name > col\_}c$.
+band to the leaf in column~$c$, using merge anchors only. If $\mathrm{parts}(c)=\emptyset$, then
+$h(c)=\texttt{col\_$c$}$; duplicate names become
+\texttt{name > col\_$c$}.
 
-A predicted extraction is well-formed only if it obeys the same schema.
-Content metrics compare predicted $\mathrm{Rel}_i$ to ground-truth
-$\mathrm{Rel}_i$ after table matching; detection metrics use A1 regions and are
-independent of this JSON layer.
+In other words, each workbook JSON is a dictionary of tables. The \emph{table name}
+is the dictionary key. Under that key sits a list of data rows. Each row is
+itself a dictionary whose keys are the \emph{header~/~column names} and whose
+values are the cell contents. Every row of a table uses the same column names
+in the same left-to-right order.
 
-\begin{itemize}[leftmargin=*,itemsep=0pt]
-  \item Multi-level headers use separator ``\texttt{\ >\ }''.
-  \item No forward-fill of group labels outside their cell/merge.
-  \item Merged cells use only the top-left anchor value.
-  \item Empty cells are \texttt{null}.
-\end{itemize}
-
-\paragraph{Exact serialized format.}
-Equations~\eqref{eq:gt-map}--\eqref{eq:row-fn} serialize as one JSON object per
-workbook: table name $\mapsto$ ordered list of row objects, each row object
-mapping column name $\mapsto$ cell value,
-\begin{equation}
-  G
-  \;\;\longleftrightarrow\;\;
-  \bigl\{\,
-    t_i \mapsto
-    \bigl[\,
-      \{\, h_{i,j} \mapsto v_{i,k,j} \,\}_{j=1}^{m_i}
-    \,]_{k=1}^{n_i}
-  \,\bigr\}_{i=1}^{T}.
-  \label{eq:json-shape}
-\end{equation}
-In JSON syntax this is
-$\{\,t\!:\![\{h_1\!:\!v_1,\ldots,h_m\!:\!v_m\},\,\ldots],\,\ldots\}$.
-A short real fragment (truncated to fit a single column) is:
-\begin{center}
-\ttfamily\scriptsize
 \begin{tabular}{@{}l@{}}
-\{ "Sheet1": [ \\
-\ \ \{ "Date": "2002-03-01", \\
-\ \ \ \ "Purchased": 25000, \\
-\ \ \ \ "Sold": null, \\
-\ \ \ \ "price": 2.55, \\
-\ \ \ \ "Purchased > col\_8": 20000 \}, \\
-\ \ \{ "Date": "2002-03-02", ... \} ] \}
+\{ "Table Title": [ \{ "Column": value, \ldots \}, \ldots ] \}
 \end{tabular}
-\end{center}
 
-On the current release the content layer contains 256~tables and 9{,}023 data
-rows across 200~files (1--6 tables per file, median~1; 1--348 rows per table,
-median~18; 1--85 columns per table, median~6). Thirty-four files contain more
-than one extracted table. Twenty-eight tables (10.9\%) use at least one
-multi-level header name (depth 2 or 3); the header-depth distribution is
-228~/~25~/~3 for depths 1~/~2~/~3. Eight tables still contain at least one
-unresolved \texttt{col\_}$n$ placeholder key after annotation.
+where \texttt{"Table Title"} is the table name~$t_i$, each
+\texttt{"Column"} is a header name~$h_{i,j}$, and \texttt{value} is the
+cell~$v_{i,k,j}$.
 
-\subsection{How the extraction ground truth was built}
-\label{sec:dataset-annotation-process}
+Figure~\ref{fig-demo-fragment} shows how a small sheet fragment becomes
+that representation. The banner is the table name; the two header rows become
+column names; each data row becomes one JSON object.
 
-\paragraph{Selection and roles.}
-One annotator randomly sampled the 200~workbooks from the Hugging Face Enron
-spreadsheet dump. A single supervisor then annotated all 200~files for content
-extraction. Region boxes, when used for detection metrics, are taken from
-TableSense and were not redrawn for this paper.
+\begin{figure}[t]
+  \centering
+  \small
+  \textbf{Sheet fragment}\\[0.4em]
+  \begin{tabular}{@{}cccc@{}}
+    \toprule
+    \multicolumn{4}{c}{\emph{NYMEX Futures / Option Log}} \\
+    \midrule
+    \multicolumn{2}{c}{Quantity} & Delivery Month & Futures Price \\
+    Buy & Sell & & \\
+    \midrule
+    10 & 5 & Jan & 4.995 \\
+    --- & 6 & Feb & 4.985 \\
+    \bottomrule
+  \end{tabular}
 
-\paragraph{Assisted drafting, then mandatory human review.}
-Content JSON was drafted with the help of the DeepSeek model under a fixed
-extraction protocol (full prompt in the appendix). The protocol enumerates what
-counts as a table (including side-by-side and stacked blocks), what to exclude
-(banners, captions, footnotes), how to assemble headers with the \texttt{" > "}
-contract, how to treat totals and mid-sheet re-headers, and how to serialize
-values. Inputs to the drafting step were raw cell dumps that preserve Excel
-coordinates and list merged ranges, so merge-anchor and no-forward-fill rules
-can be checked against the sheet rather than against a screenshot.
+  \vspace{0.8em}
+  \textbf{Ground-truth JSON}\\[0.4em]
+\begin{verbatim}
+{ "NYMEX Futures / Option Log": [
+    { "Quantity > Buy": 10,
+      "Quantity > Sell": 5,
+      "Delivery Month": "Jan",
+      "Futures Price": 4.995 },
+    { "Quantity > Buy": null,
+      "Quantity > Sell": 6,
+      "Delivery Month": "Feb",
+      "Futures Price": 4.985 } ] }
+\end{verbatim}
+  \caption{Demo sheet fragment and JSON output.}
+  \label{fig-demo-fragment}
+\end{figure}
 
-After each automated extraction, the human supervisor reviewed the JSON against
-the workbook. Format mismatches, missing or extra tables, incorrect headers,
-wrong bounds, and value errors were corrected manually before the file entered
-the released ground truth. DeepSeek was used only as an annotation aid. It was
-\emph{not} used as an evaluated system, and it does not appear in any metric
-table in this paper, so that annotation assistance cannot be confused with
-benchmark performance.
-
-\paragraph{Why 200 files.}
-Full cell-level JSON labeling is the bottleneck. Two hundred workbooks is large
-enough for multi-system comparison and ablation, yet small enough that every
-file can receive supervisor review under one protocol.
-
-\todo{Optional EA\&B strengthening: if a second annotator later double-labels a
-subset, report agreement (exact-match on headers/rows, or Cohen's~$\kappa$ on
-table segmentation). Otherwise keep the single-supervisor limitation explicit
-(Section~\ref{sec:dataset-limitations}).}
-
-\subsection{Corpus statistics and layout typology}
+\subsection{Corpus statistics}
 \label{sec:dataset-stats}
 
-Table~\ref{tab:corpus-summary} summarizes the physical spreadsheet statistics
-(openpyxl content bounding box of non-empty cells) and the content-annotation
-layer.
+Table~\ref{tab:corpus-summary} summarizes the physical spreadsheet statistics and the content-annotation layer.
 
 \begin{table}[t]
   \centering
   \caption{Corpus summary for the 200-workbook extraction benchmark.}
   \label{tab:corpus-summary}
-  \begin{tabular}{@{}lr@{}}
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{@{}p{0.40\columnwidth}r@{}}
     \toprule
-    Quantity & Value \\
+    \multicolumn{1}{@{}l}{Quantity} & \multicolumn{1}{r@{}}{Value} \\
     \midrule
     Workbooks & 200 \\
-    TableSense regions (detection GT) & 244 \\
-    Content tables (extraction GT) & 256 \\
-    Content data rows & 9{,}023 \\
+    Table regions & 244 \\
+    Data rows & 9{,}023 \\
     Non-empty sheets / workbook & min~1, median~1, max~3 \\
-    Empty sheet tabs in corpus & 236 \\
+    Empty sheet tabs & 236 \\
     Max used rows / workbook & min~3, median~33, p90~114, max~349 \\
     Max used columns / workbook & min~2, median~8, p90~15, max~85 \\
-    Files with $\ge 1$ merged range & 47~/~200 (205 ranges) \\
+    Files with $\ge 1$ merged range & 47~/~200 \\
     Files with $>1$ content table & 34 \\
-    Tables with multi-level headers & 28~(10.9\%) \\
-    Header-depth counts (1~/~2~/~3) & 228~/~25~/~3 \\
+    Multi-level header tables & 28 \\
+    \midrule
+    Annotated tables & 256 \\
+    Annotated columns (sum) & 1{,}995 \\
+    Annotated cells & 70{,}545 \\
+    Null cells & 13{,}132~(18.6\%) \\
+    Rows / table & min~1, median~18, mean~35.3, max~348 \\
+    Columns / table & min~1, median~6, mean~7.8, max~85 \\
+    Tables / workbook & min~1, median~1, max~6 \\
+    Tables with duplicate headers & 13 \\
+    Tables with residual \texttt{col\_$n$} & 8 \\
     \bottomrule
   \end{tabular}
 \end{table}
-
-Layout phenomena covered by the content annotations (and exercised by the
-benchmark) include: merged header and label cells (47~files); multi-level
-headers encoded with \texttt{" > "} (28~tables); multiple tables per workbook
-(34~files; up to~6); stacked / re-headered and side-by-side blocks
-(protocol-defined;\todo{add counts if a layout tag file exists}); and wide/tall
-tables (up to 85~columns and 348~data rows in the JSON layer; sheets up to
-349~used rows).
-
-We deliberately keep the benchmark small (200~files) relative to web-scale
-corpora. The EA\&B goal is not scale for its own sake, but a carefully labeled
-extraction contract against which agentic systems, prompt-only baselines, and
-ablations can be compared under identical scoring. All main experiments in this
-paper use the full 200-file set unless a table footnote states otherwise.
-
-\subsection{Release format and licensing}
-\label{sec:dataset-release}
-
-The public artifact will include: (i)~the 200~\texttt{.xlsx} workbooks under
-\texttt{data/}, (ii)~per-file content JSON under \texttt{ground\_truth/},
-(iii)~the TableSense region JSONL used for detection, (iv)~the annotation
-protocol and prompts, and (v)~evaluation scripts that recompute detection and
-content metrics from saved system outputs.
-\todo{State the license for redistributing Hugging Face / Enron-derived files
-and TableSense annotations; confirm whether the \texttt{.xlsx} binaries are
-redistributed or only stems + download instructions.}
-
-\paragraph{Filename hygiene.}
-A small number of stems contain apostrophes (e.g., \texttt{Post-id's}). Result
-folders produced by earlier runs sometimes sanitized \texttt{'} to \texttt{\_}.
-Evaluators and analysis scripts must normalize this character when joining
-systems by stem; the ground-truth JSON and data files use the real apostrophe.
-
-\subsection{Limitations of the dataset}
-\label{sec:dataset-limitations}
-
-The corpus is English, finance- and operations-heavy Enron spreadsheets; it does
-not claim coverage of scientific tables, Asian-language sheets, or modern
-\texttt{.xlsx} features such as dynamic arrays. Region boxes inherit
-TableSense's definition of a table and may disagree with a stricter
-``header+data only'' view on banner-inclusive ranges. Content labels were
-produced by one supervisor reviewing DeepSeek drafts under a written protocol;
-we did not run a second independent annotator over the full set, so residual
-judgment calls on ambiguous banners and mid-sheet re-headers remain possible.
-DeepSeek's absence from the evaluated systems avoids direct contamination of
-the leaderboard, but does not remove the need for human review---which we
-required on every file. Finally, 200~files is large enough for system
-comparison and ablation, but too small for training large extractors; we
-position the resource as an evaluation and analysis benchmark, consistent with
-the EA\&B track.
-
-%%% END SECTION BODY %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-\appendix
-\section*{Author checklist (not for camera-ready)}
-\begin{itemize}[leftmargin=*]
-  \item Insert Hugging Face Enron dataset URL / citation.
-  \item Cite TableSense (and VEnron2 if cited separately).
-  \item Decide whether to report 244 TableSense regions, 256 content tables, or
-        both, and explain the small gap in one sentence.
-  \item Add a figure: one real sheet screenshot with region boxes and the
-        corresponding JSON fragment.
-  \item Confirm license / redistribution plan.
-  \item Optional: double-annotate a small subset and report agreement.
-  \item Sync any ``199-file'' wording elsewhere in the draft to ``200-file''.
-\end{itemize}
-
-\end{document}
