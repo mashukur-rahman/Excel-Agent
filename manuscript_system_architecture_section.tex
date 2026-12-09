@@ -1,0 +1,288 @@
+%% System Architecture section for ExtraBench (paste after Dataset in the main manuscript).
+%% Describes the final multimodal agent in model.py (LangGraph; default full path XY_MMCG).
+
+\section{System Architecture}
+\label{sec:architecture}
+
+Our extractor is a multimodal LangGraph agent that turns an arbitrary workbook
+into the JSON content contract of Section~\ref{sec:dataset-annotations}.
+The architecture separates \emph{structural discovery} from \emph{content
+extraction}. Spreadsheet layouts are heterogeneous: banners, multi-level
+headers, side-by-side blocks, and stacked tables do not fit a single prompt
+that both finds every table and emits every cell. ExtraBench therefore first
+identifies candidate table structures, optionally inspects ambiguous windows
+with vision, then generates (or deterministically applies) extraction logic
+grounded in those coordinates. This separation enables targeted peeks,
+a non-LLM extraction alternative, and recovery from extraction failures
+without re-interpreting the sheet layout.
+
+The same graph is used for every experiment; three boolean switches choose
+which parts are active:
+\begin{itemize}
+  \item \texttt{USE\_XY\_CUT}: split each sheet into regions at empty-row and
+        empty-column gaps, or treat the whole non-empty area as one box;
+  \item \texttt{USE\_VISION}: attach sheet maps, peek snapshots, and header-band
+        images, or rely on text and style summaries only;
+  \item \texttt{USE\_CODEGEN}: let an LLM write an extraction function, or run
+        a fixed parameterized extractor on the detection output.
+\end{itemize}
+The full multimodal system turns all three on.
+
+The pipeline is
+\begin{equation}
+  \mathrm{inspect}
+  \;\rightarrow\;
+  \mathrm{detect}
+  \;\rightarrow\;
+  \bigl(\mathrm{codegen}\!\rightarrow\!\mathrm{exec}
+  \;\mid\;
+  \mathrm{det}\bigr)
+  \;\rightarrow\;
+  \mathrm{infer}
+  \;\rightarrow\;
+  \mathrm{validate}.
+  \label{eq:pipeline}
+\end{equation}
+After detection the graph either generates and runs code, or takes the
+deterministic branch. Validation may retry code generation only; detection is
+never repeated. Merged cells always resolve to the top-left anchor value.
+
+\subsection{Workbook Loading and Cached Representation}
+\label{sec:arch-cache}
+
+Inspection only lists sheet names. The real workbook load happens when
+detection (and later extraction) needs cell values. A \texttt{WorkbookCache}
+opens the file with openpyxl in data-only mode and, per sheet, builds a
+0-based rectangular grid of display strings---the values Excel would show,
+including calculated formula results. Trailing rows and columns that are
+styled but empty are trimmed so a large used-range does not inflate the
+coordinate space. Lazy per-sheet loading avoids rereading sheets that are
+never touched.
+
+A separate \texttt{StyleCache} holds formatting needed for vision and style
+summaries: fill, bold, borders, column widths, and merged-range rectangles.
+Merge metadata is also exposed to extraction as an anchor map: every cell
+inside a merge reads the top-left anchor. Detection peeks, rendered
+snapshots, and extraction all index the same trimmed grid construction, so a
+column named at detection time is the same column index at extraction time.
+Execution rebuilds sheets through that same loader via \texttt{read\_sheet}
+rather than calling \texttt{pandas.read\_excel}, which would risk a different
+coordinate system.
+
+\subsection{Agent Orchestration and Shared State}
+\label{sec:arch-state}
+
+LangGraph threads the run through a shared state object. Each node reads what
+it needs and writes only its outputs; conditional edges choose the next node
+from that state.
+
+\begin{table}[t]
+  \caption{Shared agent state and its architectural role.}
+  \label{tab:agent-state}
+  \begin{tabular}{ll}
+    \toprule
+    State field & Purpose \\
+    \midrule
+    \texttt{file\_path} & Input workbook location \\
+    \texttt{user\_prompt} / \texttt{target\_schema} & Task brief and structural checks \\
+    \texttt{inspection} & Sheet-name list from inspect \\
+    \texttt{detected\_tables} & Repaired detection objects \\
+    \texttt{generated\_code} & Latest LLM extraction source \\
+    \texttt{result} & Extracted JSON tables \\
+    \texttt{errors} & Execution or validation failures \\
+    \texttt{attempt} & Code-generation attempt counter \\
+    \texttt{success} & Whether validation passed \\
+    \texttt{token\_usage} & Per-call LLM consumption log \\
+    \texttt{output} & Public payload after the graph returns \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Fixed edges run inspect~$\to$~detect, codegen~$\to$~exec~$\to$~infer~$\to$~validate,
+and det~$\to$~infer~$\to$~validate. After detection, a switch on
+\texttt{USE\_CODEGEN} chooses codegen or deterministic extraction. After
+validation, the graph ends if \texttt{success} is true, if codegen is off, or
+if \texttt{attempt} has reached five; otherwise it returns to code generation
+with the same \texttt{detected\_tables} and the accumulated \texttt{errors}.
+
+\subsection{LLM Roles Across the Pipeline}
+\label{sec:arch-llm-roles}
+
+Three LLM-assisted stages have distinct jobs; the system never asks one call
+to extract an entire workbook end to end.
+\begin{itemize}
+  \item \textbf{Detection} finds table structure: titles, header rows, data
+        bounds, and columns. It is the only stage with tools and optional
+        vision peeks.
+  \item \textbf{Code generation} turns those coordinates into executable
+        extraction logic under the Dataset header contract.
+  \item \textbf{Header inference} renames residual \texttt{col\_$n$}
+        placeholders from column value samples after rows already exist.
+\end{itemize}
+Splitting these roles keeps visual inspection local to structure discovery,
+allows a deterministic substitute for the middle stage, and confines retries
+to extraction code rather than re-detecting the sheet.
+
+\subsection{Workbook Inspection}
+\label{sec:arch-inspect}
+
+The entry node lists sheet names and resets attempt and error state. It does
+not build the cell grid; that work is deferred to the cache when detection
+starts.
+
+\subsection{Layout Proposal via Recursive XY-Cut}
+\label{sec:arch-xycut}
+
+Before the LLM sees a sheet, a deterministic step proposes candidate table
+regions. It marks every non-empty cell, then recursively splits the sheet
+wherever an empty row or empty column gap separates content blocks (column
+splits first, then row splits), until a block cannot be split further or a
+depth / size limit is reached. Each leaf is a bounding box with a cell count.
+
+When \texttt{USE\_XY\_CUT} is off, that step returns a single box: the overall
+non-empty area of the sheet. The overview text, the color sheet maps, and the
+later grow-to-region repair all consume these proposals, so one switch removes
+multi-region layout cues from the rest of the pipeline.
+
+\subsection{Multimodal Table Detection}
+\label{sec:arch-detect}
+
+Detection is an LLM tool-calling loop (at most 30 rounds). The model first
+receives a compact overview: for each XY region, a per-row sketch of which
+columns are non-empty and a short text preview. With vision enabled, it also
+receives color thumbnails that show where those regions sit on the sheet.
+
+It may call two tools:
+\begin{itemize}
+  \item \texttt{peek\_region}: returns cell text for a bounded window, a style
+        summary (bold, fill, merges), and---if vision is on---a PNG of that
+        same window with row/column gutters and magenta merge outlines. Soft
+        budgets limit window size, total peeked cells, and image count.
+  \item \texttt{submit\_tables}: commits the layout. Each table records sheet,
+        title, header rows (top to bottom), data start and end rows, column
+        indices, and optional notes.
+\end{itemize}
+If the model peeks a new snapshot and submits in the same turn, the submit is
+rejected: it must look at the image before committing. If the peek budget or
+round limit is exhausted, the node force-prompts a submit.
+
+\subsection{Structural Detection Repair}
+\label{sec:arch-repair}
+
+LLM submissions are cleaned deterministically before they leave the detect
+node. Bounds are clamped to the sheet; one-row gaps inside the header-row list
+are filled; column sets may grow to the containing XY region; and columns that
+look empty in the value grid but sit under a merge inside that region are kept.
+Only this repaired detection list is written to \texttt{detected\_tables}.
+
+\subsection{Adaptive Code Generation}
+\label{sec:arch-codegen}
+
+When \texttt{USE\_CODEGEN} is on, an LLM writes a Python function
+\texttt{extract\_all(file\_path, merges)} from the repaired detections, the
+merge map, prior errors (on retry), and---if vision is on---up to four
+header-band snapshots. The prompt restates the Dataset header contract: join
+multi-level labels top-to-bottom with ``\texttt{\ >\ }'', use merge anchors
+only, emit \texttt{col\_$c$} for blank leaves, suffix duplicate names with
+``\texttt{\ >\ col\_$c$}'', and map empty cells to \texttt{null}. The node
+stores the cleaned source in \texttt{generated\_code} and increments
+\texttt{attempt}.
+
+\subsection{Sandboxed Code Execution}
+\label{sec:arch-exec}
+
+Execution runs the generated function under several practical safeguards---not
+a full OS sandbox. Before \texttt{exec}, a static scan rejects source that
+imports \texttt{os}, \texttt{sys}, \texttt{subprocess}, \texttt{shutil},
+\texttt{socket}, \texttt{importlib}, or \texttt{builtins}. The runtime
+namespace exposes \texttt{pandas} as \texttt{pd}, a \texttt{read\_sheet}
+helper backed by \texttt{WorkbookCache}, the merge map, and a restricted
+builtins set (common constructors and exceptions). The prompt requires reading
+cells through \texttt{read\_sheet} rather than \texttt{pandas.read\_excel}, so
+extraction stays on the detection coordinate system.
+
+Where the host supports it, a 120-second alarm aborts runaway runs; on
+platforms without that timer the limit is skipped. There is no separate memory
+cap. Any exception is caught, recorded in \texttt{errors}, and clears
+\texttt{result}. Successful returns are JSON-normalized (datetimes to
+ISO-like strings, full-precision numbers, empties to \texttt{null}) and lightly
+polished to collapse redundant ``\texttt{\ >\ }'' header segments.
+
+\subsection{Deterministic Parameterized Extraction}
+\label{sec:arch-det}
+
+When \texttt{USE\_CODEGEN} is off, the graph skips code generation and
+execution. A fixed extractor applies the same detection bounds, merge rules,
+and header-assembly logic to build the JSON tables directly. The output shape
+matches the codegen path, so header inference and validation stay the same.
+This branch is the ablation counterpart to adaptive extraction; validation
+does not retry into codegen from here.
+
+\subsection{Header Inference}
+\label{sec:arch-infer}
+
+After extraction, a text-only LLM pass tries to rename residual
+\texttt{col\_$n$} keys. For each placeholder it sees a few values from that
+column and the neighboring headers. If those values support a clear name, the
+key is replaced; otherwise the placeholder is kept. This covers blank or
+unreadable leaves that the deterministic header rules correctly refused to
+invent.
+
+\subsection{Validation, Failure Handling, and Retry}
+\label{sec:arch-validate}
+
+Validation checks structural constraints from the target schema: enough
+tables, enough rows per table, and the expected key shape. It sets
+\texttt{success} and, on failure, \texttt{errors}.
+
+\begin{table}[t]
+  \caption{Failure modes and recovery behavior.}
+  \label{tab:failure-handling}
+  \begin{tabular}{p{0.42\columnwidth}p{0.48\columnwidth}}
+    \toprule
+    Failure & System behavior \\
+    \midrule
+    Noisy or incomplete detection submit
+      & Deterministic repair; force-submit under budget pressure \\
+    Blocked import or missing \texttt{extract\_all}
+      & Record error; retry code generation \\
+    Runtime exception during execution
+      & Record error; clear result; retry code generation \\
+    Structurally invalid extraction output
+      & Validation failure; retry code generation \\
+    Five failed codegen attempts
+      & Terminate with \texttt{success}=\texttt{false} \\
+    Deterministic-path validation failure
+      & Terminate (no code to regenerate) \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+On the codegen path, retries return to code generation only. Detection is not
+repeated. Holding \texttt{detected\_tables} fixed preserves the structural
+interpretation, isolates extraction bugs from layout bugs, and avoids injecting
+extra detection variance into recovery. Prior \texttt{errors} are fed back into
+the next codegen prompt so the model can correct the previous failure.
+
+\subsection{Design for Bounded Inspection Cost}
+\label{sec:arch-efficiency}
+
+Arbitrary workbook extraction can be expensive when sheets are large. Several
+mechanisms bound what the LLM sees, by design rather than as measured claims:
+XY-cut (when enabled) presents region-scoped overviews instead of an
+undifferentiated sheet; compact row sketches avoid shipping every cell in the
+first message; \texttt{peek\_region} is capped by window size, total cells, and
+image count; codegen attaches at most four header-band snapshots; the cell
+grid is cached per sheet; and detection is reused across extraction retries.
+Whether these choices reduce wall-clock time or token use is left to the
+evaluation; here they are architectural limits on inspection scope.
+
+\subsection{Output Packaging}
+\label{sec:arch-output}
+
+Finally, \texttt{run\_agent} writes \texttt{output}: the extracted JSON tables
+(the content map of Section~\ref{sec:dataset-annotations}), A1 ranges derived
+from each detection (first header row through the data end row, full column
+width), and the three ablation flags used for that run. Downstream evaluation
+scores those regions and tables against the dual ground truth in the Dataset
+section.

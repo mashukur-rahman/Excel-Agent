@@ -1,14 +1,177 @@
+% VLDB-Template enhances the ACM master template, acmart.cls v2.19 (2026/06/27):
+% https://www.acm.org/publications/proceedings-template
+% The ACM Latex guide provides further information about the ACM template
+%
+% This bundle pins acmart.cls v2.19 (rather than relying on whatever version
+% ships with an author's local TeX install or Overleaf project) to guarantee
+% consistent formatting across all PVLDB submissions.
+
+\documentclass[sigconf, nonacm]{acmart}
+
+%%% do not modify the following VLDB block %%
+%%% VLDB block start %%%
+\usepackage{pvldb}% VLDB/PVLDB formatting overrides, see pvldb.sty for details.
+                      % Do not remove -- required for consistent proceedings
+                      % formatting across all VLDB submissions.
+%%% VLDB block end %%%
+
+%% The following must be set for each paper (values below are placeholders).
+%% Everything else (volume/issue/year defaults, the PVLDB Reference Format
+%% block, license footer, and Artifact Availability block) is handled by
+%% pvldb.sty -- see that file if you need to change shared defaults.
+
+\renewcommand\vldbdoi{XX.XX/XXX.XX}
+\renewcommand\vldbpages{XXX-XXX}
+% leave empty if no availability url should be set
+\renewcommand\vldbavailabilityurl{URL_TO_YOUR_ARTIFACTS} 
+
+\begin{document}
+\title{ExtraBench: Designing and Benchmarking Agentic AI for Schema-Agnostic Data Extraction from Excel Spreadsheets}
+
+%%
+%% The "author" command and its associated commands are used to define the authors and their affiliations.
+\author{Mashukur Rahman}
+\affiliation{%
+  \institution{Blandan Infotech}
+  \city{Dhaka}
+  \country{Bangladesh}
+}
+\email{mashukur@blandan.com}
+
+\author{Mahfujur Rahman}
+\orcid{0000-0002-1825-0097}
+\affiliation{%
+  \institution{Blandan Infotech}
+  \city{Kishoreganj}
+  \country{Bangladesh}
+}
+\email{mahfuj@blandan.com}
+
+
+
+%%
+%% The abstract is a short summary of the work to be presented in the
+%% article.
+\begin{abstract}
+Praesent imperdiet, lacus nec varius placerat, est ex eleifend justo, a vulputate leo massa consectetur nunc. Donec posuere in mi ut tempus. Pellentesque sem odio, faucibus non mi in, laoreet maximus arcu. In hac habitasse platea dictumst. Nunc euismod neque eu urna accumsan, vitae vehicula metus tincidunt. Maecenas congue tortor nec varius pellentesque. Pellentesque bibendum libero ac dignissim euismod. Aliquam justo ante, pretium vel mollis sed, consectetur accumsan nibh. Nulla sit amet sollicitudin est. Etiam ullamcorper diam a sapien lacinia faucibus.
+\end{abstract}
+
+\maketitle
+
+%%% do not modify the following VLDB block %%
+%%% VLDB block start %%%
+\vldbtopmatter
+%%% VLDB block end %%%
+
+\section{Introduction}
+
+\input{section/introduction}
+
+\section{Core Structural Elements}
+
+Nulla placerat feugiat augue, id blandit urna pretium nec. Nulla velit sem, tempor vel mauris ut, porta commodo quam. Donec lectus erat, sodales eu mauris eu, fringilla vestibulum nisl. Morbi viverra tellus id lorem faucibus cursus. Quisque et orci in est faucibus semper vel a turpis. Vivamus posuere sed ligula et. 
+
+\subsection{Figures}
+
+Aliquam justo ante, pretium vel mollis sed, consectetur accumsan nibh. Nulla sit amet sollicitudin est. Etiam ullamcorper diam a sapien lacinia faucibus. Duis vulputate, nisl nec tincidunt volutpat, erat orci eleifend diam, eget semper risus est eget nisl. Donec non odio id neque pharetra ultrices sit amet id purus. Nulla non dictum tellus, id ullamcorper libero. Curabitur vitae nulla dapibus, ornare dolor in, efficitur enim. Cras fermentum facilisis elit vitae egestas. Nam vulputate est non tellus efficitur pharetra. Vestibulum ligula est, varius in suscipit vel, porttitor id massa. Nulla placerat feugiat augue, id blandit urna pretium nec. Nulla velit sem, tempor vel mauris ut, porta commodo quam \autoref{fig:duck}.
+
+\begin{figure}
+  \centering
+  \includegraphics[width=\linewidth]{figures/duck}
+  \caption{An illustration of a Mallard Duck. Picture from Mabel Osgood Wright, \textit{Birdcraft}, published 1897.}
+  \Description{A hand-drawn illustration of a mallard duck standing in profile.}
+  \label{fig:duck}
+\end{figure}
+
+\begin{table*}[t]
+  \caption{A double column table.}
+  \label{tab:commands}
+  \begin{tabular}{ccl}
+    \toprule
+    A Wide Command Column & A Random Number & Comments\\
+    \midrule
+    \verb|\tabular| & 100& The content of a table \\
+    \verb|\table|  & 300 & For floating tables within a single column\\
+    \verb|\table*| & 400 & For wider floating tables that span two columns\\
+    \bottomrule
+  \end{tabular}
+\end{table*}
+
+\subsection{Tables}
+
+Curabitur vitae nulla dapibus, ornare dolor in, efficitur enim. Cras fermentum facilisis elit vitae egestas. Mauris porta, neque non rutrum efficitur, odio odio faucibus tortor, vitae imperdiet metus quam vitae eros. Proin porta dictum accumsan \autoref{tab:commands}.
+
+Duis cursus maximus facilisis. Integer euismod, purus et condimentum suscipit, augue turpis euismod libero, ac porttitor tellus neque eu enim. Nam vulputate est non tellus efficitur pharetra. Aenean molestie tristique venenatis. Nam congue pulvinar vehicula. Duis lacinia mollis purus, ac aliquet arcu dignissim ac \autoref{tab:freq}. 
+
+\begin{table}[tbp]
+  \caption{Frequency of Special Characters}
+  \label{tab:freq}
+  \begin{tabular}{ccl}
+    \toprule
+    Non-English or Math & Frequency & Comments\\
+    \midrule
+    \O & 1 in 1000& For Swedish names\\
+    $\pi$ & 1 in 5 & Common in math\\
+    \$ & 4 in 5 & Used in business\\
+    $\Psi^2_1$ & 1 in 40\,000 & Unexplained usage\\
+  \bottomrule
+\end{tabular}
+\end{table}
+
+Nulla sit amet enim tortor. Ut non felis lectus. Aenean quis felis faucibus, efficitur magna vitae. Curabitur ut mauris vel augue tempor suscipit eget eget lacus. Sed pulvinar lobortis dictum. Aliquam dapibus a velit.
+
+\subsection{Listings and Styles}
+
+Aenean malesuada fringilla felis, vel hendrerit enim feugiat et. Proin dictum ante nec tortor bibendum viverra. Curabitur non nibh ut mauris egestas ultrices consequat non odio.
+
+\begin{itemize}
+\item Duis lacinia mollis purus, ac aliquet arcu dignissim ac. Vivamus accumsan sollicitudin dui, sed porta sem consequat.
+\item Curabitur ut mauris vel augue tempor suscipit eget eget lacus. Sed pulvinar lobortis dictum. Aliquam dapibus a velit.
+\item Curabitur vitae nulla dapibus, ornare dolor in, efficitur enim.
+\end{itemize}
+
+Ut sagittis, massa nec rhoncus dignissim, urna ipsum vestibulum odio, ac dapibus massa lorem a dui. Nulla sit amet enim tortor. Ut non felis lectus. Aenean quis felis faucibus, efficitur magna vitae. 
+
+\begin{enumerate}
+\item Duis lacinia mollis purus, ac aliquet arcu dignissim ac. Vivamus accumsan sollicitudin dui, sed porta sem consequat.
+\item Curabitur ut mauris vel augue tempor suscipit eget eget lacus. Sed pulvinar lobortis dictum. Aliquam dapibus a velit.
+\item Curabitur vitae nulla dapibus, ornare dolor in, efficitur enim.
+\end{enumerate}
+
+Cras fermentum facilisis elit vitae egestas. Mauris porta, neque non rutrum efficitur, odio odio faucibus tortor, vitae imperdiet metus quam vitae eros. Proin porta dictum accumsan. Aliquam dapibus a velit. Curabitur vitae nulla dapibus, ornare dolor in, efficitur enim. Ut maximus mi id arcu ultricies feugiat. Phasellus facilisis purus ac ipsum varius bibendum.
+
+\subsection{Math and Equations}
+
+Curabitur vitae nulla dapibus, ornare dolor in, efficitur enim. Cras fermentum facilisis elit vitae egestas. Nam vulputate est non tellus efficitur pharetra. Vestibulum ligula est, varius in suscipit vel, porttitor id massa. Cras facilisis suscipit orci, ac tincidunt erat.
+\begin{equation}
+  \lim_{n\rightarrow \infty}x=0
+\end{equation}
+
+Sed pulvinar lobortis dictum. Aliquam dapibus a velit porttitor ultrices. Ut maximus mi id arcu ultricies feugiat. Phasellus facilisis purus ac ipsum varius bibendum. Aenean a quam at massa efficitur tincidunt facilisis sit amet felis. 
+\begin{displaymath}
+  \sum_{i=0}^{\infty} x + 1
+\end{displaymath}
+
+Suspendisse molestie ultricies tincidunt. Praesent metus ex, tempus quis gravida nec, consequat id arcu. Donec maximus fermentum nulla quis maximus.
+\begin{equation}
+  \sum_{i=0}^{\infty}x_i=\int_{0}^{\pi+2} f
+\end{equation}
+
+Curabitur vitae nulla dapibus, ornare dolor in, efficitur enim. Cras fermentum facilisis elit vitae egestas. Nam vulputate est non tellus efficitur pharetra. Vestibulum ligula est, varius in suscipit vel, porttitor id massa. Cras facilisis suscipit orci, ac tincidunt erat.
+
+
+
 \section{Dataset}
 
 Spreadsheets are a primary carrier of operational enterprise data, yet they
 rarely conform to a single relational schema. A single workbook may mix title
 banners, multi-level and merged headers, side-by-side blocks, stacked tables
 that reuse leaf labels, and free-text notes. Existing spreadsheet benchmarks
-have advanced table \emph{localization} (finding A1 bounding boxes), but
-end-to-end \emph{extraction}---recovering every data row under a canonical
-header naming contract---remains under-evaluated. We therefore release a
+have advanced table localization (finding A1 bounding boxes), but
+end-to-end extraction, recovering every data row under a canonical
+header naming contract remains under-evaluated. We therefore release a
 compact, fully annotated extraction benchmark whose ground truth is usable both
-for region detection and for cell-/row-level content scoring.
+for region detection and for cell/row level content scoring.
 \subsection{Source Corpus}
 We start from the full Enron spreadsheet collection as published on HuggingFace. From that corpus,
 one annotator randomly selected 200 workbooks. The smaller sample subset is a deliberate choice as each file must be converted into our full JSON extraction format (every table, header string, and data row), which is far more expensive than region-only labeling. Filenames in our release retain the VEnron style stem used in the downloaded collection (for example, \texttt{VEnron2\_VEnron2\_10\_1\_MARGAS.json}).
@@ -16,10 +179,9 @@ one annotator randomly selected 200 workbooks. The smaller sample subset is a de
 We reuse TableSense A1 regions for table detection scoring. Content extraction scoring uses the JSON annotations described below.
 \subsection{Annotation Method}
 \label{sec:dataset-annotations}
-The dataset was annotated with the assistance of the DeepSeek-V4-Pro AI under human supervision. DeepSeek-V4-Pro was excluded from the benchmarking process to avoid potential overfitting and training bias. The extraction prompt is provided in Appendix X. After each file was processed, a human annotator manually compared the extracted output against the target schema and made the necessary corrections to ensure annotation accuracy.
+The dataset was annotated with the assistance of the DeepSeek-V4.1-Flash through the direct web chat interface under human supervision. DeepSeek-V4.1-Flash was excluded from the benchmarking process to avoid potential overfitting and training bias. The extraction prompt is provided in Appendix X.
 
-\paragraph{Quality assurance.}
-Every workbook was reviewed in full by a single human supervisor: the draft JSON was checked against the spreadsheet for table inventory, titles, header strings, row bounds, and cell values. Corrections were applied whenever the draft disagreed with the written protocol. Ambiguous cases (banner vs.\ header, mid-sheet re-headers, totals, side-by-side blocks) were resolved by that protocol. Residual \texttt{col\_$n$} placeholders were kept only when no reliable leaf label existed. There was no second independent annotator and no agreement study. We required well-formed JSON matching the schema below, but did not run a separate automated validator; correctness rests on this exhaustive single-supervisor review.
+After AI assisted extraction into a draft JSON, Every workbook was reviewed in full by a single human supervisor. The draft JSON was checked against the spreadsheet for table inventory, titles, header strings, row bounds, and cell values. Corrections were applied whenever the draft disagreed with the output protocol. Ambiguous cases (banner vs.\ header, mid-sheet re-headers, totals, side-by-side blocks etc.) were resolved by that protocol. Residual \texttt{col\_$n$} placeholders were kept only when no reliable leaf label existed. There was no second independent annotator and no agreement study. We required well-formed JSON matching the schema below, but did not run a separate automated validator; correctness rests on this exhaustive single-supervisor review.
 
 Each workbook has two linked layers of ground truth.
 For every benchmark file we store one or more TableSense-style A1 ranges
@@ -86,14 +248,11 @@ Duplicate headers keep the first name and rewrite later ones as
 total and section-label rows are kept as data.
 
 \begin{table}[t]
-  \centering
   \caption{Annotation serialization rules for cell values and headers.}
   \label{tab:serialization-rules}
-  \small
-  \setlength{\tabcolsep}{4pt}
-  \begin{tabular}{@{}p{0.40\columnwidth}r@{}}
+  \begin{tabular}{ll}
     \toprule
-    \multicolumn{1}{@{}l}{Spreadsheet content} & \multicolumn{1}{r@{}}{Annotation treatment} \\
+    Spreadsheet content & Annotation protocol \\
     \midrule
     Empty / missing cell & \texttt{null} \\
     Integer / decimal & Integer / real \\
@@ -101,12 +260,12 @@ total and section-label rows are kept as data.
     Date with time & \texttt{YYYY-MM-DD HH:MM:SS} \\
     Boolean & \texttt{true} / \texttt{false} \\
     Formula cell & Calculated value \\
-    Merged header/label & Merge-anchor; join with \texttt{" > "} \\
-    Blank leaf header & \texttt{col\_$c$} \\
+    Merged header/label & Merge-anchor (top-left) only \\
+    Blank leaf header & \texttt{col\_$c$} (0-based column) \\
     Duplicate header & later $\mapsto$ \texttt{name > col\_$c$} \\
     Multi-level header & join with \texttt{" > "} \\
     All-null row & Discarded \\
-    Total / section-label row & Kept as data \\
+    Total / section-label row & Kept as a data row \\
     \bottomrule
   \end{tabular}
 \end{table}
@@ -138,15 +297,14 @@ where \texttt{"Table Title"} is the table name~$t_i$, each
 \texttt{"Column"} is a header name~$h_{i,j}$, and \texttt{value} is the
 cell~$v_{i,k,j}$.
 
-Figure~\ref{fig-demo-fragment} shows how a small sheet fragment becomes
+Figure~\ref{fig:demo-fragment} shows how a small sheet fragment becomes
 that representation. The banner is the table name; the two header rows become
 column names; each data row becomes one JSON object.
 
-\begin{figure}[t]
+\begin{figure}
   \centering
-  \small
   \textbf{Sheet fragment}\\[0.4em]
-  \begin{tabular}{@{}cccc@{}}
+  \begin{tabular}{cccc}
     \toprule
     \multicolumn{4}{c}{\emph{NYMEX Futures / Option Log}} \\
     \midrule
@@ -160,19 +318,21 @@ column names; each data row becomes one JSON object.
 
   \vspace{0.8em}
   \textbf{Ground-truth JSON}\\[0.4em]
-\begin{verbatim}
-{ "NYMEX Futures / Option Log": [
-    { "Quantity > Buy": 10,
-      "Quantity > Sell": 5,
-      "Delivery Month": "Jan",
-      "Futures Price": 4.995 },
-    { "Quantity > Buy": null,
-      "Quantity > Sell": 6,
-      "Delivery Month": "Feb",
-      "Futures Price": 4.985 } ] }
-\end{verbatim}
-  \caption{Demo sheet fragment and JSON output.}
-  \label{fig-demo-fragment}
+  \ttfamily
+  \begin{tabular}{l}
+  \{ "NYMEX Futures / Option Log": [ \\
+  \ \ \{ "Quantity > Buy": 10, \\
+  \ \ \ \ "Quantity > Sell": 5, \\
+  \ \ \ \ "Delivery Month": "Jan", \\
+  \ \ \ \ "Futures Price": 4.995 \}, \\
+  \ \ \{ "Quantity > Buy": null, \\
+  \ \ \ \ "Quantity > Sell": 6, \\
+  \ \ \ \ "Delivery Month": "Feb", \\
+  \ \ \ \ "Futures Price": 4.985 \} ] \}
+  \end{tabular}
+  \caption{Demo sheet fragment and corresponding JSON output.}
+  \Description{A small spreadsheet fragment with a banner title and two header rows, followed by the equivalent ground-truth JSON object.}
+  \label{fig:demo-fragment}
 \end{figure}
 
 \subsection{Corpus statistics}
@@ -181,35 +341,36 @@ column names; each data row becomes one JSON object.
 Table~\ref{tab:corpus-summary} summarizes the physical spreadsheet statistics and the content-annotation layer.
 
 \begin{table}[t]
-  \centering
   \caption{Corpus summary for the 200-workbook extraction benchmark.}
   \label{tab:corpus-summary}
-  \small
-  \setlength{\tabcolsep}{4pt}
-  \begin{tabular}{@{}p{0.40\columnwidth}r@{}}
+  \begin{tabular}{lr}
     \toprule
-    \multicolumn{1}{@{}l}{Quantity} & \multicolumn{1}{r@{}}{Value} \\
+    Quantity & Value \\
     \midrule
     Workbooks & 200 \\
     Table regions & 244 \\
-    Data rows & 9{,}023 \\
-    Non-empty sheets / workbook & min~1, median~1, max~3 \\
-    Empty sheet tabs & 236 \\
-    Max used rows / workbook & min~3, median~33, p90~114, max~349 \\
-    Max used columns / workbook & min~2, median~8, p90~15, max~85 \\
-    Files with $\ge 1$ merged range & 47~/~200 \\
-    Files with $>1$ content table & 34 \\
-    Multi-level header tables & 28 \\
-    \midrule
     Annotated tables & 256 \\
+    Data rows & 9{,}023 \\
     Annotated columns (sum) & 1{,}995 \\
     Annotated cells & 70{,}545 \\
     Null cells & 13{,}132~(18.6\%) \\
-    Rows / table & min~1, median~18, mean~35.3, max~348 \\
-    Columns / table & min~1, median~6, mean~7.8, max~85 \\
+    Non-empty sheets / workbook & min~1, median~1, max~3 \\
+    Empty sheet tabs & 236 \\
+    Max used rows / workbook & min~3, median~33, max~349 \\
+    Max used columns / workbook & min~2, median~8, max~85 \\
+    Files with $\ge 1$ merged range & 47~/~200 \\
+    Files with $>1$ content table & 34 \\
+    Multi-level header tables & 28 \\
+    Rows / table & min~1, median~18, max~348 \\
+    Columns / table & min~1, median~6, max~85 \\
     Tables / workbook & min~1, median~1, max~6 \\
     Tables with duplicate headers & 13 \\
     Tables with residual \texttt{col\_$n$} & 8 \\
     \bottomrule
   \end{tabular}
 \end{table}
+
+\clearpage
+
+\end{document}
+\endinput
