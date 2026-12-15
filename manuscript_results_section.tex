@@ -1,0 +1,298 @@
+%% Results section for ExtraBench (paste after Tasks and Evaluation Metrics).
+%% Numbers marked TODO: fill after re-aggregating N=200 runs
+%% (evaluation.py = detection; json_evaluation.py = content; Used Token = cost).
+
+\section{Results}
+\label{sec:results}
+
+We evaluate ExtraBench on the 200-workbook release using the detection and
+content metrics of Section~\ref{sec:tasks-metrics}. Every agent configuration
+is an instance of the same LangGraph pipeline; the three ablation flags of
+Section~\ref{sec:arch-ablation} select layout proposals, vision, and codegen.
+We report three complementary views: (i)~the full multimodal system
+(\texttt{XY\_MMCG}) against two non-agent baselines; (ii)~the eight-way
+architectural ablation on \emph{all three} LLM backends (Gemini, OpenAI, and
+Qwen); and (iii)~token cost and failure behaviour. Headline content scores are
+micro F1 on matched tables, per-table macro F1, end-to-end per-workbook macro
+F1, and match rate (MR). Data Integrity is not used as a headline metric.
+
+\subsection{Experimental Setup}
+\label{sec:results-setup}
+
+\paragraph{Agent systems.}
+The agent variants follow Table~\ref{tab:ablation-map}.
+\texttt{XY\_MMCG} enables XY-cut, vision, and codegen and is our full system.
+We instantiate the same graph on three LLM backends---Gemini, OpenAI, and
+Qwen---and run the full eight-flag ablation on each backend (24 agent
+configurations in total). That design separates architectural effects (shared
+across providers) from backbone effects (same flags, different LLMs).
+
+\paragraph{Baselines.}
+To test whether an agent loop is necessary, we compare against two
+\emph{single-shot} LLM baselines that use the same extraction contract
+(tables, A1 bounds, ``\texttt{\ >\ }'' headers, merge anchors,
+\texttt{col\_$n$} placeholders) but have no XY-cut proposals, peek tools,
+vision snapshots, code generation, or validation retry:
+\begin{itemize}
+  \item \textbf{MD} (markdown baseline): each workbook is serialized to
+        markdown---one block per sheet with a real Excel row index column and
+        lettered columns---and sent to the LLM in a single request that must
+        return regions and JSON tables together
+        (\texttt{markdown\_benchmark.py}).
+  \item \textbf{PYXL} (raw openpyxl baseline): the same one-shot protocol, but
+        the workbook is dumped as raw cell lines
+        (\texttt{r$<$row$>$: A=$\ldots$ | B=$\ldots$}) plus an explicit
+        \texttt{MERGED\_A1} merge list, with no markdown table formatting
+        (\texttt{rawextract\_benchmark.py}).
+\end{itemize}
+MD and PYXL therefore differ only in how the sheet is linearized for the
+model; both are non-agent upper bounds on ``give the model the whole workbook
+once.'' We report them primarily with Gemini (complete 200-workbook runs).
+Qwen variants of the same baselines are noted where available; incomplete
+Qwen baseline folders are marked with their effective~$N$.
+
+\paragraph{Aggregation.}
+Detection scores use Error-of-Boundary matching against TableSense regions
+(EoB~$\le 2$). Content scores use the header-aware table matching and
+row-level micro/macro aggregates of Section~\ref{sec:metrics-content}.
+Token counts are summed from each run's recorded input and output usage.
+For each workbook we keep the latest result JSON under the corresponding
+\texttt{*\_RUNS} directory. Unless noted, agent and Gemini baseline
+configurations use all 200 workbooks.
+
+% ---------------------------------------------------------------------------
+\subsection{Full System and Baselines}
+\label{sec:results-main}
+
+Table~\ref{tab:results-det-main} and Table~\ref{tab:results-content-main}
+compare the full agent across backends to the MD and PYXL single-shot
+baselines. The baselines ask whether a carefully prompted one-shot read of the
+whole workbook can match an agent that detects, optionally peeks, and then
+extracts.
+% TODO: replace TODO cells after N=200 aggregation.
+
+\begin{table}[t]
+  \caption{Table detection (EoB~$\le 2$) for the full system and baselines.
+    Exact Acc is the fraction of ground-truth regions with EoB~$=0$.
+    Qwen MD/PYXL use incomplete runs if marked with~$N$.}
+  \label{tab:results-det-main}
+  \begin{tabular}{lcccc}
+    \toprule
+    System & $P_{\det}$ & $R_{\det}$ & $F1_{\det}$ & Acc$_{\mathrm{exact}}$ \\
+    \midrule
+    \texttt{XY\_MMCG} (Gemini) & TODO & TODO & TODO & TODO \\
+    \texttt{XY\_MMCG} (OpenAI) & TODO & TODO & TODO & TODO \\
+    \texttt{XY\_MMCG} (Qwen) & TODO & TODO & TODO & TODO \\
+    \midrule
+    MD (Gemini) & TODO & TODO & TODO & TODO \\
+    PYXL (Gemini) & TODO & TODO & TODO & TODO \\
+    MD (Qwen)$^{\dagger}$ & TODO & TODO & TODO & TODO \\
+    PYXL (Qwen)$^{\dagger}$ & TODO & TODO & TODO & TODO \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{table}[t]
+  \caption{Content extraction for the full system and baselines.
+    Micro F1 is the headline matched-table score; e2e F1 averages
+    per-workbook F1 including failures as zero; MR is match rate.}
+  \label{tab:results-content-main}
+  \begin{tabular}{lcccc}
+    \toprule
+    System & Micro F1 & Macro$^{\mathrm{tbl}}$ F1 & e2e F1 & MR \\
+    \midrule
+    \texttt{XY\_MMCG} (Gemini) & TODO & TODO & TODO & TODO \\
+    \texttt{XY\_MMCG} (OpenAI) & TODO & TODO & TODO & TODO \\
+    \texttt{XY\_MMCG} (Qwen) & TODO & TODO & TODO & TODO \\
+    \midrule
+    MD (Gemini) & TODO & TODO & TODO & TODO \\
+    PYXL (Gemini) & TODO & TODO & TODO & TODO \\
+    MD (Qwen)$^{\dagger}$ & TODO & TODO & TODO & TODO \\
+    PYXL (Qwen)$^{\dagger}$ & TODO & TODO & TODO & TODO \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+% TODO prose after numbers:
+% - Agent vs MD / PYXL gap (content and detection).
+% - MD vs PYXL: does linearization format matter?
+% - Which backend wins on micro F1 / e2e / MR?
+% - Reliability: micro vs e2e drop.
+% - Footnote dagger: effective N for incomplete Qwen baseline folders.
+
+% ---------------------------------------------------------------------------
+\subsection{Architectural Ablations}
+\label{sec:results-ablation}
+
+We ablate the three flags for every backbone, yielding the eight
+configurations in Table~\ref{tab:ablation-map} on Gemini, OpenAI, and Qwen
+alike (N=200 each). Tables~\ref{tab:results-content-ablation}
+and~\ref{tab:results-det-ablation} report headline micro F1 and detection F1
+side by side so architectural trends can be checked for consistency across
+providers. Fuller per-backbone metric breakdowns (macro, e2e, MR) are given in
+Tables~\ref{tab:results-content-ablation-full}
+and~\ref{tab:results-det-ablation-full}. The discussion attributes changes to
+codegen, vision, and XY-cut in that order, then asks whether the same ordering
+holds for all three LLMs.
+
+\begin{table}[t]
+  \caption{Content ablations across LLM backends (N=200): micro F1 on matched
+    tables. Flag columns follow Section~\ref{sec:arch-ablation}.}
+  \label{tab:results-content-ablation}
+  \begin{tabular}{lccc ccc}
+    \toprule
+    Method & XY & Vis & CG & Gemini & OpenAI & Qwen \\
+    \midrule
+    \texttt{DET} & & & & TODO & TODO & TODO \\
+    \texttt{AM} & & & \checkmark & TODO & TODO & TODO \\
+    \texttt{MM} & & \checkmark & & TODO & TODO & TODO \\
+    \texttt{MMCG} & & \checkmark & \checkmark & TODO & TODO & TODO \\
+    \texttt{XY\_DET} & \checkmark & & & TODO & TODO & TODO \\
+    \texttt{XY\_AM} & \checkmark & & \checkmark & TODO & TODO & TODO \\
+    \texttt{XY\_MM} & \checkmark & \checkmark & & TODO & TODO & TODO \\
+    \texttt{XY\_MMCG} & \checkmark & \checkmark & \checkmark & TODO & TODO & TODO \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{table}[t]
+  \caption{Detection ablations across LLM backends (EoB~$\le 2$, N=200):
+    $F1_{\det}$.}
+  \label{tab:results-det-ablation}
+  \begin{tabular}{lccc}
+    \toprule
+    Method & Gemini & OpenAI & Qwen \\
+    \midrule
+    \texttt{DET} & TODO & TODO & TODO \\
+    \texttt{AM} & TODO & TODO & TODO \\
+    \texttt{MM} & TODO & TODO & TODO \\
+    \texttt{MMCG} & TODO & TODO & TODO \\
+    \texttt{XY\_DET} & TODO & TODO & TODO \\
+    \texttt{XY\_AM} & TODO & TODO & TODO \\
+    \texttt{XY\_MM} & TODO & TODO & TODO \\
+    \texttt{XY\_MMCG} & TODO & TODO & TODO \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{table}[t]
+  \caption{Per-backbone content ablation detail (N=200): micro F1,
+    macro-table F1, e2e F1, and match rate.}
+  \label{tab:results-content-ablation-full}
+  \begin{tabular}{llcccc}
+    \toprule
+    LLM & Method & Micro F1 & Macro$^{\mathrm{tbl}}$ & e2e F1 & MR \\
+    \midrule
+    Gemini & \texttt{DET} & TODO & TODO & TODO & TODO \\
+    Gemini & \texttt{AM} & TODO & TODO & TODO & TODO \\
+    Gemini & \texttt{MM} & TODO & TODO & TODO & TODO \\
+    Gemini & \texttt{MMCG} & TODO & TODO & TODO & TODO \\
+    Gemini & \texttt{XY\_DET} & TODO & TODO & TODO & TODO \\
+    Gemini & \texttt{XY\_AM} & TODO & TODO & TODO & TODO \\
+    Gemini & \texttt{XY\_MM} & TODO & TODO & TODO & TODO \\
+    Gemini & \texttt{XY\_MMCG} & TODO & TODO & TODO & TODO \\
+    \midrule
+    OpenAI & \texttt{DET} & TODO & TODO & TODO & TODO \\
+    OpenAI & \texttt{AM} & TODO & TODO & TODO & TODO \\
+    OpenAI & \texttt{MM} & TODO & TODO & TODO & TODO \\
+    OpenAI & \texttt{MMCG} & TODO & TODO & TODO & TODO \\
+    OpenAI & \texttt{XY\_DET} & TODO & TODO & TODO & TODO \\
+    OpenAI & \texttt{XY\_AM} & TODO & TODO & TODO & TODO \\
+    OpenAI & \texttt{XY\_MM} & TODO & TODO & TODO & TODO \\
+    OpenAI & \texttt{XY\_MMCG} & TODO & TODO & TODO & TODO \\
+    \midrule
+    Qwen & \texttt{DET} & TODO & TODO & TODO & TODO \\
+    Qwen & \texttt{AM} & TODO & TODO & TODO & TODO \\
+    Qwen & \texttt{MM} & TODO & TODO & TODO & TODO \\
+    Qwen & \texttt{MMCG} & TODO & TODO & TODO & TODO \\
+    Qwen & \texttt{XY\_DET} & TODO & TODO & TODO & TODO \\
+    Qwen & \texttt{XY\_AM} & TODO & TODO & TODO & TODO \\
+    Qwen & \texttt{XY\_MM} & TODO & TODO & TODO & TODO \\
+    Qwen & \texttt{XY\_MMCG} & TODO & TODO & TODO & TODO \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{table}[t]
+  \caption{Per-backbone detection ablation detail (EoB~$\le 2$, N=200).}
+  \label{tab:results-det-ablation-full}
+  \begin{tabular}{llccc}
+    \toprule
+    LLM & Method & $P_{\det}$ & $R_{\det}$ & $F1_{\det}$ \\
+    \midrule
+    Gemini & \texttt{DET} & TODO & TODO & TODO \\
+    Gemini & \texttt{AM} & TODO & TODO & TODO \\
+    Gemini & \texttt{MM} & TODO & TODO & TODO \\
+    Gemini & \texttt{MMCG} & TODO & TODO & TODO \\
+    Gemini & \texttt{XY\_DET} & TODO & TODO & TODO \\
+    Gemini & \texttt{XY\_AM} & TODO & TODO & TODO \\
+    Gemini & \texttt{XY\_MM} & TODO & TODO & TODO \\
+    Gemini & \texttt{XY\_MMCG} & TODO & TODO & TODO \\
+    \midrule
+    OpenAI & \texttt{DET} & TODO & TODO & TODO \\
+    OpenAI & \texttt{AM} & TODO & TODO & TODO \\
+    OpenAI & \texttt{MM} & TODO & TODO & TODO \\
+    OpenAI & \texttt{MMCG} & TODO & TODO & TODO \\
+    OpenAI & \texttt{XY\_DET} & TODO & TODO & TODO \\
+    OpenAI & \texttt{XY\_AM} & TODO & TODO & TODO \\
+    OpenAI & \texttt{XY\_MM} & TODO & TODO & TODO \\
+    OpenAI & \texttt{XY\_MMCG} & TODO & TODO & TODO \\
+    \midrule
+    Qwen & \texttt{DET} & TODO & TODO & TODO \\
+    Qwen & \texttt{AM} & TODO & TODO & TODO \\
+    Qwen & \texttt{MM} & TODO & TODO & TODO \\
+    Qwen & \texttt{MMCG} & TODO & TODO & TODO \\
+    Qwen & \texttt{XY\_DET} & TODO & TODO & TODO \\
+    Qwen & \texttt{XY\_AM} & TODO & TODO & TODO \\
+    Qwen & \texttt{XY\_MM} & TODO & TODO & TODO \\
+    Qwen & \texttt{XY\_MMCG} & TODO & TODO & TODO \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+% TODO prose after numbers (fixed order):
+% 1. Codegen: AM/MMCG vs DET/MM --- does the gap hold on all three LLMs?
+% 2. Vision: MM/MMCG vs text-only --- cross-provider consistency
+% 3. XY-cut: XY_* vs non-XY (detection precision trade-offs if present)
+% 4. Full system vs strongest stripped config; note provider-specific outliers
+
+% ---------------------------------------------------------------------------
+\subsection{Cross-Provider Behavior}
+\label{sec:results-providers}
+
+With ablations already run on every backbone, this subsection summarizes
+provider-level patterns: whether method rankings are stable across Gemini,
+OpenAI, and Qwen; where MR and e2e F1 diverge for the same flags; and whether
+failures concentrate on one provider.
+% TODO: fill from Tables~\ref{tab:results-content-ablation}--\ref{tab:results-det-ablation-full}.
+
+\subsection{Efficiency}
+\label{sec:results-efficiency}
+
+\begin{table}[t]
+  \caption{Average token usage per workbook. $\eta$ is micro F1 per 1{,}000
+    average tokens (Section~\ref{sec:metrics-cost}).}
+  \label{tab:results-tokens}
+  \begin{tabular}{lcccc}
+    \toprule
+    System & Avg in & Avg out & Avg total & $\eta$ \\
+    \midrule
+    \texttt{XY\_MMCG} (Gemini) & TODO & TODO & TODO & TODO \\
+    \texttt{XY\_MMCG} (OpenAI) & TODO & TODO & TODO & TODO \\
+    \texttt{XY\_MMCG} (Qwen) & TODO & TODO & TODO & TODO \\
+    \midrule
+    MD (Gemini) & TODO & TODO & TODO & TODO \\
+    PYXL (Gemini) & TODO & TODO & TODO & TODO \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+% TODO: relate bounded peeks / no detection retry to measured cost; no
+% unproven efficiency claims.
+
+\subsection{Error Analysis}
+\label{sec:results-errors}
+
+% TODO: brief counts of unmatched tables, e2e zeros, and recurring failure
+% modes (header mismatch, over-split regions, provider errors) once
+% aggregates are available.

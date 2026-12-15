@@ -1,0 +1,193 @@
+
+\section{Tasks and Evaluation Metrics}
+\label{sec:tasks-metrics}
+
+We evaluate spreadsheet extraction systems on two main tasks, each measured using a separate set of metrics:
+\begin{itemize}
+  \item \textbf{Table detection:} Identifying the location of each table in a worksheet. The system must return the top, bottom, left, and right boundaries of each table using A1 cell coordinates.
+  \item \textbf{Content extraction:} Extracting the information within each identified table, including its column headers, data rows, and cell values, and organizing them into the required JSON format.
+\end{itemize}
+
+Evaluating these tasks separately helps us understand where an extraction system makes mistakes. For example, a system may fail to identify the correct table boundaries, or it may locate the table correctly but extract its headers or cell values incorrectly.
+
+\subsection{Table Detection Metrics}
+\label{sec:metrics-detection}
+
+
+For table detection, each system receives a workbook and predicts the location of every table it identifies using A1 cell coordinates. A1 notation is the standard spreadsheet referencing system in which a column is identified by a letter (A, B, C, etc.) and a row by a number (1, 2, 3, etc.). For example, \texttt{B2} refers to the cell at the intersection of column B and row 2, while \texttt{B2:E8} represents the rectangular range extending from cell B2 to E8. Accordingly, each predicted table region is represented by four boundaries: the top and bottom row numbers ($r_{\min}$ and $r_{\max}$), and the left and right column indices ($c_{\min}$ and $c_{\max}$). Column letters are converted into numerical indices (A = 1, B = 2, ..., Z = 26, AA = 27, etc.) to facilitate boundary comparison. These predicted regions are compared against the manually annotated table locations in our TableSense ground truth. The order in which tables are returned does not matter; a system is evaluated based on the regions it identifies, not the order in which it lists them.
+
+To measure how closely a predicted table region matches its actual location, we use Error-of-Boundary (EoB), following TableSense. It measures the largest difference between the four boundaries of the predicted and ground-truth regions:
+
+\begin{equation}
+\begin{aligned}
+  \mathrm{EoB}(B, \hat{B}) = \max\bigl(&
+      |\hat{r}_{\min} - r_{\min}|,\,
+      |\hat{r}_{\max} - r_{\max}|,\\
+      &|\hat{c}_{\min} - c_{\min}|,\,
+      |\hat{c}_{\max} - c_{\max}|
+    \bigr).
+\end{aligned}
+\label{eq:eob}
+\end{equation}
+
+We consider a predicted region correct if its EoB is no greater than 2, meaning that all four boundaries are within two rows or columns of the annotated region. This tolerance allows for small differences caused by ambiguous elements, such as title rows or summary rows.
+
+Since a workbook may contain multiple tables, we first match predicted regions with ground-truth regions. For each workbook, all possible pairs are sorted by their EoB values, from smallest to largest. We then match them one-to-one, starting with the pairs having the smallest errors. Each ground-truth region and prediction can be used only once.
+
+A matched prediction is counted as a \textbf{True Positive (TP)} if its EoB is $\le 2$. Predictions that cannot be matched to a ground-truth region are counted as \textbf{False Positives (FP)}, while ground-truth regions without a matching prediction are counted as \textbf{False Negatives (FN)}.
+
+
+We use Precision ($P_{\det}$), Recall ($R_{\det}$), and F1-score ($F1_{\det}$) to evaluate how well a system identifies table regions across all workbooks. These metrics are calculated by pooling the total number of True Positives (TP), False Positives (FP), and False Negatives (FN):
+
+\begin{equation}
+  P_{\det} = \frac{\mathrm{TP}}{\mathrm{TP} + \mathrm{FP}}
+\end{equation}
+\begin{equation}
+  R_{\det} = \frac{\mathrm{TP}}{\mathrm{TP} + \mathrm{FN}}
+\end{equation}
+\begin{equation}
+  F1_{\det} = \frac{2 P_{\det} R_{\det}}{P_{\det} + R_{\det}}.
+\end{equation}
+
+
+Precision measures how many of the regions predicted by a system actually correspond to real tables. A low precision indicates that the system identifies additional regions that are not valid tables. This can happen, for example, when a system incorrectly splits one table into several smaller regions or identifies ordinary worksheet content as a table.
+
+Recall measures how many of the actual tables in the dataset are successfully identified. A low recall means that the system misses some tables or fails to identify their complete regions.
+
+F1 combines Precision and Recall into a single score, balancing the system's ability to find tables with its ability to avoid incorrect predictions. We also report exact-boundary accuracy (EoB=0) to measure how often a system identifies a table with precisely the same boundaries as the ground truth, without applying the two-cell tolerance:
+
+\begin{equation}
+  \mathrm{Acc}_{\text{exact}}
+  = \frac{\text{\ ground-truth regions with exact A1 match}}{\text{total \ ground-truth regions}}.
+  \label{eq:det-exact}
+\end{equation}
+
+While Precision, Recall, and F1 allow small boundary differences, exact-boundary accuracy provides a stricter measure of localization quality. It counts only regions whose predicted A1 coordinates exactly match the annotated coordinates.
+
+\subsection{Content Extraction Metrics}
+\label{sec:metrics-content}
+
+After table locations are identified, we evaluate how accurately each system extracts the information within those tables. Every extracted table is represented using our canonical JSON schema (Section~\ref{sec:dataset-annotations}) and compared against its corresponding ground-truth JSON annotation.
+
+Real-world workbooks may contain several tables, complex headers spanning multiple rows or columns etc. Therefore, we evaluate content extraction in two stages: matching predicted tables with ground-truth tables, measuring the accuracy of their extracted contents, and aggregating the results across tables and workbooks.
+
+\paragraph{Table Matching.}
+
+Before comparing extracted contents, we must determine which predicted table corresponds to which ground-truth table. We do not use table titles for this purpose because systems may generate slightly different titles or use the worksheet name instead. Requiring exact title matches could incorrectly penalize a system that extracts the correct table but assigns it a different name.
+
+Instead, we compare the column headers and some of the actual cell values to identify corresponding tables. For each ground-truth table $T$, we select the unmatched predicted table $\hat{T}$ with the highest weighted Jaccard similarity, calculated using normalized column names ($J_{\text{col}}$) and non-empty string values from the first five rows ($J_{\text{val}}$):
+
+\begin{equation}
+  \mathrm{Sim}(T, \hat{T}) = 0.7 \, J_{\text{col}}(T, \hat{T}) + 0.3 \, J_{\text{val}}(T, \hat{T}).
+  \label{eq:table-sim}
+\end{equation}
+
+The two components serve different purposes. Column-name similarity receives a weight of 0.7 because column headers describe the structure and meaning of a table. The remaining weight of 0.3 is assigned to cell-value similarity, which helps distinguish tables that may have similar headers but contain different information.
+
+For example, two tables in the same worksheet may share several column names. Comparing their values from the first five rows helps determine which predicted table corresponds to which annotated table.
+
+We accept a match only when the similarity score is at least 0.2 and the two tables share at least one normalized column name. Otherwise, the ground-truth table is considered unmatched.
+
+\paragraph{Header-aware Alignment and Data Integrity.}
+
+Once two tables are matched, we compare their extracted contents. However, the columns must first be aligned correctly. Since different systems may return columns in different orders, we match columns using their trimmed and lowercased header names rather than their positions.
+
+This makes the evaluation sensitive to header accuracy. For example, if a ground-truth column is named \texttt{Annual Revenue}, a predicted column with a different header will not be treated as the same column, even if it contains similar values. For multi-level headers, the combined header names (joined using ``\texttt{\ >\ }'') and disambiguated \texttt{col\_$c$} keys must also match the ground-truth names.
+
+Before comparison, we standardize empty values such as \texttt{None}, \texttt{NaN}, \texttt{NaT}, and blank strings into a common empty-string representation. We also remove surrounding whitespace so that insignificant formatting differences do not affect the results.
+
+We then compare the tables using their common columns, following the ground-truth column order. Both tables are extended to the same number of rows so that missing or additional rows are also reflected in the evaluation.
+
+We use two levels of comparison:
+
+\begin{itemize}
+  \item A \textbf{cell} is considered correct if its extracted value exactly matches the corresponding ground-truth value in the same row and aligned column. The total number of incorrect cell values is represented by $E_{\text{cell}}$.
+  \item A \textbf{row} is considered correct only when every cell in its common columns matches the ground truth. Even one incorrect cell makes the entire row incorrect. The number of completely correct rows is represented by $m$.
+\end{itemize}
+
+Missing columns are also penalized. If a ground-truth column is absent from the extracted table, all its expected cell values are counted as missing. We calculate Data Integrity (DI) to summarize the accuracy of the extracted cell values, including these missing-column penalties:
+
+\begin{equation}
+  \mathrm{DI}(T, \hat{T})
+  = \max\!\left(0,\; \left(1 - \frac{E_{\text{cell}} + |C_{\text{miss}}| \cdot n_g}{n_g \cdot |C(T)|}\right) \times 100\right).
+  \label{eq:data-integrity}
+\end{equation}
+
+Data Integrity starts at 100\% and decreases as the system produces incorrect cell values or misses expected columns. The score is calculated relative to the total number of cells in the ground-truth table. A score of 100\% means that all evaluated cell values are correct and no ground-truth columns are missing. A score of 0\% indicates that the extraction has no remaining integrity under this measure. Tables with no overlapping columns receive a score of 0.
+
+\paragraph{Micro Precision, Recall, and F1 (Headline).}
+
+While Data Integrity measures individual cell accuracy, we also need to evaluate whether the system extracts complete and correct rows. For this purpose, we use row-level Precision, Recall, and F1.
+
+For each successfully matched table, we count the number of completely correct extracted rows ($m_t$), the total number of predicted rows ($n_{\ell,t}$), and the total number of ground-truth rows ($n_{g,t}$). We then combine these counts across all successfully matched tables before calculating the metrics:
+
+\begin{equation}
+  P_{\text{micro}} = \frac{\sum_{t} m_t}{\sum_{t} n_{\ell,t}},
+  \qquad
+  R_{\text{micro}} = \frac{\sum_{t} m_t}{\sum_{t} n_{g,t}},
+  \qquad
+  F_{1,\text{micro}} = \frac{2 P_{\text{micro}} R_{\text{micro}}}{P_{\text{micro}} + R_{\text{micro}}}.
+  \label{eq:micro-prf}
+\end{equation}
+
+Here, micro precision measures the proportion of extracted rows that are completely correct. Micro recall measures the proportion of actual rows in the ground truth that the system successfully recovers. Micro F1 combines these two measures and serves as our headline content extraction metric.
+
+Because we combine row counts before calculating the scores, larger tables have a greater influence on the final result than smaller tables. This reflects the overall row extraction performance across the dataset rather than giving every table equal importance.
+
+We also calculate an inclusive micro recall when a table extraction fails but its ground-truth row count is known. In such cases, its expected rows are included in the recall denominator and counted as missed rows. This ensures that failed table extractions are not silently excluded from this additional recall measure.
+
+\paragraph{Per-table Macro Precision, Recall, and F1.}
+
+Micro F1 provides an overall measure of row extraction quality, but it gives more weight to larger tables because they contribute more rows. As a result, a system's performance on smaller tables may have relatively little influence on the final score.
+
+To address this, we also calculate Precision, Recall, and F1 separately for each matched table and then take their arithmetic averages:
+
+\begin{equation}
+  P_{\text{macro}}^{\text{tbl}} = \frac{1}{|\mathcal{T}_{\text{ok}}|} \sum_{t} P_t,
+  \qquad
+  R_{\text{macro}}^{\text{tbl}} = \frac{1}{|\mathcal{T}_{\text{ok}}|} \sum_{t} R_t,
+  \qquad
+  F_{1,\text{macro}}^{\text{tbl}} = \frac{1}{|\mathcal{T}_{\text{ok}}|} \sum_{t} F_{1,t}.
+  \label{eq:macro-tbl}
+\end{equation}
+
+Unlike micro F1, macro F1 gives every table equal weight, regardless of its size. For example, a table containing five rows contributes as much to the final average as a table containing 300 rows. This makes it easier to identify whether a system performs consistently across tables of different sizes and structures.
+
+We also report the median of the individual table F1 scores. While the average can be affected by unusually high or low scores, the median provides an additional indication of the performance on a typical table.
+
+\paragraph{End-to-End Per-Workbook Macro F1 and Reliability.}
+
+The metrics discussed so far mainly measure extraction quality on tables that were successfully matched. However, a system may also fail to process an entire workbook due to API errors, invalid JSON responses, empty outputs, or missed tables. Excluding these failures could make a system appear more accurate than it actually is in practice.
+
+To account for this, we introduce an end-to-end evaluation at the workbook level. We first calculate a row-level F1 score for each workbook by combining the row counts of its matched tables. If a workbook fails completely or produces no matched tables, it receives an F1 score of zero. We then average the scores across all $N$ workbooks:
+
+\begin{equation}
+  F_{1,\text{e2e}} = \frac{1}{N} \sum_{W=1}^{N} F_{1,W},
+  \qquad
+  \mathrm{MR} = \frac{\text{\# matched workbooks}}{N}.
+  \label{eq:macro-e2e}
+\end{equation}
+
+End-to-end macro F1 therefore measures how well a system performs across the entire benchmark, including workbooks where extraction fails completely. Each workbook contributes equally to the final score, regardless of how many tables or rows it contains.
+
+We additionally report Match Rate (MR), which represents the proportion of workbooks in which the system successfully extracts at least one matched table. Together, these metrics provide a broader view of system performance. Micro F1 measures extraction accuracy on successfully matched tables, while end-to-end macro F1 and Match Rate show how reliably the system works across different workbooks.
+
+Finally, we report the total number of incorrect cell values across the corpus, denoted by $E_{\text{tot}}$. This provides an additional measure of the overall volume of cell-level errors made during extraction.
+
+\subsection{Token Cost and Efficiency}
+\label{sec:metrics-cost}
+
+Extraction accuracy alone does not tell us how efficiently a system uses computational resources. For example, one system may achieve high accuracy by sending an entire workbook to an LLM in a single large request, while another may inspect and process only the necessary parts of the workbook. Although their extraction accuracy may be similar, their API usage and associated costs can differ considerably.
+
+To measure this difference, we record the number of input and output tokens used across all LLM calls for each workbook. Input tokens represent the information sent to the model, while output tokens represent the information generated by it. We calculate the total token usage for each workbook as:
+
+\begin{equation}
+  \bar{T} = \frac{1}{N} \sum_{W=1}^{N} T_{\text{tot},W},
+  \qquad
+  \eta = \frac{F_{1,\text{micro}}}{\bar{T} / 1000}.
+  \label{eq:token-eff}
+\end{equation}
+
+Here, $T_{\text{tot},W}$ is the sum of input and output tokens used to process workbook $W$, and $\bar{T}$ represents the average total token usage per workbook across the benchmark. We report the total corpus usage alongside the average input, output, and total tokens per workbook. Separating input and output usage is useful because different extraction approaches may have different resource requirements. For example, multimodal inspection may require substantial input tokens, whereas generating large JSON outputs or code may increase output token usage.
+
+We also define \emph{token efficiency} ($\eta$) to compare extraction accuracy against token consumption. It represents the micro F1 score achieved for every 1,000 average tokens used per workbook. A higher token efficiency indicates that a system achieves more accurate extraction with a smaller token budget, providing a useful measure of the trade-off between extraction quality and LLM usage.
