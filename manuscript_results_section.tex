@@ -6,59 +6,16 @@
 \label{sec:results}
 
 We evaluate ExtraBench on the 200-workbook release using the detection and
-content metrics of Section~\ref{sec:tasks-metrics}. Every agent configuration
+content metrics of Section~\ref{sec:tasks-metrics}, under the controlled
+protocol of Section~\ref{sec:experimental-setup}. Every agent configuration
 is an instance of the same LangGraph pipeline; the three ablation flags of
-Section~\ref{sec:arch-ablation} select layout proposals, vision, and codegen.
+Section~\ref{sec:exp-ablations} select layout proposals, vision, and codegen.
 We report three complementary views: (i)~the full multimodal system
 (\texttt{XY\_MMCG}) against two non-agent baselines; (ii)~the eight-way
 architectural ablation on \emph{all three} LLM backends (Gemini, OpenAI, and
 Qwen); and (iii)~token cost and failure behaviour. Headline content scores are
 micro F1 on matched tables, per-table macro F1, end-to-end per-workbook macro
 F1, and match rate (MR). Data Integrity is not used as a headline metric.
-
-\subsection{Experimental Setup}
-\label{sec:results-setup}
-
-\paragraph{Agent systems.}
-The agent variants follow Table~\ref{tab:ablation-map}.
-\texttt{XY\_MMCG} enables XY-cut, vision, and codegen and is our full system.
-We instantiate the same graph on three LLM backends---Gemini, OpenAI, and
-Qwen---and run the full eight-flag ablation on each backend (24 agent
-configurations in total). That design separates architectural effects (shared
-across providers) from backbone effects (same flags, different LLMs).
-
-\paragraph{Baselines.}
-To test whether an agent loop is necessary, we compare against two
-\emph{single-shot} LLM baselines that use the same extraction contract
-(tables, A1 bounds, ``\texttt{\ >\ }'' headers, merge anchors,
-\texttt{col\_$n$} placeholders) but have no XY-cut proposals, peek tools,
-vision snapshots, code generation, or validation retry:
-\begin{itemize}
-  \item \textbf{MD} (markdown baseline): each workbook is serialized to
-        markdown---one block per sheet with a real Excel row index column and
-        lettered columns---and sent to the LLM in a single request that must
-        return regions and JSON tables together
-        (\texttt{markdown\_benchmark.py}).
-  \item \textbf{PYXL} (raw openpyxl baseline): the same one-shot protocol, but
-        the workbook is dumped as raw cell lines
-        (\texttt{r$<$row$>$: A=$\ldots$ | B=$\ldots$}) plus an explicit
-        \texttt{MERGED\_A1} merge list, with no markdown table formatting
-        (\texttt{rawextract\_benchmark.py}).
-\end{itemize}
-MD and PYXL therefore differ only in how the sheet is linearized for the
-model; both are non-agent upper bounds on ``give the model the whole workbook
-once.'' We report them primarily with Gemini (complete 200-workbook runs).
-Qwen variants of the same baselines are noted where available; incomplete
-Qwen baseline folders are marked with their effective~$N$.
-
-\paragraph{Aggregation.}
-Detection scores use Error-of-Boundary matching against TableSense regions
-(EoB~$\le 2$). Content scores use the header-aware table matching and
-row-level micro/macro aggregates of Section~\ref{sec:metrics-content}.
-Token counts are summed from each run's recorded input and output usage.
-For each workbook we keep the latest result JSON under the corresponding
-\texttt{*\_RUNS} directory. Unless noted, agent and Gemini baseline
-configurations use all 200 workbooks.
 
 % ---------------------------------------------------------------------------
 \subsection{Full System and Baselines}
@@ -137,7 +94,7 @@ holds for all three LLMs.
 
 \begin{table}[t]
   \caption{Content ablations across LLM backends (N=200): micro F1 on matched
-    tables. Flag columns follow Section~\ref{sec:arch-ablation}.}
+    tables. Flag columns follow Section~\ref{sec:exp-ablations}.}
   \label{tab:results-content-ablation}
   \begin{tabular}{lccc ccc}
     \toprule
@@ -265,6 +222,16 @@ provider-level patterns: whether method rankings are stable across Gemini,
 OpenAI, and Qwen; where MR and e2e F1 diverge for the same flags; and whether
 failures concentrate on one provider.
 % TODO: fill from Tables~\ref{tab:results-content-ablation}--\ref{tab:results-det-ablation-full}.
+
+\subsection{OpenAI AM Follow-up with GPT-6 Luna}
+\label{sec:results-gpt6}
+
+The eight OpenAI ablations use \texttt{gpt-4o-mini}. After inspecting those
+results we re-ran the \texttt{AM} configuration with \texttt{gpt-6-luna}
+(\texttt{openai6\_AM\_RUNS}; 199 workbooks). This subsection reports that
+follow-up and what it implies for the \texttt{gpt-4o-mini} AM scores.
+% TODO: insert GPT-6 AM detection/content numbers and compare with
+% gpt-4o-mini AM and Gemini AM.
 
 \subsection{Efficiency}
 \label{sec:results-efficiency}

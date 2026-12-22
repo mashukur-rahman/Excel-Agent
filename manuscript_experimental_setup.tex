@@ -1,0 +1,129 @@
+\section{Experimental Setup}
+\label{sec:experimental-setup}
+
+This section describes the experimental conditions used to evaluate ExtraBench and the baseline systems. To ensure a fair comparison, we keep the dataset, extraction contract, scoring procedure, and decoding settings consistent across experiments. The experiments vary three aspects: the agent's architectural components, the underlying LLM backbone, and the interaction protocol (agent-based versus single-shot).
+
+\subsection{Baselines}
+\label{sec:exp-baselines}
+
+To examine the contribution of the agent-based approach, we compare ExtraBench against two single-shot LLM baselines. Both baselines receive the same extraction contract as the agent, including table names, A1 boundaries, multi-level headers joined with ``\texttt{\ >\ }'', merge-anchor values only, and \texttt{col\_$n$} placeholders. Unlike the agent, however, each baseline must identify table regions and generate the corresponding JSON tables in a single request. Neither baseline uses XY-cut proposals, peek tools, visual snapshots, code generation, or validation-based retries.
+
+The two baselines differ in how the workbook content is presented to the LLM.
+\paragraph{Markdown baseline (MD)}
+For this baseline, the entire workbook is converted into a Markdown representation, with a separate block for each worksheet. Each block preserves the original Excel row indices and uses spreadsheet column letters as column identifiers. The model relies solely on this representation to identify table structures and extract their contents. For each detected table, it returns the corresponding A1 region boundaries and extracted rows. We evaluate MD on both table detection, using the TableSense A1 regions as ground truth, and content extraction, using our JSON annotations.
+\paragraph{Raw-cell baseline (PYXL)}
+This baseline receives a direct cell-level representation of the workbook generated using openpyxl. For each sheet, the input first lists merged cell ranges in A1 notation, followed by one line per worksheet row. Each row follows the format \texttt{r$<$row$>$: A=$\ldots$ | B=$\ldots$}, where empty cells are represented by their column letters without associated values. Unlike MD, this representation does not impose any Markdown table structure. The model must identify table regions and produce the extracted JSON content in a single request. PYXL is evaluated on the same detection and extraction tasks as MD.
+
+Comparing MD and PYXL allows us to examine how the input representation affects single-shot extraction performance, independently of the agent-based interaction protocol.
+
+\subsection{Ablation Configurations}
+\label{sec:exp-ablations}
+We conduct an ablation study to examine the individual and combined
+contributions of three architectural components: recursive XY-cut,
+vision, and code generation. All configurations share the same
+LangGraph pipeline, with three Boolean switches controlling the
+activation of these components. The resulting eight configurations
+are described below.
+
+\begin{itemize}
+    \item \texttt{DET}: Uses neither XY-cut nor visual inputs.
+    Table detection relies on textual and style-based information,
+    while a deterministic extractor handles content extraction.
+
+    \item \texttt{AM}: Extends the detection-only configuration by
+    enabling LLM-based code generation. The model generates and
+    executes extraction functions, but operates without XY-cut
+    partitioning or visual inputs.
+
+    \item \texttt{MM}: Enables visual inputs while retaining the
+    deterministic extraction mechanism. The detector can use
+    sheet maps and region snapshots, but extraction does not
+    involve LLM-generated code.
+
+    \item \texttt{MMCG}: Combines visual inputs with LLM-based
+    code generation. However, it does not apply XY-cut partitioning,
+    allowing us to examine the multimodal and code-generation
+    components independently of spatial region splitting.
+
+    \item \texttt{XY\_DET}: Enables recursive XY-cut while keeping
+    vision and code generation disabled. The detector receives
+    multiple spatially partitioned candidate regions, while
+    extraction uses the deterministic extractor.
+
+    \item \texttt{XY\_AM}: Combines recursive XY-cut with
+    LLM-based code generation, but excludes visual inputs.
+    This configuration examines whether spatial partitioning
+    improves the agent when operating entirely on textual
+    and style-based representations.
+
+    \item \texttt{XY\_MM}: Combines recursive XY-cut with visual
+    inputs while retaining deterministic extraction. It allows
+    the agent to use both spatial and visual information during
+    detection without relying on generated extraction code.
+
+    \item \texttt{XY\_MMCG}: Enables 
+    recursive XY-cut, visual inputs, and LLM-based code generation all three components.
+\end{itemize}
+
+Table~\ref{tab:ablation-map} summarizes the eight configurations
+and indicates which architectural components and extraction
+mechanisms are active in each.
+
+\begin{table}[t]
+  \caption{Agent configurations and their corresponding architectural components. A checkmark indicates an enabled component. Deterministic extraction is used when code generation is disabled.}
+  \label{tab:ablation-map}
+  \begin{tabular}{lcccc}
+    \toprule
+    Configuration & XY-cut & Vision & Codegen & Det.\ extract \\
+    \midrule
+    \texttt{DET}     & $\times$ & $\times$ & $\times$ & \checkmark \\
+    \texttt{AM}      & $\times$ & $\times$ & \checkmark & $\times$ \\
+    \texttt{MM}      & $\times$ & \checkmark & $\times$ & \checkmark \\
+    \texttt{MMCG}    & $\times$ & \checkmark & \checkmark & $\times$ \\
+    \texttt{XY\_DET} & \checkmark & $\times$ & $\times$ & \checkmark \\
+    \texttt{XY\_AM}  & \checkmark & $\times$ & \checkmark & $\times$ \\
+    \texttt{XY\_MM}  & \checkmark & \checkmark & $\times$ & \checkmark \\
+    \texttt{XY\_MMCG}& \checkmark & \checkmark & \checkmark & $\times$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+
+% \paragraph{XY-cut.}
+% The \texttt{USE\_XY\_CUT} switch controls how candidate table regions are generated. When enabled, the system recursively divides each worksheet at empty-row and empty-column gaps, producing multiple candidate regions. These proposals are used by the overview text, sheet maps, and grow-to-region repair mechanisms. When disabled, the same proposal interface returns a single bounding box covering the non-empty content of each sheet. Consequently, the detector receives no multi-region layout proposals.
+
+% \paragraph{Vision.}
+% The \texttt{USE\_VISION} switch determines whether visual information is included in the agent's inputs. When enabled, the system provides color-coded sheet maps, PNG snapshots of peeked windows, and header-band images during code generation. When disabled, these images are excluded, and the agent operates using textual overviews, cell values, and style information, including bold formatting, cell fills, and merged ranges.
+
+% \paragraph{Code generation.}
+% The \texttt{USE\_CODEGEN} switch determines how the detected table regions are extracted. When enabled, the LLM generates an \texttt{extract\_all} function, which is then executed against the workbook. If validation fails, the system can retry by requesting revised extraction code. When disabled, the generated-code path is replaced with a deterministic, parameterized extractor. This extractor applies the same detected boundaries, merge-handling rules, and header-assembly logic without generating Python code. In this configuration, validation does not trigger another extraction attempt.
+
+% The \texttt{XY\_MMCG} configuration enables all three components and represents the complete ExtraBench system used in the main comparisons against MD and PYXL. The remaining seven configurations are used to investigate the individual and combined contributions of the architectural components. We evaluate all eight configurations using each of the three LLM backbones (Gemini, OpenAI, and Qwen), resulting in 24 agent configurations.
+
+\subsection{Models and Implementation}
+\label{sec:exp-models}
+
+We evaluate the system using three LLM backbones: Gemini, OpenAI, and Qwen. All agent and baseline calls use a temperature setting of~$0$. The specific models are as follows:
+
+\begin{itemize}
+  \item \textbf{Gemini}: \texttt{gemini-3.1-flash-lite}
+  \item \textbf{OpenAI}: \texttt{gpt-4o-mini, gpt-6-luna}
+  \item \textbf{Qwen}: \texttt{qwen3.7-flash}
+\end{itemize}
+
+The Gemini model is accessed directly through the Google GenAI API,
+whereas the OpenAI and Qwen models are accessed through OpenRouter,
+which acts as an API aggregator for routing requests to the respective
+model providers. We initially evaluated all eight agent configurations
+using \texttt{gpt-4o-mini} as the OpenAI backbone. However, these
+experiments showed substantially lower performance compared with
+Gemini and Qwen. Given that \texttt{gpt-4o-mini} has a context window
+of 128K tokens which is considerably smaller than the approximately 1M-token
+context windows of Gemini 3.1 Flash-Lite, Qwen3.7 Flash, we conducted an additional experiment to investigate
+whether context-window limitations could have contributed to the
+observed performance gap. Specifically, we re-ran the \texttt{AM}
+configuration using \texttt{gpt-6-luna} as the backbone because that has a 1M-token context window . The results of this additional experiment are discussed in detail in the Results section.
+
+During execution, the detection agent can perform up to 30 peek rounds, while code generation allows a maximum of five retries. Detection is performed only once per run and is not repeated if extraction fails.
+
+
