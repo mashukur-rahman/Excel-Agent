@@ -11,7 +11,12 @@ from google import genai
 from google.genai import types
 from langchain_openai import ChatOpenAI
 
-from config import QWEN_API_KEY, QWEN_MODEL, QWEN_BASE_URL
+from config import (
+    QWEN_API_KEY,
+    QWEN_MODEL,
+    QWEN_BASE_URL,
+    OPENROUTER_OPENAI_BASELINE_MODEL,
+)
 from harness.utils.config import ROOT_DIR
 from harness.utils.benchFiles import ground_truth_benchmark_files, record_failure
 from harness.metrics.tableEvaluation import TableResultAdapter
@@ -19,8 +24,8 @@ from harness.metrics.tableEvaluation import TableResultAdapter
 MODEL = "gemini-3.1-flash-lite"
 client = genai.Client(api_key="AIzaSyAAujAXtxvFWpgTPYlit7ZkXfyOyLtC2dQ")
 
-# "gemini" (original baseline) or "qwen" (same OpenRouter model as the Qwen agent).
-# Set from --provider in __main__.
+# "gemini" (original baseline), "qwen" (Qwen agent model on OpenRouter),
+# or "openai" (gpt-6-luna on OpenRouter). Set from --provider in __main__.
 PROVIDER = "gemini"
 
 # Closest single-shot match to the multimodal agent's detect + extract + infer
@@ -247,13 +252,13 @@ def extract_usage(response) -> dict:
     }
 
 
-# ---------- Qwen (OpenRouter, OpenAI-compatible) ----------
-def call_qwen(prompt: str):
+# ---------- OpenRouter (OpenAI-compatible: Qwen or GPT-6 Luna) ----------
+def call_openrouter(prompt: str, model: str, label: str):
     """Same system prompt and WorkbookResult schema as the Gemini call."""
     if not QWEN_API_KEY:
         raise RuntimeError("Set QWEN_API_KEY (or OPENROUTER_API_KEY) in .env")
     llm = ChatOpenAI(
-        model=QWEN_MODEL,
+        model=model,
         api_key=QWEN_API_KEY,
         base_url=QWEN_BASE_URL,
         temperature=0,
@@ -266,7 +271,7 @@ def call_qwen(prompt: str):
         raw = out["raw"]
         reason = (raw.response_metadata or {}).get("finish_reason")
         raise RuntimeError(
-            f"Qwen output did not match schema: parsing_error={out['parsing_error']!r}, "
+            f"{label} output did not match schema: parsing_error={out['parsing_error']!r}, "
             f"finish_reason={reason!r}, tool_calls={len(raw.tool_calls or [])}, "
             f"content={str(raw.content)[:200]!r}"
         )
@@ -298,7 +303,9 @@ Workbook markdown:
 {sheet_md}
 """
     if PROVIDER == "qwen":
-        return call_qwen(prompt)
+        return call_openrouter(prompt, QWEN_MODEL, "Qwen")
+    if PROVIDER == "openai":
+        return call_openrouter(prompt, OPENROUTER_OPENAI_BASELINE_MODEL, "OpenAI")
     response = client.models.generate_content(
         model=MODEL,
         contents=prompt,
@@ -391,7 +398,9 @@ def parse_args():
     parser = argparse.ArgumentParser(
         description="Markdown baseline over the 200 ground-truth workbooks."
     )
-    parser.add_argument("--provider", choices=["gemini", "qwen"], default="gemini")
+    parser.add_argument(
+        "--provider", choices=["gemini", "qwen", "openai"], default="gemini"
+    )
     parser.add_argument(
         "--resume", action="store_true",
         help="Skip files that already have a result folder in the output directory.",
@@ -405,6 +414,8 @@ if __name__ == "__main__":
 
     if PROVIDER == "qwen":
         out_dir, prefix = ROOT_DIR / "QWEN_MD_RUNS", "qwen_md"
+    elif PROVIDER == "openai":
+        out_dir, prefix = ROOT_DIR / "OPENAI_MD_RUNS", "openai_md"
     else:
         out_dir, prefix = ROOT_DIR / "MD_RUNS", "md_bench"
     out_dir.mkdir(parents=True, exist_ok=True)

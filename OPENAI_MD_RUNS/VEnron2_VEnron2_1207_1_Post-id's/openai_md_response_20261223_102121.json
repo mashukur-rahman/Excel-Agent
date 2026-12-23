@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:H9"
+        ],
+        "PredictedRegions": [
+            "A1:H9"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 2401,
+        "Output Token": 864,
+        "Total": 3265
+    },
+    "Data Integrity": {
+        "Sheet1_Wellhead / FTOC / Cad GD / WT-Socal / Bankruptcy / Aruba / WestSJ / NGPR": {
+            "status": "SUCCESS",
+            "data_integrity_score": 58.93,
+            "row_match_percentage": 28.57,
+            "total_gt_rows": 7,
+            "total_llm_rows": 7,
+            "matching_rows_count": 2,
+            "cell_mismatches_count": 23
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 58.93,
+            "overall_row_match_percentage": 28.57,
+            "total_gt_rows": 7,
+            "total_llm_rows": 7,
+            "total_matching_rows": 2,
+            "total_gt_cells": 56,
+            "total_cell_mismatches": 23
+        }
+    }
+}

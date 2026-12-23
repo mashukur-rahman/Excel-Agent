@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B2:I225"
+        ],
+        "PredictedRegions": [
+            "B2:I225"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 10083,
+        "Output Token": 20840,
+        "Total": 30923
+    },
+    "Data Integrity": {
+        "Final List of Ref Credits_Y=Both Credit and Legal already approve; DW/PS = Weekes Provisional; WB/MT = Bradford/Taylor to look at": {
+            "status": "SUCCESS",
+            "data_integrity_score": 80.61,
+            "row_match_percentage": 44.84,
+            "total_gt_rows": 223,
+            "total_llm_rows": 223,
+            "matching_rows_count": 100,
+            "cell_mismatches_count": 123
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 93.11,
+            "overall_row_match_percentage": 44.84,
+            "total_gt_rows": 223,
+            "total_llm_rows": 223,
+            "total_matching_rows": 100,
+            "total_gt_cells": 1784,
+            "total_cell_mismatches": 123
+        }
+    }
+}

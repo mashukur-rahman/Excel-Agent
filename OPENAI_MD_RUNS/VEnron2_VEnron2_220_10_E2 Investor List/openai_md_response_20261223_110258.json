@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:O92"
+        ],
+        "PredictedRegions": [
+            "A6:N82"
+        ],
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1Score": 0.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 8345,
+        "Output Token": 9923,
+        "Total": 18268
+    },
+    "Data Integrity": {
+        "Sale of 2000 Power Plants/Sites: LV Cogen and Pastoria_Sale of 2000 Power Plants/Sites: LV Cogen and Pastoria — Prospective Investors List": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 38,
+            "total_llm_rows": 38,
+            "matching_rows_count": 38,
+            "cell_mismatches_count": 0
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 100.0,
+            "overall_row_match_percentage": 100.0,
+            "total_gt_rows": 38,
+            "total_llm_rows": 38,
+            "total_matching_rows": 38,
+            "total_gt_cells": 532,
+            "total_cell_mismatches": 0
+        }
+    }
+}

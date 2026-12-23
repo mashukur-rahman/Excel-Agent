@@ -17,6 +17,12 @@ QWEN_BASE_URL = os.environ.get("QWEN_BASE_URL", "https://openrouter.ai/api/v1")
 # Used by test_openai.py; model_openai.py still talks to OpenAI directly by default.
 OPENROUTER_OPENAI_MODEL = os.environ.get("OPENROUTER_OPENAI_MODEL", "openai/gpt-4o-mini")
 
+# OpenAI MD/PYXL one-shot baselines. Full-workbook dumps need the ~1M-token
+# GPT-6 Luna window; the agent grid stays on OPENROUTER_OPENAI_MODEL.
+OPENROUTER_OPENAI_BASELINE_MODEL = os.environ.get(
+    "OPENROUTER_OPENAI_BASELINE_MODEL", "openai/gpt-6-luna"
+)
+
 # Same Gemini model as model.py (gemini-3.1-flash-lite), OpenRouter slug.
 # Used only when a runner sets model.GEMINI_BASE_URL. Direct Google calls are unchanged.
 OPENROUTER_GEMINI_MODEL = os.environ.get(

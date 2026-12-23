@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:G113"
+        ],
+        "PredictedRegions": [
+            "A1:G113"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 6237,
+        "Output Token": 8523,
+        "Total": 14760
+    },
+    "Data Integrity": {
+        "Recorded_Channels__Analog__Node_Recorded Channels Analog Node": {
+            "status": "SUCCESS",
+            "data_integrity_score": 63.27,
+            "row_match_percentage": 2.68,
+            "total_gt_rows": 112,
+            "total_llm_rows": 110,
+            "matching_rows_count": 3,
+            "cell_mismatches_count": 288
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 63.27,
+            "overall_row_match_percentage": 2.68,
+            "total_gt_rows": 112,
+            "total_llm_rows": 110,
+            "total_matching_rows": 3,
+            "total_gt_cells": 784,
+            "total_cell_mismatches": 288
+        }
+    }
+}

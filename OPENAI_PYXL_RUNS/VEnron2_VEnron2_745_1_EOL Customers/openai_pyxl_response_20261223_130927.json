@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A4:N233"
+        ],
+        "PredictedRegions": [
+            "A4:N233"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 16765,
+        "Output Token": 755,
+        "Total": 17520
+    },
+    "Data Integrity": {
+        "NATURAL GAS PHASE 1 CUSTOMER LISTING_NATURAL GAS PHASE 1 CUSTOMER LISTING": {
+            "status": "SUCCESS",
+            "data_integrity_score": 0.28,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 228,
+            "total_llm_rows": 1,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 2727
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 14.57,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 228,
+            "total_llm_rows": 1,
+            "total_matching_rows": 0,
+            "total_gt_cells": 3192,
+            "total_cell_mismatches": 2727
+        }
+    }
+}

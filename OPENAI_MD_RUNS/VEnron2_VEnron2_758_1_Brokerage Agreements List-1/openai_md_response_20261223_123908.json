@@ -1,0 +1,42 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:W27",
+            "B31:D51"
+        ],
+        "PredictedRegions": [
+            "A1:Y27"
+        ],
+        "Precision": 1.0,
+        "Recall": 0.5,
+        "F1Score": 0.6667,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 2,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 7182,
+        "Output Token": 10180,
+        "Total": 17362
+    },
+    "Data Integrity": {
+        "Brokerage Agreements List_Brokerage Firm Agreements": {
+            "status": "SUCCESS",
+            "data_integrity_score": 96.32,
+            "row_match_percentage": 46.15,
+            "total_gt_rows": 26,
+            "total_llm_rows": 26,
+            "matching_rows_count": 12,
+            "cell_mismatches_count": 22
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 96.32,
+            "overall_row_match_percentage": 46.15,
+            "total_gt_rows": 26,
+            "total_llm_rows": 26,
+            "total_matching_rows": 12,
+            "total_gt_cells": 598,
+            "total_cell_mismatches": 22
+        }
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A3:M16"
+        ],
+        "PredictedRegions": [
+            "A3:M16"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 3282,
+        "Output Token": 3683,
+        "Total": 6965
+    },
+    "Data Integrity": {
+        "City of Palo Alto Direct Access Eligible Load MMBtu_City of Palo Alto - Direct Access Eligible Load (MMBtu)": {
+            "status": "SUCCESS",
+            "data_integrity_score": 8.88,
+            "row_match_percentage": 7.69,
+            "total_gt_rows": 13,
+            "total_llm_rows": 13,
+            "matching_rows_count": 1,
+            "cell_mismatches_count": 24
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 85.8,
+            "overall_row_match_percentage": 7.69,
+            "total_gt_rows": 13,
+            "total_llm_rows": 13,
+            "total_matching_rows": 1,
+            "total_gt_cells": 169,
+            "total_cell_mismatches": 24
+        }
+    }
+}

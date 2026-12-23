@@ -1,0 +1,43 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B2:I225"
+        ],
+        "PredictedRegions": [
+            "B2:I225",
+            "A1:A0",
+            "A1:A0"
+        ],
+        "Precision": 0.3333,
+        "Recall": 1.0,
+        "F1Score": 0.5,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 11503,
+        "Output Token": 18611,
+        "Total": 30114
+    },
+    "Data Integrity": {
+        "Final List of Ref Credits_Counterparty Credit List": {
+            "status": "SUCCESS",
+            "data_integrity_score": 68.11,
+            "row_match_percentage": 44.84,
+            "total_gt_rows": 223,
+            "total_llm_rows": 223,
+            "matching_rows_count": 100,
+            "cell_mismatches_count": 123
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 93.11,
+            "overall_row_match_percentage": 44.84,
+            "total_gt_rows": 223,
+            "total_llm_rows": 223,
+            "total_matching_rows": 100,
+            "total_gt_cells": 1784,
+            "total_cell_mismatches": 123
+        }
+    }
+}

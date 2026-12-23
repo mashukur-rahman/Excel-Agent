@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "C4:G159"
+        ],
+        "PredictedRegions": [
+            "C4:G159"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 15240,
+        "Output Token": 11257,
+        "Total": 26497
+    },
+    "Data Integrity": {
+        "POWER CREDIT WATCH LIST, AS OF 12/18/2000, CALL 3-1803_POWER CREDIT WATCH LIST, AS OF 12/18/2000, CALL 3-1803": {
+            "status": "SUCCESS",
+            "data_integrity_score": 97.97,
+            "row_match_percentage": 97.47,
+            "total_gt_rows": 158,
+            "total_llm_rows": 155,
+            "matching_rows_count": 154,
+            "cell_mismatches_count": 16
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 97.97,
+            "overall_row_match_percentage": 97.47,
+            "total_gt_rows": 158,
+            "total_llm_rows": 155,
+            "total_matching_rows": 154,
+            "total_gt_cells": 790,
+            "total_cell_mismatches": 16
+        }
+    }
+}

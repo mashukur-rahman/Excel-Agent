@@ -1,0 +1,73 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "C25:M34",
+            "C4:M13",
+            "C38:M47",
+            "C15:M24"
+        ],
+        "PredictedRegions": [
+            "D6:M13",
+            "D17:M24",
+            "D27:M34",
+            "D40:M47"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 0.0,
+        "True Tables": 4,
+        "Correctly Identified Table": 0
+    },
+    "Used Token": {
+        "Input Token": 4906,
+        "Output Token": 5597,
+        "Total": 10503
+    },
+    "Data Integrity": {
+        "Total License Fees for One Office": "No matched table has found",
+        "Total License Fees for Two Offices": "No matched table has found",
+        "Total License Fees for Three Offices": "No matched table has found",
+        "Total License Fees for Enterprise-Wide_Total License Fees for Enterprise-Wide": {
+            "status": "FAILED",
+            "error": "No overlapping columns found between Ground Truth and LLM table.",
+            "data_integrity_score": 0.0,
+            "row_match_percentage": 0.0,
+            "missing_columns_in_llm": [
+                "serving four or more offices, up to:",
+                "total users",
+                "any one retainer",
+                "any two retainers",
+                "all three retainers",
+                "daily demand forecast",
+                "ngl market service",
+                "eng service",
+                "emis: sox/nox",
+                "emis: global warm.",
+                "emis: both svcs."
+            ],
+            "extra_columns_in_llm": [
+                "total > users",
+                "col_4",
+                "any one > retainer",
+                "any two > retainers",
+                "all three > retainers",
+                "demand > forecast",
+                "ngl market > service",
+                "eng > service",
+                "emis: > sox/nox",
+                "emis: > global warm.",
+                "emis: > both svcs."
+            ]
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 0.0,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 0,
+            "total_llm_rows": 0,
+            "total_matching_rows": 0,
+            "total_gt_cells": 55,
+            "total_cell_mismatches": 55
+        }
+    }
+}

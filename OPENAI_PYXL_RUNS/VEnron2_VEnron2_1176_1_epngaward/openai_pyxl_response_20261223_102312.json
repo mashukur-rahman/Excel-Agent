@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "B6:H13"
+        ],
+        "PredictedRegions": [
+            "B6:H13"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 2686,
+        "Output Token": 905,
+        "Total": 3591
+    },
+    "Data Integrity": {
+        "Summary of El Paso Capacity Award_Summary of El Paso Capacity Award": {
+            "status": "SUCCESS",
+            "data_integrity_score": 65.71,
+            "row_match_percentage": 0.0,
+            "total_gt_rows": 5,
+            "total_llm_rows": 6,
+            "matching_rows_count": 0,
+            "cell_mismatches_count": 12
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 65.71,
+            "overall_row_match_percentage": 0.0,
+            "total_gt_rows": 5,
+            "total_llm_rows": 6,
+            "total_matching_rows": 0,
+            "total_gt_cells": 35,
+            "total_cell_mismatches": 12
+        }
+    }
+}

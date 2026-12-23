@@ -1,0 +1,41 @@
+{
+    "Detection Performance": {
+        "TrueRegions": [
+            "A1:H28"
+        ],
+        "PredictedRegions": [
+            "A1:H28"
+        ],
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1Score": 1.0,
+        "Sheet Accuracy": 1.0,
+        "True Tables": 1,
+        "Correctly Identified Table": 1
+    },
+    "Used Token": {
+        "Input Token": 3229,
+        "Output Token": 3031,
+        "Total": 6260
+    },
+    "Data Integrity": {
+        "Sheet1_Price Curve Risk Positions": {
+            "status": "SUCCESS",
+            "data_integrity_score": 100.0,
+            "row_match_percentage": 100.0,
+            "total_gt_rows": 27,
+            "total_llm_rows": 27,
+            "matching_rows_count": 27,
+            "cell_mismatches_count": 0
+        },
+        "overall_summary": {
+            "overall_data_integrity_score": 100.0,
+            "overall_row_match_percentage": 100.0,
+            "total_gt_rows": 27,
+            "total_llm_rows": 27,
+            "total_matching_rows": 27,
+            "total_gt_cells": 216,
+            "total_cell_mismatches": 0
+        }
+    }
+}
