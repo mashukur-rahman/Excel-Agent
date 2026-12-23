@@ -1,0 +1,162 @@
+%% Appendix: full ablation tables. Paste after the main results.
+%% The main Results section keeps the XY_MMCG tables and summarizes the best configuration.
+
+\appendix
+\section{Detailed Ablation Results}
+\label{app:ablation}
+
+This appendix reports precision, recall, and F1, end-to-end reliability, and token cost for all eight agent configurations on the Gemini, OpenAI, and Qwen backbones. The main Results section reports the full \texttt{XY\_MMCG} configuration and summarizes the strongest configuration for each metric.
+
+\begin{table}[t]
+  \caption{Table detection precision, recall, and F1 for all eight agent configurations on the 200 ExtraBench workbooks. A predicted region is correct when Error-of-Boundary is at most 2. Bold marks the highest value in each column.}
+  \label{tab:results-det-ablation}
+  \begin{tabular}{llccc}
+    \toprule
+    Backbone & Configuration & Precision & Recall & F1 \\
+    \midrule
+    Qwen & \texttt{DET} & 0.8367 & 0.8402 & 0.8384 \\
+    Qwen & \texttt{AM} & 0.8455 & 0.8525 & 0.8490 \\
+    Qwen & \texttt{MM} & 0.8199 & 0.8770 & 0.8475 \\
+    Qwen & \texttt{MMCG} & \textbf{0.8471} & \textbf{0.8852} & \textbf{0.8657} \\
+    Qwen & \texttt{XY\_DET} & 0.6879 & 0.8402 & 0.7565 \\
+    Qwen & \texttt{XY\_AM} & 0.7305 & 0.8443 & 0.7833 \\
+    Qwen & \texttt{XY\_MM} & 0.7143 & 0.8607 & 0.7807 \\
+    Qwen & \texttt{XY\_MMCG} & 0.7224 & \textbf{0.8852} & 0.7956 \\
+    \midrule
+    Gemini & \texttt{DET} & 0.8110 & 0.8443 & 0.8273 \\
+    Gemini & \texttt{AM} & 0.8228 & 0.8566 & 0.8394 \\
+    Gemini & \texttt{MM} & 0.8103 & 0.8402 & 0.8249 \\
+    Gemini & \texttt{MMCG} & 0.8084 & 0.8648 & 0.8356 \\
+    Gemini & \texttt{XY\_DET} & 0.6012 & 0.8525 & 0.7051 \\
+    Gemini & \texttt{XY\_AM} & 0.5753 & 0.8607 & 0.6897 \\
+    Gemini & \texttt{XY\_MM} & 0.5698 & 0.8197 & 0.6723 \\
+    Gemini & \texttt{XY\_MMCG} & 0.6101 & 0.8402 & 0.7069 \\
+    \midrule
+    OpenAI & \texttt{DET} & 0.6527 & 0.6393 & 0.6460 \\
+    OpenAI & \texttt{AM} & 0.6844 & 0.6844 & 0.6844 \\
+    OpenAI & \texttt{MM} & 0.6151 & 0.6025 & 0.6087 \\
+    OpenAI & \texttt{MMCG} & 0.6307 & 0.6230 & 0.6268 \\
+    OpenAI & \texttt{XY\_DET} & 0.3470 & 0.6926 & 0.4624 \\
+    OpenAI & \texttt{XY\_AM} & 0.3477 & 0.6926 & 0.4630 \\
+    OpenAI & \texttt{XY\_MM} & 0.3020 & 0.6844 & 0.4191 \\
+    OpenAI & \texttt{XY\_MMCG} & 0.3051 & 0.6926 & 0.4236 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{table}[t]
+  \caption{Content extraction scores for all eight agent configurations on the 200 ExtraBench workbooks. Micro scores pool rows across matched tables. Macro scores average each matched table with equal weight. Bold marks the highest value in each column.}
+  \label{tab:results-ext-ablation}
+  \small
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabular}{llcccccc}
+    \toprule
+    & & \multicolumn{3}{c}{Micro} & \multicolumn{3}{c}{Macro} \\
+    \cmidrule(lr){3-5}\cmidrule(lr){6-8}
+    Backbone & Configuration & Precision & Recall & F1 & Precision & Recall & F1 \\
+    \midrule
+    Qwen & \texttt{DET} & 0.8078 & 0.8498 & 0.8282 & 0.8168 & \textbf{0.8241} & 0.8151 \\
+    Qwen & \texttt{AM} & 0.7724 & 0.8352 & 0.8025 & 0.7772 & 0.8029 & 0.7837 \\
+    Qwen & \texttt{MM} & 0.8216 & 0.8302 & 0.8259 & 0.8075 & 0.8061 & 0.8017 \\
+    Qwen & \texttt{MMCG} & 0.8312 & 0.8710 & 0.8506 & 0.8090 & 0.8219 & 0.8118 \\
+    Qwen & \texttt{XY\_DET} & 0.8593 & 0.8447 & 0.8519 & 0.8269 & 0.8090 & 0.8114 \\
+    Qwen & \texttt{XY\_AM} & 0.8106 & 0.8245 & 0.8175 & 0.7855 & 0.7844 & 0.7812 \\
+    Qwen & \texttt{XY\_MM} & 0.8675 & 0.8651 & 0.8663 & 0.8325 & 0.8166 & \textbf{0.8179} \\
+    Qwen & \texttt{XY\_MMCG} & 0.8253 & 0.8479 & 0.8365 & 0.8036 & 0.7957 & 0.7911 \\
+    \midrule
+    Gemini & \texttt{DET} & 0.8567 & 0.8823 & 0.8693 & 0.8127 & 0.8069 & 0.8054 \\
+    Gemini & \texttt{AM} & 0.8475 & 0.8871 & 0.8668 & 0.8150 & 0.8171 & 0.8091 \\
+    Gemini & \texttt{MM} & 0.8564 & \textbf{0.8875} & 0.8717 & 0.8226 & 0.8181 & 0.8142 \\
+    Gemini & \texttt{MMCG} & 0.8416 & 0.8406 & 0.8411 & 0.8112 & 0.8044 & 0.8023 \\
+    Gemini & \texttt{XY\_DET} & \textbf{0.9004} & 0.8545 & \textbf{0.8768} & \textbf{0.8355} & 0.7953 & 0.8054 \\
+    Gemini & \texttt{XY\_AM} & 0.8901 & 0.8528 & 0.8711 & 0.8300 & 0.7939 & 0.8027 \\
+    Gemini & \texttt{XY\_MM} & 0.8986 & 0.8487 & 0.8729 & 0.8315 & 0.7918 & 0.8008 \\
+    Gemini & \texttt{XY\_MMCG} & 0.8933 & 0.8229 & 0.8567 & 0.8222 & 0.7798 & 0.7879 \\
+    \midrule
+    OpenAI & \texttt{DET} & 0.8195 & 0.7123 & 0.7622 & 0.8024 & 0.7570 & 0.7675 \\
+    OpenAI & \texttt{AM} & 0.7465 & 0.6442 & 0.6916 & 0.6792 & 0.6544 & 0.6539 \\
+    OpenAI & \texttt{MM} & 0.8042 & 0.5626 & 0.6621 & 0.7983 & 0.7335 & 0.7458 \\
+    OpenAI & \texttt{MMCG} & 0.7538 & 0.5429 & 0.6312 & 0.7227 & 0.6734 & 0.6822 \\
+    OpenAI & \texttt{XY\_DET} & 0.8158 & 0.6483 & 0.7225 & 0.7810 & 0.7203 & 0.7379 \\
+    OpenAI & \texttt{XY\_AM} & 0.6524 & 0.5089 & 0.5718 & 0.6570 & 0.6143 & 0.6233 \\
+    OpenAI & \texttt{XY\_MM} & 0.8580 & 0.5417 & 0.6641 & 0.8148 & 0.7174 & 0.7429 \\
+    OpenAI & \texttt{XY\_MMCG} & 0.7582 & 0.4654 & 0.5768 & 0.8075 & 0.7183 & 0.7390 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{table}[t]
+  \caption{End-to-end F1 and match rate for all eight agent configurations on the 200 ExtraBench workbooks. A workbook with no matched table receives an F1 score of zero. Bold marks the highest value in each column.}
+  \label{tab:results-e2e-ablation}
+  \begin{tabular}{llcc}
+    \toprule
+    Backbone & Configuration & End-to-end F1 & Match rate \\
+    \midrule
+    Qwen & \texttt{DET} & 0.7495 & 0.9350 \\
+    Qwen & \texttt{AM} & 0.7112 & 0.9150 \\
+    Qwen & \texttt{MM} & 0.7413 & \textbf{0.9450} \\
+    Qwen & \texttt{MMCG} & 0.6275 & 0.8000 \\
+    Qwen & \texttt{XY\_DET} & 0.7541 & 0.9400 \\
+    Qwen & \texttt{XY\_AM} & 0.6968 & 0.9050 \\
+    Qwen & \texttt{XY\_MM} & \textbf{0.7585} & 0.9400 \\
+    Qwen & \texttt{XY\_MMCG} & 0.6487 & 0.8350 \\
+    \midrule
+    Gemini & \texttt{DET} & 0.7386 & 0.9300 \\
+    Gemini & \texttt{AM} & 0.7478 & 0.9400 \\
+    Gemini & \texttt{MM} & 0.7475 & 0.9350 \\
+    Gemini & \texttt{MMCG} & 0.7333 & 0.9400 \\
+    Gemini & \texttt{XY\_DET} & 0.7211 & 0.9050 \\
+    Gemini & \texttt{XY\_AM} & 0.7116 & 0.9000 \\
+    Gemini & \texttt{XY\_MM} & 0.7286 & 0.9200 \\
+    Gemini & \texttt{XY\_MMCG} & 0.7278 & 0.9350 \\
+    \midrule
+    OpenAI & \texttt{DET} & 0.6021 & 0.7900 \\
+    OpenAI & \texttt{AM} & 0.4867 & 0.7500 \\
+    OpenAI & \texttt{MM} & 0.6056 & 0.8250 \\
+    OpenAI & \texttt{MMCG} & 0.4639 & 0.6900 \\
+    OpenAI & \texttt{XY\_DET} & 0.5825 & 0.8050 \\
+    OpenAI & \texttt{XY\_AM} & 0.3920 & 0.6450 \\
+    OpenAI & \texttt{XY\_MM} & 0.5845 & 0.8150 \\
+    OpenAI & \texttt{XY\_MMCG} & 0.4342 & 0.6200 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{table}[t]
+  \caption{Token cost and efficiency for all eight agent configurations on the 200 ExtraBench workbooks. Averages are tokens per workbook. Efficiency is micro F1 per 1{,}000 average tokens. Bold marks the highest efficiency.}
+  \label{tab:results-cost-ablation}
+  \small
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabular}{llrrrrr}
+    \toprule
+    Backbone & Configuration & Avg.\ in & Avg.\ out & Avg.\ total & Total & Efficiency \\
+    \midrule
+    Qwen & \texttt{DET} & 9{,}897 & 7{,}266 & 17{,}164 & 3{,}432{,}732 & 0.0483 \\
+    Qwen & \texttt{AM} & 12{,}925 & 19{,}839 & 32{,}764 & 6{,}552{,}711 & 0.0245 \\
+    Qwen & \texttt{MM} & 9{,}596 & 3{,}729 & 13{,}325 & 2{,}664{,}895 & 0.0620 \\
+    Qwen & \texttt{MMCG} & 15{,}296 & 18{,}855 & 34{,}151 & 6{,}830{,}165 & 0.0249 \\
+    Qwen & \texttt{XY\_DET} & 10{,}903 & 8{,}075 & 18{,}978 & 3{,}795{,}511 & 0.0449 \\
+    Qwen & \texttt{XY\_AM} & 14{,}500 & 22{,}930 & 37{,}429 & 7{,}485{,}805 & 0.0218 \\
+    Qwen & \texttt{XY\_MM} & 10{,}568 & 4{,}761 & 15{,}329 & 3{,}065{,}862 & 0.0565 \\
+    Qwen & \texttt{XY\_MMCG} & 16{,}320 & 18{,}443 & 34{,}762 & 6{,}952{,}484 & 0.0241 \\
+    \midrule
+    Gemini & \texttt{DET} & 6{,}223 & 192 & 6{,}416 & 1{,}283{,}128 & \textbf{0.1355} \\
+    Gemini & \texttt{AM} & 8{,}154 & 964 & 9{,}119 & 1{,}823{,}707 & 0.0951 \\
+    Gemini & \texttt{MM} & 9{,}702 & 195 & 9{,}897 & 1{,}979{,}382 & 0.0881 \\
+    Gemini & \texttt{MMCG} & 13{,}203 & 968 & 14{,}171 & 2{,}834{,}125 & 0.0594 \\
+    Gemini & \texttt{XY\_DET} & 7{,}450 & 235 & 7{,}684 & 1{,}536{,}857 & 0.1141 \\
+    Gemini & \texttt{XY\_AM} & 9{,}851 & 1{,}100 & 10{,}950 & 2{,}190{,}065 & 0.0796 \\
+    Gemini & \texttt{XY\_MM} & 12{,}259 & 574 & 12{,}834 & 2{,}566{,}728 & 0.0680 \\
+    Gemini & \texttt{XY\_MMCG} & 15{,}414 & 1{,}014 & 16{,}428 & 3{,}285{,}521 & 0.0522 \\
+    \midrule
+    OpenAI & \texttt{DET} & 19{,}371 & 205 & 19{,}576 & 3{,}915{,}181 & 0.0389 \\
+    OpenAI & \texttt{AM} & 28{,}851 & 3{,}657 & 32{,}508 & 6{,}501{,}643 & 0.0213 \\
+    OpenAI & \texttt{MM} & 60{,}119 & 151 & 60{,}270 & 12{,}054{,}014 & 0.0110 \\
+    OpenAI & \texttt{MMCG} & 141{,}030 & 3{,}451 & 144{,}481 & 28{,}896{,}148 & 0.0044 \\
+    OpenAI & \texttt{XY\_DET} & 16{,}429 & 316 & 16{,}745 & 3{,}349{,}063 & 0.0431 \\
+    OpenAI & \texttt{XY\_AM} & 30{,}806 & 4{,}292 & 35{,}098 & 7{,}019{,}670 & 0.0163 \\
+    OpenAI & \texttt{XY\_MM} & 61{,}976 & 317 & 62{,}293 & 12{,}458{,}631 & 0.0107 \\
+    OpenAI & \texttt{XY\_MMCG} & 192{,}265 & 4{,}099 & 196{,}363 & 39{,}272{,}672 & 0.0029 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

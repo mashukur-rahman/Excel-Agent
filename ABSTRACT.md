@@ -1,0 +1,9 @@
+# ExtraBench: Designing and Benchmarking Agentic AI for Schema-Agnostic Data Extraction from Excel Spreadsheets
+
+Enterprise spreadsheets often encode table structure through layout and formatting rather than a predefined schema. Extracting structured data from these workbooks requires both locating tables and recovering their headers and cell values. We investigate how different extraction methods perform on these two tasks and whether the same architectural choices improve both.
+
+We design and implement a novel multimodal agent architecture that separates table discovery from content extraction and converts Excel workbooks into structured JSON without a predefined schema. To evaluate the architecture, we construct ExtraBench by pairing TableSense boundary annotations with 200 fully annotated, human-reviewed JSON files, one per Enron workbook, covering 256 tables and 70,545 cells.
+
+We benchmark table detection and header-aware row extraction separately. The comparison covers TableSense’s convolutional table detector, Microsoft’s vision-language approach, methods based on spreadsheet encoders and model fine-tuning, and single-pass baselines that use Markdown or raw cell data. We also conduct thorough ablation studies across Gemini, OpenAI, and Qwen to assess how different combinations of architectural components affect each task.
+
+Among the evaluated agent configurations, the best table detection F1 was 0.8657 (precision 0.8471, recall 0.8852). For content extraction, the best F1 was 0.8768 (precision 0.9004, recall 0.8545) when pooling rows across matched tables. When each matched table was scored separately and given equal weight regardless of size, the best average F1 was 0.8179 (average precision 0.8325, average recall 0.8166). The strongest agent configuration for detection was not the strongest for extraction under either scoring approach, showing why the two tasks should be evaluated separately.

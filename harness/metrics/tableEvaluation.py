@@ -47,11 +47,11 @@ class EvalutaionMetric():
         tp, fp, fn = 0, 0, 0
 
         if not gt_list and not pred_list:
-            return tp, fp, fn, True  # Perfect match on an empty sheet
+            return tp, fp, fn, 0
         if not pred_list:
-            return 0, 0, len(gt_list), False
+            return 0, 0, len(gt_list), 0
         if not gt_list:
-            return 0, len(pred_list), 0, False
+            return 0, len(pred_list), 0, 0
 
         pairs = []
         for i, gt in enumerate(gt_list):
@@ -63,21 +63,20 @@ class EvalutaionMetric():
 
         matched_gt = set()
         matched_pred = set()
-        #print(pairs)
+        exact_matches = 0
         for eob, gt_idx, pred_idx in pairs:
             if gt_idx in matched_gt or pred_idx in matched_pred:
                 continue
             if eob <= threshold:
                 tp += 1
+                if eob == 0:
+                    exact_matches += 1
                 matched_gt.add(gt_idx)
                 matched_pred.add(pred_idx)
         fn = len(gt_list) - len(matched_gt)
         fp = len(pred_list) - len(matched_pred)
 
-        # Sheet is perfectly accurate if all tables matched with 0 errors and no FPs/FNs
-        is_exact_sheet_match = len([item for item in gt_list if item in pred_list])
-
-        return tp, fp, fn, is_exact_sheet_match
+        return tp, fp, fn, exact_matches
 
 
     def evaluate_regions(self,table_pairs, threshold=2):
