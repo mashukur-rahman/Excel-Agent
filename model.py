@@ -58,8 +58,8 @@ for _path in (_ROOT, _OTHERS):
 
 from config import API_KEY
 
-# Backbone selected by --method. Gemini AM/MM/XY_AM/XY_MM call Google directly.
-# Gemini DET/MMCG/XY_DET/XY_MMCG keep the published OpenRouter routing.
+# Backbone selected by --method. Every Gemini config calls Google GenAI directly.
+# Qwen and OpenAI go through OpenRouter.
 PROVIDER = "gemini"
 USE_OPENAI_TOOL_PROTOCOL = False
 GEMINI_MODEL = "gemini-3.1-flash-lite"
@@ -2386,9 +2386,6 @@ def _tables_to_a1_regions(tables: list[dict] | None) -> list[str]:
     return out
 
 
-# Published Gemini runs for these configs were routed through OpenRouter.
-# AM, MM, XY_AM, and XY_MM stayed on the Google GenAI API.
-_GEMINI_OPENROUTER_CONFIGS = {"DET", "XY_DET", "MMCG", "XY_MMCG"}
 _AGENT_CONFIGS = (
     "DET", "AM", "MM", "MMCG", "XY_DET", "XY_AM", "XY_MM", "XY_MMCG",
 )
@@ -2458,11 +2455,6 @@ def configure_method(method):
     GEMINI_MODEL = "gemini-3.1-flash-lite"
     GEMINI_BASE_URL = None
     GEMINI_API_KEY = None
-    if backbone == "gemini" and cfg in _GEMINI_OPENROUTER_CONFIGS:
-        key = config.QWEN_API_KEY or os.environ.get("OPENROUTER_API_KEY")
-        GEMINI_MODEL = config.OPENROUTER_GEMINI_MODEL
-        GEMINI_API_KEY = key
-        GEMINI_BASE_URL = config.QWEN_BASE_URL
     return canonical
 
 
@@ -2496,18 +2488,6 @@ def _build_llm():
             temperature=0,
             api_key=key,
             base_url=config.QWEN_BASE_URL,
-        )
-    if GEMINI_BASE_URL:
-        if not GEMINI_API_KEY:
-            raise RuntimeError(
-                "Set QWEN_API_KEY or OPENROUTER_API_KEY before routing Gemini through OpenRouter."
-            )
-        return init_chat_model(
-            model=GEMINI_MODEL,
-            model_provider="openai",
-            temperature=0,
-            api_key=GEMINI_API_KEY,
-            base_url=GEMINI_BASE_URL,
         )
     google_key = os.environ.get("GOOGLE_API_KEY") or API_KEY
     if not google_key:

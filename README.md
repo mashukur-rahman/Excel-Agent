@@ -67,7 +67,7 @@ GOOGLE_API_KEY=your-google-key
 QWEN_API_KEY=your-openrouter-key
 ```
 
-`QWEN_API_KEY` is the OpenRouter key. It is used for Qwen, for the OpenAI agent and baselines, and for the Gemini configurations that were saved through OpenRouter. `OPENROUTER_API_KEY` is accepted as the same OpenRouter key.
+`GOOGLE_API_KEY` is used for every Gemini agent configuration and for the Gemini baselines. `QWEN_API_KEY` is the OpenRouter key. It is used for Qwen and for the OpenAI agent and baselines. `OPENROUTER_API_KEY` is accepted as the same OpenRouter key.
 
 `.env` is gitignored.
 
@@ -75,7 +75,7 @@ QWEN_API_KEY=your-openrouter-key
 
 | Backbone | Model | Access |
 | --- | --- | --- |
-| Gemini | `gemini-3.1-flash-lite` | Google GenAI for `AM`, `MM`, `XY_AM`, and `XY_MM`. OpenRouter for `DET`, `MMCG`, `XY_DET`, and `XY_MMCG`. |
+| Gemini | `gemini-3.1-flash-lite` | Google GenAI for all eight ablation configurations |
 | Qwen | `qwen/qwen3.7-flash` | OpenRouter |
 | OpenAI agent | `openai/gpt-4o-mini` | OpenRouter |
 | OpenAI MD and PYXL | `openai/gpt-6-luna` | OpenRouter |
