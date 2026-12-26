@@ -177,14 +177,12 @@ python json_evaluation.py --method XY_MMCG
 python json_evaluation.py --method MD
 ```
 
-The headline extraction fields are:
+The printed extraction fields are:
 
-- `micro_success_tables`: precision, recall, and F1 pooled over successfully matched tables
-- `macro_per_table`: unweighted mean of per-table precision, recall, and F1
-- `macro_per_response_end_to_end`: per-workbook F1, with a failed workbook scored as 0
-- `match_rate`: share of workbooks with at least one successful table match
-
-The same command also prints the inclusive micro score, the matched-response macro score, and the cell-mismatch count.
+- `micro`: precision, recall, and F1 pooled over successfully matched tables
+- `macro`: unweighted mean of per-table precision, recall, and F1
+- `end_to_end_f1`: macro F1 over workbooks, with a failed workbook scored as 0
+- `total_token_efficiency`: micro F1 per 1,000 average tokens
 
 Evaluation method names:
 

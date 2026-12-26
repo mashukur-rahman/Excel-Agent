@@ -108,21 +108,62 @@ def compute_data_integrity_metrics(responses: list) -> dict[str, Any]:
                     rows_gt=d["g"], rows_llm=d["l"], rows_matched=d["m"])
 
     n = len(responses)
+    # Previous output structure, kept for reference:
+    # return dict(
+    #     n_responses=n,
+    #     n_failed_responses=n_failed_resp,
+    #     match_rate=round((n - n_failed_resp) / n, 4) if n else None,
+    #     n_tables_evaluated=len(per_table),
+    #     n_failed_tables=n_failed_tables,
+    #     n_failed_tables_without_gt_rows=n_failed_no_gt,
+    #
+    #     micro_success_tables=micro(tot),            # headline, successful tables only
+    #     micro_incl_failed_gt_rows=micro(e2e),       # failed tables' GT rows counted as missed
+    #     macro_per_table=macro(per_table),
+    #     macro_per_response_matched=macro([x for x in per_resp if x["matched"]]),
+    #     macro_per_response_end_to_end=macro(per_resp),   # failed responses = 0
+    #     total_cell_mismatches=tot["mis"],
+    # )
+    micro_scores = micro(tot)
+    macro_scores = macro(per_table) or {"precision": 0.0, "recall": 0.0, "f1": 0.0}
+    end_to_end = macro(per_resp) or {"f1": 0.0}
     return dict(
+        micro=dict(
+            precision=micro_scores["precision"],
+            recall=micro_scores["recall"],
+            f1=micro_scores["f1"],
+        ),
+        macro=dict(
+            precision=macro_scores["precision"],
+            recall=macro_scores["recall"],
+            f1=macro_scores["f1"],
+        ),
+        end_to_end_f1=end_to_end["f1"],
         n_responses=n,
-        n_failed_responses=n_failed_resp,
-        match_rate=round((n - n_failed_resp) / n, 4) if n else None,
-        n_tables_evaluated=len(per_table),
-        n_failed_tables=n_failed_tables,
-        n_failed_tables_without_gt_rows=n_failed_no_gt,
-
-        micro_success_tables=micro(tot),            # headline, successful tables only
-        micro_incl_failed_gt_rows=micro(e2e),       # failed tables' GT rows counted as missed
-        macro_per_table=macro(per_table),
-        macro_per_response_matched=macro([x for x in per_resp if x["matched"]]),
-        macro_per_response_end_to_end=macro(per_resp),   # failed responses = 0
-        total_cell_mismatches=tot["mis"],
     )
+
+
+def _workbook_tokens(response) -> int:
+    """Total input plus output tokens recorded for one workbook."""
+    used = response.get("Used Token") if isinstance(response, dict) else None
+    if not isinstance(used, dict):
+        return 0
+    if used.get("Total") is not None:
+        return int(used.get("Total") or 0)
+    return int(used.get("Input Token") or 0) + int(used.get("Output Token") or 0)
+
+
+def reported_metrics(responses: list) -> dict[str, Any]:
+    """Scores reported for content extraction, plus token efficiency."""
+    scores = compute_data_integrity_metrics(responses)
+    n = scores.pop("n_responses")
+    total_tokens = sum(_workbook_tokens(resp) for resp in responses)
+    avg_tokens = (total_tokens / n) if n else 0.0
+    micro_f1 = scores["micro"]["f1"]
+    # eta = micro F1 per 1,000 average tokens.
+    efficiency = (micro_f1 / (avg_tokens / 1000.0)) if avg_tokens else 0.0
+    scores["total_token_efficiency"] = round(efficiency, 4)
+    return scores
 
 def total_performance_metric(method):
     result_dir = resolve_result_dir(method)
@@ -167,8 +208,9 @@ def total_performance_metric(method):
     #print(combined_pairs)
     # Now pass it to evaluate_regions function in Evaluation metric class stored in tableEvaluation file.
     #print(responses)
-    res = compute_data_integrity_metrics(responses)
-
+    # res = compute_data_integrity_metrics(responses)
+    # print(res)
+    res = reported_metrics(responses)
     print(res)
 
 def bechmark_score(method):
@@ -204,8 +246,9 @@ def bechmark_score(method):
     #print(combined_pairs)
     # Now pass it to evaluate_regions function in Evaluation metric class stored in tableEvaluation file.
     #print(responses)
-    res = compute_data_integrity_metrics(responses)
-
+    # res = compute_data_integrity_metrics(responses)
+    # print(res)
+    res = reported_metrics(responses)
     print(res)
 
 
