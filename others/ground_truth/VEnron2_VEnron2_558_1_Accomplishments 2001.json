@@ -1,0 +1,156 @@
+{
+  "2001 Accomplishments Marketer:  Michelle Lokay": [
+    {
+      "Customer": "Western Gas",
+      "MMBtu/d": 10000,
+      "Rate": 0.385,
+      "Term": "15 years",
+      "Revenue": "$21.0 million",
+      "Notes:": "Red Rock expansion contract"
+    },
+    {
+      "Customer": "Conoco",
+      "MMBtu/d": 20000,
+      "Rate": "max",
+      "Term": "5 years",
+      "Revenue": "$14.0 million",
+      "Notes:": "renewed ROFR capacity"
+    },
+    {
+      "Customer": "Western Gas",
+      "MMBtu/d": 10000,
+      "Rate": "max",
+      "Term": "15 years",
+      "Revenue": "$5.6 million",
+      "Notes:": "alternate supply for Red Rock expansion contract"
+    },
+    {
+      "Customer": "PPL Energy",
+      "MMBtu/d": 7500,
+      "Rate": 0.225,
+      "Term": "5 years",
+      "Revenue": "$3.1 million",
+      "Notes:": "Red Rock expansion contract"
+    },
+    {
+      "Customer": "Oneok",
+      "MMBtu/d": 5000,
+      "Rate": 1.75,
+      "Term": "22 months",
+      "Revenue": "$2.3 million",
+      "Notes:": "Red Rock expansion contract"
+    },
+    {
+      "Customer": "Burlington",
+      "MMBtu/d": 33000,
+      "Rate": "max",
+      "Term": "3 months",
+      "Revenue": 265000,
+      "Notes:": "sold stranded LaMaquina capacity"
+    },
+    {
+      "Customer": "North Star Steel",
+      "MMBtu/d": 1300,
+      "Rate": "max",
+      "Term": "13 months",
+      "Revenue": 200000,
+      "Notes:": "incremental firm from East of California to border"
+    },
+    {
+      "Customer": "PPL Energy",
+      "MMBtu/d": 20000,
+      "Rate": "max",
+      "Term": "4 months",
+      "Revenue": 175000,
+      "Notes:": "incremental interruptible from East of California to border"
+    },
+    {
+      "Customer": "PPL Energy",
+      "MMBtu/d": 20000,
+      "Rate": 0.1,
+      "Term": "2 months",
+      "Revenue": 100000,
+      "Notes:": "incremental firm from East of California to border"
+    },
+    {
+      "Customer": "Burlington",
+      "MMBtu/d": 20000,
+      "Rate": 0.05,
+      "Term": "2 months",
+      "Revenue": 70000,
+      "Notes:": "sold stranded LaMaquina capacity through EnronOnLine"
+    },
+    {
+      "Customer": "ePrime",
+      "MMBtu/d": 10000,
+      "Rate": 0.05,
+      "Term": "2 days",
+      "Revenue": 1000,
+      "Notes:": "first EnronOnLine transaction for TW, new shipper"
+    },
+    {
+      "Customer": "EnronOnLine",
+      "MMBtu/d": null,
+      "Rate": null,
+      "Term": null,
+      "Revenue": "?",
+      "Notes:": "launched electronic capacity trading system for Transwestern"
+    },
+    {
+      "Customer": "Oasis Pipeline",
+      "MMBtu/d": null,
+      "Rate": null,
+      "Term": null,
+      "Revenue": "?",
+      "Notes:": "executed new dollar-valued OBA, cancelled old volumetric OBA"
+    },
+    {
+      "Customer": "Pogo",
+      "MMBtu/d": null,
+      "Rate": null,
+      "Term": null,
+      "Revenue": "?",
+      "Notes:": "completed new facility interconnect, unfortunately dry well"
+    },
+    {
+      "Customer": "Virginia Power",
+      "MMBtu/d": 50000,
+      "Rate": "max",
+      "Term": "1 year",
+      "Revenue": "?",
+      "Notes:": "new shipper on TW, with incremental revenue opportunities"
+    },
+    {
+      "Customer": "CMS Marketing",
+      "MMBtu/d": 100000,
+      "Rate": "max",
+      "Term": "1 year",
+      "Revenue": "?",
+      "Notes:": "new shipper on TW, with incremental revenue opportunities"
+    },
+    {
+      "Customer": "PPL Energy",
+      "MMBtu/d": 20000,
+      "Rate": 0.38,
+      "Term": "30 years",
+      "Revenue": "$83.5 million",
+      "Notes:": "assisted with execution, continuing with maintenance"
+    },
+    {
+      "Customer": "Oneok/Westex",
+      "MMBtu/d": 200000,
+      "Rate": null,
+      "Term": null,
+      "Revenue": "?",
+      "Notes:": "assisted with new facility interconnect, ongoing marketing"
+    },
+    {
+      "Customer": null,
+      "MMBtu/d": null,
+      "Rate": null,
+      "Term": null,
+      "Revenue": "$46.9 million",
+      "Notes:": null
+    }
+  ]
+}

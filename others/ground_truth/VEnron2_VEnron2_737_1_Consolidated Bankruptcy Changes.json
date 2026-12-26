@@ -1,0 +1,2904 @@
+{
+    "Consolidated Changes": [
+        {
+            "Deal ID": 507620.1,
+            "Deal Start Date": "2001-02-01",
+            "Deal End Date": "2004-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "PGET",
+            "Deal Status": "D",
+            "Instrument": "ANNUITY",
+            "Bank Deal #": 884310
+        },
+        {
+            "Deal ID": 217397.1,
+            "Deal Start Date": "2001-07-01",
+            "Deal End Date": "2004-08-31",
+            "Portfolio": "EAST",
+            "Counterparty": "MERRILL",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884312
+        },
+        {
+            "Deal ID": 308787.1,
+            "Deal Start Date": "2001-06-01",
+            "Deal End Date": "2005-08-31",
+            "Portfolio": "EAST",
+            "Counterparty": "WRI",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884314
+        },
+        {
+            "Deal ID": 181323.2,
+            "Deal Start Date": "2002-07-01",
+            "Deal End Date": "2002-08-31",
+            "Portfolio": "EAST",
+            "Counterparty": "WESCO",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884316
+        },
+        {
+            "Deal ID": 268744.1,
+            "Deal Start Date": "2001-06-01",
+            "Deal End Date": "2005-08-31",
+            "Portfolio": "EAST",
+            "Counterparty": "WESCO",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884318
+        },
+        {
+            "Deal ID": 296477.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2004-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "PGET",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884319
+        },
+        {
+            "Deal ID": 626819.1,
+            "Deal Start Date": "2001-06-01",
+            "Deal End Date": "2002-05-31",
+            "Portfolio": "EAST",
+            "Counterparty": "NEWPOWER",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884322
+        },
+        {
+            "Deal ID": 626827.1,
+            "Deal Start Date": "2001-06-01",
+            "Deal End Date": "2002-05-31",
+            "Portfolio": "EAST",
+            "Counterparty": "NEWPOWER",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884326
+        },
+        {
+            "Deal ID": 252153.1,
+            "Deal Start Date": "2001-06-01",
+            "Deal End Date": "2004-08-31",
+            "Portfolio": "EAST",
+            "Counterparty": "KOCH",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884291
+        },
+        {
+            "Deal ID": 421681.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2003-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "AQUILA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884292
+        },
+        {
+            "Deal ID": 421682.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2003-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "DETM",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884294
+        },
+        {
+            "Deal ID": 507335.1,
+            "Deal Start Date": "2001-02-01",
+            "Deal End Date": "2004-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "DETM",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884295
+        },
+        {
+            "Deal ID": 599783.1,
+            "Deal Start Date": "2001-09-01",
+            "Deal End Date": "2003-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "CILCO",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884297
+        },
+        {
+            "Deal ID": 600190.1,
+            "Deal Start Date": "2001-09-01",
+            "Deal End Date": "2002-05-31",
+            "Portfolio": "EAST",
+            "Counterparty": "CILCO",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884300
+        },
+        {
+            "Deal ID": 440422.1,
+            "Deal Start Date": "2001-04-01",
+            "Deal End Date": "2002-03-31",
+            "Portfolio": "EAST",
+            "Counterparty": "AQUILA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884302
+        },
+        {
+            "Deal ID": 440534.1,
+            "Deal Start Date": "2001-04-01",
+            "Deal End Date": "2002-03-31",
+            "Portfolio": "EAST",
+            "Counterparty": "AQUILA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884303
+        },
+        {
+            "Deal ID": 479477.1,
+            "Deal Start Date": "2001-09-01",
+            "Deal End Date": "2003-08-31",
+            "Portfolio": "EAST",
+            "Counterparty": "CILCO",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884306
+        },
+        {
+            "Deal ID": 552667.1,
+            "Deal Start Date": "2001-03-16",
+            "Deal End Date": "2002-03-31",
+            "Portfolio": "EAST",
+            "Counterparty": "ENGAGE",
+            "Deal Status": "D",
+            "Instrument": "INDEX-FORWARD",
+            "Bank Deal #": 884327
+        },
+        {
+            "Deal ID": 552667.2,
+            "Deal Start Date": "2001-03-16",
+            "Deal End Date": "2002-03-31",
+            "Portfolio": "EAST",
+            "Counterparty": "ENGAGE",
+            "Deal Status": "D",
+            "Instrument": "INDEX-FORWARD",
+            "Bank Deal #": 884327
+        },
+        {
+            "Deal ID": 397802.2,
+            "Deal Start Date": "2000-10-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "LCRA",
+            "Deal Status": "D",
+            "Instrument": "ANNUITY",
+            "Bank Deal #": 884208
+        },
+        {
+            "Deal ID": 884209.1,
+            "Deal Start Date": "2000-10-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "LCRA",
+            "Deal Status": "D",
+            "Instrument": "ANNUITY",
+            "Bank Deal #": 884209
+        },
+        {
+            "Deal ID": 802809.6,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2003-01-31",
+            "Portfolio": "EAST",
+            "Counterparty": "XCELENE",
+            "Deal Status": "D",
+            "Instrument": "ANNUITY",
+            "Bank Deal #": 802809
+        },
+        {
+            "Deal ID": 802809.7,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2003-01-31",
+            "Portfolio": "EAST",
+            "Counterparty": "XCELENE",
+            "Deal Status": "D",
+            "Instrument": "ANNUITY",
+            "Bank Deal #": 802809
+        },
+        {
+            "Deal ID": 315175.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2010-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "MORGAN",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884207
+        },
+        {
+            "Deal ID": 597202.7,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2002-01-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884210
+        },
+        {
+            "Deal ID": 597202.8,
+            "Deal Start Date": "2002-02-01",
+            "Deal End Date": "2002-02-28",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884210
+        },
+        {
+            "Deal ID": 597202.9,
+            "Deal Start Date": "2002-03-01",
+            "Deal End Date": "2002-03-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884210
+        },
+        {
+            "Deal ID": 597202.1,
+            "Deal Start Date": "2002-04-01",
+            "Deal End Date": "2002-04-30",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884210
+        },
+        {
+            "Deal ID": 597202.11,
+            "Deal Start Date": "2002-05-01",
+            "Deal End Date": "2002-05-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884210
+        },
+        {
+            "Deal ID": 597202.12,
+            "Deal Start Date": "2002-06-01",
+            "Deal End Date": "2002-06-30",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884210
+        },
+        {
+            "Deal ID": 597202.13,
+            "Deal Start Date": "2002-07-01",
+            "Deal End Date": "2002-07-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884210
+        },
+        {
+            "Deal ID": 597202.14,
+            "Deal Start Date": "2002-08-01",
+            "Deal End Date": "2002-08-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884210
+        },
+        {
+            "Deal ID": 597202.15,
+            "Deal Start Date": "2002-09-01",
+            "Deal End Date": "2002-09-30",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884210
+        },
+        {
+            "Deal ID": 597202.16,
+            "Deal Start Date": "2002-10-01",
+            "Deal End Date": "2002-10-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884210
+        },
+        {
+            "Deal ID": 597202.17,
+            "Deal Start Date": "2002-11-01",
+            "Deal End Date": "2002-11-30",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884210
+        },
+        {
+            "Deal ID": 597202.18,
+            "Deal Start Date": "2002-12-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884210
+        },
+        {
+            "Deal ID": 602589.1,
+            "Deal Start Date": "2001-06-01",
+            "Deal End Date": "2002-05-31",
+            "Portfolio": "EAST",
+            "Counterparty": "MORGAN",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884216
+        },
+        {
+            "Deal ID": 606548.7,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2002-01-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884218
+        },
+        {
+            "Deal ID": 606548.8,
+            "Deal Start Date": "2002-02-01",
+            "Deal End Date": "2002-02-28",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884218
+        },
+        {
+            "Deal ID": 606548.9,
+            "Deal Start Date": "2002-03-01",
+            "Deal End Date": "2002-03-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884218
+        },
+        {
+            "Deal ID": 606548.1,
+            "Deal Start Date": "2002-04-01",
+            "Deal End Date": "2002-04-30",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884218
+        },
+        {
+            "Deal ID": 606548.11,
+            "Deal Start Date": "2002-05-01",
+            "Deal End Date": "2002-05-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884218
+        },
+        {
+            "Deal ID": 606548.12,
+            "Deal Start Date": "2002-06-01",
+            "Deal End Date": "2002-06-30",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884218
+        },
+        {
+            "Deal ID": 606548.13,
+            "Deal Start Date": "2002-07-01",
+            "Deal End Date": "2002-07-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884218
+        },
+        {
+            "Deal ID": 606548.14,
+            "Deal Start Date": "2002-08-01",
+            "Deal End Date": "2002-08-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884218
+        },
+        {
+            "Deal ID": 606548.15,
+            "Deal Start Date": "2002-09-01",
+            "Deal End Date": "2002-09-30",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884218
+        },
+        {
+            "Deal ID": 606548.16,
+            "Deal Start Date": "2002-10-01",
+            "Deal End Date": "2002-10-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884218
+        },
+        {
+            "Deal ID": 606548.17,
+            "Deal Start Date": "2002-11-01",
+            "Deal End Date": "2002-11-30",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884218
+        },
+        {
+            "Deal ID": 606548.18,
+            "Deal Start Date": "2002-12-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884218
+        },
+        {
+            "Deal ID": 611655.7,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2002-01-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884232
+        },
+        {
+            "Deal ID": 611655.8,
+            "Deal Start Date": "2002-02-01",
+            "Deal End Date": "2002-02-28",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884232
+        },
+        {
+            "Deal ID": 611655.9,
+            "Deal Start Date": "2002-03-01",
+            "Deal End Date": "2002-03-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884232
+        },
+        {
+            "Deal ID": 611655.1,
+            "Deal Start Date": "2002-04-01",
+            "Deal End Date": "2002-05-01",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884232
+        },
+        {
+            "Deal ID": 611655.11,
+            "Deal Start Date": "2002-05-01",
+            "Deal End Date": "2002-06-01",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884232
+        },
+        {
+            "Deal ID": 611655.12,
+            "Deal Start Date": "2002-06-01",
+            "Deal End Date": "2002-06-30",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884232
+        },
+        {
+            "Deal ID": 611685.7,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2002-01-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884246
+        },
+        {
+            "Deal ID": 611685.8,
+            "Deal Start Date": "2002-02-01",
+            "Deal End Date": "2002-02-28",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884246
+        },
+        {
+            "Deal ID": 611685.9,
+            "Deal Start Date": "2002-03-01",
+            "Deal End Date": "2002-03-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884246
+        },
+        {
+            "Deal ID": 611685.1,
+            "Deal Start Date": "2002-04-01",
+            "Deal End Date": "2002-04-30",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884246
+        },
+        {
+            "Deal ID": 611685.11,
+            "Deal Start Date": "2002-05-01",
+            "Deal End Date": "2002-05-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884246
+        },
+        {
+            "Deal ID": 611685.12,
+            "Deal Start Date": "2002-06-01",
+            "Deal End Date": "2002-06-30",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884246
+        },
+        {
+            "Deal ID": 611685.13,
+            "Deal Start Date": "2002-07-01",
+            "Deal End Date": "2002-07-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884246
+        },
+        {
+            "Deal ID": 611685.14,
+            "Deal Start Date": "2002-08-01",
+            "Deal End Date": "2002-08-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884246
+        },
+        {
+            "Deal ID": 611685.15,
+            "Deal Start Date": "2002-09-01",
+            "Deal End Date": "2002-09-30",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884246
+        },
+        {
+            "Deal ID": 611685.16,
+            "Deal Start Date": "2002-10-01",
+            "Deal End Date": "2002-10-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884246
+        },
+        {
+            "Deal ID": 611685.17,
+            "Deal Start Date": "2002-11-01",
+            "Deal End Date": "2002-11-30",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884246
+        },
+        {
+            "Deal ID": 611685.18,
+            "Deal Start Date": "2002-12-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884246
+        },
+        {
+            "Deal ID": 611655.13,
+            "Deal Start Date": "2002-07-01",
+            "Deal End Date": "2002-07-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884232
+        },
+        {
+            "Deal ID": 611655.14,
+            "Deal Start Date": "2002-08-01",
+            "Deal End Date": "2002-08-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884232
+        },
+        {
+            "Deal ID": 611655.15,
+            "Deal Start Date": "2002-09-01",
+            "Deal End Date": "2002-09-30",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884232
+        },
+        {
+            "Deal ID": 611655.16,
+            "Deal Start Date": "2002-10-01",
+            "Deal End Date": "2002-10-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884232
+        },
+        {
+            "Deal ID": 611655.17,
+            "Deal Start Date": "2002-11-01",
+            "Deal End Date": "2002-11-30",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884232
+        },
+        {
+            "Deal ID": 611655.18,
+            "Deal Start Date": "2002-12-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884232
+        },
+        {
+            "Deal ID": 611682.7,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2002-01-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884257
+        },
+        {
+            "Deal ID": 611682.8,
+            "Deal Start Date": "2002-02-01",
+            "Deal End Date": "2002-02-28",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884257
+        },
+        {
+            "Deal ID": 611682.9,
+            "Deal Start Date": "2002-03-01",
+            "Deal End Date": "2002-03-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884257
+        },
+        {
+            "Deal ID": 611682.1,
+            "Deal Start Date": "2002-04-01",
+            "Deal End Date": "2002-04-30",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884257
+        },
+        {
+            "Deal ID": 611682.11,
+            "Deal Start Date": "2002-05-01",
+            "Deal End Date": "2002-05-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884257
+        },
+        {
+            "Deal ID": 611682.12,
+            "Deal Start Date": "2002-06-01",
+            "Deal End Date": "2002-06-30",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884257
+        },
+        {
+            "Deal ID": 611682.13,
+            "Deal Start Date": "2002-07-01",
+            "Deal End Date": "2002-07-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884257
+        },
+        {
+            "Deal ID": 611682.14,
+            "Deal Start Date": "2002-08-01",
+            "Deal End Date": "2002-08-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884257
+        },
+        {
+            "Deal ID": 611682.15,
+            "Deal Start Date": "2002-09-01",
+            "Deal End Date": "2002-09-30",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884257
+        },
+        {
+            "Deal ID": 611682.16,
+            "Deal Start Date": "2002-10-01",
+            "Deal End Date": "2002-10-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884257
+        },
+        {
+            "Deal ID": 611682.17,
+            "Deal Start Date": "2002-11-01",
+            "Deal End Date": "2002-11-30",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884257
+        },
+        {
+            "Deal ID": 611682.18,
+            "Deal Start Date": "2002-12-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884257
+        },
+        {
+            "Deal ID": 613442.7,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2002-01-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884264
+        },
+        {
+            "Deal ID": 613442.8,
+            "Deal Start Date": "2002-02-01",
+            "Deal End Date": "2002-02-28",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884264
+        },
+        {
+            "Deal ID": 613442.9,
+            "Deal Start Date": "2002-03-01",
+            "Deal End Date": "2002-03-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884264
+        },
+        {
+            "Deal ID": 613442.1,
+            "Deal Start Date": "2002-04-01",
+            "Deal End Date": "2002-05-01",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884264
+        },
+        {
+            "Deal ID": 613442.11,
+            "Deal Start Date": "2002-05-01",
+            "Deal End Date": "2002-06-01",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884264
+        },
+        {
+            "Deal ID": 613442.12,
+            "Deal Start Date": "2002-06-01",
+            "Deal End Date": "2002-06-30",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884264
+        },
+        {
+            "Deal ID": 613442.13,
+            "Deal Start Date": "2002-07-01",
+            "Deal End Date": "2002-07-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884264
+        },
+        {
+            "Deal ID": 613442.14,
+            "Deal Start Date": "2002-08-01",
+            "Deal End Date": "2002-08-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884264
+        },
+        {
+            "Deal ID": 613442.15,
+            "Deal Start Date": "2002-09-01",
+            "Deal End Date": "2002-09-30",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884264
+        },
+        {
+            "Deal ID": 613442.16,
+            "Deal Start Date": "2002-10-01",
+            "Deal End Date": "2002-10-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884264
+        },
+        {
+            "Deal ID": 613442.17,
+            "Deal Start Date": "2002-11-01",
+            "Deal End Date": "2002-11-30",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884264
+        },
+        {
+            "Deal ID": 613442.18,
+            "Deal Start Date": "2002-12-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884264
+        },
+        {
+            "Deal ID": 702483.1,
+            "Deal Start Date": "2002-05-01",
+            "Deal End Date": "2002-05-31",
+            "Portfolio": "EAST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 702483
+        },
+        {
+            "Deal ID": 704295.1,
+            "Deal Start Date": "2002-03-01",
+            "Deal End Date": "2002-04-30",
+            "Portfolio": "EAST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 704295
+        },
+        {
+            "Deal ID": 705244.1,
+            "Deal Start Date": "2002-03-01",
+            "Deal End Date": "2002-04-30",
+            "Portfolio": "EAST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 705244
+        },
+        {
+            "Deal ID": 764880.1,
+            "Deal Start Date": "2004-01-01",
+            "Deal End Date": "2006-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 764880
+        },
+        {
+            "Deal ID": 771092.1,
+            "Deal Start Date": "2002-07-01",
+            "Deal End Date": "2002-08-31",
+            "Portfolio": "EAST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 711092
+        },
+        {
+            "Deal ID": 774206.1,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "DP&L",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 774206
+        },
+        {
+            "Deal ID": 779415.1,
+            "Deal Start Date": "2002-09-01",
+            "Deal End Date": "2002-09-30",
+            "Portfolio": "EAST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 779415
+        },
+        {
+            "Deal ID": 779731.1,
+            "Deal Start Date": "2004-01-01",
+            "Deal End Date": "2004-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 779731.1
+        },
+        {
+            "Deal ID": 781854.1,
+            "Deal Start Date": "2004-01-01",
+            "Deal End Date": "2004-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 781854.1
+        },
+        {
+            "Deal ID": 785467.1,
+            "Deal Start Date": "2002-07-01",
+            "Deal End Date": "2002-08-31",
+            "Portfolio": "EAST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 785467.1
+        },
+        {
+            "Deal ID": 799370.1,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2002-02-28",
+            "Portfolio": "EAST",
+            "Counterparty": "DP&L",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 799370.1
+        },
+        {
+            "Deal ID": 799371.1,
+            "Deal Start Date": "2002-03-01",
+            "Deal End Date": "2002-04-30",
+            "Portfolio": "EAST",
+            "Counterparty": "DP&L",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 799371.1
+        },
+        {
+            "Deal ID": 861933.1,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 861933.1
+        },
+        {
+            "Deal ID": 867011.1,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2002-02-28",
+            "Portfolio": "EAST",
+            "Counterparty": "OTTERTAIPO",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 867011.1
+        },
+        {
+            "Deal ID": 867663.1,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2002-02-28",
+            "Portfolio": "EAST",
+            "Counterparty": "OTTERTAIPO",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 867663.1
+        },
+        {
+            "Deal ID": 874674.1,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2002-02-28",
+            "Portfolio": "EAST",
+            "Counterparty": "ALLIANT",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 874674.1
+        },
+        {
+            "Deal ID": 882571.1,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2002-02-28",
+            "Portfolio": "EAST",
+            "Counterparty": "RAINBOW",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 882571.1
+        },
+        {
+            "Deal ID": 883118.1,
+            "Deal Start Date": "2002-07-01",
+            "Deal End Date": "2002-08-31",
+            "Portfolio": "EAST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 883118.1
+        },
+        {
+            "Deal ID": 883402.1,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2002-02-28",
+            "Portfolio": "EAST",
+            "Counterparty": "ALLIANT",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 883402.1
+        },
+        {
+            "Deal ID": 11678.4,
+            "Deal Start Date": "2001-05-01",
+            "Deal End Date": "2008-10-31",
+            "Portfolio": "EAST",
+            "Counterparty": "OPPD",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884269
+        },
+        {
+            "Deal ID": 294595.1,
+            "Deal Start Date": "2003-07-01",
+            "Deal End Date": "2003-08-31",
+            "Portfolio": "EAST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 294595.1
+        },
+        {
+            "Deal ID": 463097.1,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 463097.1
+        },
+        {
+            "Deal ID": 474477.1,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 474477.1
+        },
+        {
+            "Deal ID": 480377.1,
+            "Deal Start Date": "2002-07-01",
+            "Deal End Date": "2002-08-31",
+            "Portfolio": "EAST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 480377.1
+        },
+        {
+            "Deal ID": 531278.1,
+            "Deal Start Date": "2002-07-01",
+            "Deal End Date": "2002-08-31",
+            "Portfolio": "EAST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 531278
+        },
+        {
+            "Deal ID": 565190.1,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2002-01-31",
+            "Portfolio": "EAST",
+            "Counterparty": "EXELON",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884272
+        },
+        {
+            "Deal ID": 565190.12,
+            "Deal Start Date": "2002-02-01",
+            "Deal End Date": "2002-02-28",
+            "Portfolio": "EAST",
+            "Counterparty": "EXELON",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884272
+        },
+        {
+            "Deal ID": 565190.13,
+            "Deal Start Date": "2002-03-01",
+            "Deal End Date": "2002-03-31",
+            "Portfolio": "EAST",
+            "Counterparty": "EXELON",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884272
+        },
+        {
+            "Deal ID": 619529.1,
+            "Deal Start Date": "2004-01-01",
+            "Deal End Date": "2004-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 619529.1
+        },
+        {
+            "Deal ID": 634013.1,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2002-02-28",
+            "Portfolio": "EAST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 634013.1
+        },
+        {
+            "Deal ID": 646609.1,
+            "Deal Start Date": "2004-01-01",
+            "Deal End Date": "2006-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 646609.1
+        },
+        {
+            "Deal ID": 711716.1,
+            "Deal Start Date": "2002-05-01",
+            "Deal End Date": "2002-05-31",
+            "Portfolio": "EAST",
+            "Counterparty": "DP&L",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 711716.1
+        },
+        {
+            "Deal ID": 711911.1,
+            "Deal Start Date": "2002-05-01",
+            "Deal End Date": "2002-05-31",
+            "Portfolio": "EAST",
+            "Counterparty": "DP&L",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 711911.1
+        },
+        {
+            "Deal ID": 730525.1,
+            "Deal Start Date": "2003-01-01",
+            "Deal End Date": "2003-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 730525.1
+        },
+        {
+            "Deal ID": 733085.1,
+            "Deal Start Date": "2002-03-01",
+            "Deal End Date": "2002-04-30",
+            "Portfolio": "EAST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 733085.1
+        },
+        {
+            "Deal ID": 734382.1,
+            "Deal Start Date": "2002-07-01",
+            "Deal End Date": "2002-08-31",
+            "Portfolio": "EAST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 734382.1
+        },
+        {
+            "Deal ID": 752528.1,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "DP&L",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 752528.1
+        },
+        {
+            "Deal ID": 802809.2,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2003-01-31",
+            "Portfolio": "EAST",
+            "Counterparty": "XCELENE",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 802809.2
+        },
+        {
+            "Deal ID": 802809.3,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2003-01-31",
+            "Portfolio": "EAST",
+            "Counterparty": "XCELENE",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 802809.3
+        },
+        {
+            "Deal ID": 802809.4,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2003-01-31",
+            "Portfolio": "EAST",
+            "Counterparty": "XCELENE",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 802809.4
+        },
+        {
+            "Deal ID": 802809.5,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2003-01-31",
+            "Portfolio": "EAST",
+            "Counterparty": "XCELENE",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 802809.5
+        },
+        {
+            "Deal ID": 804730.1,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 804730.1
+        },
+        {
+            "Deal ID": 826437.1,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2002-02-28",
+            "Portfolio": "EAST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 826437.1
+        },
+        {
+            "Deal ID": 842921.1,
+            "Deal Start Date": "2002-09-01",
+            "Deal End Date": "2002-09-30",
+            "Portfolio": "EAST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 842921.1
+        },
+        {
+            "Deal ID": 802809.1,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2003-01-31",
+            "Portfolio": "EAST",
+            "Counterparty": "XCELENE",
+            "Deal Status": "D",
+            "Instrument": "HEAT-SWAP",
+            "Bank Deal #": 802809.1
+        },
+        {
+            "Deal ID": 802809.11,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2003-01-31",
+            "Portfolio": "EAST",
+            "Counterparty": "XCELENE",
+            "Deal Status": "D",
+            "Instrument": "HEAT-SWAP",
+            "Bank Deal #": 802809.11
+        },
+        {
+            "Deal ID": 787647.1,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2002-02-28",
+            "Portfolio": "EAST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "OPTION",
+            "Bank Deal #": 787647.1
+        },
+        {
+            "Deal ID": 799799.1,
+            "Deal Start Date": "2002-03-01",
+            "Deal End Date": "2002-04-30",
+            "Portfolio": "EAST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "OPTION",
+            "Bank Deal #": 799799.1
+        },
+        {
+            "Deal ID": 800245.1,
+            "Deal Start Date": "2002-03-01",
+            "Deal End Date": "2002-04-30",
+            "Portfolio": "EAST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "OPTION",
+            "Bank Deal #": 800245.1
+        },
+        {
+            "Deal ID": 11678.2,
+            "Deal Start Date": "2001-05-01",
+            "Deal End Date": "2008-10-31",
+            "Portfolio": "EAST",
+            "Counterparty": "OPPD",
+            "Deal Status": "D",
+            "Instrument": "OPTION",
+            "Bank Deal #": 884269
+        },
+        {
+            "Deal ID": 11792.1,
+            "Deal Start Date": "1997-06-01",
+            "Deal End Date": "2002-05-31",
+            "Portfolio": "EAST",
+            "Counterparty": "DP&L",
+            "Deal Status": "D",
+            "Instrument": "OPTION",
+            "Bank Deal #": 884282
+        },
+        {
+            "Deal ID": 262216.3,
+            "Deal Start Date": "2002-06-01",
+            "Deal End Date": "2002-09-30",
+            "Portfolio": "EAST",
+            "Counterparty": "EXELON",
+            "Deal Status": "D",
+            "Instrument": "OPTION",
+            "Bank Deal #": 884284
+        },
+        {
+            "Deal ID": 349023.3,
+            "Deal Start Date": "2000-08-01",
+            "Deal End Date": "2002-05-31",
+            "Portfolio": "EAST",
+            "Counterparty": "DP&L",
+            "Deal Status": "D",
+            "Instrument": "OPTION",
+            "Bank Deal #": 884286
+        },
+        {
+            "Deal ID": 564066.1,
+            "Deal Start Date": "1997-06-01",
+            "Deal End Date": "2002-05-31",
+            "Portfolio": "EAST",
+            "Counterparty": "DP&L",
+            "Deal Status": "D",
+            "Instrument": "OPTION",
+            "Bank Deal #": 884287
+        },
+        {
+            "Deal ID": 802809.1,
+            "Deal Start Date": "2002-01-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "XCELENE",
+            "Deal Status": "D",
+            "Instrument": "OPTION",
+            "Bank Deal #": 802809.1
+        },
+        {
+            "Deal ID": 397802.16,
+            "Deal Start Date": "2000-10-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "EAST",
+            "Counterparty": "LCRA",
+            "Deal Status": "D",
+            "Instrument": "SPREAD-OPTION",
+            "Bank Deal #": 884208
+        },
+        {
+            "Deal ID": 757312.1,
+            "Deal Start Date": "2001-09-01",
+            "Deal End Date": "2005-08-31",
+            "Portfolio": "WEST",
+            "Counterparty": "PPLMON",
+            "Deal Status": "D",
+            "Instrument": "BUY-RESALE",
+            "Bank Deal #": "No Volumes, used 765278.1 instead"
+        },
+        {
+            "Deal ID": 228155.1,
+            "Deal Start Date": "2000-01-01",
+            "Deal End Date": "2004-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "EXELON",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884211.1
+        },
+        {
+            "Deal ID": 247258.1,
+            "Deal Start Date": "2000-01-01",
+            "Deal End Date": "2004-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "EXELON",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884217.1
+        },
+        {
+            "Deal ID": 313325.1,
+            "Deal Start Date": "2001-07-01",
+            "Deal End Date": "2002-09-30",
+            "Portfolio": "WEST",
+            "Counterparty": "APS",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884214.1
+        },
+        {
+            "Deal ID": 315589.1,
+            "Deal Start Date": "2001-07-01",
+            "Deal End Date": "2003-09-30",
+            "Portfolio": "WEST",
+            "Counterparty": "APS",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884215.1
+        },
+        {
+            "Deal ID": 319355.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2003-03-31",
+            "Portfolio": "WEST",
+            "Counterparty": "MORGAN",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884219.1
+        },
+        {
+            "Deal ID": 325196.1,
+            "Deal Start Date": "2001-07-01",
+            "Deal End Date": "2002-09-30",
+            "Portfolio": "WEST",
+            "Counterparty": "APS",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884220.1
+        },
+        {
+            "Deal ID": 325203.1,
+            "Deal Start Date": "2001-07-01",
+            "Deal End Date": "2002-09-30",
+            "Portfolio": "WEST",
+            "Counterparty": "APS",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884222.1
+        },
+        {
+            "Deal ID": 435164.1,
+            "Deal Start Date": "2000-11-01",
+            "Deal End Date": "2004-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "MORGAN",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884223.1
+        },
+        {
+            "Deal ID": 436151.1,
+            "Deal Start Date": "2000-11-01",
+            "Deal End Date": "2004-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "MORGAN",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884224.1
+        },
+        {
+            "Deal ID": 605356.1,
+            "Deal Start Date": "2001-06-01",
+            "Deal End Date": "2005-01-31",
+            "Portfolio": "WEST",
+            "Counterparty": "PALOALTOCI",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884273.1
+        },
+        {
+            "Deal ID": 761666.1,
+            "Deal Start Date": "2001-09-01",
+            "Deal End Date": "2005-08-31",
+            "Portfolio": "WEST",
+            "Counterparty": "PPLMON",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": "No Volumes"
+        },
+        {
+            "Deal ID": 765278.1,
+            "Deal Start Date": "2001-09-01",
+            "Deal End Date": "2005-08-31",
+            "Portfolio": "WEST",
+            "Counterparty": "PPLMON",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884231.1
+        },
+        {
+            "Deal ID": 765278.2,
+            "Deal Start Date": "2001-09-01",
+            "Deal End Date": "2005-08-31",
+            "Portfolio": "WEST",
+            "Counterparty": "PPLMON",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884231.1
+        },
+        {
+            "Deal ID": 796301.1,
+            "Deal Start Date": "2001-10-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "MORGAN",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884270.1
+        },
+        {
+            "Deal ID": 264372.1,
+            "Deal Start Date": "2000-01-01",
+            "Deal End Date": "2004-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "TEMI",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884242.1
+        },
+        {
+            "Deal ID": 755172.1,
+            "Deal Start Date": "2002-07-01",
+            "Deal End Date": "2002-09-30",
+            "Portfolio": "WEST",
+            "Counterparty": "PPL",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": "Just changed desk, no new deal"
+        },
+        {
+            "Deal ID": 800402.1,
+            "Deal Start Date": "2001-10-04",
+            "Deal End Date": "2003-09-30",
+            "Portfolio": "WEST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "INDEX-FORWARD",
+            "Bank Deal #": 884271.1
+        },
+        {
+            "Deal ID": 800403.1,
+            "Deal Start Date": "2001-10-04",
+            "Deal End Date": "2003-09-30",
+            "Portfolio": "WEST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "INDEX-FORWARD",
+            "Bank Deal #": 884274.1
+        },
+        {
+            "Deal ID": 819040.1,
+            "Deal Start Date": "2001-10-16",
+            "Deal End Date": "2004-06-30",
+            "Portfolio": "WEST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "INDEX-FORWARD",
+            "Bank Deal #": 884275.1
+        },
+        {
+            "Deal ID": 819045.1,
+            "Deal Start Date": "2001-10-16",
+            "Deal End Date": "2004-06-30",
+            "Portfolio": "WEST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "INDEX-FORWARD",
+            "Bank Deal #": 884276.1
+        },
+        {
+            "Deal ID": 819609.1,
+            "Deal Start Date": "2001-10-16",
+            "Deal End Date": "2004-06-30",
+            "Portfolio": "WEST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "INDEX-FORWARD",
+            "Bank Deal #": 884277.1
+        },
+        {
+            "Deal ID": 820042.1,
+            "Deal Start Date": "2001-10-22",
+            "Deal End Date": "2003-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "INDEX-FORWARD",
+            "Bank Deal #": 884278.1
+        },
+        {
+            "Deal ID": 820043.1,
+            "Deal Start Date": "2001-10-22",
+            "Deal End Date": "2003-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "INDEX-FORWARD",
+            "Bank Deal #": 884279.1
+        },
+        {
+            "Deal ID": 820044.1,
+            "Deal Start Date": "2001-10-22",
+            "Deal End Date": "2003-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "BP",
+            "Deal Status": "D",
+            "Instrument": "INDEX-FORWARD",
+            "Bank Deal #": 884281.1
+        },
+        {
+            "Deal ID": 129032.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2006-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884283.1
+        },
+        {
+            "Deal ID": 144730.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2006-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884285.1
+        },
+        {
+            "Deal ID": 153621.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2006-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884288.1
+        },
+        {
+            "Deal ID": 153812.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2006-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884289.1
+        },
+        {
+            "Deal ID": 223932.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884290.1
+        },
+        {
+            "Deal ID": 225072.1,
+            "Deal Start Date": "2000-01-01",
+            "Deal End Date": "2003-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884293.1
+        },
+        {
+            "Deal ID": 225980.1,
+            "Deal Start Date": "2000-01-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884296.1
+        },
+        {
+            "Deal ID": 225982.1,
+            "Deal Start Date": "2000-01-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884298.1
+        },
+        {
+            "Deal ID": 305218.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2003-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884299.1
+        },
+        {
+            "Deal ID": 305771.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2003-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "DETM",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884301.1
+        },
+        {
+            "Deal ID": 308273.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2003-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884304.1
+        },
+        {
+            "Deal ID": 315590.1,
+            "Deal Start Date": "2001-07-01",
+            "Deal End Date": "2003-09-30",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884305.1
+        },
+        {
+            "Deal ID": 400777.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2005-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884307.1
+        },
+        {
+            "Deal ID": 487050.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2003-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884308.1
+        },
+        {
+            "Deal ID": 487054.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884309.1
+        },
+        {
+            "Deal ID": 668191.1,
+            "Deal Start Date": "2001-07-15",
+            "Deal End Date": "2011-06-30",
+            "Portfolio": "WEST",
+            "Counterparty": "EXPRESSPIP",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884311.1
+        },
+        {
+            "Deal ID": 85095.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2006-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884313.1
+        },
+        {
+            "Deal ID": 94133.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2006-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884315.1
+        },
+        {
+            "Deal ID": 117242.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2006-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884317.1
+        },
+        {
+            "Deal ID": 117926.1,
+            "Deal Start Date": "1998-07-01",
+            "Deal End Date": "2006-09-30",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884320.1
+        },
+        {
+            "Deal ID": 119462.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2006-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "DETM",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884369.1
+        },
+        {
+            "Deal ID": 119481.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2006-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "DETM",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884371.1
+        },
+        {
+            "Deal ID": 123170.1,
+            "Deal Start Date": "2000-01-01",
+            "Deal End Date": "2006-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884343.1
+        },
+        {
+            "Deal ID": 123174.1,
+            "Deal Start Date": "2000-01-01",
+            "Deal End Date": "2006-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884342.1
+        },
+        {
+            "Deal ID": 192420.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2010-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884341.1
+        },
+        {
+            "Deal ID": 196969.1,
+            "Deal Start Date": "2000-01-01",
+            "Deal End Date": "2004-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884340.1
+        },
+        {
+            "Deal ID": 196971.1,
+            "Deal Start Date": "2000-01-01",
+            "Deal End Date": "2004-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884339.1
+        },
+        {
+            "Deal ID": 201099.1,
+            "Deal Start Date": "2001-10-01",
+            "Deal End Date": "2006-09-30",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884338.1
+        },
+        {
+            "Deal ID": 201559.1,
+            "Deal Start Date": "2000-01-01",
+            "Deal End Date": "2005-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884337.1
+        },
+        {
+            "Deal ID": 204150.1,
+            "Deal Start Date": "2001-10-01",
+            "Deal End Date": "2006-09-30",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884336.1
+        },
+        {
+            "Deal ID": 215107.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884335.1
+        },
+        {
+            "Deal ID": 216067.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884334.1
+        },
+        {
+            "Deal ID": 216680.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2010-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884333.1
+        },
+        {
+            "Deal ID": 266169.1,
+            "Deal Start Date": "2000-01-01",
+            "Deal End Date": "2004-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "DETM",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884332.1
+        },
+        {
+            "Deal ID": 273969.1,
+            "Deal Start Date": "2000-01-01",
+            "Deal End Date": "2010-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "DETM",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884331.1
+        },
+        {
+            "Deal ID": 276957.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884330.1
+        },
+        {
+            "Deal ID": 292605.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2005-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "DETM",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884329.1
+        },
+        {
+            "Deal ID": 296580.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2005-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "DETM",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884325.1
+        },
+        {
+            "Deal ID": 105786.1,
+            "Deal Start Date": "1999-07-01",
+            "Deal End Date": "2003-09-30",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "SWAPTION",
+            "Bank Deal #": 884348.1
+        },
+        {
+            "Deal ID": 106614.1,
+            "Deal Start Date": "1999-07-01",
+            "Deal End Date": "2003-09-30",
+            "Portfolio": "WEST",
+            "Counterparty": "AVISTA",
+            "Deal Status": "D",
+            "Instrument": "SWAPTION",
+            "Bank Deal #": 884349.1
+        },
+        {
+            "Deal ID": 203220.1,
+            "Deal Start Date": "2001-10-01",
+            "Deal End Date": "2003-09-30",
+            "Portfolio": "WEST",
+            "Counterparty": "CONAGRAENE",
+            "Deal Status": "D",
+            "Instrument": "SWAPTION",
+            "Bank Deal #": 884350.1
+        },
+        {
+            "Deal ID": 510559.1,
+            "Deal Start Date": "2001-02-28",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "PGET",
+            "Deal Status": "D",
+            "Instrument": "ANNUITY",
+            "Bank Deal #": 884353.1
+        },
+        {
+            "Deal ID": 871866.1,
+            "Deal Start Date": "2001-12-01",
+            "Deal End Date": "2002-01-31",
+            "Portfolio": "WEST",
+            "Counterparty": "RESI",
+            "Deal Status": "D",
+            "Instrument": "BASIS-OPTION",
+            "Bank Deal #": 884354.1
+        },
+        {
+            "Deal ID": 74885.2,
+            "Deal Start Date": "1998-01-01",
+            "Deal End Date": "2014-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "PWX",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884356.1
+        },
+        {
+            "Deal ID": 130383.1,
+            "Deal Start Date": "2001-04-01",
+            "Deal End Date": "2006-06-30",
+            "Portfolio": "WEST",
+            "Counterparty": "MIRANT",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884360.1
+        },
+        {
+            "Deal ID": 131910.1,
+            "Deal Start Date": "2000-01-01",
+            "Deal End Date": "2006-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "MIRANT",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884361.1
+        },
+        {
+            "Deal ID": 218018.1,
+            "Deal Start Date": "2000-01-01",
+            "Deal End Date": "2004-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "RESI",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884363.1
+        },
+        {
+            "Deal ID": 223924.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "PGET",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884364.1
+        },
+        {
+            "Deal ID": 223948.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "WESCO",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884365.1
+        },
+        {
+            "Deal ID": 225503.1,
+            "Deal Start Date": "2000-01-01",
+            "Deal End Date": "2003-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "WESCO",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884366.1
+        },
+        {
+            "Deal ID": 225504.1,
+            "Deal Start Date": "2000-01-01",
+            "Deal End Date": "2003-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "WESCO",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884372.1
+        },
+        {
+            "Deal ID": 236818.1,
+            "Deal Start Date": "2000-01-01",
+            "Deal End Date": "2004-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "RESI",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884375.1
+        },
+        {
+            "Deal ID": 315555.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2004-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "RESI",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884377.1
+        },
+        {
+            "Deal ID": 315556.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2004-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "RESI",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884378.1
+        },
+        {
+            "Deal ID": 315629.1,
+            "Deal Start Date": "2001-07-01",
+            "Deal End Date": "2003-09-30",
+            "Portfolio": "WEST",
+            "Counterparty": "WESCO",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884380.1
+        },
+        {
+            "Deal ID": 326704.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2004-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "PACE",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884381.1
+        },
+        {
+            "Deal ID": 421893.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "PGET",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884382.1
+        },
+        {
+            "Deal ID": 487059.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "PGET",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": "Duplicate to 421893 No Volumes"
+        },
+        {
+            "Deal ID": 487238.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "PGET",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884384.1
+        },
+        {
+            "Deal ID": 507496.1,
+            "Deal Start Date": "2001-04-01",
+            "Deal End Date": "2009-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "SNO",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884385.1
+        },
+        {
+            "Deal ID": 510567.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "PGET",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884386.1
+        },
+        {
+            "Deal ID": 576490.1,
+            "Deal Start Date": "2001-04-10",
+            "Deal End Date": "2014-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "PWX",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884352
+        },
+        {
+            "Deal ID": 124730.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2006-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "MIRANT",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884389.1
+        },
+        {
+            "Deal ID": 175705.1,
+            "Deal Start Date": "2000-01-01",
+            "Deal End Date": "2005-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "WESCO",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884390.1
+        },
+        {
+            "Deal ID": 216103.1,
+            "Deal Start Date": "2000-01-01",
+            "Deal End Date": "2004-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "RESI",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884392.1
+        },
+        {
+            "Deal ID": 216113.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "PGET",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884393.1
+        },
+        {
+            "Deal ID": 216114.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2002-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "PGET",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884395.1
+        },
+        {
+            "Deal ID": 270526.1,
+            "Deal Start Date": "2000-01-01",
+            "Deal End Date": "2004-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "RESI",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884397.1
+        },
+        {
+            "Deal ID": 285141.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2004-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "WESCO",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884398
+        },
+        {
+            "Deal ID": 288860.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2004-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "WESCO",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884394
+        },
+        {
+            "Deal ID": 288861.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2004-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "WESCO",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884391
+        },
+        {
+            "Deal ID": 290079.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2004-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "RESI",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884388
+        },
+        {
+            "Deal ID": 290080.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2004-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "RESI",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884379
+        },
+        {
+            "Deal ID": 290244.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2004-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "RESI",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884373
+        },
+        {
+            "Deal ID": 290245.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2004-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "RESI",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884370
+        },
+        {
+            "Deal ID": 295870.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2005-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "RESI",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884368
+        },
+        {
+            "Deal ID": 300573.1,
+            "Deal Start Date": "2001-01-01",
+            "Deal End Date": "2005-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "RESI",
+            "Deal Status": "D",
+            "Instrument": "FORWARD",
+            "Bank Deal #": 884359
+        },
+        {
+            "Deal ID": 576490.2,
+            "Deal Start Date": "2001-04-10",
+            "Deal End Date": "2014-12-31",
+            "Portfolio": "WEST",
+            "Counterparty": "PWX",
+            "Deal Status": "D",
+            "Instrument": "OPTION",
+            "Bank Deal #": 884352
+        },
+        {
+            "Deal ID": 792196.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884438.1
+        },
+        {
+            "Deal ID": 737794.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884437.1
+        },
+        {
+            "Deal ID": 687904.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884436.1
+        },
+        {
+            "Deal ID": 554037.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884435.1
+        },
+        {
+            "Deal ID": 537669.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884434.1
+        },
+        {
+            "Deal ID": 477229.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884433.1
+        },
+        {
+            "Deal ID": 461079.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884432.1
+        },
+        {
+            "Deal ID": 397802.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": "884430.1 - 16"
+        },
+        {
+            "Deal ID": 330137.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884429.1
+        },
+        {
+            "Deal ID": 330133.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884428.1
+        },
+        {
+            "Deal ID": 325165.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884427.1
+        },
+        {
+            "Deal ID": 325164.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884426.1
+        },
+        {
+            "Deal ID": 314766.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884425.1
+        },
+        {
+            "Deal ID": 314765.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884424.1
+        },
+        {
+            "Deal ID": 308342.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884423.1
+        },
+        {
+            "Deal ID": 297941.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884422.1
+        },
+        {
+            "Deal ID": 278003.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884421.1
+        },
+        {
+            "Deal ID": 276368.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884420.1
+        },
+        {
+            "Deal ID": 270830.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884419.1
+        },
+        {
+            "Deal ID": 269139.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884418.1
+        },
+        {
+            "Deal ID": 251737.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884417.1
+        },
+        {
+            "Deal ID": 227388.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884416.1
+        },
+        {
+            "Deal ID": 153992.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884415.1
+        },
+        {
+            "Deal ID": 106614.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884409.1
+        },
+        {
+            "Deal ID": 819882.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884399.1
+        },
+        {
+            "Deal ID": 819882.2,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884399.2
+        },
+        {
+            "Deal ID": 819882.3,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884399.3
+        },
+        {
+            "Deal ID": 819959.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884400.1
+        },
+        {
+            "Deal ID": 819968.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884401.1
+        },
+        {
+            "Deal ID": 819970.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884402.1
+        },
+        {
+            "Deal ID": 819972.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884403.1
+        },
+        {
+            "Deal ID": 819973.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884404.1
+        },
+        {
+            "Deal ID": 819975.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884405.1
+        },
+        {
+            "Deal ID": 820015.1,
+            "Deal Start Date": null,
+            "Deal End Date": null,
+            "Portfolio": null,
+            "Counterparty": null,
+            "Deal Status": null,
+            "Instrument": null,
+            "Bank Deal #": 884406.1
+        }
+    ]
+}

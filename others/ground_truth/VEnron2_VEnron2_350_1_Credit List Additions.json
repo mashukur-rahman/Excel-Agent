@@ -1,0 +1,426 @@
+{
+  "Additions": [
+    {
+      "Counterparty Name": "AEC Marketing (USA), Inc.",
+      "Counterparty ID": 58009
+    },
+    {
+      "Counterparty Name": "AEC Storage and Hub Services Inc.",
+      "Counterparty ID": 72509
+    },
+    {
+      "Counterparty Name": "AEC Storage and Hub Services, a business unit of Alberta Energy Company Ltd",
+      "Counterparty ID": 56586
+    },
+    {
+      "Counterparty Name": "AEC Marketing",
+      "Counterparty ID": 53368
+    },
+    {
+      "Counterparty Name": "BC Gas Utility Ltd.",
+      "Counterparty ID": 46749
+    },
+    {
+      "Counterparty Name": "Encore Energy Solutions, L.P.",
+      "Counterparty ID": 88408
+    },
+    {
+      "Counterparty Name": "ENMAX Energy Corporation",
+      "Counterparty ID": 93623
+    },
+    {
+      "Counterparty Name": "IGI Resources, Inc.",
+      "Counterparty ID": 1799
+    },
+    {
+      "Counterparty Name": "Nexen Marketing",
+      "Counterparty ID": 57251
+    },
+    {
+      "Counterparty Name": "Puget Sound Energy, Inc.",
+      "Counterparty ID": 54279
+    },
+    {
+      "Counterparty Name": "SaskEnergy Incorporated",
+      "Counterparty ID": 5177
+    },
+    {
+      "Counterparty Name": "TransCanada Energy Financial Products Limited",
+      "Counterparty ID": 48528
+    },
+    {
+      "Counterparty Name": "TransCanada Energy Marketing USA, Inc.",
+      "Counterparty ID": 54480
+    },
+    {
+      "Counterparty Name": "TransCanada Gas Services Inc.",
+      "Counterparty ID": 45829
+    },
+    {
+      "Counterparty Name": "TransCanada Gas Services, a division of TransCanada Energy Ltd.",
+      "Counterparty ID": 54461
+    },
+    {
+      "Counterparty Name": "Union Oil Company Of California",
+      "Counterparty ID": 220
+    },
+    {
+      "Counterparty Name": "Royal Bank of Canada, The",
+      "Counterparty ID": 21581
+    },
+    {
+      "Counterparty Name": "Unocal Canada Limited",
+      "Counterparty ID": 26342
+    },
+    {
+      "Counterparty Name": "Carbon Storage",
+      "Counterparty ID": null
+    },
+    {
+      "Counterparty Name": "Cross Alta Storage",
+      "Counterparty ID": null
+    },
+    {
+      "Counterparty Name": "ERCOT",
+      "Counterparty ID": null
+    },
+    {
+      "Counterparty Name": "Nova Gas Transmission Ltd. (NGTL)",
+      "Counterparty ID": null
+    },
+    {
+      "Counterparty Name": "Petro-Canada Oil and Gas",
+      "Counterparty ID": null
+    },
+    {
+      "Counterparty Name": "Sabine Storage",
+      "Counterparty ID": null
+    },
+    {
+      "Counterparty Name": "TransCanada PipeLines Limited",
+      "Counterparty ID": null
+    }
+  ],
+  "Credit List": [
+    {
+      "Counterparty Name": "Adams Resources Marketing, Ltd.",
+      "Counterparty ID": 71363
+    },
+    {
+      "Counterparty Name": "AEP Energy Services, Inc.",
+      "Counterparty ID": 72209
+    },
+    {
+      "Counterparty Name": "AIG Energy Trading Inc.",
+      "Counterparty ID": 63597
+    },
+    {
+      "Counterparty Name": "Ameren Energy, Inc., as agent",
+      "Counterparty ID": 26269
+    },
+    {
+      "Counterparty Name": "Aquila Canada Corp.",
+      "Counterparty ID": 93526
+    },
+    {
+      "Counterparty Name": "Aquila Capital & Trade, Ltd.",
+      "Counterparty ID": 64516
+    },
+    {
+      "Counterparty Name": "Aquila Risk Management Corporation",
+      "Counterparty ID": 70526
+    },
+    {
+      "Counterparty Name": "Avista Energy, Inc.",
+      "Counterparty ID": 65291
+    },
+    {
+      "Counterparty Name": "Bank of America, National Association",
+      "Counterparty ID": 1799
+    },
+    {
+      "Counterparty Name": "BNP Paribas",
+      "Counterparty ID": 28326
+    },
+    {
+      "Counterparty Name": "BP Canada Energy Company",
+      "Counterparty ID": 79689
+    },
+    {
+      "Counterparty Name": "BP Corporation North America Inc.",
+      "Counterparty ID": 3022
+    },
+    {
+      "Counterparty Name": "BP Energy Company",
+      "Counterparty ID": 118945
+    },
+    {
+      "Counterparty Name": "Cargill Energy Trading Canada, Inc.",
+      "Counterparty ID": 29335
+    },
+    {
+      "Counterparty Name": "Carolina Power & Light Company",
+      "Counterparty ID": 75726
+    },
+    {
+      "Counterparty Name": "Cinergy Canada Inc.",
+      "Counterparty ID": 53295
+    },
+    {
+      "Counterparty Name": "Cinergy Marketing & Trading, LLC",
+      "Counterparty ID": 49410
+    },
+    {
+      "Counterparty Name": "CMS Marketing, Services and Trading Company",
+      "Counterparty ID": 1163
+    },
+    {
+      "Counterparty Name": "Coast Energy Canada, Inc.",
+      "Counterparty ID": 632
+    },
+    {
+      "Counterparty Name": "Colonial Energy Inc.",
+      "Counterparty ID": 3497
+    },
+    {
+      "Counterparty Name": "Conectiv Energy Supply, Inc.",
+      "Counterparty ID": 49747
+    },
+    {
+      "Counterparty Name": "Conoco Inc.",
+      "Counterparty ID": 45515
+    },
+    {
+      "Counterparty Name": "Constellation Power Source, Inc.",
+      "Counterparty ID": 49694
+    },
+    {
+      "Counterparty Name": "Cook Inlet Energy Supply L.L.C.",
+      "Counterparty ID": 1001
+    },
+    {
+      "Counterparty Name": "Coral Energy Canada Inc.",
+      "Counterparty ID": 166710
+    },
+    {
+      "Counterparty Name": "Coral Energy Resources, L.P.",
+      "Counterparty ID": 1003
+    },
+    {
+      "Counterparty Name": "Cornerstone Propane, L.P.",
+      "Counterparty ID": 66652
+    },
+    {
+      "Counterparty Name": "DTE Energy Trading, Inc.",
+      "Counterparty ID": 71108
+    },
+    {
+      "Counterparty Name": "Duke Energy Marketing Limited Partnership",
+      "Counterparty ID": 2890
+    },
+    {
+      "Counterparty Name": "Dynegy Canada Inc.",
+      "Counterparty ID": 51732
+    },
+    {
+      "Counterparty Name": "Dynegy Marketing and Trade",
+      "Counterparty ID": 91219
+    },
+    {
+      "Counterparty Name": "e prime, inc.",
+      "Counterparty ID": 2607
+    },
+    {
+      "Counterparty Name": "Edison Mission Marketing & Trading Inc.",
+      "Counterparty ID": 93110
+    },
+    {
+      "Counterparty Name": "El Paso Merchant Energy, L.P.",
+      "Counterparty ID": 1421
+    },
+    {
+      "Counterparty Name": "EnergyUSA-TPC Corp.",
+      "Counterparty ID": 68254
+    },
+    {
+      "Counterparty Name": "Engage Energy Canada L.P.",
+      "Counterparty ID": 92858
+    },
+    {
+      "Counterparty Name": "Enserco Energy, Inc.",
+      "Counterparty ID": 26313
+    },
+    {
+      "Counterparty Name": "Entergy-Koch Trading, LP",
+      "Counterparty ID": 56359
+    },
+    {
+      "Counterparty Name": "Enterprise Products Operating L.P.",
+      "Counterparty ID": 120
+    },
+    {
+      "Counterparty Name": "FirstEnergy Solutions Corp.",
+      "Counterparty ID": 65246
+    },
+    {
+      "Counterparty Name": "Florida Power & Light Company",
+      "Counterparty ID": 26142
+    },
+    {
+      "Counterparty Name": "FPL Energy Power Marketing, Inc.",
+      "Counterparty ID": 49333
+    },
+    {
+      "Counterparty Name": "Glencore Ltd.",
+      "Counterparty ID": 56264
+    },
+    {
+      "Counterparty Name": "HQ Energy Services (U.S.) Inc.",
+      "Counterparty ID": 56940
+    },
+    {
+      "Counterparty Name": "Idacorp Energy L.P.",
+      "Counterparty ID": 154
+    },
+    {
+      "Counterparty Name": "J. Aron & Company",
+      "Counterparty ID": 69
+    },
+    {
+      "Counterparty Name": "MidAmerican Energy Company",
+      "Counterparty ID": 2767
+    },
+    {
+      "Counterparty Name": "Mieco Inc.",
+      "Counterparty ID": 64168
+    },
+    {
+      "Counterparty Name": "Mirant Americas Energy Marketing, L.P.",
+      "Counterparty ID": 52577
+    },
+    {
+      "Counterparty Name": "Mirant Canada Energy Marketing, Ltd.",
+      "Counterparty ID": 65658
+    },
+    {
+      "Counterparty Name": "Morgan Stanley Capital Group Inc.",
+      "Counterparty ID": 63665
+    },
+    {
+      "Counterparty Name": "Noble Gas Marketing Inc.",
+      "Counterparty ID": 58525
+    },
+    {
+      "Counterparty Name": "Northern Indiana Public Service Company",
+      "Counterparty ID": 64502
+    },
+    {
+      "Counterparty Name": "NRG Power Marketing Inc.",
+      "Counterparty ID": 61839
+    },
+    {
+      "Counterparty Name": "Occidental Energy Marketing, Inc.",
+      "Counterparty ID": 2489
+    },
+    {
+      "Counterparty Name": "OGE Energy Resources, Inc.",
+      "Counterparty ID": 58402
+    },
+    {
+      "Counterparty Name": "ONEOK Energy Marketing and Trading Company, L.P.",
+      "Counterparty ID": 57552
+    },
+    {
+      "Counterparty Name": "PanCanadian Energy Services Inc.",
+      "Counterparty ID": 5225
+    },
+    {
+      "Counterparty Name": "PanCanadian Petroleum Limited",
+      "Counterparty ID": 79749
+    },
+    {
+      "Counterparty Name": "PG&E Energy Trading, Canada Corporation",
+      "Counterparty ID": 74780
+    },
+    {
+      "Counterparty Name": "PG&E Energy Trading-Gas Corporation",
+      "Counterparty ID": 27457
+    },
+    {
+      "Counterparty Name": "Pinnacle West Capital Corporation",
+      "Counterparty ID": 1424
+    },
+    {
+      "Counterparty Name": "PPL EnergyPlus, LLC",
+      "Counterparty ID": 84074
+    },
+    {
+      "Counterparty Name": "Premstar Energy Canada Ltd",
+      "Counterparty ID": 65268
+    },
+    {
+      "Counterparty Name": "PSEG Energy Resources & Trade LLC",
+      "Counterparty ID": 68285
+    },
+    {
+      "Counterparty Name": "Reliant Energy Services Canada Ltd.",
+      "Counterparty ID": 2872
+    },
+    {
+      "Counterparty Name": "Reliant Energy Services, Inc.",
+      "Counterparty ID": 26428
+    },
+    {
+      "Counterparty Name": "Select Energy, Inc.",
+      "Counterparty ID": 62413
+    },
+    {
+      "Counterparty Name": "Sempra Energy Trading Corp.",
+      "Counterparty ID": 45471
+    },
+    {
+      "Counterparty Name": "Southern Company Services, Inc.",
+      "Counterparty ID": 169
+    },
+    {
+      "Counterparty Name": "Tenaska Marketing Ventures",
+      "Counterparty ID": 76789
+    },
+    {
+      "Counterparty Name": "Texaco Natural Gas Inc.",
+      "Counterparty ID": 11135
+    },
+    {
+      "Counterparty Name": "Tractebel Energy Marketing, Inc.",
+      "Counterparty ID": 94109
+    },
+    {
+      "Counterparty Name": "TransAlta Energy Marketing (US) Inc.",
+      "Counterparty ID": 53341
+    },
+    {
+      "Counterparty Name": "TransAlta Energy Marketing Corp.",
+      "Counterparty ID": 5174
+    },
+    {
+      "Counterparty Name": "Utilicorp United Inc.",
+      "Counterparty ID": 46388
+    },
+    {
+      "Counterparty Name": "Virginia Power Energy Marketing, Inc.",
+      "Counterparty ID": 51163
+    },
+    {
+      "Counterparty Name": "Western Gas Resources, Inc.",
+      "Counterparty ID": 134849
+    },
+    {
+      "Counterparty Name": "Williams Energy Marketing & Trading Company",
+      "Counterparty ID": 69121
+    },
+    {
+      "Counterparty Name": "WPS Energy Services, Inc.",
+      "Counterparty ID": 201
+    }
+  ]
+}

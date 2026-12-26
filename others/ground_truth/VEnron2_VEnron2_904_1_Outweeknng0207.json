@@ -1,0 +1,18 @@
+{
+    "NORTHERN NATURAL GAS": [
+        {
+            "col_0": "NNG",
+            "Location": "Garner",
+            "Date": "12/04/01 to 04/30/02",
+            "Scope": "Refrigerant compressor is being shipped to York International for repairs.",
+            "Comments": "Est. Flow affect - Not able to to liquifey and gas during this outage. The tank is about 80% full going into January."
+        },
+        {
+            "col_0": "NNG",
+            "Location": "Bushton  24",
+            "Date": "02/04/02 to 02/08/02",
+            "Scope": "Replace piston wrist pen, remove piston and head.",
+            "Comments": "Flow affect = 0 mmcfd."
+        }
+    ]
+}

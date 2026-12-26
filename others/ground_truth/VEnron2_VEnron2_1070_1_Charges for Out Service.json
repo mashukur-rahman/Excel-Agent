@@ -1,0 +1,53 @@
+{
+  "Sheet1": [
+    {
+      "Charge": "Through or Out Service Charge",
+      "Formula": "Reservation Amount * Duration Counter * PTF Through or Out Rate",
+      "Where to find the different pieces of the formula": "Reservation Amount: Tariff - Through or Out Service Charges Report\nDuration Counter: Through or Out Service Charges Report\nPTF Through or Out Rate: Tariff - Through or Out Service Rates Report, OASIS web site, NOATT General Business Practices 2.6.2\n",
+      "Where its refernced": "OATT Schedule 8",
+      "Where the Charges Are": "http://www.iso-ne.com/transmission/Transmission_Tariff_Settlements_And_Rate_Development/ PTF Through or Out Rate http://www.iso-ne.com/transmission/Transmission_Tariff_Settlements_And_Rate_Development/rate_development/"
+    },
+    {
+      "Charge": "ISO Tariff Schedule 1 Charge - Through or Out Service",
+      "Formula": "Reservation Amount * Duration Counter * ISO Sch 1 TOUT Rate",
+      "Where to find the different pieces of the formula": "Reservation Amount: Tariff - Through or Out Service Charges Report\nDuration Counter: Tariff - Through or Out Service Charges Report\nISO Sch 1 TOUT Rate: ISO Tariff Schedule 1, Tariff - Through or Out Service Rates Report\n",
+      "Where its refernced": "ISO Tariff Schedule 1",
+      "Where the Charges Are": null
+    },
+    {
+      "Charge": "ISO Tariff Schedule 2 - Energy Admin - Part 1 - Electrical Load",
+      "Formula": "EAS Electrical Load Rate * Electrical Load\n",
+      "Where to find the different pieces of the formula": "EAS Electrical Load Rate: Invoice Job Aid\nElectrical Load: Settlement Reports",
+      "Where its refernced": "ISO Tariff Schedule 2; Customer Electrical Load - NEPOOL Agreement 1.16; MRP 20 Appendix A",
+      "Where the Charges Are": null
+    },
+    {
+      "Charge": "ISO Tariff Schedule 3 - Reliability Administration - Transmission Service",
+      "Formula": "(ISO Sch 3 RNS Fee if have Network Load <> 0) + (Annual or Monthly PTP Service Fee * # of monthly reservations) + (Weekly PTP Service Fee * # of weekly reservations) + (Daily Firm PTP Service Fee * # of daily reservations) + (Daily Non-Firm PTP Service Fee * # of daily reservations) + (Hourly Non-Firm PTP Service Fee * # of hourly reservations)",
+      "Where to find the different pieces of the formula": "Fees: ISO Tariff Schedule 3 Page 36-39 Loacted at http://www.iso-ne.com/FERC_filings/documents/2001_tariff/2001_tariff.html#isotariff.anchor",
+      "Where its refernced": "ISO Tariff Schedule 3",
+      "Where the Charges Are": null
+    },
+    {
+      "Charge": "Congestion Charges",
+      "Formula": "Congestion Cost * (Network Load Value + Reservation Amount for PTP Service)/(Aggregate Network Load + Aggregate Reservation Amount PTP Service)",
+      "Where to find the different pieces of the formula": "Network Load: Monthly submittal - RNS Charges Report\nReserved Capacity: OASIS - TOUT Charges Report\nEnergy Clearing Price: from Market Monitoring and Mitigation Database",
+      "Where its refernced": "NOATT Section 24",
+      "Where the Charges Are": null
+    },
+    {
+      "Charge": "Restructuring Costs (Early Restructuring Costs)",
+      "Formula": "1/60 * Early Restructuring Expense * (Participant's Schedule 2 Payment / Total Pool Schedule 2 Payment)",
+      "Where to find the different pieces of the formula": "There is an excel spreadsheet posted to the web that has an amortization schedule.  Revised 3/2000 Transition Repayment Schedule.  Also in the Invoice Job Aid.",
+      "Where its refernced": "RNA Section 19.3",
+      "Where the Charges Are": null
+    },
+    {
+      "Charge": "NEPOOL Tariff Schedule 1 Charge - Through or Out Service",
+      "Formula": "Reservation Amount * Duration Counter * NEPOOL Schedule 1 Rate",
+      "Where to find the different pieces of the formula": "Reservation Amount: Tariff - Through or Out Service Charges Report\nDuration Counter: Tariff - Through or Out Service Charges Report\nNEPOOL Schedule 1 Rate: Tariff - Through or Out Service Rates Report",
+      "Where its refernced": "OATT Schedule 1\nSchedule_1_Rate.xls",
+      "Where the Charges Are": null
+    }
+  ]
+}

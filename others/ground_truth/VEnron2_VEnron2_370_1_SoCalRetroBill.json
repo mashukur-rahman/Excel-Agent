@@ -1,0 +1,484 @@
+{
+  "Sheet1": [
+    {
+      "Month": "1996-11-01",
+      "Amount in Dispute": 35639.58,
+      "Interest": null
+    },
+    {
+      "Month": "1996-11-01",
+      "Amount in Dispute": 2982.09,
+      "Interest": null
+    },
+    {
+      "Month": "1996-12-01",
+      "Amount in Dispute": 715.66,
+      "Interest": null
+    },
+    {
+      "Month": "1996-12-01",
+      "Amount in Dispute": 3825,
+      "Interest": null
+    },
+    {
+      "Month": "1996-12-01",
+      "Amount in Dispute": 20698.23,
+      "Interest": null
+    },
+    {
+      "Month": "1996-12-01",
+      "Amount in Dispute": 13857.65,
+      "Interest": null
+    },
+    {
+      "Month": "1997-01-01",
+      "Amount in Dispute": 4743,
+      "Interest": null
+    },
+    {
+      "Month": "1997-01-01",
+      "Amount in Dispute": 76.5,
+      "Interest": null
+    },
+    {
+      "Month": "1997-01-01",
+      "Amount in Dispute": 18968.72,
+      "Interest": null
+    },
+    {
+      "Month": "1997-01-01",
+      "Amount in Dispute": 17683.44,
+      "Interest": null
+    },
+    {
+      "Month": "1997-02-01",
+      "Amount in Dispute": 27990.81,
+      "Interest": null
+    },
+    {
+      "Month": "1997-02-01",
+      "Amount in Dispute": 9515.91,
+      "Interest": null
+    },
+    {
+      "Month": "1997-03-01",
+      "Amount in Dispute": 32973.72,
+      "Interest": null
+    },
+    {
+      "Month": "1997-03-01",
+      "Amount in Dispute": 8091.81,
+      "Interest": null
+    },
+    {
+      "Month": "1997-04-01",
+      "Amount in Dispute": 36480.35,
+      "Interest": null
+    },
+    {
+      "Month": "1997-04-01",
+      "Amount in Dispute": 4202.04,
+      "Interest": null
+    },
+    {
+      "Month": "1997-05-01",
+      "Amount in Dispute": 37603.4,
+      "Interest": null
+    },
+    {
+      "Month": "1997-05-01",
+      "Amount in Dispute": 2341.81,
+      "Interest": null
+    },
+    {
+      "Month": "1997-06-01",
+      "Amount in Dispute": 36191.27,
+      "Interest": null
+    },
+    {
+      "Month": "1997-06-01",
+      "Amount in Dispute": 1885.71,
+      "Interest": null
+    },
+    {
+      "Month": "1997-07-01",
+      "Amount in Dispute": 29958.14,
+      "Interest": null
+    },
+    {
+      "Month": "1997-07-01",
+      "Amount in Dispute": 11129.83,
+      "Interest": null
+    },
+    {
+      "Month": "1997-08-01",
+      "Amount in Dispute": 24571.34,
+      "Interest": null
+    },
+    {
+      "Month": "1997-08-01",
+      "Amount in Dispute": 17143.64,
+      "Interest": null
+    },
+    {
+      "Month": "1997-09-01",
+      "Amount in Dispute": 17171.28,
+      "Interest": null
+    },
+    {
+      "Month": "1997-09-01",
+      "Amount in Dispute": 21795.76,
+      "Interest": null
+    },
+    {
+      "Month": "1997-10-01",
+      "Amount in Dispute": 36283.46,
+      "Interest": null
+    },
+    {
+      "Month": "1997-10-01",
+      "Amount in Dispute": 6563.28,
+      "Interest": null
+    },
+    {
+      "Month": "1997-11-01",
+      "Amount in Dispute": 28201.34,
+      "Interest": null
+    },
+    {
+      "Month": "1997-11-01",
+      "Amount in Dispute": 9456.983,
+      "Interest": null
+    },
+    {
+      "Month": "1997-12-01",
+      "Amount in Dispute": 17504.03,
+      "Interest": null
+    },
+    {
+      "Month": "1997-12-01",
+      "Amount in Dispute": 9486.32,
+      "Interest": null
+    },
+    {
+      "Month": "1998-01-01",
+      "Amount in Dispute": 34788.56,
+      "Interest": null
+    },
+    {
+      "Month": "1998-01-01",
+      "Amount in Dispute": 4528.66,
+      "Interest": null
+    },
+    {
+      "Month": "1998-02-01",
+      "Amount in Dispute": 18491.87,
+      "Interest": null
+    },
+    {
+      "Month": "1998-02-01",
+      "Amount in Dispute": 18751.11,
+      "Interest": null
+    },
+    {
+      "Month": "1998-03-01",
+      "Amount in Dispute": 33086.5,
+      "Interest": null
+    },
+    {
+      "Month": "1998-03-01",
+      "Amount in Dispute": 6998.83,
+      "Interest": null
+    },
+    {
+      "Month": "1998-04-01",
+      "Amount in Dispute": 38017.62,
+      "Interest": null
+    },
+    {
+      "Month": "1998-04-01",
+      "Amount in Dispute": 1430.49,
+      "Interest": null
+    },
+    {
+      "Month": "1998-04-01",
+      "Amount in Dispute": 406.83,
+      "Interest": null
+    },
+    {
+      "Month": "1998-05-01",
+      "Amount in Dispute": 38659.06,
+      "Interest": null
+    },
+    {
+      "Month": "1998-05-01",
+      "Amount in Dispute": 2027.07,
+      "Interest": null
+    },
+    {
+      "Month": "1998-06-01",
+      "Amount in Dispute": 36269.4,
+      "Interest": null
+    },
+    {
+      "Month": "1998-06-01",
+      "Amount in Dispute": 1713.72,
+      "Interest": null
+    },
+    {
+      "Month": "1998-06-01",
+      "Amount in Dispute": 618.51,
+      "Interest": null
+    },
+    {
+      "Month": "1998-07-01",
+      "Amount in Dispute": 20480.09,
+      "Interest": null
+    },
+    {
+      "Month": "1998-07-01",
+      "Amount in Dispute": 20906.94,
+      "Interest": null
+    },
+    {
+      "Month": "1998-08-01",
+      "Amount in Dispute": 36591.82,
+      "Interest": null
+    },
+    {
+      "Month": "1998-08-01",
+      "Amount in Dispute": 3216.71,
+      "Interest": null
+    },
+    {
+      "Month": "1998-09-01",
+      "Amount in Dispute": 32274.69,
+      "Interest": null
+    },
+    {
+      "Month": "1998-09-01",
+      "Amount in Dispute": 6497.35,
+      "Interest": null
+    },
+    {
+      "Month": "1998-10-01",
+      "Amount in Dispute": 34225.15,
+      "Interest": null
+    },
+    {
+      "Month": "1998-10-01",
+      "Amount in Dispute": 1849.78,
+      "Interest": null
+    },
+    {
+      "Month": "1998-11-01",
+      "Amount in Dispute": 39147.4,
+      "Interest": null
+    },
+    {
+      "Month": "1998-12-01",
+      "Amount in Dispute": 42354.03,
+      "Interest": null
+    },
+    {
+      "Month": "1999-01-01",
+      "Amount in Dispute": 43185.33,
+      "Interest": null
+    },
+    {
+      "Month": "1999-02-01",
+      "Amount in Dispute": 39097.37,
+      "Interest": null
+    },
+    {
+      "Month": "1999-03-01",
+      "Amount in Dispute": 41489.31,
+      "Interest": null
+    },
+    {
+      "Month": "1999-03-01",
+      "Amount in Dispute": 2002.5,
+      "Interest": null
+    },
+    {
+      "Month": "1999-04-01",
+      "Amount in Dispute": 49039.05,
+      "Interest": null
+    },
+    {
+      "Month": "1999-04-01",
+      "Amount in Dispute": 115.31,
+      "Interest": null
+    },
+    {
+      "Month": "1999-05-01",
+      "Amount in Dispute": 48265.27,
+      "Interest": null
+    },
+    {
+      "Month": "1999-05-01",
+      "Amount in Dispute": 130.97,
+      "Interest": null
+    },
+    {
+      "Month": "1999-05-01",
+      "Amount in Dispute": 174.62,
+      "Interest": null
+    },
+    {
+      "Month": "1999-05-01",
+      "Amount in Dispute": 600,
+      "Interest": null
+    },
+    {
+      "Month": "1999-06-01",
+      "Amount in Dispute": 42416.78,
+      "Interest": null
+    },
+    {
+      "Month": "1999-07-01",
+      "Amount in Dispute": 44132.91,
+      "Interest": null
+    },
+    {
+      "Month": "1999-08-01",
+      "Amount in Dispute": 43640.36,
+      "Interest": null
+    },
+    {
+      "Month": "1999-09-01",
+      "Amount in Dispute": 42416.65,
+      "Interest": null
+    },
+    {
+      "Month": "1999-10-01",
+      "Amount in Dispute": 44319.95,
+      "Interest": null
+    },
+    {
+      "Month": "1999-11-01",
+      "Amount in Dispute": 45699.42,
+      "Interest": null
+    },
+    {
+      "Month": "1999-12-01",
+      "Amount in Dispute": 47310.94,
+      "Interest": null
+    },
+    {
+      "Month": "2000-01-01",
+      "Amount in Dispute": 47018.51,
+      "Interest": null
+    },
+    {
+      "Month": "2000-01-01",
+      "Amount in Dispute": 320,
+      "Interest": null
+    },
+    {
+      "Month": "2000-02-01",
+      "Amount in Dispute": 44084.48,
+      "Interest": null
+    },
+    {
+      "Month": "2000-02-01",
+      "Amount in Dispute": 200,
+      "Interest": null
+    },
+    {
+      "Month": "2000-03-01",
+      "Amount in Dispute": 51828.25,
+      "Interest": null
+    },
+    {
+      "Month": "2000-04-01",
+      "Amount in Dispute": 40635.95,
+      "Interest": null
+    },
+    {
+      "Month": "2000-05-01",
+      "Amount in Dispute": 46607.72,
+      "Interest": null
+    },
+    {
+      "Month": "2000-06-01",
+      "Amount in Dispute": 43796.64,
+      "Interest": null
+    },
+    {
+      "Month": "2000-07-01",
+      "Amount in Dispute": 45280.4,
+      "Interest": null
+    },
+    {
+      "Month": "2000-08-01",
+      "Amount in Dispute": 45027.46,
+      "Interest": null
+    },
+    {
+      "Month": "2000-09-01",
+      "Amount in Dispute": 42450.18,
+      "Interest": null
+    },
+    {
+      "Month": "2000-10-01",
+      "Amount in Dispute": 43792.73,
+      "Interest": null
+    },
+    {
+      "Month": "2000-11-01",
+      "Amount in Dispute": 48689.7,
+      "Interest": null
+    },
+    {
+      "Month": "2000-12-01",
+      "Amount in Dispute": 50241.81,
+      "Interest": null
+    },
+    {
+      "Month": "2001-01-01",
+      "Amount in Dispute": 49987.46,
+      "Interest": null
+    },
+    {
+      "Month": "2001-02-01",
+      "Amount in Dispute": 44931.54,
+      "Interest": null
+    },
+    {
+      "Month": "2001-03-01",
+      "Amount in Dispute": 49623.5,
+      "Interest": null
+    },
+    {
+      "Month": "2001-04-01",
+      "Amount in Dispute": 47715.96,
+      "Interest": null
+    },
+    {
+      "Month": "2001-05-01",
+      "Amount in Dispute": 48145.57,
+      "Interest": null
+    },
+    {
+      "Month": "2001-06-01",
+      "Amount in Dispute": 48653.71,
+      "Interest": null
+    },
+    {
+      "Month": "2001-07-01",
+      "Amount in Dispute": 50013.5,
+      "Interest": null
+    },
+    {
+      "Month": "2001-08-01",
+      "Amount in Dispute": 49723.05,
+      "Interest": null
+    },
+    {
+      "Month": "2001-09-01",
+      "Amount in Dispute": 47737.68,
+      "Interest": null
+    }
+  ]
+}

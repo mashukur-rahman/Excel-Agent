@@ -1,0 +1,260 @@
+{
+    "Work Order - Project Mapping": [
+        {
+            "Project Name": "General Advice",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001821.01",
+            "Team Name": "East Power Trading",
+            "Sponsor": "Jim Fallon",
+            "MSA Work Order": "E57X01"
+        },
+        {
+            "Project Name": "General Advice",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001811.01",
+            "Team Name": "Canada",
+            "Sponsor": "John Lavorato",
+            "MSA Work Order": "E57002"
+        },
+        {
+            "Project Name": "CT Corp Filing",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001812.01",
+            "Team Name": "Group",
+            "Sponsor": "Greg Whalley",
+            "MSA Work Order": "E5702A"
+        },
+        {
+            "Project Name": "Canadian Regulatory",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001813.01",
+            "Team Name": "Canada",
+            "Sponsor": "John Lavorato",
+            "MSA Work Order": "E5702B"
+        },
+        {
+            "Project Name": "Blue Range Resources",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001814.01",
+            "Team Name": "Canada",
+            "Sponsor": "John Lavorato",
+            "MSA Work Order": "E5702C"
+        },
+        {
+            "Project Name": "General Advice",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001822.01",
+            "Team Name": "Coal",
+            "Sponsor": "George McClellan",
+            "MSA Work Order": "E57X03"
+        },
+        {
+            "Project Name": "General Advice",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001823.01",
+            "Team Name": "Paper",
+            "Sponsor": "Bob Crane/Edward Ondarza",
+            "MSA Work Order": "E57X04"
+        },
+        {
+            "Project Name": "General Advice",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001824.01",
+            "Team Name": "Weather Derivatives",
+            "Sponsor": "Lynda Clemmons",
+            "MSA Work Order": "E57X05"
+        },
+        {
+            "Project Name": "General Advice",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001825.01",
+            "Team Name": "Interest Rate & Currency Trading",
+            "Sponsor": "Gary Hickerson",
+            "MSA Work Order": "E57X06"
+        },
+        {
+            "Project Name": "General Advice",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001826.01",
+            "Team Name": "Long-term gas trading",
+            "Sponsor": "Jeff Shankman",
+            "MSA Work Order": "E57X07"
+        },
+        {
+            "Project Name": "General Advice",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001827.01",
+            "Team Name": "Short-term gas trading - Central",
+            "Sponsor": "Hunter Shively",
+            "MSA Work Order": "E57X08"
+        },
+        {
+            "Project Name": "General Advice",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001828.01",
+            "Team Name": "Short-term gas trading - East",
+            "Sponsor": "Scott Neal",
+            "MSA Work Order": "E57X09"
+        },
+        {
+            "Project Name": "General Advice",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001829.01",
+            "Team Name": "Assets Trading (formerly Texas Gas trading)",
+            "Sponsor": "Tom Martin",
+            "MSA Work Order": "E57X10"
+        },
+        {
+            "Project Name": "General Advice",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001830.01",
+            "Team Name": "Short-term gas trading - West",
+            "Sponsor": "Phillip Allen",
+            "MSA Work Order": "E57X11"
+        },
+        {
+            "Project Name": "General Advice",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001831.01",
+            "Team Name": "West Power Trading",
+            "Sponsor": "Tim Belden",
+            "MSA Work Order": "E57X12"
+        },
+        {
+            "Project Name": "General Advice",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001832.01",
+            "Team Name": "Risk Management - Houston",
+            "Sponsor": "Fred Lagrasta",
+            "MSA Work Order": "E57X13"
+        },
+        {
+            "Project Name": "General Advice",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001833.01",
+            "Team Name": "Risk Management - New York",
+            "Sponsor": "Fred Lagrasta",
+            "MSA Work Order": "E57X14"
+        },
+        {
+            "Project Name": "General Advice",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001834.01",
+            "Team Name": "Mexico",
+            "Sponsor": "Max Yzaguirre",
+            "MSA Work Order": "E57X15"
+        },
+        {
+            "Project Name": "General Advice",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001835.01",
+            "Team Name": "Treasury",
+            "Sponsor": "Ray Bowen",
+            "MSA Work Order": "E57X16"
+        },
+        {
+            "Project Name": "General Advice",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001836.01",
+            "Team Name": "West Orgination",
+            "Sponsor": "Greg Piper",
+            "MSA Work Order": "E57X17"
+        },
+        {
+            "Project Name": "General Advice",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001837.01",
+            "Team Name": "Insurance",
+            "Sponsor": "Jere Overdyke",
+            "MSA Work Order": "E57X18"
+        },
+        {
+            "Project Name": "General Advice",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001838.01",
+            "Team Name": "Executive Trading",
+            "Sponsor": null,
+            "MSA Work Order": "E57X19"
+        },
+        {
+            "Project Name": "General Advice",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001839.01",
+            "Team Name": "EQUITY TRADING",
+            "Sponsor": "Jeff Kinneman",
+            "MSA Work Order": "E57X20"
+        },
+        {
+            "Project Name": "General Advice",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001840.01",
+            "Team Name": "SO2",
+            "Sponsor": "Jim Fallon",
+            "MSA Work Order": "E57X21"
+        },
+        {
+            "Project Name": "Miscellaneous - Legal",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001841.01",
+            "Team Name": "ENA Legal - Trading (Physical & Financial)",
+            "Sponsor": "Mark Taylor",
+            "MSA Work Order": "E57ZZZ"
+        },
+        {
+            "Project Name": "General Advice",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001815.01",
+            "Team Name": "EI",
+            "Sponsor": null,
+            "MSA Work Order": "E57B01"
+        },
+        {
+            "Project Name": "General Advice",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001816.01",
+            "Team Name": "ECM",
+            "Sponsor": "Andy Fastow",
+            "MSA Work Order": "E57B02"
+        },
+        {
+            "Project Name": "General Advice",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001817.01",
+            "Team Name": "EES",
+            "Sponsor": null,
+            "MSA Work Order": "E57B03"
+        },
+        {
+            "Project Name": "General Advice",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001818.01",
+            "Team Name": "EUROPE",
+            "Sponsor": null,
+            "MSA Work Order": "E57B04"
+        },
+        {
+            "Project Name": "General Advice",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001819.01",
+            "Team Name": "ECI",
+            "Sponsor": "Tom Gros",
+            "MSA Work Order": "E57B05"
+        },
+        {
+            "Project Name": "General Advice",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001820.01",
+            "Team Name": "GLOBAL PRODUCT",
+            "Sponsor": "Kevin Sweeney",
+            "MSA Work Order": "E57B06"
+        },
+        {
+            "Project Name": "General Advice",
+            "SAP Co. Code": "0413",
+            "SAP ProjDef Work Order": "E.001973.01",
+            "Team Name": "EnronOnline",
+            "Sponsor": "Louise Kitchen",
+            "MSA Work Order": "N/A"
+        }
+    ]
+}

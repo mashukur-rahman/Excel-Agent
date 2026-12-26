@@ -1,0 +1,139 @@
+{
+  "El Paso Natural Gas Rates": [
+    {
+      "Rate Type": "Fixed",
+      "Description": "Reservation",
+      "2001": 0.29908,
+      "2002": 0.29908,
+      "2003": 0.29908,
+      "2004": 0.29908,
+      "2005": 0.29908
+    },
+    {
+      "Rate Type": "Fixed",
+      "Description": "Resv Add-on",
+      "2001": 0.0574,
+      "2002": 0.0574,
+      "2003": 0.0574,
+      "2004": 0,
+      "2005": 0
+    },
+    {
+      "Rate Type": "Fixed",
+      "Description": "GRI Resv.",
+      "2001": 0.00296,
+      "2002": 0.00197,
+      "2003": 0.00164,
+      "2004": 0,
+      "2005": 0
+    },
+    {
+      "Rate Type": "Fixed",
+      "Description": "Total Fixed",
+      "2001": 0.35944,
+      "2002": 0.35845,
+      "2003": 0.35812,
+      "2004": 0.29908,
+      "2005": 0.29908
+    },
+    {
+      "Rate Type": "Variable-San Juan",
+      "Description": "Usage",
+      "2001": 0.0168,
+      "2002": 0.0168,
+      "2003": 0.0168,
+      "2004": 0.0168,
+      "2005": 0.0168
+    },
+    {
+      "Rate Type": "Variable-San Juan",
+      "Description": "GRI",
+      "2001": 0.007,
+      "2002": 0.005,
+      "2003": 0.004,
+      "2004": 0,
+      "2005": 0
+    },
+    {
+      "Rate Type": "Variable-San Juan",
+      "Description": "ACA",
+      "2001": 0.0022,
+      "2002": 0.0022,
+      "2003": 0.0022,
+      "2004": 0.0022,
+      "2005": 0.0022
+    },
+    {
+      "Rate Type": "Variable-San Juan",
+      "Description": "Total Variable-San Juan",
+      "2001": 0.026,
+      "2002": 0.024,
+      "2003": 0.023,
+      "2004": 0.019,
+      "2005": 0.019
+    },
+    {
+      "Rate Type": "Variable-Permian",
+      "Description": "Usage",
+      "2001": 0.0344,
+      "2002": 0.0344,
+      "2003": 0.0344,
+      "2004": 0.0344,
+      "2005": 0.0344
+    },
+    {
+      "Rate Type": "Variable-Permian",
+      "Description": "GRI",
+      "2001": 0.007,
+      "2002": 0.005,
+      "2003": 0.004,
+      "2004": 0,
+      "2005": 0
+    },
+    {
+      "Rate Type": "Variable-Permian",
+      "Description": "ACA",
+      "2001": 0.0022,
+      "2002": 0.0022,
+      "2003": 0.0022,
+      "2004": 0.0022,
+      "2005": 0.0022
+    },
+    {
+      "Rate Type": "Variable-Permian",
+      "Description": "Total Variable-Permian",
+      "2001": 0.0436,
+      "2002": 0.0416,
+      "2003": 0.0406,
+      "2004": 0.0366,
+      "2005": 0.0366
+    },
+    {
+      "Rate Type": "Total Rate",
+      "Description": "Total Rate-San Juan",
+      "2001": 0.38544,
+      "2002": 0.38245,
+      "2003": 0.38112,
+      "2004": 0.31808,
+      "2005": 0.31808
+    },
+    {
+      "Rate Type": "Total Rate",
+      "Description": "Total Rate-Permian",
+      "2001": 0.40304,
+      "2002": 0.40005,
+      "2003": 0.39872,
+      "2004": 0.33568,
+      "2005": 0.33568
+    },
+    {
+      "Rate Type": "Other",
+      "Description": "Current Fuel %",
+      "2001": 0.0347,
+      "2002": 0.0347,
+      "2003": 0.0347,
+      "2004": 0.0347,
+      "2005": 0.0347
+    }
+  ]
+}

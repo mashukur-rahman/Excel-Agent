@@ -1,11 +1,15 @@
 import json
 import argparse
+import sys
 from typing import Any
 import numpy as np
 import pandas as pd
 from pathlib import Path
 from statistics import median
-from harness.utils.config import ROOT_DIR
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from harness.utils.config import resolve_result_dir
 
 from harness.metrics.tableEvaluation import EvalutaionMetric
 
@@ -121,7 +125,7 @@ def compute_data_integrity_metrics(responses: list) -> dict[str, Any]:
     )
 
 def total_performance_metric(method):
-    directory = method+"_RUNS/"
+    result_dir = resolve_result_dir(method)
     f = 0
     if len(method.split('_'))>1:
         print(f'Calling Method for  {method} with XY CUT')
@@ -130,7 +134,6 @@ def total_performance_metric(method):
     if f == 0:
         print(f'Calling Method for  plain {method}')
     method = method.split('_')[0]
-    result_dir = Path(ROOT_DIR, directory)
     if not result_dir.is_dir():
         raise FileNotFoundError(f"Directory does not exist: {result_dir}") 
     #print(f'Calling Method for {method}')
@@ -169,8 +172,7 @@ def total_performance_metric(method):
     print(res)
 
 def bechmark_score(method):
-    directory = method+"_RUNS/"
-    result_dir = Path(ROOT_DIR, directory)
+    result_dir = resolve_result_dir(method)
     if not result_dir.is_dir():
         raise FileNotFoundError(f"Directory does not exist: {result_dir}") 
     #print(f'Calling Method for {method}')

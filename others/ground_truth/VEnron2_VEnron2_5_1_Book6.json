@@ -1,0 +1,81 @@
+{
+    "Enron Americas Position Report": [
+        {
+            "Category": "Power [MWh 000's]",
+            "Power West > Wholesale": null,
+            "Power West > Retail": null,
+            "Power East > Wholesale": null,
+            "Power East > Retail": null,
+            "Arnold": null,
+            "REST OF GAS FLOOR": null,
+            "Cross Commodity": null,
+            "TOTAL": null
+        },
+        {
+            "Category": "Peak",
+            "Power West > Wholesale": 11943.70377,
+            "Power West > Retail": -1977.82693,
+            "Power East > Wholesale": 3451.48461,
+            "Power East > Retail": -108.26063,
+            "Arnold": 0,
+            "REST OF GAS FLOOR": 0,
+            "Cross Commodity": 103.39544,
+            "TOTAL": 13412.49626
+        },
+        {
+            "Category": "Off-Peak",
+            "Power West > Wholesale": 21406.84946,
+            "Power West > Retail": -3029.56273,
+            "Power East > Wholesale": -9406.36252,
+            "Power East > Retail": -3291.63975,
+            "Arnold": 0,
+            "REST OF GAS FLOOR": 0,
+            "Cross Commodity": 0,
+            "TOTAL": 5679.28446
+        },
+        {
+            "Category": "TOTAL",
+            "Power West > Wholesale": 33350.55323,
+            "Power West > Retail": -5007.38966,
+            "Power East > Wholesale": -5954.87791,
+            "Power East > Retail": -3399.90038,
+            "Arnold": 0,
+            "REST OF GAS FLOOR": 0,
+            "Cross Commodity": 103.39544,
+            "TOTAL": 19091.78072
+        },
+        {
+            "Category": "Gas [Contracts]",
+            "Power West > Wholesale": -20130.55,
+            "Power West > Retail": 0,
+            "Power East > Wholesale": -4045.77,
+            "Power East > Retail": 346.99,
+            "Arnold": -22359,
+            "REST OF GAS FLOOR": -12013.42,
+            "Cross Commodity": -20278,
+            "TOTAL": -78479.75
+        },
+        {
+            "Category": "Coal [MMTons]",
+            "Power West > Wholesale": 0,
+            "Power West > Retail": 0,
+            "Power East > Wholesale": 1.28612119,
+            "Power East > Retail": 0,
+            "Arnold": 0,
+            "REST OF GAS FLOOR": 0,
+            "Cross Commodity": 0,
+            "TOTAL": 1.28612119
+        },
+        {
+            "Category": "Crude [MM BBLs WTI]",
+            "Power West > Wholesale": 0,
+            "Power West > Retail": 0,
+            "Power East > Wholesale": 0,
+            "Power East > Retail": 0,
+            "Arnold": 0.059907,
+            "REST OF GAS FLOOR": -0.000514,
+            "Cross Commodity": 0,
+            "TOTAL": 0.059393
+        }
+    ]
+}

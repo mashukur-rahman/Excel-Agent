@@ -2,7 +2,7 @@ import json
 import pandas as pd
 from pathlib import Path
 from harness.utils.helper import dict2dataframe
-from harness.utils.config import ROOT_DIR
+from harness.utils.config import GROUND_TRUTH_DIR
 import logging
 
 logging.basicConfig(
@@ -15,7 +15,7 @@ class GroundTruth:
 
     def __init__(self, file_name):
         self.file_name = Path(file_name)  #Uploaded File
-        self.ground_truth_file = ROOT_DIR / 'ground_truth' / f"{self.file_name.stem}.json" #Porbable ground truth file
+        self.ground_truth_file = GROUND_TRUTH_DIR / f"{self.file_name.stem}.json" #Porbable ground truth file
 
 
 
@@ -24,7 +24,7 @@ class GroundTruth:
             return actual_table
 
         flag = 0
-        file_path = ROOT_DIR / 'ground_truth' /'Tablesense'/'tablesense_annotations.jsonl'
+        file_path = GROUND_TRUTH_DIR / 'Tablesense' / 'tablesense_annotations.jsonl'
 
         with open(file_path, "r", encoding="utf-8") as file:
             for line in file:

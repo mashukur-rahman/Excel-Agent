@@ -1,0 +1,84 @@
+{
+  "Simulation Task Sheet": [
+    {
+      "Task": "Overall Coordination",
+      "Responsibility": "Bob Shults"
+    },
+    {
+      "Task": "Coordination of Operations/Back Office",
+      "Responsibility": "Jennifer Denny"
+    },
+    {
+      "Task": "Trader Originator Desktop Check",
+      "Responsibility": "Dan Diamond"
+    },
+    {
+      "Task": "Operations Desktop Check",
+      "Responsibility": "Dawn Kenne"
+    },
+    {
+      "Task": "Coordination of All Groups",
+      "Responsibility": "Rahil Jafry"
+    },
+    {
+      "Task": "Preparation of Customer User ID's",
+      "Responsibility": "Stephanie Sever"
+    },
+    {
+      "Task": "Preparation of Customer Profiles",
+      "Responsibility": "Tom Engel"
+    },
+    {
+      "Task": "Preparation of Customer Headroom",
+      "Responsibility": "Tom Engel"
+    },
+    {
+      "Task": "Setting of Customer Contract Flags",
+      "Responsibility": "Tom Engel"
+    },
+    {
+      "Task": "Preparation of main simulation email",
+      "Responsibility": "Carl Carter"
+    },
+    {
+      "Task": "Preparation of Trader email instructions",
+      "Responsibility": "Carl Carter"
+    },
+    {
+      "Task": "Preparation of Customer email instructions",
+      "Responsibility": "Carl Carter"
+    },
+    {
+      "Task": "Assignment of roles",
+      "Responsibility": "Rahil Jafry/Carl Carter"
+    },
+    {
+      "Task": "Creation of opening positions",
+      "Responsibility": "Rahil Jafry/Carl Carter"
+    },
+    {
+      "Task": "Preparation of event emails",
+      "Responsibility": "Rahil Jafry/Carl Carter"
+    },
+    {
+      "Task": "Credit/RAC communication",
+      "Responsibility": "Bob Shults"
+    },
+    {
+      "Task": "Monitoring of system parameters",
+      "Responsibility": "Mike Guadarrama, IT team"
+    },
+    {
+      "Task": "Emergency shutdown test",
+      "Responsibility": "Dave Forster"
+    },
+    {
+      "Task": "Feedback forms preparation",
+      "Responsibility": "Rahil Jafry"
+    },
+    {
+      "Task": "Feedback Session",
+      "Responsibility": "Bob Shults/Dave Forster"
+    }
+  ]
+}

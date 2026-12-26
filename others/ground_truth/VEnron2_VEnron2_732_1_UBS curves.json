@@ -1,0 +1,89 @@
+{
+  "Power East and West Primary Curves and Basis Mappings": [
+    {
+      "Curve Code": "PWCN",
+      "Curve Name": "Cinergy Futures",
+      "Dependency": "R4"
+    },
+    {
+      "Curve Code": "PWQJ",
+      "Curve Name": "PJM Futures",
+      "Dependency": "R1E"
+    },
+    {
+      "Curve Code": "R1",
+      "Curve Name": "NY Zone G",
+      "Dependency": null
+    },
+    {
+      "Curve Code": "R1A",
+      "Curve Name": "PJM West",
+      "Dependency": "R1E"
+    },
+    {
+      "Curve Code": "R1B",
+      "Curve Name": "Nepool",
+      "Dependency": null
+    },
+    {
+      "Curve Code": "R1C",
+      "Curve Name": "NY Zone A",
+      "Dependency": null
+    },
+    {
+      "Curve Code": "R1D",
+      "Curve Name": "PJM Eastern Hub",
+      "Dependency": "R1E"
+    },
+    {
+      "Curve Code": "R1E",
+      "Curve Name": "PJM Western Hub",
+      "Dependency": null
+    },
+    {
+      "Curve Code": "R1Z",
+      "Curve Name": "NY Zone J",
+      "Dependency": "R1"
+    },
+    {
+      "Curve Code": "R3",
+      "Curve Name": "SOCO",
+      "Dependency": null
+    },
+    {
+      "Curve Code": "R3B",
+      "Curve Name": "TVA",
+      "Dependency": "R4"
+    },
+    {
+      "Curve Code": "R4",
+      "Curve Name": "Cinergy",
+      "Dependency": null
+    },
+    {
+      "Curve Code": "R4C",
+      "Curve Name": "Comed",
+      "Dependency": "R4"
+    },
+    {
+      "Curve Code": "R5",
+      "Curve Name": "Entergy",
+      "Dependency": "R4"
+    },
+    {
+      "Curve Code": "R6",
+      "Curve Name": "South Texas",
+      "Dependency": null
+    },
+    {
+      "Curve Code": "R6A",
+      "Curve Name": "North Texas",
+      "Dependency": "R6"
+    },
+    {
+      "Curve Code": "R20",
+      "Curve Name": "Ontario",
+      "Dependency": null
+    }
+  ]
+}

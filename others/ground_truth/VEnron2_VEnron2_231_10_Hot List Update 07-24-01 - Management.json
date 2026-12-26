@@ -1,0 +1,126 @@
+
+{
+  "Compression Services": [
+    {
+      "Project Name": "Project Seebreeze Phase II B",
+      "Lead Originator": "Hilgert",
+      "Counterparty": "TBD",
+      "Description": "Additional gas procurement into NGL system benefiting Enron net profit interest.",
+      "Potential Valuation": "$3.00 MM",
+      "Last Customer Contact": "N/A",
+      "Probability": 0.25,
+      "Expected Closing (Month/Year)": "2001-08-01",
+      "Weekly Updates / Comments": "Negotiating with counterparites for wellhead contracts."
+    },
+    {
+      "Project Name": "Cross Timbers",
+      "Lead Originator": "Hilgert",
+      "Counterparty": "Cross Timbers",
+      "Description": "6,200 HP of Gathering Compression",
+      "Potential Valuation": "$500 M (early)",
+      "Last Customer Contact": "2001-07-16",
+      "Probability": 0.25,
+      "Expected Closing (Month/Year)": "2001-09-01",
+      "Weekly Updates / Comments": "Developing proposal.  Meeting with client week of 7/23."
+    },
+    {
+      "Project Name": "La Gloria",
+      "Lead Originator": "Higgins (Hilgert)",
+      "Counterparty": "Duke Energy Field Services",
+      "Description": "20,000 HP NGL processing plant retrofit.",
+      "Potential Valuation": "$0.81 MM",
+      "Last Customer Contact": "2001-07-06",
+      "Probability": 0.25,
+      "Expected Closing (Month/Year)": "2001-09-01",
+      "Weekly Updates / Comments": "Met with Duke on 6/6 and presented additional options.  Gathering additional information for detailed proposal.Waiting on CA return."
+    },
+    {
+      "Project Name": "Kinder Morgan New Caney",
+      "Lead Originator": "Knippa",
+      "Counterparty": "Kinder Morgan New Caney",
+      "Description": "13,000 HP",
+      "Potential Valuation": "$500 M (early)",
+      "Last Customer Contact": "2001-06-22",
+      "Probability": 0.1,
+      "Expected Closing (Month/Year)": "2001-09-01",
+      "Weekly Updates / Comments": "Waiting on RFP."
+    },
+    {
+      "Project Name": "Red Cedar Gathering",
+      "Lead Originator": "Hilgert (Miles)",
+      "Counterparty": "Red Cedar",
+      "Description": "6,000 HP",
+      "Potential Valuation": "$500 M (early)",
+      "Last Customer Contact": "2001-07-10",
+      "Probability": 0.1,
+      "Expected Closing (Month/Year)": "2001-10-01",
+      "Weekly Updates / Comments": "Met with customer on 7/10.  Developing strategy."
+    },
+    {
+      "Project Name": "Citgo Lakemont P/L",
+      "Lead Originator": "Knippa",
+      "Counterparty": "Citgo Lakemont P/L",
+      "Description": "Lake Charles 1,500 HP; Port Arthur 1,000 HP; Houston 1,000 HP",
+      "Potential Valuation": "$500 M (early)",
+      "Last Customer Contact": "2001-06-26",
+      "Probability": 0.1,
+      "Expected Closing (Month/Year)": "2001-11-01",
+      "Weekly Updates / Comments": "Developing strategy."
+    },
+    {
+      "Project Name": "Unocal",
+      "Lead Originator": "Higgins (Meyer)",
+      "Counterparty": "Unocal",
+      "Description": "7,000 HP grass roots station.",
+      "Potential Valuation": "$2.00 MM",
+      "Last Customer Contact": "2001-06-25",
+      "Probability": 0.25,
+      "Expected Closing (Month/Year)": "2001-12-01",
+      "Weekly Updates / Comments": "Customer is reviewing proposal.  Unocal recently received gas driven compression proposals and is in the process of doing comparative evaluation."
+    },
+    {
+      "Project Name": "Southern Trails",
+      "Lead Originator": "Miles (Meyer)",
+      "Counterparty": "Questar Pipeline Co.",
+      "Description": "6,000 HP Beaumont Station",
+      "Potential Valuation": "$0.50 MM",
+      "Last Customer Contact": "2001-07-19",
+      "Probability": 0.25,
+      "Expected Closing (Month/Year)": "2001-12-01",
+      "Weekly Updates / Comments": "Met with customer on 6/13 to present proposal and scenarios.  Electric tariff doubled on June 3rd, rendering this project an installation only with potential for a future energy deal."
+    },
+    {
+      "Project Name": "Explorer P/L Expansion",
+      "Lead Originator": "Knippa",
+      "Counterparty": "Explorer P/L",
+      "Description": "Explorer P/L expansion.",
+      "Potential Valuation": "$500 M (early)",
+      "Last Customer Contact": "2001-06-26",
+      "Probability": 0.1,
+      "Expected Closing (Month/Year)": "2001-12-01",
+      "Weekly Updates / Comments": "Developing strategy.  Flowserve setting meeting. Working on power pricing & structure via EGM."
+    },
+    {
+      "Project Name": "MCN Belle River Mills",
+      "Lead Originator": "Meyer",
+      "Counterparty": "MCN / DTE",
+      "Description": "Storage facility upgrade and expansion 10,000 HP",
+      "Potential Valuation": "$500 M (early)",
+      "Last Customer Contact": "2001-07-12",
+      "Probability": 0.1,
+      "Expected Closing (Month/Year)": "2001-12-01",
+      "Weekly Updates / Comments": "Initial proposal sent 7/12/01."
+    },
+    {
+      "Project Name": "TECO Eagle/Downing Stations",
+      "Lead Originator": "Meyer",
+      "Counterparty": "TECO Eagle Station",
+      "Description": "Proposed HP to support proposed FP&L plant.  6,000 HP to 12,000 HP",
+      "Potential Valuation": "$500 M (early)",
+      "Last Customer Contact": "2001-07-09",
+      "Probability": 0.1,
+      "Expected Closing (Month/Year)": "2001-12-01",
+      "Weekly Updates / Comments": "HP addition predicated on Marcus Hooks (FP&L) plant.  Initial proposal sent."
+    }
+  ]
+}

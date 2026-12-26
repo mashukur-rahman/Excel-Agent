@@ -1,0 +1,328 @@
+{
+    "Sheet1": [
+        {
+            "Month": "2001-12-01",
+            "NYMEX": 2.687,
+            "Basis and Index to Malin": -0.085,
+            "Malin Fixed Price": 2.602,
+            "Basis and Index to PG&E": -0.035,
+            "PG&E Fixed Price": 2.652,
+            "ATM PG&E Option": 0.27910480446235
+        },
+        {
+            "Month": "2002-01-01",
+            "NYMEX": 2.9,
+            "Basis and Index to Malin": -0.04,
+            "Malin Fixed Price": 2.86,
+            "Basis and Index to PG&E": 0.01,
+            "PG&E Fixed Price": 2.91,
+            "ATM PG&E Option": 0.474133158129937
+        },
+        {
+            "Month": "2002-02-01",
+            "NYMEX": 2.953,
+            "Basis and Index to Malin": -0.045,
+            "Malin Fixed Price": 2.908,
+            "Basis and Index to PG&E": 0.01,
+            "PG&E Fixed Price": 2.963,
+            "ATM PG&E Option": 0.570799005287525
+        },
+        {
+            "Month": "2002-03-01",
+            "NYMEX": 2.948,
+            "Basis and Index to Malin": -0.07,
+            "Malin Fixed Price": 2.878,
+            "Basis and Index to PG&E": -0.025,
+            "PG&E Fixed Price": 2.923,
+            "ATM PG&E Option": 0.596108045651527
+        },
+        {
+            "Month": "2002-04-01",
+            "NYMEX": 2.928,
+            "Basis and Index to Malin": -0.115,
+            "Malin Fixed Price": 2.813,
+            "Basis and Index to PG&E": 0.06,
+            "PG&E Fixed Price": 2.988,
+            "ATM PG&E Option": 0.610332393438487
+        },
+        {
+            "Month": "2002-05-01",
+            "NYMEX": 2.971,
+            "Basis and Index to Malin": -0.1,
+            "Malin Fixed Price": 2.871,
+            "Basis and Index to PG&E": 0.095,
+            "PG&E Fixed Price": 3.066,
+            "ATM PG&E Option": 0.64126553558549
+        },
+        {
+            "Month": "2002-06-01",
+            "NYMEX": 3.016,
+            "Basis and Index to Malin": -0.1,
+            "Malin Fixed Price": 2.916,
+            "Basis and Index to PG&E": 0.205,
+            "PG&E Fixed Price": 3.221,
+            "ATM PG&E Option": 0.713350222553974
+        },
+        {
+            "Month": "2002-07-01",
+            "NYMEX": 3.059,
+            "Basis and Index to Malin": 0.08,
+            "Malin Fixed Price": 3.139,
+            "Basis and Index to PG&E": 0.34,
+            "PG&E Fixed Price": 3.399,
+            "ATM PG&E Option": 0.79487034953644
+        },
+        {
+            "Month": "2002-08-01",
+            "NYMEX": 3.102,
+            "Basis and Index to Malin": 0.08,
+            "Malin Fixed Price": 3.182,
+            "Basis and Index to PG&E": 0.35,
+            "PG&E Fixed Price": 3.452,
+            "ATM PG&E Option": 0.8504704038842
+        },
+        {
+            "Month": "2002-09-01",
+            "NYMEX": 3.114,
+            "Basis and Index to Malin": 0.08,
+            "Malin Fixed Price": 3.194,
+            "Basis and Index to PG&E": 0.295,
+            "PG&E Fixed Price": 3.409,
+            "ATM PG&E Option": 0.878396680105575
+        },
+        {
+            "Month": "2002-10-01",
+            "NYMEX": 3.154,
+            "Basis and Index to Malin": 0.04,
+            "Malin Fixed Price": 3.194,
+            "Basis and Index to PG&E": 0.265,
+            "PG&E Fixed Price": 3.419,
+            "ATM PG&E Option": 0.91448557567587
+        },
+        {
+            "Month": "2002-11-01",
+            "NYMEX": 3.347,
+            "Basis and Index to Malin": 0.16,
+            "Malin Fixed Price": 3.507,
+            "Basis and Index to PG&E": 0.35,
+            "PG&E Fixed Price": 3.697,
+            "ATM PG&E Option": 1.01919381785088
+        },
+        {
+            "Month": "2002-12-01",
+            "NYMEX": 3.545,
+            "Basis and Index to Malin": 0.18,
+            "Malin Fixed Price": 3.725,
+            "Basis and Index to PG&E": 0.47,
+            "PG&E Fixed Price": 4.015,
+            "ATM PG&E Option": null
+        },
+        {
+            "Month": "2003-01-01",
+            "NYMEX": 3.662,
+            "Basis and Index to Malin": 0.255,
+            "Malin Fixed Price": 3.917,
+            "Basis and Index to PG&E": 0.59,
+            "PG&E Fixed Price": 4.252,
+            "ATM PG&E Option": null
+        },
+        {
+            "Month": "2003-02-01",
+            "NYMEX": 3.592,
+            "Basis and Index to Malin": 0.235,
+            "Malin Fixed Price": 3.827,
+            "Basis and Index to PG&E": 0.49,
+            "PG&E Fixed Price": 4.082,
+            "ATM PG&E Option": null
+        },
+        {
+            "Month": "2003-03-01",
+            "NYMEX": 3.502,
+            "Basis and Index to Malin": 0.155,
+            "Malin Fixed Price": 3.657,
+            "Basis and Index to PG&E": 0.36,
+            "PG&E Fixed Price": 3.862,
+            "ATM PG&E Option": null
+        },
+        {
+            "Month": "2003-04-01",
+            "NYMEX": 3.397,
+            "Basis and Index to Malin": 0.195,
+            "Malin Fixed Price": 3.592,
+            "Basis and Index to PG&E": 0.57,
+            "PG&E Fixed Price": 3.967,
+            "ATM PG&E Option": null
+        },
+        {
+            "Month": "2003-05-01",
+            "NYMEX": 3.407,
+            "Basis and Index to Malin": 0.195,
+            "Malin Fixed Price": 3.602,
+            "Basis and Index to PG&E": 0.57,
+            "PG&E Fixed Price": 3.977,
+            "ATM PG&E Option": null
+        },
+        {
+            "Month": "2003-06-01",
+            "NYMEX": 3.437,
+            "Basis and Index to Malin": 0.195,
+            "Malin Fixed Price": 3.632,
+            "Basis and Index to PG&E": 0.57,
+            "PG&E Fixed Price": 4.007,
+            "ATM PG&E Option": null
+        },
+        {
+            "Month": "2003-07-01",
+            "NYMEX": 3.472,
+            "Basis and Index to Malin": 0.195,
+            "Malin Fixed Price": 3.667,
+            "Basis and Index to PG&E": 0.57,
+            "PG&E Fixed Price": 4.042,
+            "ATM PG&E Option": null
+        },
+        {
+            "Month": "2003-08-01",
+            "NYMEX": 3.499,
+            "Basis and Index to Malin": 0.195,
+            "Malin Fixed Price": 3.694,
+            "Basis and Index to PG&E": 0.57,
+            "PG&E Fixed Price": 4.069,
+            "ATM PG&E Option": null
+        },
+        {
+            "Month": "2003-09-01",
+            "NYMEX": 3.507,
+            "Basis and Index to Malin": 0.195,
+            "Malin Fixed Price": 3.702,
+            "Basis and Index to PG&E": 0.57,
+            "PG&E Fixed Price": 4.077,
+            "ATM PG&E Option": null
+        },
+        {
+            "Month": "2003-10-01",
+            "NYMEX": 3.549,
+            "Basis and Index to Malin": 0.195,
+            "Malin Fixed Price": 3.744,
+            "Basis and Index to PG&E": 0.57,
+            "PG&E Fixed Price": 4.119,
+            "ATM PG&E Option": null
+        },
+        {
+            "Month": "2003-11-01",
+            "NYMEX": 3.707,
+            "Basis and Index to Malin": 0.305,
+            "Malin Fixed Price": 4.012,
+            "Basis and Index to PG&E": 0.65,
+            "PG&E Fixed Price": 4.357,
+            "ATM PG&E Option": null
+        },
+        {
+            "Month": "2003-12-01",
+            "NYMEX": 3.874,
+            "Basis and Index to Malin": 0.305,
+            "Malin Fixed Price": 4.179,
+            "Basis and Index to PG&E": 0.7,
+            "PG&E Fixed Price": 4.574,
+            "ATM PG&E Option": null
+        },
+        {
+            "Month": "2004-01-01",
+            "NYMEX": 3.933,
+            "Basis and Index to Malin": 0.315,
+            "Malin Fixed Price": 4.248,
+            "Basis and Index to PG&E": 0.71,
+            "PG&E Fixed Price": 4.643,
+            "ATM PG&E Option": null
+        },
+        {
+            "Month": "2004-02-01",
+            "NYMEX": 3.849,
+            "Basis and Index to Malin": 0.315,
+            "Malin Fixed Price": 4.164,
+            "Basis and Index to PG&E": 0.67,
+            "PG&E Fixed Price": 4.519,
+            "ATM PG&E Option": null
+        },
+        {
+            "Month": "2004-03-01",
+            "NYMEX": 3.714,
+            "Basis and Index to Malin": 0.315,
+            "Malin Fixed Price": 4.029,
+            "Basis and Index to PG&E": 0.55,
+            "PG&E Fixed Price": 4.264,
+            "ATM PG&E Option": null
+        },
+        {
+            "Month": "2004-04-01",
+            "NYMEX": 3.554,
+            "Basis and Index to Malin": 0.28,
+            "Malin Fixed Price": 3.834,
+            "Basis and Index to PG&E": 0.625,
+            "PG&E Fixed Price": 4.179,
+            "ATM PG&E Option": null
+        },
+        {
+            "Month": "2004-05-01",
+            "NYMEX": 3.558,
+            "Basis and Index to Malin": 0.28,
+            "Malin Fixed Price": 3.838,
+            "Basis and Index to PG&E": 0.625,
+            "PG&E Fixed Price": 4.183,
+            "ATM PG&E Option": null
+        },
+        {
+            "Month": "2004-06-01",
+            "NYMEX": 3.598,
+            "Basis and Index to Malin": 0.28,
+            "Malin Fixed Price": 3.878,
+            "Basis and Index to PG&E": 0.625,
+            "PG&E Fixed Price": 4.223,
+            "ATM PG&E Option": null
+        },
+        {
+            "Month": "2004-07-01",
+            "NYMEX": 3.64,
+            "Basis and Index to Malin": 0.28,
+            "Malin Fixed Price": 3.92,
+            "Basis and Index to PG&E": 0.625,
+            "PG&E Fixed Price": 4.265,
+            "ATM PG&E Option": null
+        },
+        {
+            "Month": "2004-08-01",
+            "NYMEX": 3.677,
+            "Basis and Index to Malin": 0.28,
+            "Malin Fixed Price": 3.957,
+            "Basis and Index to PG&E": 0.625,
+            "PG&E Fixed Price": 4.302,
+            "ATM PG&E Option": null
+        },
+        {
+            "Month": "2004-09-01",
+            "NYMEX": 3.66,
+            "Basis and Index to Malin": 0.28,
+            "Malin Fixed Price": 3.94,
+            "Basis and Index to PG&E": 0.625,
+            "PG&E Fixed Price": 4.285,
+            "ATM PG&E Option": null
+        },
+        {
+            "Month": "2004-10-01",
+            "NYMEX": 3.673,
+            "Basis and Index to Malin": 0.28,
+            "Malin Fixed Price": 3.953,
+            "Basis and Index to PG&E": 0.625,
+            "PG&E Fixed Price": 4.298,
+            "ATM PG&E Option": null
+        },
+        {
+            "Month": "2004-11-01",
+            "NYMEX": 3.828,
+            "Basis and Index to Malin": 0.335,
+            "Malin Fixed Price": 4.163,
+            "Basis and Index to PG&E": 0.65,
+            "PG&E Fixed Price": 4.478,
+            "ATM PG&E Option": null
+        }
+    ]
+}

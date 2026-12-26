@@ -1,0 +1,43 @@
+{
+  "11/29/01 Payday": [
+    { "Tax Company": 923, "Gross": 41036.76 },
+    { "Tax Company": 974, "Gross": 5508958.49 },
+    { "Tax Company": 983, "Gross": 106186.09 },
+    { "Tax Company": 1214, "Gross": 842673.3 },
+    { "Tax Company": "Total Gross", "Gross": 6498854.64 },
+    { "Tax Company": "Total Net", "Gross": 4669447.04 }
+  ],
+  "11/30/01 Payday": [
+    { "Tax Company": 1, "Gross": 79307.89 },
+    { "Tax Company": 11, "Gross": 9517559.35 },
+    { "Tax Company": 21, "Gross": 7664.29 },
+    { "Tax Company": 60, "Gross": 594271.76 },
+    { "Tax Company": 62, "Gross": 962652.72 },
+    { "Tax Company": 82, "Gross": 787670.9 },
+    { "Tax Company": 85, "Gross": 70789.91 },
+    { "Tax Company": 111, "Gross": 57327.63 },
+    { "Tax Company": 172, "Gross": 597782.62 },
+    { "Tax Company": 179, "Gross": 2858266.27 },
+    { "Tax Company": 359, "Gross": 1543337.62 },
+    { "Tax Company": 364, "Gross": 4886920.39 },
+    { "Tax Company": 366, "Gross": 580374.27 },
+    { "Tax Company": 535, "Gross": 79249.61 },
+    { "Tax Company": 548, "Gross": 396926.05 },
+    { "Tax Company": 901, "Gross": 132695.35 },
+    { "Tax Company": 966, "Gross": 142266.07 },
+    { "Tax Company": 985, "Gross": 5022034.58 },
+    { "Tax Company": 1041, "Gross": 247352.92 },
+    { "Tax Company": 1123, "Gross": 73862.11 },
+    { "Tax Company": 1195, "Gross": 587999.81 },
+    { "Tax Company": 1202, "Gross": 406201.35 },
+    { "Tax Company": 1206, "Gross": 519900.74 },
+    { "Tax Company": 1658, "Gross": 188109.17 },
+    { "Tax Company": "015A", "Gross": 450825 },
+    { "Tax Company": "017H", "Gross": 1652557.85 },
+    { "Tax Company": "060P", "Gross": 18816.95 },
+    { "Tax Company": "066Q", "Gross": 213701.93 },
+    { "Tax Company": "083E", "Gross": 5593956.78 },
+    { "Tax Company": "Total Gross", "Gross": 45354472.38 },
+    { "Tax Company": "Total Net", "Gross": 24459226.43 }
+  ]
+}

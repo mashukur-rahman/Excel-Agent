@@ -1,0 +1,2038 @@
+{
+    "Enron Trades to be switched from HSR ISDA to HSES ISDA": [
+        {
+            "Trade Date": "2000-03-17",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.2,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 10000,
+            "M-to-M": -66800
+        },
+        {
+            "Trade Date": "2000-03-10",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.21,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 10000,
+            "M-to-M": -45950
+        },
+        {
+            "Trade Date": "2000-03-13",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.21,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 10000,
+            "M-to-M": -54500
+        },
+        {
+            "Trade Date": "2000-02-10",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.2125,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 5000,
+            "M-to-M": -21087.5
+        },
+        {
+            "Trade Date": "2000-01-27",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.22,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 5000,
+            "M-to-M": -21100
+        },
+        {
+            "Trade Date": "2000-01-28",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.225,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 5000,
+            "M-to-M": -18025
+        },
+        {
+            "Trade Date": "2000-05-31",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": -0.225,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 5000,
+            "M-to-M": -375
+        },
+        {
+            "Trade Date": "2000-05-31",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": -0.225,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 5166.66666666667,
+            "M-to-M": -387.5
+        },
+        {
+            "Trade Date": "2000-04-12",
+            "Begin Date": "2000-05-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.2275,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 10000,
+            "M-to-M": -32975
+        },
+        {
+            "Trade Date": "2000-02-11",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.23,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 10000,
+            "M-to-M": -29900
+        },
+        {
+            "Trade Date": "2000-04-12",
+            "Begin Date": "2000-05-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.23,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 5000,
+            "M-to-M": -14950
+        },
+        {
+            "Trade Date": "2000-04-25",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.23,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 10000,
+            "M-to-M": -15750
+        },
+        {
+            "Trade Date": "2000-06-01",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.23,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 4666.66666666667,
+            "M-to-M": 1400
+        },
+        {
+            "Trade Date": "2000-06-01",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.23,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 5000,
+            "M-to-M": -750
+        },
+        {
+            "Trade Date": "2000-06-01",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.23,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 5166.66666666667,
+            "M-to-M": -8525
+        },
+        {
+            "Trade Date": "2000-01-06",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.2325,
+            "CP Pays": "NW",
+            "MMBTU": 20000,
+            "M-to-M": -162100
+        },
+        {
+            "Trade Date": "2000-04-03",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.2325,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": -125225
+        },
+        {
+            "Trade Date": "2000-04-12",
+            "Begin Date": "2000-05-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.2325,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 10000,
+            "M-to-M": -26825
+        },
+        {
+            "Trade Date": "2000-05-31",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": -0.2325,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 5000,
+            "M-to-M": 750
+        },
+        {
+            "Trade Date": "2000-05-31",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": -0.2325,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 5166.66666666667,
+            "M-to-M": 775
+        },
+        {
+            "Trade Date": "2000-02-14",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.235,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": -60725
+        },
+        {
+            "Trade Date": "2000-04-04",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.235,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": -121450
+        },
+        {
+            "Trade Date": "2000-04-10",
+            "Begin Date": "2000-05-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.235,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 10000,
+            "M-to-M": -23750
+        },
+        {
+            "Trade Date": "2000-04-06",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.2375,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": -58837.5
+        },
+        {
+            "Trade Date": "2000-05-23",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": -0.2375,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 5000,
+            "M-to-M": 10700
+        },
+        {
+            "Trade Date": "2000-02-23",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.24,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": -113900
+        },
+        {
+            "Trade Date": "2000-02-24",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.2425,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": -55062.5
+        },
+        {
+            "Trade Date": "2000-04-07",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.2425,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": -55062.5
+        },
+        {
+            "Trade Date": "2000-04-10",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.2425,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": -110125
+        },
+        {
+            "Trade Date": "2000-04-11",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.2425,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": -110125
+        },
+        {
+            "Trade Date": "2000-04-14",
+            "Begin Date": "2000-05-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.2425,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 10000,
+            "M-to-M": -14525
+        },
+        {
+            "Trade Date": "2000-05-23",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": -0.2425,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 5000,
+            "M-to-M": 16050
+        },
+        {
+            "Trade Date": "1999-12-29",
+            "Begin Date": "2001-11-01",
+            "End Date": "2002-03-31",
+            "HSES Pays": -0.2475,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": -49725
+        },
+        {
+            "Trade Date": "2000-06-02",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.2475,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 4666.66666666667,
+            "M-to-M": 3850
+        },
+        {
+            "Trade Date": "2000-06-02",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.2475,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 5000,
+            "M-to-M": 1875
+        },
+        {
+            "Trade Date": "2000-06-02",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.2475,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 5166.66666666667,
+            "M-to-M": -387.5
+        },
+        {
+            "Trade Date": "2000-04-13",
+            "Begin Date": "2000-05-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.25,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 5000,
+            "M-to-M": -2650
+        },
+        {
+            "Trade Date": "2000-06-02",
+            "Begin Date": "2000-07-01",
+            "End Date": "2000-07-31",
+            "HSES Pays": -0.25,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 5000,
+            "M-to-M": 387.5
+        },
+        {
+            "Trade Date": "2000-06-02",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.25,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 4666.66666666667,
+            "M-to-M": 4200
+        },
+        {
+            "Trade Date": "2000-06-02",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.25,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 5000,
+            "M-to-M": 2250
+        },
+        {
+            "Trade Date": "2000-06-02",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.25,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 5166.66666666667,
+            "M-to-M": 775
+        },
+        {
+            "Trade Date": "2000-04-17",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.2525,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": -95025
+        },
+        {
+            "Trade Date": "2000-06-02",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.2525,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 9333.33333333333,
+            "M-to-M": 9100
+        },
+        {
+            "Trade Date": "2000-06-02",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.2525,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 10000,
+            "M-to-M": 5250
+        },
+        {
+            "Trade Date": "2000-06-02",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.2525,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 10333.3333333333,
+            "M-to-M": 3875
+        },
+        {
+            "Trade Date": "2000-02-24",
+            "Begin Date": "2001-11-01",
+            "End Date": "2002-03-31",
+            "HSES Pays": -0.255,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": -19200
+        },
+        {
+            "Trade Date": "2000-04-17",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.255,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": -45625
+        },
+        {
+            "Trade Date": "2000-06-02",
+            "Begin Date": "2000-07-01",
+            "End Date": "2000-07-31",
+            "HSES Pays": -0.255,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 5000,
+            "M-to-M": 1162.5
+        },
+        {
+            "Trade Date": "2000-04-19",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.2575,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": -87475
+        },
+        {
+            "Trade Date": "2000-04-25",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.2575,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": -87475
+        },
+        {
+            "Trade Date": "2000-04-25",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.2625,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": -39962.5
+        },
+        {
+            "Trade Date": "2000-05-25",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": -0.2625,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 5000,
+            "M-to-M": 37450
+        },
+        {
+            "Trade Date": "2000-05-26",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": -0.2625,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 5000,
+            "M-to-M": 37450
+        },
+        {
+            "Trade Date": "2000-03-08",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.265,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": -275900
+        },
+        {
+            "Trade Date": "2000-05-25",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": -0.265,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 5000,
+            "M-to-M": 40125
+        },
+        {
+            "Trade Date": "2000-04-24",
+            "Begin Date": "2000-05-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.2675,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 10000,
+            "M-to-M": 16225
+        },
+        {
+            "Trade Date": "2000-03-30",
+            "Begin Date": "2000-05-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.27,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": -269750
+        },
+        {
+            "Trade Date": "2000-04-28",
+            "Begin Date": "2000-06-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.2825,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 5000,
+            "M-to-M": 17337.5
+        },
+        {
+            "Trade Date": "2000-04-03",
+            "Begin Date": "2000-05-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.285,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": -251300
+        },
+        {
+            "Trade Date": "2000-04-13",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": -0.285,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": -133750
+        },
+        {
+            "Trade Date": "2000-04-28",
+            "Begin Date": "2000-06-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.285,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 5000,
+            "M-to-M": 18875
+        },
+        {
+            "Trade Date": "2000-03-06",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.29,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": -245150
+        },
+        {
+            "Trade Date": "2000-05-24",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": -0.29,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 5000,
+            "M-to-M": 66875
+        },
+        {
+            "Trade Date": "2000-04-03",
+            "Begin Date": "2000-05-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.2925,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": -242075
+        },
+        {
+            "Trade Date": "2000-02-23",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.295,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": -119500
+        },
+        {
+            "Trade Date": "2000-05-01",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.295,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": -30850
+        },
+        {
+            "Trade Date": "2000-02-08",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.3,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": -116425
+        },
+        {
+            "Trade Date": "2000-02-08",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.3025,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": -114887.5
+        },
+        {
+            "Trade Date": "2000-04-10",
+            "Begin Date": "2000-05-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.32,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": -208250
+        },
+        {
+            "Trade Date": "2000-04-24",
+            "Begin Date": "2000-05-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.33,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": -195950
+        },
+        {
+            "Trade Date": "2000-05-11",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.3425,
+            "CP Pays": "El Paso (SJ)",
+            "MMBTU": 5000,
+            "M-to-M": 77062.5
+        },
+        {
+            "Trade Date": "1999-11-03",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.3475,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": -87212.5
+        },
+        {
+            "Trade Date": "2000-04-28",
+            "Begin Date": "2000-06-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.36,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": -159050
+        },
+        {
+            "Trade Date": "2000-05-16",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.38,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": 48750
+        },
+        {
+            "Trade Date": "2000-06-01",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": -0.3875,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": -3375
+        },
+        {
+            "Trade Date": "2000-06-01",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": -0.3875,
+            "CP Pays": "NW",
+            "MMBTU": 5166.66666666667,
+            "M-to-M": -3487.5
+        },
+        {
+            "Trade Date": "2000-05-05",
+            "Begin Date": "2000-06-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.395,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": -58000
+        },
+        {
+            "Trade Date": "2000-05-18",
+            "Begin Date": "2000-06-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.4025,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": -106775
+        },
+        {
+            "Trade Date": "2000-06-05",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": -0.435,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": 3750
+        },
+        {
+            "Trade Date": "2000-06-05",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": -0.435,
+            "CP Pays": "NW",
+            "MMBTU": 5166.66666666667,
+            "M-to-M": 3875
+        },
+        {
+            "Trade Date": "2000-06-06",
+            "Begin Date": "2000-07-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.575,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": 39912.5
+        },
+        {
+            "Trade Date": "2000-06-06",
+            "Begin Date": "2000-07-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.575,
+            "CP Pays": "NW",
+            "MMBTU": 5166.66666666667,
+            "M-to-M": 12787.5
+        },
+        {
+            "Trade Date": "1999-06-24",
+            "Begin Date": "2001-01-01",
+            "End Date": "2001-12-31",
+            "HSES Pays": "El Paso (Perm)",
+            "CP Pays": -0.155,
+            "MMBTU": 5000,
+            "M-to-M": -49300
+        },
+        {
+            "Trade Date": "1999-06-14",
+            "Begin Date": "2001-01-01",
+            "End Date": "2001-12-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.205,
+            "MMBTU": 5000,
+            "M-to-M": 56950
+        },
+        {
+            "Trade Date": "1999-11-16",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.28,
+            "MMBTU": 5000,
+            "M-to-M": -15800
+        },
+        {
+            "Trade Date": "2000-02-15",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.2275,
+            "MMBTU": 5000,
+            "M-to-M": 16487.5
+        },
+        {
+            "Trade Date": "2000-02-16",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.22,
+            "MMBTU": 5000,
+            "M-to-M": 21100
+        },
+        {
+            "Trade Date": "2000-02-23",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.21,
+            "MMBTU": 5000,
+            "M-to-M": 27250
+        },
+        {
+            "Trade Date": "2000-03-30",
+            "Begin Date": "2000-05-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.1975,
+            "MMBTU": 10000,
+            "M-to-M": 69875
+        },
+        {
+            "Trade Date": "2000-04-03",
+            "Begin Date": "2000-05-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.21,
+            "MMBTU": 10000,
+            "M-to-M": 54500
+        },
+        {
+            "Trade Date": "2000-04-03",
+            "Begin Date": "2000-05-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.2125,
+            "MMBTU": 10000,
+            "M-to-M": 51425
+        },
+        {
+            "Trade Date": "2000-04-10",
+            "Begin Date": "2000-05-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.235,
+            "MMBTU": 10000,
+            "M-to-M": 23750
+        },
+        {
+            "Trade Date": "2000-04-13",
+            "Begin Date": "2000-05-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.25,
+            "MMBTU": 5000,
+            "M-to-M": 2650
+        },
+        {
+            "Trade Date": "2000-04-24",
+            "Begin Date": "2000-05-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.2675,
+            "MMBTU": 10000,
+            "M-to-M": -16225
+        },
+        {
+            "Trade Date": "2000-05-11",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.34,
+            "MMBTU": 5000,
+            "M-to-M": -75175
+        },
+        {
+            "Trade Date": "2000-05-12",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.3425,
+            "MMBTU": 5000,
+            "M-to-M": -77062.5
+        },
+        {
+            "Trade Date": "2000-05-15",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.315,
+            "MMBTU": 5000,
+            "M-to-M": -56300
+        },
+        {
+            "Trade Date": "2000-05-15",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.325,
+            "MMBTU": 5000,
+            "M-to-M": -63850
+        },
+        {
+            "Trade Date": "2000-05-16",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.325,
+            "MMBTU": 10000,
+            "M-to-M": -127700
+        },
+        {
+            "Trade Date": "2000-05-22",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.22,
+            "MMBTU": 5000,
+            "M-to-M": 8025
+        },
+        {
+            "Trade Date": "2000-05-23",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.235,
+            "MMBTU": 5000,
+            "M-to-M": -8025
+        },
+        {
+            "Trade Date": "2000-05-25",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.26,
+            "MMBTU": 5000,
+            "M-to-M": -34775
+        },
+        {
+            "Trade Date": "2000-05-30",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.2375,
+            "MMBTU": 4666.66666666667,
+            "M-to-M": -2450
+        },
+        {
+            "Trade Date": "2000-05-30",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.2375,
+            "MMBTU": 5000,
+            "M-to-M": -375
+        },
+        {
+            "Trade Date": "2000-05-30",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.2375,
+            "MMBTU": 5166.66666666667,
+            "M-to-M": 5037.5
+        },
+        {
+            "Trade Date": "2000-06-01",
+            "Begin Date": "2000-07-01",
+            "End Date": "2000-07-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.21,
+            "MMBTU": 5000,
+            "M-to-M": 5812.5
+        },
+        {
+            "Trade Date": "2000-06-01",
+            "Begin Date": "2000-07-01",
+            "End Date": "2000-07-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.215,
+            "MMBTU": 5000,
+            "M-to-M": 5037.5
+        },
+        {
+            "Trade Date": "2000-05-11",
+            "Begin Date": "2000-06-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "NGT (E)",
+            "CP Pays": -0.0875,
+            "MMBTU": 10000,
+            "M-to-M": -23125
+        },
+        {
+            "Trade Date": "1999-07-17",
+            "Begin Date": "2001-11-01",
+            "End Date": "2001-12-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.225,
+            "MMBTU": 10000,
+            "M-to-M": 27400
+        },
+        {
+            "Trade Date": "1999-09-16",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.29,
+            "MMBTU": 5000,
+            "M-to-M": 19200
+        },
+        {
+            "Trade Date": "1999-10-06",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.33,
+            "MMBTU": 5000,
+            "M-to-M": 74600
+        },
+        {
+            "Trade Date": "1999-11-05",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.34,
+            "MMBTU": 10000,
+            "M-to-M": 183650
+        },
+        {
+            "Trade Date": "2000-01-26",
+            "Begin Date": "2001-01-01",
+            "End Date": "2001-12-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.275,
+            "MMBTU": 5000,
+            "M-to-M": 164300
+        },
+        {
+            "Trade Date": "2000-01-28",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.3,
+            "MMBTU": 5000,
+            "M-to-M": 116425
+        },
+        {
+            "Trade Date": "2000-02-09",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.3,
+            "MMBTU": 10000,
+            "M-to-M": 232850
+        },
+        {
+            "Trade Date": "2000-03-01",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.245,
+            "MMBTU": 5000,
+            "M-to-M": 53175
+        },
+        {
+            "Trade Date": "2000-03-02",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.2975,
+            "MMBTU": 10000,
+            "M-to-M": 235925
+        },
+        {
+            "Trade Date": "2000-03-07",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.23,
+            "MMBTU": 10000,
+            "M-to-M": 129000
+        },
+        {
+            "Trade Date": "2000-03-13",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.2725,
+            "MMBTU": 5000,
+            "M-to-M": 133337.5
+        },
+        {
+            "Trade Date": "2000-03-14",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.23,
+            "MMBTU": 10000,
+            "M-to-M": 129000
+        },
+        {
+            "Trade Date": "2000-04-04",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.2325,
+            "MMBTU": 10000,
+            "M-to-M": 125225
+        },
+        {
+            "Trade Date": "2000-04-11",
+            "Begin Date": "2000-05-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.3175,
+            "MMBTU": 10000,
+            "M-to-M": 211325
+        },
+        {
+            "Trade Date": "2000-04-11",
+            "Begin Date": "2000-05-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.32,
+            "MMBTU": 10000,
+            "M-to-M": 208250
+        },
+        {
+            "Trade Date": "2000-04-11",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.2375,
+            "MMBTU": 10000,
+            "M-to-M": 117675
+        },
+        {
+            "Trade Date": "2000-04-11",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.24,
+            "MMBTU": 10000,
+            "M-to-M": 113900
+        },
+        {
+            "Trade Date": "2000-04-12",
+            "Begin Date": "2000-05-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.295,
+            "MMBTU": 5000,
+            "M-to-M": 119500
+        },
+        {
+            "Trade Date": "2000-04-12",
+            "Begin Date": "2000-05-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.3,
+            "MMBTU": 10000,
+            "M-to-M": 232850
+        },
+        {
+            "Trade Date": "2000-04-12",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.2375,
+            "MMBTU": 10000,
+            "M-to-M": 117675
+        },
+        {
+            "Trade Date": "2000-04-12",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.24,
+            "MMBTU": 10000,
+            "M-to-M": 113900
+        },
+        {
+            "Trade Date": "2000-04-14",
+            "Begin Date": "2000-05-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.3075,
+            "MMBTU": 10000,
+            "M-to-M": 223625
+        },
+        {
+            "Trade Date": "2000-04-19",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.2475,
+            "MMBTU": 10000,
+            "M-to-M": 102575
+        },
+        {
+            "Trade Date": "2000-04-19",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.25,
+            "MMBTU": 10000,
+            "M-to-M": 98800
+        },
+        {
+            "Trade Date": "2000-04-19",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.255,
+            "MMBTU": 10000,
+            "M-to-M": 91250
+        },
+        {
+            "Trade Date": "2000-04-28",
+            "Begin Date": "2000-06-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.3675,
+            "MMBTU": 5000,
+            "M-to-M": 74912.5
+        },
+        {
+            "Trade Date": "2000-05-03",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.2875,
+            "MMBTU": 10000,
+            "M-to-M": 42175
+        },
+        {
+            "Trade Date": "2000-05-15",
+            "Begin Date": "2000-06-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.4675,
+            "MMBTU": 5000,
+            "M-to-M": 13412.5
+        },
+        {
+            "Trade Date": "2000-05-18",
+            "Begin Date": "2000-06-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.395,
+            "MMBTU": 10000,
+            "M-to-M": 116000
+        },
+        {
+            "Trade Date": "2000-05-18",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.3725,
+            "MMBTU": 10000,
+            "M-to-M": 80250
+        },
+        {
+            "Trade Date": "2000-05-19",
+            "Begin Date": "2000-06-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.38,
+            "MMBTU": 5000,
+            "M-to-M": 67225
+        },
+        {
+            "Trade Date": "2000-05-19",
+            "Begin Date": "2000-06-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.3825,
+            "MMBTU": 5000,
+            "M-to-M": 65687.5
+        },
+        {
+            "Trade Date": "2000-05-19",
+            "Begin Date": "2000-06-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.3925,
+            "MMBTU": 5000,
+            "M-to-M": 59537.5
+        },
+        {
+            "Trade Date": "2000-06-06",
+            "Begin Date": "2000-07-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.57,
+            "MMBTU": 5000,
+            "M-to-M": -37612.5
+        },
+        {
+            "Trade Date": "2000-06-06",
+            "Begin Date": "2000-07-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.57,
+            "MMBTU": 5166.66666666667,
+            "M-to-M": -12012.5
+        },
+        {
+            "Trade Date": "2000-06-07",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.43,
+            "MMBTU": 5000,
+            "M-to-M": -3000
+        },
+        {
+            "Trade Date": "2000-06-07",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": "NW",
+            "CP Pays": -0.43,
+            "MMBTU": 5166.66666666667,
+            "M-to-M": -3100
+        },
+        {
+            "Trade Date": "1999-05-20",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "PEPL (TOk)",
+            "CP Pays": -0.13,
+            "MMBTU": 5000,
+            "M-to-M": 9437.5
+        },
+        {
+            "Trade Date": "2000-01-06",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.2325,
+            "CP Pays": "NW",
+            "MMBTU": 20000,
+            "M-to-M": -88350
+        },
+        {
+            "Trade Date": "2000-03-31",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.2325,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": -125225
+        },
+        {
+            "Trade Date": "2000-04-25",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.26,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": -83700
+        },
+        {
+            "Trade Date": "2000-05-01",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.2825,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": -49725
+        },
+        {
+            "Trade Date": "2000-04-13",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": -0.285,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": -133750
+        },
+        {
+            "Trade Date": "2000-04-28",
+            "Begin Date": "2002-01-01",
+            "End Date": "2002-12-31",
+            "HSES Pays": -0.285,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": -97075
+        },
+        {
+            "Trade Date": "2000-05-01",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.285,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": -22975
+        },
+        {
+            "Trade Date": "2000-05-10",
+            "Begin Date": "2001-11-01",
+            "End Date": "2002-03-31",
+            "HSES Pays": -0.3,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": 29550
+        },
+        {
+            "Trade Date": "2000-04-20",
+            "Begin Date": "2000-05-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.3125,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": -217475
+        },
+        {
+            "Trade Date": "2000-05-05",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.3125,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": -2212.5
+        },
+        {
+            "Trade Date": "1999-12-29",
+            "Begin Date": "2002-04-01",
+            "End Date": "2002-10-31",
+            "HSES Pays": -0.35,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": 42800
+        },
+        {
+            "Trade Date": "2000-05-22",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": -0.36,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": -53500
+        },
+        {
+            "Trade Date": "2000-05-19",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": -0.3625,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": -50825
+        },
+        {
+            "Trade Date": "2000-05-19",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": -0.365,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": -48150
+        },
+        {
+            "Trade Date": "2000-05-19",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": -0.375,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": -37450
+        },
+        {
+            "Trade Date": "2000-05-15",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": -0.38,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": 97500
+        },
+        {
+            "Trade Date": "2000-05-23",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": -0.385,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": -26750
+        },
+        {
+            "Trade Date": "2000-05-15",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": -0.39,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": -21400
+        },
+        {
+            "Trade Date": "2000-05-16",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": -0.3925,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": -37450
+        },
+        {
+            "Trade Date": "2000-05-15",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": -0.395,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": -16050
+        },
+        {
+            "Trade Date": "2000-05-16",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": -0.3975,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": -26750
+        },
+        {
+            "Trade Date": "2000-05-16",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": -0.4,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": -10700
+        },
+        {
+            "Trade Date": "2000-05-17",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": -0.4,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": -10700
+        },
+        {
+            "Trade Date": "2000-06-05",
+            "Begin Date": "2000-07-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.475,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": -6087.5
+        },
+        {
+            "Trade Date": "2000-06-05",
+            "Begin Date": "2000-07-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.475,
+            "CP Pays": "NW",
+            "MMBTU": 5166.66666666667,
+            "M-to-M": -2712.5
+        },
+        {
+            "Trade Date": "2000-06-06",
+            "Begin Date": "2000-07-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.545,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": 26112.5
+        },
+        {
+            "Trade Date": "2000-06-06",
+            "Begin Date": "2000-07-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": -0.545,
+            "CP Pays": "NW",
+            "MMBTU": 5166.66666666667,
+            "M-to-M": 8137.5
+        },
+        {
+            "Trade Date": "2000-06-05",
+            "Begin Date": "2000-07-01",
+            "End Date": "2000-07-31",
+            "HSES Pays": -0.57,
+            "CP Pays": "NW",
+            "MMBTU": 5000,
+            "M-to-M": 12787.5
+        },
+        {
+            "Trade Date": "2000-01-13",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.205,
+            "MMBTU": 15000,
+            "M-to-M": 80250
+        },
+        {
+            "Trade Date": "2000-03-07",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.2125,
+            "MMBTU": 10000,
+            "M-to-M": 42175
+        },
+        {
+            "Trade Date": "2000-04-03",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.21,
+            "MMBTU": 10000,
+            "M-to-M": 45950
+        },
+        {
+            "Trade Date": "2000-04-06",
+            "Begin Date": "2001-04-01",
+            "End Date": "2001-10-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.2,
+            "MMBTU": 5000,
+            "M-to-M": 29425
+        },
+        {
+            "Trade Date": "2000-04-28",
+            "Begin Date": "2000-06-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.28,
+            "MMBTU": 10000,
+            "M-to-M": -31600
+        },
+        {
+            "Trade Date": "2000-05-01",
+            "Begin Date": "2000-06-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.2925,
+            "MMBTU": 5000,
+            "M-to-M": -23487.5
+        },
+        {
+            "Trade Date": "2000-05-03",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.2375,
+            "MMBTU": 5000,
+            "M-to-M": 2212.5
+        },
+        {
+            "Trade Date": "2000-05-03",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.2425,
+            "MMBTU": 5000,
+            "M-to-M": -1562.5
+        },
+        {
+            "Trade Date": "2000-05-04",
+            "Begin Date": "2001-01-01",
+            "End Date": "2001-12-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.23,
+            "MMBTU": 10000,
+            "M-to-M": 22650
+        },
+        {
+            "Trade Date": "2000-05-05",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.2625,
+            "MMBTU": 5000,
+            "M-to-M": -16662.5
+        },
+        {
+            "Trade Date": "2000-05-15",
+            "Begin Date": "2000-06-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.36,
+            "MMBTU": 5000,
+            "M-to-M": -65000
+        },
+        {
+            "Trade Date": "2000-05-15",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.32,
+            "MMBTU": 5000,
+            "M-to-M": -60075
+        },
+        {
+            "Trade Date": "2000-06-05",
+            "Begin Date": "2000-07-01",
+            "End Date": "2000-07-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.295,
+            "MMBTU": 5000,
+            "M-to-M": -7362.5
+        },
+        {
+            "Trade Date": "2000-06-05",
+            "Begin Date": "2000-07-01",
+            "End Date": "2000-07-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.3,
+            "MMBTU": 5000,
+            "M-to-M": -8137.5
+        },
+        {
+            "Trade Date": "2000-06-06",
+            "Begin Date": "2000-07-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.315,
+            "MMBTU": 5000,
+            "M-to-M": -29187.5
+        },
+        {
+            "Trade Date": "2000-06-06",
+            "Begin Date": "2000-07-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "El Paso (SJ)",
+            "CP Pays": -0.315,
+            "MMBTU": 5166.66666666667,
+            "M-to-M": -8137.5
+        },
+        {
+            "Trade Date": "1999-01-19",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": 1.8,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": 2139450
+        },
+        {
+            "Trade Date": "1998-12-09",
+            "Begin Date": "1999-11-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": 1.89,
+            "CP Pays": "NW",
+            "MMBTU": 10000,
+            "M-to-M": 2028750
+        },
+        {
+            "Trade Date": "1999-01-07",
+            "Begin Date": "1999-07-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": 2.1025,
+            "CP Pays": "L1 Settle",
+            "MMBTU": 1500,
+            "M-to-M": 355383.75
+        },
+        {
+            "Trade Date": "2000-02-11",
+            "Begin Date": "1999-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": 2.62,
+            "CP Pays": "L1 Settle",
+            "MMBTU": 5000,
+            "M-to-M": 866350
+        },
+        {
+            "Trade Date": "2000-02-22",
+            "Begin Date": "1999-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": 2.625,
+            "CP Pays": "L1 Settle",
+            "MMBTU": 5000,
+            "M-to-M": 863275
+        },
+        {
+            "Trade Date": "2000-02-22",
+            "Begin Date": "1999-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": 2.6275,
+            "CP Pays": "L1 Settle",
+            "MMBTU": 5000,
+            "M-to-M": 861737.5
+        },
+        {
+            "Trade Date": "2000-02-16",
+            "Begin Date": "1999-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": 2.6375,
+            "CP Pays": "L1 Settle",
+            "MMBTU": 5000,
+            "M-to-M": 855587.5
+        },
+        {
+            "Trade Date": "2000-03-02",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": 2.835,
+            "CP Pays": "L1 Settle",
+            "MMBTU": 5000,
+            "M-to-M": 734125
+        },
+        {
+            "Trade Date": "2000-06-01",
+            "Begin Date": "2000-07-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": 4.025,
+            "CP Pays": "L1 Settle",
+            "MMBTU": 5000,
+            "M-to-M": 2275
+        },
+        {
+            "Trade Date": "2000-06-05",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": 4.105,
+            "CP Pays": "L1 Settle",
+            "MMBTU": 4666.66666666667,
+            "M-to-M": -23100
+        },
+        {
+            "Trade Date": "2000-06-05",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": 4.105,
+            "CP Pays": "L1 Settle",
+            "MMBTU": 5000,
+            "M-to-M": -5250
+        },
+        {
+            "Trade Date": "2000-06-05",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": 4.105,
+            "CP Pays": "L1 Settle",
+            "MMBTU": 5166.66666666667,
+            "M-to-M": -55025
+        },
+        {
+            "Trade Date": "1998-12-09",
+            "Begin Date": "1999-11-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "L1 Settle",
+            "CP Pays": 2.205,
+            "MMBTU": 10000,
+            "M-to-M": -2243150
+        },
+        {
+            "Trade Date": "1999-01-19",
+            "Begin Date": "1999-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "L1 Settle",
+            "CP Pays": 2.11,
+            "MMBTU": 5000,
+            "M-to-M": -1180000
+        },
+        {
+            "Trade Date": "2000-02-11",
+            "Begin Date": "1999-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "L1 Settle",
+            "CP Pays": 2.6025,
+            "MMBTU": 3000,
+            "M-to-M": -526267.5
+        },
+        {
+            "Trade Date": "2000-02-11",
+            "Begin Date": "1999-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "L1 Settle",
+            "CP Pays": 2.6325,
+            "MMBTU": 5000,
+            "M-to-M": -858662.5
+        },
+        {
+            "Trade Date": "2000-02-16",
+            "Begin Date": "1999-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "L1 Settle",
+            "CP Pays": 2.64,
+            "MMBTU": 5000,
+            "M-to-M": -854050
+        },
+        {
+            "Trade Date": "2000-02-16",
+            "Begin Date": "1999-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "L1 Settle",
+            "CP Pays": 2.66,
+            "MMBTU": 5000,
+            "M-to-M": -841750
+        },
+        {
+            "Trade Date": "2000-02-17",
+            "Begin Date": "1999-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "L1 Settle",
+            "CP Pays": 2.6475,
+            "MMBTU": 5000,
+            "M-to-M": -849437.5
+        },
+        {
+            "Trade Date": "2000-02-17",
+            "Begin Date": "1999-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "L1 Settle",
+            "CP Pays": 2.6525,
+            "MMBTU": 5000,
+            "M-to-M": -846362.5
+        },
+        {
+            "Trade Date": "2000-02-17",
+            "Begin Date": "1999-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "L1 Settle",
+            "CP Pays": 2.665,
+            "MMBTU": 5000,
+            "M-to-M": -838675
+        },
+        {
+            "Trade Date": "2000-02-25",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "L1 Settle",
+            "CP Pays": 2.6025,
+            "MMBTU": 5000,
+            "M-to-M": -877112.5
+        },
+        {
+            "Trade Date": "2000-03-01",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "L1 Settle",
+            "CP Pays": 2.8025,
+            "MMBTU": 5000,
+            "M-to-M": -754112.5
+        },
+        {
+            "Trade Date": "2000-03-15",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "L1 Settle",
+            "CP Pays": 2.9,
+            "MMBTU": 5000,
+            "M-to-M": -694150
+        },
+        {
+            "Trade Date": "2000-05-26",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "L1 Settle",
+            "CP Pays": 4.3,
+            "MMBTU": 5000,
+            "M-to-M": 230600
+        },
+        {
+            "Trade Date": "2000-06-05",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "L1 Settle",
+            "CP Pays": 4.125,
+            "MMBTU": 4666.66666666667,
+            "M-to-M": 25900
+        },
+        {
+            "Trade Date": "2000-06-05",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "L1 Settle",
+            "CP Pays": 4.125,
+            "MMBTU": 5000,
+            "M-to-M": 8250
+        },
+        {
+            "Trade Date": "2000-06-05",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": "L1 Settle",
+            "CP Pays": 4.125,
+            "MMBTU": 5166.66666666667,
+            "M-to-M": 64325
+        },
+        {
+            "Trade Date": "2000-06-02",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": 4.04,
+            "CP Pays": "L1 Settle",
+            "MMBTU": 4666.66666666667,
+            "M-to-M": -14000
+        },
+        {
+            "Trade Date": "2000-06-02",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": 4.04,
+            "CP Pays": "L1 Settle",
+            "MMBTU": 5000,
+            "M-to-M": 4500
+        },
+        {
+            "Trade Date": "2000-06-02",
+            "Begin Date": "2000-11-01",
+            "End Date": "2001-03-31",
+            "HSES Pays": 4.04,
+            "CP Pays": "L1 Settle",
+            "MMBTU": 5166.66666666667,
+            "M-to-M": -24800
+        },
+        {
+            "Trade Date": "2000-02-28",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "L1 Settle",
+            "CP Pays": 2.6925,
+            "MMBTU": 5000,
+            "M-to-M": -821762.5
+        },
+        {
+            "Trade Date": "2000-02-28",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "L1 Settle",
+            "CP Pays": 2.735,
+            "MMBTU": 5000,
+            "M-to-M": -795625
+        },
+        {
+            "Trade Date": "2000-03-24",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "L1 Settle",
+            "CP Pays": 2.9,
+            "MMBTU": 5000,
+            "M-to-M": -694150
+        },
+        {
+            "Trade Date": "2000-03-29",
+            "Begin Date": "2000-04-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "L1 Settle",
+            "CP Pays": 2.9325,
+            "MMBTU": 2500,
+            "M-to-M": -337081.25
+        },
+        {
+            "Trade Date": "2000-06-02",
+            "Begin Date": "2000-07-01",
+            "End Date": "2000-10-31",
+            "HSES Pays": "L1 Settle",
+            "CP Pays": 3.98,
+            "MMBTU": 5000,
+            "M-to-M": -29950
+        }
+    ]
+}

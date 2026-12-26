@@ -1,0 +1,436 @@
+{
+    "Transwestern Pipeline Mojave OBA Monthly summary": [
+        {
+            "Month": "1993-02-01",
+            "Imbalance Mmbtus": 5003
+        },
+        {
+            "Month": "1993-03-01",
+            "Imbalance Mmbtus": -11986
+        },
+        {
+            "Month": "1993-04-01",
+            "Imbalance Mmbtus": 7118
+        },
+        {
+            "Month": "1993-05-01",
+            "Imbalance Mmbtus": 2940
+        },
+        {
+            "Month": "1993-06-01",
+            "Imbalance Mmbtus": 2806
+        },
+        {
+            "Month": "1993-07-01",
+            "Imbalance Mmbtus": 61
+        },
+        {
+            "Month": "1993-08-01",
+            "Imbalance Mmbtus": 21740
+        },
+        {
+            "Month": "1993-09-01",
+            "Imbalance Mmbtus": 14084
+        },
+        {
+            "Month": "1993-10-01",
+            "Imbalance Mmbtus": 8436
+        },
+        {
+            "Month": "1993-11-01",
+            "Imbalance Mmbtus": -49484
+        },
+        {
+            "Month": "1993-12-01",
+            "Imbalance Mmbtus": 7244
+        },
+        {
+            "Month": "1994-01-01",
+            "Imbalance Mmbtus": -29620
+        },
+        {
+            "Month": "1994-02-01",
+            "Imbalance Mmbtus": 1638
+        },
+        {
+            "Month": "1994-03-01",
+            "Imbalance Mmbtus": -24487
+        },
+        {
+            "Month": "1994-04-01",
+            "Imbalance Mmbtus": 46122
+        },
+        {
+            "Month": "1994-05-01",
+            "Imbalance Mmbtus": -2788
+        },
+        {
+            "Month": "1994-06-01",
+            "Imbalance Mmbtus": -6198
+        },
+        {
+            "Month": "1994-07-01",
+            "Imbalance Mmbtus": 8175
+        },
+        {
+            "Month": "1994-08-01",
+            "Imbalance Mmbtus": 2483
+        },
+        {
+            "Month": "1994-09-01",
+            "Imbalance Mmbtus": -3074
+        },
+        {
+            "Month": "1994-10-01",
+            "Imbalance Mmbtus": -4868
+        },
+        {
+            "Month": "1994-11-01",
+            "Imbalance Mmbtus": 73220
+        },
+        {
+            "Month": "1994-12-01",
+            "Imbalance Mmbtus": -67791
+        },
+        {
+            "Month": "1995-01-01",
+            "Imbalance Mmbtus": -9797
+        },
+        {
+            "Month": "1995-02-01",
+            "Imbalance Mmbtus": 17696
+        },
+        {
+            "Month": "1995-03-01",
+            "Imbalance Mmbtus": -11820
+        },
+        {
+            "Month": "1995-04-01",
+            "Imbalance Mmbtus": -10520
+        },
+        {
+            "Month": "1995-05-01",
+            "Imbalance Mmbtus": 34787
+        },
+        {
+            "Month": "1995-06-01",
+            "Imbalance Mmbtus": 42754
+        },
+        {
+            "Month": "1995-07-01",
+            "Imbalance Mmbtus": -62914
+        },
+        {
+            "Month": "1995-08-01",
+            "Imbalance Mmbtus": 8229
+        },
+        {
+            "Month": "1995-09-01",
+            "Imbalance Mmbtus": -56378
+        },
+        {
+            "Month": "1995-10-01",
+            "Imbalance Mmbtus": 20229
+        },
+        {
+            "Month": "1995-11-01",
+            "Imbalance Mmbtus": 27631
+        },
+        {
+            "Month": "1995-12-01",
+            "Imbalance Mmbtus": 93759
+        },
+        {
+            "Month": "1996-01-01",
+            "Imbalance Mmbtus": -39709
+        },
+        {
+            "Month": "1996-02-01",
+            "Imbalance Mmbtus": -27284
+        },
+        {
+            "Month": "1996-03-01",
+            "Imbalance Mmbtus": -20897
+        },
+        {
+            "Month": "1996-04-01",
+            "Imbalance Mmbtus": -77564
+        },
+        {
+            "Month": "1996-05-01",
+            "Imbalance Mmbtus": 74425
+        },
+        {
+            "Month": "1996-06-01",
+            "Imbalance Mmbtus": 0
+        },
+        {
+            "Month": "1996-07-01",
+            "Imbalance Mmbtus": 1080
+        },
+        {
+            "Month": "1996-08-01",
+            "Imbalance Mmbtus": 5068
+        },
+        {
+            "Month": "1996-09-01",
+            "Imbalance Mmbtus": 30907
+        },
+        {
+            "Month": "1996-10-01",
+            "Imbalance Mmbtus": -32490
+        },
+        {
+            "Month": "1996-11-01",
+            "Imbalance Mmbtus": -12217
+        },
+        {
+            "Month": "1996-12-01",
+            "Imbalance Mmbtus": -13092
+        },
+        {
+            "Month": "1997-01-01",
+            "Imbalance Mmbtus": 23116
+        },
+        {
+            "Month": "1997-02-01",
+            "Imbalance Mmbtus": 904
+        },
+        {
+            "Month": "1997-03-01",
+            "Imbalance Mmbtus": 576
+        },
+        {
+            "Month": "1997-04-01",
+            "Imbalance Mmbtus": -16392
+        },
+        {
+            "Month": "1997-05-01",
+            "Imbalance Mmbtus": 771
+        },
+        {
+            "Month": "1997-06-01",
+            "Imbalance Mmbtus": -8105
+        },
+        {
+            "Month": "1997-07-01",
+            "Imbalance Mmbtus": -18702
+        },
+        {
+            "Month": "1997-08-01",
+            "Imbalance Mmbtus": 35246
+        },
+        {
+            "Month": "1997-09-01",
+            "Imbalance Mmbtus": -44386
+        },
+        {
+            "Month": "1997-10-01",
+            "Imbalance Mmbtus": 3943
+        },
+        {
+            "Month": "1997-11-01",
+            "Imbalance Mmbtus": 3059
+        },
+        {
+            "Month": "1997-12-01",
+            "Imbalance Mmbtus": 7853
+        },
+        {
+            "Month": "1998-01-01",
+            "Imbalance Mmbtus": 27023
+        },
+        {
+            "Month": "1998-02-01",
+            "Imbalance Mmbtus": 18558
+        },
+        {
+            "Month": "1998-03-01",
+            "Imbalance Mmbtus": 15573
+        },
+        {
+            "Month": "1998-04-01",
+            "Imbalance Mmbtus": -24954
+        },
+        {
+            "Month": "1998-05-01",
+            "Imbalance Mmbtus": -24795
+        },
+        {
+            "Month": "1998-06-01",
+            "Imbalance Mmbtus": 11104
+        },
+        {
+            "Month": "1998-07-01",
+            "Imbalance Mmbtus": -29197
+        },
+        {
+            "Month": "1998-08-01",
+            "Imbalance Mmbtus": 1102
+        },
+        {
+            "Month": "1998-09-01",
+            "Imbalance Mmbtus": 16006
+        },
+        {
+            "Month": "1998-10-01",
+            "Imbalance Mmbtus": -13373
+        },
+        {
+            "Month": "1998-11-01",
+            "Imbalance Mmbtus": 8831
+        },
+        {
+            "Month": "1998-12-01",
+            "Imbalance Mmbtus": 16717
+        },
+        {
+            "Month": "1999-01-01",
+            "Imbalance Mmbtus": 1713
+        },
+        {
+            "Month": "1999-02-01",
+            "Imbalance Mmbtus": 6045
+        },
+        {
+            "Month": "1999-03-01",
+            "Imbalance Mmbtus": 8926
+        },
+        {
+            "Month": "1999-04-01",
+            "Imbalance Mmbtus": 5510
+        },
+        {
+            "Month": "1999-05-01",
+            "Imbalance Mmbtus": 18450
+        },
+        {
+            "Month": "1999-06-01",
+            "Imbalance Mmbtus": 9604
+        },
+        {
+            "Month": "1999-07-01",
+            "Imbalance Mmbtus": -3412
+        },
+        {
+            "Month": "1999-08-01",
+            "Imbalance Mmbtus": 78
+        },
+        {
+            "Month": "1999-09-01",
+            "Imbalance Mmbtus": -2264
+        },
+        {
+            "Month": "1999-10-01",
+            "Imbalance Mmbtus": 9573
+        },
+        {
+            "Month": "1999-11-01",
+            "Imbalance Mmbtus": 18935
+        },
+        {
+            "Month": "1999-12-01",
+            "Imbalance Mmbtus": 17437
+        },
+        {
+            "Month": "2000-01-01",
+            "Imbalance Mmbtus": 10941
+        },
+        {
+            "Month": "2000-02-01",
+            "Imbalance Mmbtus": 20159
+        },
+        {
+            "Month": "2000-03-01",
+            "Imbalance Mmbtus": -30858
+        },
+        {
+            "Month": "2000-04-01",
+            "Imbalance Mmbtus": -65851
+        },
+        {
+            "Month": "2000-05-01",
+            "Imbalance Mmbtus": 8857
+        },
+        {
+            "Month": "2000-06-01",
+            "Imbalance Mmbtus": 11352
+        },
+        {
+            "Month": "2000-07-01",
+            "Imbalance Mmbtus": 121001
+        },
+        {
+            "Month": "2000-08-01",
+            "Imbalance Mmbtus": -5183
+        },
+        {
+            "Month": "2000-09-01",
+            "Imbalance Mmbtus": -11379
+        },
+        {
+            "Month": "2000-10-01",
+            "Imbalance Mmbtus": -70839
+        },
+        {
+            "Month": "2000-11-01",
+            "Imbalance Mmbtus": 12086
+        },
+        {
+            "Month": "2000-12-01",
+            "Imbalance Mmbtus": -8357
+        },
+        {
+            "Month": "2001-01-01",
+            "Imbalance Mmbtus": -12266
+        },
+        {
+            "Month": "2001-02-01",
+            "Imbalance Mmbtus": -22341
+        },
+        {
+            "Month": "2001-03-01",
+            "Imbalance Mmbtus": -37223
+        },
+        {
+            "Month": "2001-04-01",
+            "Imbalance Mmbtus": 22653
+        },
+        {
+            "Month": "2001-05-01",
+            "Imbalance Mmbtus": -22533
+        },
+        {
+            "Month": "2001-06-01",
+            "Imbalance Mmbtus": 129146
+        },
+        {
+            "Month": "2001-07-01",
+            "Imbalance Mmbtus": 2708
+        },
+        {
+            "Month": "2001-08-01",
+            "Imbalance Mmbtus": 15661
+        },
+        {
+            "Month": "2001-09-01",
+            "Imbalance Mmbtus": 4989
+        },
+        {
+            "Month": "2001-10-01",
+            "Imbalance Mmbtus": 11013
+        },
+        {
+            "Month": "2001-11-01",
+            "Imbalance Mmbtus": 9468
+        },
+        {
+            "Month": "2001-12-01",
+            "Imbalance Mmbtus": 9889
+        },
+        {
+            "Month": null,
+            "Imbalance Mmbtus": 101402
+        }
+    ]
+}

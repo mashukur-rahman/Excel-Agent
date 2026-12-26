@@ -1,0 +1,96 @@
+{
+    "Financial Books": [
+        {
+            "Book Name": "OPTIONS-GDOPT-GDL",
+            "Assignee": "LARRY"
+        },
+        {
+            "Book Name": "OPTIONS-GDOPT-GDI",
+            "Assignee": "LARRY"
+        },
+        {
+            "Book Name": "OPTIONS-PRICE-PRC",
+            "Assignee": "LARRY"
+        },
+        {
+            "Book Name": "OPTIONS-PRICE-BAS",
+            "Assignee": "LARRY"
+        },
+        {
+            "Book Name": "NG-OPT-XL-PRC",
+            "Assignee": "LARRY"
+        },
+        {
+            "Book Name": "NG-OPT-XL-BAS",
+            "Assignee": "LARRY"
+        },
+        {
+            "Book Name": "NG-OPT2-XL-BAS",
+            "Assignee": "LARRY"
+        },
+        {
+            "Book Name": "NG-X-OPT-NG-PRC",
+            "Assignee": "ZIPPER"
+        },
+        {
+            "Book Name": "NG-X-OPT-NG-BAS",
+            "Assignee": "ZIPPER"
+        },
+        {
+            "Book Name": "NG-X-OPT-NG-IDX",
+            "Assignee": "ZIPPER"
+        },
+        {
+            "Book Name": "NG-X-OPT-NG-GDL",
+            "Assignee": "ZIPPER"
+        },
+        {
+            "Book Name": "NG-PR-OPT-PRC",
+            "Assignee": "MIKE"
+        },
+        {
+            "Book Name": "NG-EXOTIC-PRC",
+            "Assignee": "MIKE"
+        },
+        {
+            "Book Name": "NG-ERMS-XL-PRC",
+            "Assignee": "MIKE"
+        },
+        {
+            "Book Name": "NG-PRICE-PRC",
+            "Assignee": "JOHN"
+        },
+        {
+            "Book Name": "NG-PRICE-BAS",
+            "Assignee": "JOHN"
+        },
+        {
+            "Book Name": "NG-PRICE-GDL",
+            "Assignee": "JOHN"
+        },
+        {
+            "Book Name": "NG-MM-PRC",
+            "Assignee": "DUTCH"
+        },
+        {
+            "Book Name": "NG-PR-CAN-PRC",
+            "Assignee": "JOHN"
+        },
+        {
+            "Book Name": "NG-LTX-PRC",
+            "Assignee": "JOHN"
+        },
+        {
+            "Book Name": "NG-LTX-BAS",
+            "Assignee": "JOHN"
+        },
+        {
+            "Book Name": "NG-LTX-GDL",
+            "Assignee": "JOHN"
+        },
+        {
+            "Book Name": "NG-EOL-BAS",
+            "Assignee": "JOHN"
+        }
+    ]
+}

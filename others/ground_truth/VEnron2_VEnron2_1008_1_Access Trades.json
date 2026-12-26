@@ -1,0 +1,16 @@
+{
+  "NYMEX Futures / Option Log": [
+    {
+      "Quantity > Buy": null,
+      "Quantity > Sell": 5,
+      "Delivery Month": "V",
+      "Futures Price": 4.995
+    },
+    {
+      "Quantity > Buy": null,
+      "Quantity > Sell": 6,
+      "Delivery Month": "V",
+      "Futures Price": 4.985
+    }
+  ]
+}

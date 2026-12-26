@@ -1,0 +1,473 @@
+{
+    "Sheet1": [
+        {
+            "Counterparty": "Acanthus Resources Ltd.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Avista Energy, Inc.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "6 Months",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_4": "6 Months"
+        },
+        {
+            "Counterparty": "Barrington Petroleum Ltd.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Baytex Energy Ltd.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "1 Month",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Bearspaw Petroleum Ltd.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Beau Canada Exploration Ltd.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Big Bear Exploration Ltd",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Birchill Resources Limited",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Black Hills Energy Resources, Inc.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "2 Months",
+            "Financial": "L/C or prepay required",
+            "Max Tenor > col_4": "1 Month"
+        },
+        {
+            "Counterparty": "Blue Range Resources Corporation",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Bonavista Petroleum Ltd.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "3 Months",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Calibre Energy Inc.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Canadian 88 Energy Corp.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Canadian Hunter Exploration Ltd.",
+            "Physical": "Purchases only",
+            "Max Tenor": "1 Month",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "CanEnerco Energy Services Limited",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "1 month",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Canwest Gas Supply Inc.",
+            "Physical": "Trade subject to credit",
+            "Max Tenor": "6 months",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Channel Lake Petroleum Ltd.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "1 month",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Chesapeake Energy Corporation",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Chesapeake Energy Marketing, Inc.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "CoEnergy Trading Company",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "6 Months",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Cook Inlet Energy Supply",
+            "Physical": "OK - master",
+            "Max Tenor": "3 Months",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_4": "2 Months"
+        },
+        {
+            "Counterparty": "Corvair Oils Ltd.",
+            "Physical": "L/C or prepay required",
+            "Max Tenor": "6 months",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_4": "6 months"
+        },
+        {
+            "Counterparty": "CoWest Energy",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Direct Energy Marketing Limited",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "3 Months",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Edge Energy Inc.   (name changed from Albert",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "6 months",
+            "Financial": "Trade subject to credit",
+            "Max Tenor > col_4": "6 months"
+        },
+        {
+            "Counterparty": "Elk Point Resources, Ltd.",
+            "Physical": "Purchases only",
+            "Max Tenor": "1 Month",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Encal Energy Ltd.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "1 Month",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Encounter Energy Inc.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "6 Months",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_4": "6 Months"
+        },
+        {
+            "Counterparty": "Energy West, Inc.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "3 Months",
+            "Financial": "OK - master",
+            "Max Tenor > col_4": "6 Months"
+        },
+        {
+            "Counterparty": "Engage Energy Canada, L.P.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "12 Months",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_4": "12 Months"
+        },
+        {
+            "Counterparty": "Express Energy Corp",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Fortune Energy Inc.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_4": "6 months"
+        },
+        {
+            "Counterparty": "Harbour Petroleum Company Limited",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Highridge Exploration Ltd.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "1 Month",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_4": "1 Month"
+        },
+        {
+            "Counterparty": "Howard Energy Marketing, LLC  (name changed",
+            "Physical": "OK - master",
+            "Max Tenor": "3 Months",
+            "Financial": "OK - master",
+            "Max Tenor > col_4": "3 Months"
+        },
+        {
+            "Counterparty": "Humble Petroleum Marketing Ltd.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Kimball Trading Company, LLC",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Maxx Petroleum Ltd.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "6 Months",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_4": "6 Months"
+        },
+        {
+            "Counterparty": "Merit Energy Ltd.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Multi-Energies Inc.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Nastan Resources Ltd.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "National Fuel Marketing Company, L.L.C.",
+            "Physical": "L/C or prepay required",
+            "Max Tenor": "1 Month",
+            "Financial": "OK - master",
+            "Max Tenor > col_4": "2 Months"
+        },
+        {
+            "Counterparty": "Natural Gas Exchange, Inc.",
+            "Physical": "Trade subject to credit",
+            "Max Tenor": "12 months",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "NESI Energy Marketing, LLC",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "2 Months",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Newquest Energy Inc.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Northern Alberta Nitrogen Ltd.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Northland Power",
+            "Physical": "L/C or prepay required",
+            "Max Tenor": "1 month",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Northstar Energy",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "3 Months",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Novergaz, Inc.",
+            "Physical": "Trade subject to credit",
+            "Max Tenor": "1 month",
+            "Financial": "Trade subject to credit",
+            "Max Tenor > col_4": "1 month"
+        },
+        {
+            "Counterparty": "Petrobank Energy and Resources Ltd.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "1 month",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Petromet Resources Limited",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "3 Months",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Pioneer Natrual Resources Canada, Inc.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Place Resources Corporation",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "6 months",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_4": "6 months"
+        },
+        {
+            "Counterparty": "Poco Petroleums Ltd.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "6 Months",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_4": "6 Months"
+        },
+        {
+            "Counterparty": "Polsky Energy Corporation",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Quicktrade, LLC",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "1 Month",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Refco Alberta Inc.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Renaissance Energy Ltd.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "1 Month",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Rigel Oil & Gas Ltd.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "1 Month",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_4": "1 Month"
+        },
+        {
+            "Counterparty": "Rio Alto Exploration Ltd.",
+            "Physical": "Call Credit for approval",
+            "Max Tenor": "6 Months",
+            "Financial": "Call Credit for approval",
+            "Max Tenor > col_4": "6 Months"
+        },
+        {
+            "Counterparty": "Sempra Energy Trading Services Corp.    fka",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Sunoma Energy Corp.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Tarpon Gas Marketing",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Trego Energy Inc.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Vermillion Resources Ltd.",
+            "Physical": "NO TRADES",
+            "Max Tenor": "N/A",
+            "Financial": "NO TRADES",
+            "Max Tenor > col_4": "N/A"
+        },
+        {
+            "Counterparty": "Vitol Gas & Electric LLC",
+            "Physical": "OK - master",
+            "Max Tenor": "2 Months",
+            "Financial": "OK - master",
+            "Max Tenor > col_4": "2 Months"
+        },
+        {
+            "Counterparty": "Wasatch Energy Corporation",
+            "Physical": "Purchases only",
+            "Max Tenor": "2 Months",
+            "Financial": "OK - master",
+            "Max Tenor > col_4": "3 Months"
+        }
+    ]
+}

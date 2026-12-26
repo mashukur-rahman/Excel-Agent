@@ -1,0 +1,180 @@
+{
+  "CONTRACTED": [
+    {
+      "Year": 2000,
+      "Quarter": "Q1",
+      "CONTRACTED > Mwh": null,
+      "CONTRACTED > Cost": null,
+      "CONTRACTED > Avg. Price": null,
+      "NON-CONTRACTED > Mwh": 13300,
+      "NON-CONTRACTED > Cost": 3581575,
+      "NON-CONTRACTED > Avg. Price": 269,
+      "NON-CONTRACTED %": "100%"
+    },
+    {
+      "Year": 2000,
+      "Quarter": "Q2",
+      "CONTRACTED > Mwh": 4749,
+      "CONTRACTED > Cost": 627582,
+      "CONTRACTED > Avg. Price": 132,
+      "NON-CONTRACTED > Mwh": 15571,
+      "NON-CONTRACTED > Cost": 3879209,
+      "NON-CONTRACTED > Avg. Price": 249,
+      "NON-CONTRACTED %": "77%"
+    },
+    {
+      "Year": 2000,
+      "Quarter": "Q3",
+      "CONTRACTED > Mwh": 6700,
+      "CONTRACTED > Cost": 823769,
+      "CONTRACTED > Avg. Price": 123,
+      "NON-CONTRACTED > Mwh": 11430,
+      "NON-CONTRACTED > Cost": 1474548,
+      "NON-CONTRACTED > Avg. Price": 129,
+      "NON-CONTRACTED %": "63%"
+    },
+    {
+      "Year": 2000,
+      "Quarter": "Q4",
+      "CONTRACTED > Mwh": 6490,
+      "CONTRACTED > Cost": 743427,
+      "CONTRACTED > Avg. Price": 115,
+      "NON-CONTRACTED > Mwh": 10082,
+      "NON-CONTRACTED > Cost": 1167031,
+      "NON-CONTRACTED > Avg. Price": 116,
+      "NON-CONTRACTED %": "61%"
+    },
+    {
+      "Year": 2001,
+      "Quarter": "Q1",
+      "CONTRACTED > Mwh": 8275,
+      "CONTRACTED > Cost": 771158,
+      "CONTRACTED > Avg. Price": 93,
+      "NON-CONTRACTED > Mwh": 7056,
+      "NON-CONTRACTED > Cost": 701450,
+      "NON-CONTRACTED > Avg. Price": 99,
+      "NON-CONTRACTED %": "46%"
+    },
+    {
+      "Year": 2001,
+      "Quarter": "Q2",
+      "CONTRACTED > Mwh": 8683,
+      "CONTRACTED > Cost": 838932,
+      "CONTRACTED > Avg. Price": 97,
+      "NON-CONTRACTED > Mwh": 6552,
+      "NON-CONTRACTED > Cost": 471940,
+      "NON-CONTRACTED > Avg. Price": 72,
+      "NON-CONTRACTED %": "43%"
+    },
+    {
+      "Year": 2001,
+      "Quarter": "Q3",
+      "CONTRACTED > Mwh": 13348,
+      "CONTRACTED > Cost": 1260702,
+      "CONTRACTED > Avg. Price": 94,
+      "NON-CONTRACTED > Mwh": 7238,
+      "NON-CONTRACTED > Cost": 709893,
+      "NON-CONTRACTED > Avg. Price": 98,
+      "NON-CONTRACTED %": "35%"
+    },
+    {
+      "Year": 2001,
+      "Quarter": "Q4",
+      "CONTRACTED > Mwh": 12830,
+      "CONTRACTED > Cost": 1182784,
+      "CONTRACTED > Avg. Price": 92,
+      "NON-CONTRACTED > Mwh": 5394,
+      "NON-CONTRACTED > Cost": 450813,
+      "NON-CONTRACTED > Avg. Price": 84,
+      "NON-CONTRACTED %": "30%"
+    },
+    {
+      "Year": 2002,
+      "Quarter": "Q1",
+      "CONTRACTED > Mwh": 13337,
+      "CONTRACTED > Cost": 1098811,
+      "CONTRACTED > Avg. Price": 82,
+      "NON-CONTRACTED > Mwh": 5573,
+      "NON-CONTRACTED > Cost": 331803,
+      "NON-CONTRACTED > Avg. Price": 60,
+      "NON-CONTRACTED %": "29%"
+    },
+    {
+      "Year": 2002,
+      "Quarter": "Q2",
+      "CONTRACTED > Mwh": 13996,
+      "CONTRACTED > Cost": 1155058,
+      "CONTRACTED > Avg. Price": 83,
+      "NON-CONTRACTED > Mwh": 5629,
+      "NON-CONTRACTED > Cost": 280173,
+      "NON-CONTRACTED > Avg. Price": 50,
+      "NON-CONTRACTED %": "29%"
+    },
+    {
+      "Year": 2002,
+      "Quarter": "Q3",
+      "CONTRACTED > Mwh": 18132,
+      "CONTRACTED > Cost": 1470376,
+      "CONTRACTED > Avg. Price": 81,
+      "NON-CONTRACTED > Mwh": 6425,
+      "NON-CONTRACTED > Cost": 450560,
+      "NON-CONTRACTED > Avg. Price": 70,
+      "NON-CONTRACTED %": "26%"
+    },
+    {
+      "Year": 2002,
+      "Quarter": "Q4",
+      "CONTRACTED > Mwh": 17766,
+      "CONTRACTED > Cost": 1407076,
+      "CONTRACTED > Avg. Price": 79,
+      "NON-CONTRACTED > Mwh": 4536,
+      "NON-CONTRACTED > Cost": 261771,
+      "NON-CONTRACTED > Avg. Price": 58,
+      "NON-CONTRACTED %": "20%"
+    },
+    {
+      "Year": 2003,
+      "Quarter": "Q1",
+      "CONTRACTED > Mwh": 19166,
+      "CONTRACTED > Cost": 1402608,
+      "CONTRACTED > Avg. Price": 73,
+      "NON-CONTRACTED > Mwh": 4088,
+      "NON-CONTRACTED > Cost": 181722,
+      "NON-CONTRACTED > Avg. Price": 44,
+      "NON-CONTRACTED %": "18%"
+    },
+    {
+      "Year": 2003,
+      "Quarter": "Q2",
+      "CONTRACTED > Mwh": 183737,
+      "CONTRACTED > Cost": 1368474,
+      "CONTRACTED > Avg. Price": 73,
+      "NON-CONTRACTED > Mwh": 4178,
+      "NON-CONTRACTED > Cost": 174238,
+      "NON-CONTRACTED > Avg. Price": 42,
+      "NON-CONTRACTED %": "18%"
+    },
+    {
+      "Year": 2003,
+      "Quarter": "Q3",
+      "CONTRACTED > Mwh": 20931,
+      "CONTRACTED > Cost": 1474165,
+      "CONTRACTED > Avg. Price": 70,
+      "NON-CONTRACTED > Mwh": 6672,
+      "NON-CONTRACTED > Cost": 327151,
+      "NON-CONTRACTED > Avg. Price": 49,
+      "NON-CONTRACTED %": "24%"
+    },
+    {
+      "Year": 2003,
+      "Quarter": "Q4",
+      "CONTRACTED > Mwh": 20556,
+      "CONTRACTED > Cost": 1446253,
+      "CONTRACTED > Avg. Price": 70,
+      "NON-CONTRACTED > Mwh": 5127,
+      "NON-CONTRACTED > Cost": 242934,
+      "NON-CONTRACTED > Avg. Price": 47,
+      "NON-CONTRACTED %": "20%"
+    }
+  ]
+}

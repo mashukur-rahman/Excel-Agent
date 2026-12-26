@@ -1,0 +1,190 @@
+{
+    "DJ PJM Electricity Index": [
+        {
+            "DATE": "2001-10-29",
+            "Firm On Peak": 32.27,
+            "MW": 1700,
+            "MWHS": 27200
+        },
+        {
+            "DATE": "2001-10-28",
+            "Firm On Peak": null,
+            "MW": null,
+            "MWHS": null
+        },
+        {
+            "DATE": "2001-10-27",
+            "Firm On Peak": null,
+            "MW": null,
+            "MWHS": null
+        },
+        {
+            "DATE": "2001-10-26",
+            "Firm On Peak": 30.13,
+            "MW": 2950,
+            "MWHS": 47200
+        },
+        {
+            "DATE": "2001-10-25",
+            "Firm On Peak": 26.75,
+            "MW": 2350,
+            "MWHS": 37600
+        },
+        {
+            "DATE": "2001-10-24",
+            "Firm On Peak": 26.31,
+            "MW": 1950,
+            "MWHS": 31200
+        },
+        {
+            "DATE": "2001-10-23",
+            "Firm On Peak": 24.48,
+            "MW": 2150,
+            "MWHS": 34400
+        },
+        {
+            "DATE": "2001-10-22",
+            "Firm On Peak": 25.31,
+            "MW": 1350,
+            "MWHS": 21600
+        },
+        {
+            "DATE": "2001-10-21",
+            "Firm On Peak": null,
+            "MW": null,
+            "MWHS": null
+        },
+        {
+            "DATE": "2001-10-20",
+            "Firm On Peak": null,
+            "MW": null,
+            "MWHS": null
+        },
+        {
+            "DATE": "2001-10-19",
+            "Firm On Peak": 25.5,
+            "MW": 1250,
+            "MWHS": 20000
+        },
+        {
+            "DATE": "2001-10-18",
+            "Firm On Peak": 26.93,
+            "MW": 2600,
+            "MWHS": 41600
+        },
+        {
+            "DATE": "2001-10-17",
+            "Firm On Peak": 25.28,
+            "MW": 2750,
+            "MWHS": 44000
+        },
+        {
+            "DATE": "2001-10-16",
+            "Firm On Peak": 26.48,
+            "MW": 900,
+            "MWHS": 14400
+        },
+        {
+            "DATE": "2001-10-15",
+            "Firm On Peak": 26.31,
+            "MW": 1050,
+            "MWHS": 16800
+        },
+        {
+            "DATE": "2001-10-14",
+            "Firm On Peak": null,
+            "MW": null,
+            "MWHS": null
+        },
+        {
+            "DATE": "2001-10-13",
+            "Firm On Peak": null,
+            "MW": null,
+            "MWHS": null
+        },
+        {
+            "DATE": "2001-10-12",
+            "Firm On Peak": 23.51,
+            "MW": 2100,
+            "MWHS": 33600
+        },
+        {
+            "DATE": "2001-10-11",
+            "Firm On Peak": 23.98,
+            "MW": 1350,
+            "MWHS": 21600
+        },
+        {
+            "DATE": "2001-10-10",
+            "Firm On Peak": 25.31,
+            "MW": 1800,
+            "MWHS": 28800
+        },
+        {
+            "DATE": "2001-10-09",
+            "Firm On Peak": 28.25,
+            "MW": 1800,
+            "MWHS": 28800
+        },
+        {
+            "DATE": "2001-10-08",
+            "Firm On Peak": 29.17,
+            "MW": 3850,
+            "MWHS": 61600
+        },
+        {
+            "DATE": "2001-10-07",
+            "Firm On Peak": null,
+            "MW": null,
+            "MWHS": null
+        },
+        {
+            "DATE": "2001-10-06",
+            "Firm On Peak": null,
+            "MW": null,
+            "MWHS": null
+        },
+        {
+            "DATE": "2001-10-05",
+            "Firm On Peak": 28.6,
+            "MW": 1950,
+            "MWHS": 31200
+        },
+        {
+            "DATE": "2001-10-04",
+            "Firm On Peak": 28.93,
+            "MW": 1350,
+            "MWHS": 21600
+        },
+        {
+            "DATE": "2001-10-03",
+            "Firm On Peak": 27.5,
+            "MW": 900,
+            "MWHS": 14400
+        },
+        {
+            "DATE": "2001-10-02",
+            "Firm On Peak": 26.01,
+            "MW": 1000,
+            "MWHS": 16000
+        },
+        {
+            "DATE": "2001-10-01",
+            "Firm On Peak": 24.71,
+            "MW": 2050,
+            "MWHS": 32800
+        },
+        {
+            "DATE": "2001-09-30",
+            "Firm On Peak": null,
+            "MW": null,
+            "MWHS": null
+        },
+        {
+            "DATE": "2001-09-29",
+            "Firm On Peak": null,
+            "MW": null,
+            "MWHS": null
+        }
+    ]
+}

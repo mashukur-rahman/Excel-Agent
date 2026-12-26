@@ -1,0 +1,244 @@
+{
+    "People's HUB Deals": [
+        {
+            "Counterparty": "Aquila",
+            "Deal #": "NN1171",
+            "Buy Date": "2001-09-01",
+            "Buy Monthly Quantity": 150000,
+            "Sell Date": "2000-12-01",
+            "Sell Monthly Quantity": 150000,
+            "Fee Amount": 106500,
+            "Fee Payment Date": "2001-12-01"
+        },
+        {
+            "Counterparty": "Aquila",
+            "Deal #": "NN1205",
+            "Buy Date": "2000-06-01",
+            "Buy Monthly Quantity": 500000,
+            "Sell Date": "2000-12-01",
+            "Sell Monthly Quantity": 500000,
+            "Fee Amount": 10000,
+            "Fee Payment Date": "2001-12-01"
+        },
+        {
+            "Counterparty": "Aquila",
+            "Deal #": "NN1234",
+            "Buy Date": "2000-06-01",
+            "Buy Monthly Quantity": 500000,
+            "Sell Date": "2000-12-01",
+            "Sell Monthly Quantity": 500000,
+            "Fee Amount": 5000,
+            "Fee Payment Date": "2001-12-01"
+        },
+        {
+            "Counterparty": "Cargill",
+            "Deal #": "NN1416",
+            "Buy Date": "2001-09-01",
+            "Buy Monthly Quantity": 150000,
+            "Sell Date": "2000-12-01",
+            "Sell Monthly Quantity": 150000,
+            "Fee Amount": 101250,
+            "Fee Payment Date": "2001-12-01"
+        },
+        {
+            "Counterparty": "Cargill",
+            "Deal #": "NO1709",
+            "Buy Date": "2000-09-01",
+            "Buy Monthly Quantity": 150000,
+            "Sell Date": "2000-12-01",
+            "Sell Monthly Quantity": 150000,
+            "Fee Amount": 101250,
+            "Fee Payment Date": "2000-12-01"
+        },
+        {
+            "Counterparty": "Duke",
+            "Deal #": "NO1711",
+            "Buy Date": "2000-03-01",
+            "Buy Monthly Quantity": 1000000,
+            "Sell Date": "Dec-00-Jan-01",
+            "Sell Monthly Quantity": 500000,
+            "Fee Amount": 490000,
+            "Fee Payment Date": "2001-01-01"
+        },
+        {
+            "Counterparty": "Duke",
+            "Deal #": "NO1769",
+            "Buy Date": "2000-05-01",
+            "Buy Monthly Quantity": 1000000,
+            "Sell Date": "2000-12-01",
+            "Sell Monthly Quantity": 1000000,
+            "Fee Amount": 490000,
+            "Fee Payment Date": "2001-01-01"
+        },
+        {
+            "Counterparty": "Reliant",
+            "Deal #": "NO1774",
+            "Buy Date": "2001-09-01",
+            "Buy Monthly Quantity": 155000,
+            "Sell Date": "2000-12-01",
+            "Sell Monthly Quantity": 155000,
+            "Fee Amount": 111600,
+            "Fee Payment Date": "2001-01-01"
+        },
+        {
+            "Counterparty": "TPC",
+            "Deal #": "NO1780",
+            "Buy Date": "2001-09-01",
+            "Buy Monthly Quantity": 310000,
+            "Sell Date": "2001-10-01",
+            "Sell Monthly Quantity": 310000,
+            "Fee Amount": 112375,
+            "Fee Payment Date": "2000-10-01"
+        },
+        {
+            "Counterparty": "Southern Company",
+            "Deal #": "NO1787",
+            "Buy Date": "2001-09-01",
+            "Buy Monthly Quantity": 155000,
+            "Sell Date": "2000-12-01",
+            "Sell Monthly Quantity": 155000,
+            "Fee Amount": 131750,
+            "Fee Payment Date": "2000-12-01"
+        },
+        {
+            "Counterparty": "Enron",
+            "Deal #": "NO1795",
+            "Buy Date": "2000-06-01",
+            "Buy Monthly Quantity": 1000000,
+            "Sell Date": "2000-07-01",
+            "Sell Monthly Quantity": 1000000,
+            "Fee Amount": 5000,
+            "Fee Payment Date": "2000-07-01"
+        },
+        {
+            "Counterparty": "Duke",
+            "Deal #": "NO1804",
+            "Buy Date": "2000-05-01",
+            "Buy Monthly Quantity": 1000000,
+            "Sell Date": "Dec-00-Jan-01",
+            "Sell Monthly Quantity": 500000,
+            "Fee Amount": 490000,
+            "Fee Payment Date": "2001-01-01"
+        },
+        {
+            "Counterparty": "Sempra",
+            "Deal #": "NO1812",
+            "Buy Date": "2000-05-01",
+            "Buy Monthly Quantity": 1000000,
+            "Sell Date": "2000-12-01",
+            "Sell Monthly Quantity": 1000000,
+            "Fee Amount": 200000,
+            "Fee Payment Date": "2001-01-01"
+        },
+        {
+            "Counterparty": "Engage",
+            "Deal #": "NO1852",
+            "Buy Date": "2000-05-01",
+            "Buy Monthly Quantity": 1000000,
+            "Sell Date": "Dec-00-Jan-01",
+            "Sell Monthly Quantity": 500000,
+            "Fee Amount": 333000,
+            "Fee Payment Date": "2001-01-01"
+        },
+        {
+            "Counterparty": "PG&E",
+            "Deal #": "NO1858",
+            "Buy Date": "2000-05-01",
+            "Buy Monthly Quantity": 1000000,
+            "Sell Date": "Dec-00-Jan-01",
+            "Sell Monthly Quantity": 500000,
+            "Fee Amount": 300000,
+            "Fee Payment Date": "2001-01-01"
+        },
+        {
+            "Counterparty": "Aquila",
+            "Deal #": "NO1873",
+            "Buy Date": "2000-05-01",
+            "Buy Monthly Quantity": 1000000,
+            "Sell Date": "Dec-00-Jan-01",
+            "Sell Monthly Quantity": 500000,
+            "Fee Amount": 275000,
+            "Fee Payment Date": "2001-01-01"
+        },
+        {
+            "Counterparty": "TPC",
+            "Deal #": "NO1898",
+            "Buy Date": "2000-05-01",
+            "Buy Monthly Quantity": 1000000,
+            "Sell Date": "Dec-00-Jan-01",
+            "Sell Monthly Quantity": 500000,
+            "Fee Amount": 220000,
+            "Fee Payment Date": "2001-01-01"
+        },
+        {
+            "Counterparty": "PanCanadian",
+            "Deal #": "NO1933",
+            "Buy Date": "2000-05-01",
+            "Buy Monthly Quantity": 1000000,
+            "Sell Date": "Dec-00-Jan-01",
+            "Sell Monthly Quantity": 500000,
+            "Fee Amount": 160000,
+            "Fee Payment Date": "2001-01-01"
+        },
+        {
+            "Counterparty": "Amoco",
+            "Deal #": "NO1957",
+            "Buy Date": "2000-05-01",
+            "Buy Monthly Quantity": 1000000,
+            "Sell Date": "Dec-00-Jan-01",
+            "Sell Monthly Quantity": 500000,
+            "Fee Amount": 350000,
+            "Fee Payment Date": "2001-01-01"
+        },
+        {
+            "Counterparty": "Kinder Morgan",
+            "Deal #": "NO2120",
+            "Buy Date": "2000-05-01",
+            "Buy Monthly Quantity": 1000000,
+            "Sell Date": "Dec-00-Jan-01",
+            "Sell Monthly Quantity": 500000,
+            "Fee Amount": 238000,
+            "Fee Payment Date": "2001-01-01"
+        },
+        {
+            "Counterparty": "AEP",
+            "Deal #": "NO2160",
+            "Buy Date": "2000-05-01",
+            "Buy Monthly Quantity": 1000000,
+            "Sell Date": "Dec-00-Jan-01",
+            "Sell Monthly Quantity": 500000,
+            "Fee Amount": 410000,
+            "Fee Payment Date": "2001-01-01"
+        },
+        {
+            "Counterparty": "CXY",
+            "Deal #": "NO2178",
+            "Buy Date": "2000-05-01",
+            "Buy Monthly Quantity": 1000000,
+            "Sell Date": "Dec-00-Jan-01",
+            "Sell Monthly Quantity": 500000,
+            "Fee Amount": 350000,
+            "Fee Payment Date": "2001-01-01"
+        },
+        {
+            "Counterparty": "Coral",
+            "Deal #": "NO2200",
+            "Buy Date": "2000-05-01",
+            "Buy Monthly Quantity": 1000000,
+            "Sell Date": "Dec-00-Jan-01",
+            "Sell Monthly Quantity": 500000,
+            "Fee Amount": 333000,
+            "Fee Payment Date": "2001-01-01"
+        },
+        {
+            "Counterparty": "Dynegy",
+            "Deal #": "NO2227",
+            "Buy Date": "2000-05-01",
+            "Buy Monthly Quantity": 1000000,
+            "Sell Date": "Dec-00-Jan-01",
+            "Sell Monthly Quantity": 500000,
+            "Fee Amount": 180000,
+            "Fee Payment Date": "2001-01-01"
+        }
+    ]
+}

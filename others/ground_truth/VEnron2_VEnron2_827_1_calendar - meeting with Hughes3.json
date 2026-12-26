@@ -1,0 +1,70 @@
+{
+    "Enron Global Assets and Services": [
+        {
+            "Date": "Monday, September 10",
+            "Time": "2:30 - 3:30pm",
+            "Region/Project/G&A": "Legal support cost center",
+            "Presenter": "Bruce Lundstrom"
+        },
+        {
+            "Date": null,
+            "Time": "3:30 - 4:30pm",
+            "Region/Project/G&A": "Tax support cost center",
+            "Presenter": "Mike Norris"
+        },
+        {
+            "Date": null,
+            "Time": "4:30 - 5:30pm",
+            "Region/Project/G&A": "Accounting support cost center",
+            "Presenter": "Jeff Sommers"
+        },
+        {
+            "Date": "Tueday, September 11",
+            "Time": "11:00am - 6:00pm",
+            "Region/Project/G&A": "Caribbean region/commercial cost center",
+            "Presenter": "Mariella Mahan"
+        },
+        {
+            "Date": "Wednesday, September 12",
+            "Time": "1:00pm - 1:30pm",
+            "Region/Project/G&A": "HR support cost center",
+            "Presenter": "Scott Gilchrist"
+        },
+        {
+            "Date": null,
+            "Time": "1:30 - 2:30pm",
+            "Region/Project/G&A": "HR sharing support cost center",
+            "Presenter": "Tim Callahan/Scott Gilchrist"
+        },
+        {
+            "Date": null,
+            "Time": "2:30 - 3:30pm",
+            "Region/Project/G&A": "Structuring cost center",
+            "Presenter": "Louie Fischer"
+        },
+        {
+            "Date": "Thurday, September 13",
+            "Time": "11:00 - 6:00pm",
+            "Region/Project/G&A": "South America region/commercial cost center",
+            "Presenter": "Pete Weidler"
+        },
+        {
+            "Date": "Friday, September 14",
+            "Time": "1:00 - 5:00pm",
+            "Region/Project/G&A": "Elektro/SA Merchant",
+            "Presenter": "Orlando Gonzalez/Britaldo Soares"
+        },
+        {
+            "Date": "Monday, September 17",
+            "Time": "3:00pm - 5:00pm",
+            "Region/Project/G&A": "Asia region/commercial cost center",
+            "Presenter": "Chris Hunt"
+        },
+        {
+            "Date": "Tuesday, September 18",
+            "Time": "10:30am - 1:00pm",
+            "Region/Project/G&A": "India region",
+            "Presenter": "Wade Cline (conference call)"
+        }
+    ]
+}

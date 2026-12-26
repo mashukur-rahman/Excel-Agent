@@ -1,0 +1,64 @@
+{
+  "Swap Prices": [
+    {
+      "Date": "2001-07-01",
+      "El Paso San Juan": 3.22,
+      "El Paso Permian": 4
+    },
+    {
+      "Date": "2001-08-01",
+      "El Paso San Juan": 3.43,
+      "El Paso Permian": 4.07
+    },
+    {
+      "Date": "2001-09-01",
+      "El Paso San Juan": 3.44,
+      "El Paso Permian": 4.08
+    },
+    {
+      "Date": "2001-10-01",
+      "El Paso San Juan": 3.73,
+      "El Paso Permian": 4.13
+    },
+    {
+      "Date": "2001-11-01",
+      "El Paso San Juan": 4.11,
+      "El Paso Permian": 4.31
+    },
+    {
+      "Date": "2001-12-01",
+      "El Paso San Juan": 4.3,
+      "El Paso Permian": 4.5
+    },
+    {
+      "Date": "2002-01-01",
+      "El Paso San Juan": 4.37,
+      "El Paso Permian": 4.57
+    },
+    {
+      "Date": "2002-02-01",
+      "El Paso San Juan": 4.24,
+      "El Paso Permian": 4.43
+    },
+    {
+      "Date": "2002-03-01",
+      "El Paso San Juan": 4.02,
+      "El Paso Permian": 4.2
+    },
+    {
+      "Date": "2002-04-01",
+      "El Paso San Juan": 3.38,
+      "El Paso Permian": 3.79
+    },
+    {
+      "Date": "2002-05-01",
+      "El Paso San Juan": 3.29,
+      "El Paso Permian": 3.69
+    },
+    {
+      "Date": "2002-06-01",
+      "El Paso San Juan": 3.35,
+      "El Paso Permian": 3.74
+    }
+  ]
+}

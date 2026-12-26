@@ -1,7 +1,7 @@
 import json
 from pathlib import Path
 
-from harness.utils.config import ROOT_DIR
+from harness.utils.config import DATA_DIR, GROUND_TRUTH_DIR
 
 
 def record_failure(failures_path, file_path, exc):
@@ -24,8 +24,8 @@ def ground_truth_benchmark_files(data_dir=None, gt_dir=None):
     filename (apostrophes included), so each stem maps straight to data/<stem>.xlsx.
     Raises if any ground-truth stem has no matching workbook.
     """
-    data_dir = Path(data_dir) if data_dir else ROOT_DIR / "data"
-    gt_dir = Path(gt_dir) if gt_dir else ROOT_DIR / "ground_truth"
+    data_dir = Path(data_dir) if data_dir else DATA_DIR
+    gt_dir = Path(gt_dir) if gt_dir else GROUND_TRUTH_DIR
 
     stems = sorted(p.stem for p in gt_dir.glob("*.json"))
     files = [data_dir / f"{stem}.xlsx" for stem in stems]

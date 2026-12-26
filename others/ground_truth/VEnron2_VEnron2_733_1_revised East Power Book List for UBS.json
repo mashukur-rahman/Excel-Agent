@@ -1,0 +1,141 @@
+{
+  "Netco POWER Book Name": [
+    {
+      "Original Trader Name": "Jaime Gualy",
+      "Netco POWER Book Name": "NETCO-LT-OPTIONC",
+      "POWER Book Change": "inactivate book"
+    },
+    {
+      "Original Trader Name": "Paul Broderick",
+      "Netco POWER Book Name": "NETCO-ST-NENG",
+      "POWER Book Change": "inactivate book"
+    },
+    {
+      "Original Trader Name": "Gautum Gupta",
+      "Netco POWER Book Name": "NETCO-ST-PJM",
+      "POWER Book Change": "change trader name to Paul Thomas"
+    },
+    {
+      "Original Trader Name": "Ben Rogers",
+      "Netco POWER Book Name": "NETCO-HRLY-NY",
+      "POWER Book Change": "remove trader completely"
+    },
+    {
+      "Original Trader Name": "Paul Thomas",
+      "Netco POWER Book Name": "NETCO-OFF-NE",
+      "POWER Book Change": "inactivate book"
+    },
+    {
+      "Original Trader Name": "Narsimha Misra",
+      "Netco POWER Book Name": "NETCO-ST-NY",
+      "POWER Book Change": "change trader to Bryce Schneider"
+    },
+    {
+      "Original Trader Name": "Joe Steponovitch",
+      "Netco POWER Book Name": "NETCO-HRLY-NENG",
+      "POWER Book Change": "inactivate book"
+    },
+    {
+      "Original Trader Name": "Bryce Schneider",
+      "Netco POWER Book Name": "NETCO-HRLY-NY",
+      "POWER Book Change": "change trader to Juan Padron"
+    },
+    {
+      "Original Trader Name": "Willis Philip",
+      "Netco POWER Book Name": "NETCO-HRLY-NE",
+      "POWER Book Change": "*new book"
+    },
+    {
+      "Original Trader Name": "Fletch Sturm",
+      "Netco POWER Book Name": "NETCO-MIDWEST",
+      "POWER Book Change": "change book name to NETCO-LT-MW"
+    },
+    {
+      "Original Trader Name": "Russell Ballato",
+      "Netco POWER Book Name": "NETCO-ST-CIN",
+      "POWER Book Change": "change book name to NETCO-ST-MW"
+    },
+    {
+      "Original Trader Name": "Jason Choate",
+      "Netco POWER Book Name": "NETCO-ST-COMED",
+      "POWER Book Change": "inactivate book"
+    },
+    {
+      "Original Trader Name": "Rogers Herndon",
+      "Netco POWER Book Name": "NETCO-SOUTHEAST",
+      "POWER Book Change": "inactivate book"
+    },
+    {
+      "Original Trader Name": "John Suarez",
+      "Netco POWER Book Name": "NETCO-LT-SOCO",
+      "POWER Book Change": "inactivate book"
+    },
+    {
+      "Original Trader Name": "Mike Carson",
+      "Netco POWER Book Name": "NETCO-LT-SPP",
+      "POWER Book Change": "change book name to NETCO-LT-SE"
+    },
+    {
+      "Original Trader Name": "Jason Kaniss",
+      "Netco POWER Book Name": "NETCO-ST-TVA",
+      "POWER Book Change": "*new book"
+    },
+    {
+      "Original Trader Name": "Eric Saibi",
+      "Netco POWER Book Name": "NETCO-ST-SE",
+      "POWER Book Change": "*new book"
+    },
+    {
+      "Original Trader Name": "Lloyd Will",
+      "Netco POWER Book Name": "NETCO-HRLY-MGMT",
+      "POWER Book Change": "*new book"
+    },
+    {
+      "Original Trader Name": "Eric Saibi",
+      "Netco POWER Book Name": "NETCO-OFF-ERCOT",
+      "POWER Book Change": "inactivate book"
+    },
+    {
+      "Original Trader Name": "John Forney",
+      "Netco POWER Book Name": "NETCO-HRLY-ERCOT",
+      "POWER Book Change": "inactivate book"
+    }
+  ],
+  "Netco GAS Book Name": [
+    {
+      "Original Trader Name": "Rob Benson",
+      "Netco GAS Book Name": "PWR-GAS-PJM",
+      "GAS Book Change": "*new book"
+    },
+    {
+      "Original Trader Name": "Paul Broderick",
+      "Netco GAS Book Name": "PWR-GAS-ST-NENG",
+      "GAS Book Change": "inactivate book"
+    },
+    {
+      "Original Trader Name": "Gautum Gupta",
+      "Netco GAS Book Name": "PWR-GAS-ST-PJM",
+      "GAS Book Change": "change trader name to Paul Thomas"
+    },
+    {
+      "Original Trader Name": "Narsimha Misra",
+      "Netco GAS Book Name": "PWR-GAS-ST-NY",
+      "GAS Book Change": "change trader name to Bryce Schneider"
+    },
+    {
+      "Original Trader Name": "Russell Ballato",
+      "Netco GAS Book Name": "PWR-GAS-ST-CIN",
+      "GAS Book Change": "change book name to PWR-GAS-ST-MW"
+    },
+    {
+      "Original Trader Name": "Rogers Herndon",
+      "Netco GAS Book Name": "PWR-GAS-SE",
+      "GAS Book Change": "inactivate book"
+    },
+    {
+      "Original Trader Name": "John Suarez",
+      "Netco GAS Book Name": "PWR-GAS-LT-SOCO",
+      "GAS Book Change": "inactivate book"
+    }
+  ]
+}

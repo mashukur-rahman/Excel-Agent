@@ -1,0 +1,191 @@
+{
+    "Target": [
+        {
+            "Serial": 1,
+            "Benchmark Bundled Rate": "MGS",
+            "Account number": 142722
+        },
+        {
+            "Serial": 2,
+            "Benchmark Bundled Rate": "LGS",
+            "Account number": 155232
+        },
+        {
+            "Serial": 3,
+            "Benchmark Bundled Rate": "MGS",
+            "Account number": 191935370042
+        },
+        {
+            "Serial": 4,
+            "Benchmark Bundled Rate": "MGS",
+            "Account number": 238023986901
+        },
+        {
+            "Serial": 5,
+            "Benchmark Bundled Rate": "MGS",
+            "Account number": 17892243668
+        },
+        {
+            "Serial": 6,
+            "Benchmark Bundled Rate": "MGS",
+            "Account number": 102515398058
+        },
+        {
+            "Serial": 7,
+            "Benchmark Bundled Rate": "MGS",
+            "Account number": 238022883201
+        },
+        {
+            "Serial": 8,
+            "Benchmark Bundled Rate": "MGS",
+            "Account number": 23802465501
+        },
+        {
+            "Serial": 9,
+            "Benchmark Bundled Rate": "LGS",
+            "Account number": 238039706801
+        },
+        {
+            "Serial": 10,
+            "Benchmark Bundled Rate": "MGS",
+            "Account number": 171902460241
+        },
+        {
+            "Serial": 11,
+            "Benchmark Bundled Rate": "MGS",
+            "Account number": 20782974521
+        },
+        {
+            "Serial": 12,
+            "Benchmark Bundled Rate": "LGS",
+            "Account number": 238034609802
+        },
+        {
+            "Serial": 13,
+            "Benchmark Bundled Rate": "MGS",
+            "Account number": 238039712901
+        },
+        {
+            "Serial": 14,
+            "Benchmark Bundled Rate": "MGS",
+            "Account number": 23803510861
+        },
+        {
+            "Serial": 15,
+            "Benchmark Bundled Rate": "MGS",
+            "Account number": 238037201601
+        },
+        {
+            "Serial": 16,
+            "Benchmark Bundled Rate": "LGS",
+            "Account number": 141651
+        },
+        {
+            "Serial": 17,
+            "Benchmark Bundled Rate": "LGS",
+            "Account number": 142121
+        },
+        {
+            "Serial": 18,
+            "Benchmark Bundled Rate": "MGS",
+            "Account number": 157821
+        },
+        {
+            "Serial": 19,
+            "Benchmark Bundled Rate": "LGS",
+            "Account number": 188581
+        },
+        {
+            "Serial": 20,
+            "Benchmark Bundled Rate": "LGS",
+            "Account number": 188481
+        },
+        {
+            "Serial": 21,
+            "Benchmark Bundled Rate": "LGS",
+            "Account number": 189401
+        },
+        {
+            "Serial": 22,
+            "Benchmark Bundled Rate": "LGS",
+            "Account number": 146891
+        },
+        {
+            "Serial": 23,
+            "Benchmark Bundled Rate": "LGS",
+            "Account number": 158071
+        },
+        {
+            "Serial": 24,
+            "Benchmark Bundled Rate": "LGS",
+            "Account number": 149381
+        },
+        {
+            "Serial": 25,
+            "Benchmark Bundled Rate": "LGS",
+            "Account number": 146931
+        },
+        {
+            "Serial": 26,
+            "Benchmark Bundled Rate": "MGS",
+            "Account number": 152891
+        },
+        {
+            "Serial": 27,
+            "Benchmark Bundled Rate": "LGS",
+            "Account number": 145491
+        },
+        {
+            "Serial": 28,
+            "Benchmark Bundled Rate": "LGS",
+            "Account number": 145461
+        },
+        {
+            "Serial": 29,
+            "Benchmark Bundled Rate": "LGS",
+            "Account number": 145471
+        },
+        {
+            "Serial": 30,
+            "Benchmark Bundled Rate": "LGS",
+            "Account number": 145511
+        },
+        {
+            "Serial": 31,
+            "Benchmark Bundled Rate": "LGS",
+            "Account number": 146931
+        },
+        {
+            "Serial": 32,
+            "Benchmark Bundled Rate": "MGS",
+            "Account number": 238034548902
+        }
+    ],
+    "Packaged Ice, Inc.": [
+        {
+            "Serial": 1,
+            "Benchmark Bundled Rate": "GS",
+            "Account number": 3001397987
+        },
+        {
+            "Serial": 2,
+            "Benchmark Bundled Rate": "GS TOU",
+            "Account number": 5335270996
+        },
+        {
+            "Serial": 3,
+            "Benchmark Bundled Rate": "GS",
+            "Account number": 5335301999
+        },
+        {
+            "Serial": 4,
+            "Benchmark Bundled Rate": "GS",
+            "Account number": 4233186966
+        },
+        {
+            "Serial": 5,
+            "Benchmark Bundled Rate": "GS",
+            "Account number": 4431331992
+        }
+    ]
+}

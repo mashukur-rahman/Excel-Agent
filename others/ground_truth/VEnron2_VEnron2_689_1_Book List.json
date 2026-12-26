@@ -1,0 +1,166 @@
+{
+  "Netco East Power Book Organization": [
+    {
+      "Trader Name": "Kevin Presto",
+      "Power Book Name": "NETCO-LT-MGMT",
+      "Region": "All",
+      "Gas Book Name": "PWR-GAS-MGMT"
+    },
+    {
+      "Trader Name": "Harry Arora",
+      "Power Book Name": "NETCO-LT-OPTION",
+      "Region": "Option",
+      "Gas Book Name": "PWR-GAS-OPTION"
+    },
+    {
+      "Trader Name": "Rob Stalford",
+      "Power Book Name": "NETCO-LT-OPTIONA",
+      "Region": "Option",
+      "Gas Book Name": null
+    },
+    {
+      "Trader Name": "Steve Wang",
+      "Power Book Name": "NETCO-LT-OPTIONB",
+      "Region": "Option",
+      "Gas Book Name": null
+    },
+    {
+      "Trader Name": "Jaime Gualy",
+      "Power Book Name": "NETCO-LT-OPTIONC",
+      "Region": "Option",
+      "Gas Book Name": null
+    },
+    {
+      "Trader Name": "Dana Davis",
+      "Power Book Name": "NETCO-LT-NEMGMT",
+      "Region": "Northeast",
+      "Gas Book Name": "PWR-GAS-NE"
+    },
+    {
+      "Trader Name": "Rob Benson",
+      "Power Book Name": "NETCO-LT-PJM",
+      "Region": "Northeast",
+      "Gas Book Name": null
+    },
+    {
+      "Trader Name": "Paul Broderick",
+      "Power Book Name": "NETCO-ST-NENG",
+      "Region": "Northeast",
+      "Gas Book Name": null
+    },
+    {
+      "Trader Name": "Gautum Gupta",
+      "Power Book Name": "NETCO-ST-PJM",
+      "Region": "Northeast",
+      "Gas Book Name": null
+    },
+    {
+      "Trader Name": "Ben Rogers",
+      "Power Book Name": "NETCO-ST-PJM",
+      "Region": "Northeast",
+      "Gas Book Name": null
+    },
+    {
+      "Trader Name": "Paul Thomas",
+      "Power Book Name": "NETCO-OFF-NE",
+      "Region": "Northeast",
+      "Gas Book Name": null
+    },
+    {
+      "Trader Name": "Narsimha Misra",
+      "Power Book Name": "NETCO-",
+      "Region": "Northeast",
+      "Gas Book Name": null
+    },
+    {
+      "Trader Name": "Peter Makkai",
+      "Power Book Name": "NETCO-HRLY-PJM",
+      "Region": "Northeast",
+      "Gas Book Name": null
+    },
+    {
+      "Trader Name": "Joe Steponovitch",
+      "Power Book Name": "NETCO-HRLY-NENG",
+      "Region": "Northeast",
+      "Gas Book Name": null
+    },
+    {
+      "Trader Name": "Bryce Schneider",
+      "Power Book Name": "NETCO-HRLY-NY",
+      "Region": "Northeast",
+      "Gas Book Name": null
+    },
+    {
+      "Trader Name": "Fletch Sturm",
+      "Power Book Name": "NETCO-MIDWEST",
+      "Region": "Midwest",
+      "Gas Book Name": "PWR-GAS-MW"
+    },
+    {
+      "Trader Name": "Russell Ballato",
+      "Power Book Name": "NETCO-ST-CIN",
+      "Region": "Midwest",
+      "Gas Book Name": null
+    },
+    {
+      "Trader Name": "Jason Choate",
+      "Power Book Name": "NETCO-ST-COMED",
+      "Region": "Midwest",
+      "Gas Book Name": null
+    },
+    {
+      "Trader Name": "Don Baughman",
+      "Power Book Name": "NETCO-HRLY-MW",
+      "Region": "Midwest",
+      "Gas Book Name": null
+    },
+    {
+      "Trader Name": "Rogers Herndon",
+      "Power Book Name": "NETCO-SOUTHEAST",
+      "Region": "Southeast",
+      "Gas Book Name": "PWR-GAS-SE"
+    },
+    {
+      "Trader Name": "John Suarez",
+      "Power Book Name": "NETCO-LT-SOCO",
+      "Region": "Southeast",
+      "Gas Book Name": null
+    },
+    {
+      "Trader Name": "Mike Carson",
+      "Power Book Name": "NETCO-LT-SPP",
+      "Region": "Southeast",
+      "Gas Book Name": null
+    },
+    {
+      "Trader Name": "Miguel Garcia",
+      "Power Book Name": "NETCO-HRLY-SE",
+      "Region": "Southeast",
+      "Gas Book Name": null
+    },
+    {
+      "Trader Name": "Doug Gilbert-Smith",
+      "Power Book Name": "NETCO-ERCMGMT",
+      "Region": "Ercot",
+      "Gas Book Name": "PWR-GAS-ERCOT"
+    },
+    {
+      "Trader Name": "Jeff King",
+      "Power Book Name": "NETCO-LT-ERCOT",
+      "Region": "Ercot",
+      "Gas Book Name": null
+    },
+    {
+      "Trader Name": "Paul Schiavone",
+      "Power Book Name": "NETCO-ST-ERCOT",
+      "Region": "Ercot",
+      "Gas Book Name": null
+    },
+    {
+      "Trader Name": "Eric Saibi",
+      "Power Book Name": "NETCO-OFF-ERCOT",
+      "Region": "Ercot",
+      "Gas Book Name": null
+    }
+  ]
+}

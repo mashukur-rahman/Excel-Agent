@@ -1,0 +1,100 @@
+{
+  "Enron Direct Deal Sheet": [
+    {
+      "Month": "January",
+      "Rate 11 Volume": 0,
+      "Rate 13 Volume": 1558,
+      "Combined Volume": 1558,
+      "Fuel": 24.32,
+      "Total": 1582
+    },
+    {
+      "Month": "February",
+      "Rate 11 Volume": 0,
+      "Rate 13 Volume": 1299,
+      "Combined Volume": 1299,
+      "Fuel": 20.28,
+      "Total": 1319
+    },
+    {
+      "Month": "March",
+      "Rate 11 Volume": 0,
+      "Rate 13 Volume": 1256,
+      "Combined Volume": 1256,
+      "Fuel": 19.61,
+      "Total": 1276
+    },
+    {
+      "Month": "April",
+      "Rate 11 Volume": 0,
+      "Rate 13 Volume": 1136,
+      "Combined Volume": 1136,
+      "Fuel": 17.73,
+      "Total": 1154
+    },
+    {
+      "Month": "May",
+      "Rate 11 Volume": 0,
+      "Rate 13 Volume": 864,
+      "Combined Volume": 864,
+      "Fuel": 13.49,
+      "Total": 877
+    },
+    {
+      "Month": "June",
+      "Rate 11 Volume": 0,
+      "Rate 13 Volume": 848,
+      "Combined Volume": 848,
+      "Fuel": 13.24,
+      "Total": 861
+    },
+    {
+      "Month": "July",
+      "Rate 11 Volume": 0,
+      "Rate 13 Volume": 487,
+      "Combined Volume": 487,
+      "Fuel": 7.6,
+      "Total": 495
+    },
+    {
+      "Month": "August",
+      "Rate 11 Volume": 0,
+      "Rate 13 Volume": 435,
+      "Combined Volume": 435,
+      "Fuel": 6.79,
+      "Total": 442
+    },
+    {
+      "Month": "September",
+      "Rate 11 Volume": 0,
+      "Rate 13 Volume": 922,
+      "Combined Volume": 922,
+      "Fuel": 14.39,
+      "Total": 936
+    },
+    {
+      "Month": "October",
+      "Rate 11 Volume": 0,
+      "Rate 13 Volume": 1236,
+      "Combined Volume": 1236,
+      "Fuel": 19.29,
+      "Total": 1255
+    },
+    {
+      "Month": "November",
+      "Rate 11 Volume": 0,
+      "Rate 13 Volume": 1361,
+      "Combined Volume": 1361,
+      "Fuel": 21.25,
+      "Total": 1382
+    },
+    {
+      "Month": "December",
+      "Rate 11 Volume": 0,
+      "Rate 13 Volume": 1541,
+      "Combined Volume": 1541,
+      "Fuel": 24.06,
+      "Total": 1565
+    }
+  ]
+}

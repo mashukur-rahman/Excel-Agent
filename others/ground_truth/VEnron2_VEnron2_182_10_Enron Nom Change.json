@@ -1,0 +1,14 @@
+{
+    "Sheet1": [
+        {
+            "Effective Date": "2000-06-27",
+            "CTP NAME": "Haynes 21",
+            "Gross Vol. (MMBtu/d)": 1,
+            "DBQ Available": 0,
+            "Excess Available": 1,
+            "First of the month original nomination": 1000,
+            "Change of Nom on June 15th.": 2500,
+            "Pipeline affected": "Tejas"
+        }
+    ]
+}

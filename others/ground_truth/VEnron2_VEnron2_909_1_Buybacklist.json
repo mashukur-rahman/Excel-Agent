@@ -1,0 +1,434 @@
+{
+    "BUYBACK/DEFICIENCY DEALS > Jan99": [
+        {
+            "Counterparty": "Air Products, Inc.",
+            "Base Deal": 120265,
+            "Swing Sale": 122216,
+            "Buyback": 132976,
+            "Term": "2000-09-30",
+            "Meter": 1418,
+            "Comments": null
+        },
+        {
+            "Counterparty": "Air Liquide America",
+            "Base Deal": 131603,
+            "Swing Sale": "Tiered",
+            "Buyback": 131605,
+            "Term": "2000-01-31",
+            "Meter": 8001,
+            "Comments": null
+        },
+        {
+            "Counterparty": "BASF Corp.",
+            "Base Deal": 120266,
+            "Swing Sale": 122310,
+            "Buyback": 133000,
+            "Term": "2001-10-31",
+            "Meter": 1437,
+            "Comments": null
+        },
+        {
+            "Counterparty": "Bayer Corp.",
+            "Base Deal": 143637,
+            "Swing Sale": "Tiered",
+            "Buyback": 144062,
+            "Term": "2000-01-31",
+            "Meter": "8056/1550",
+            "Comments": null
+        },
+        {
+            "Counterparty": "BMC Limited Ptr.",
+            "Base Deal": 93199,
+            "Swing Sale": null,
+            "Buyback": "??",
+            "Term": "2000-06-30",
+            "Meter": 1428,
+            "Comments": "Down until 1/11/00"
+        },
+        {
+            "Counterparty": "Brandywine",
+            "Base Deal": 123440,
+            "Swing Sale": null,
+            "Buyback": null,
+            "Term": "2000-03-31",
+            "Meter": 1505,
+            "Comments": null
+        },
+        {
+            "Counterparty": "Brandywine",
+            "Base Deal": null,
+            "Swing Sale": 140197,
+            "Buyback": 140200,
+            "Term": "2000-09-30",
+            "Meter": 1505,
+            "Comments": null
+        },
+        {
+            "Counterparty": "Chevron Chemical Co.",
+            "Base Deal": 116494,
+            "Swing Sale": 119166,
+            "Buyback": null,
+            "Term": "2000-03-31",
+            "Meter": 1024,
+            "Comments": null
+        },
+        {
+            "Counterparty": "Chevron Chemical Co.",
+            "Base Deal": null,
+            "Swing Sale": null,
+            "Buyback": 138614,
+            "Term": "2000-03-31",
+            "Meter": 1024,
+            "Comments": null
+        },
+        {
+            "Counterparty": "EGP Fuels",
+            "Base Deal": 139066,
+            "Swing Sale": 139068,
+            "Buyback": 139070,
+            "Term": "2000-12-31",
+            "Meter": 8216,
+            "Comments": "Nom is 1/1 -- 1/4 2000; 1/5 -- 1/8 5000; 1/9 -- 1/31 8500."
+        },
+        {
+            "Counterparty": "Enron Methanol",
+            "Base Deal": 92803,
+            "Swing Sale": 92800,
+            "Buyback": 139058,
+            "Term": "2000-12-31",
+            "Meter": 8291,
+            "Comments": null
+        },
+        {
+            "Counterparty": "Equistar",
+            "Base Deal": null,
+            "Swing Sale": null,
+            "Buyback": null,
+            "Term": null,
+            "Meter": null,
+            "Comments": null
+        },
+        {
+            "Counterparty": "Formosa Hydrocarbons",
+            "Base Deal": 92872,
+            "Swing Sale": null,
+            "Buyback": 92881,
+            "Term": "2000-07-31",
+            "Meter": 1000,
+            "Comments": null
+        },
+        {
+            "Counterparty": "Formosa Hydrocarbons",
+            "Base Deal": 92880,
+            "Swing Sale": 92876,
+            "Buyback": null,
+            "Term": "2000-04-30",
+            "Meter": 1000,
+            "Comments": null
+        },
+        {
+            "Counterparty": "Global Octanes",
+            "Base Deal": null,
+            "Swing Sale": null,
+            "Buyback": 137991,
+            "Term": "2000-08-31",
+            "Meter": 1528,
+            "Comments": null
+        },
+        {
+            "Counterparty": "Global Octanes",
+            "Base Deal": 92886,
+            "Swing Sale": 92887,
+            "Buyback": null,
+            "Term": "2000-08-31",
+            "Meter": 1528,
+            "Comments": null
+        },
+        {
+            "Counterparty": "Lyondell-Citgo",
+            "Base Deal": 140205,
+            "Swing Sale": "Tiered",
+            "Buyback": "??",
+            "Term": "2000-01-31",
+            "Meter": 1063,
+            "Comments": null
+        },
+        {
+            "Counterparty": "Marathon Ashland Petroleum",
+            "Base Deal": 119068,
+            "Swing Sale": "Tiered",
+            "Buyback": 93371,
+            "Term": "2000-09-30",
+            "Meter": 1431,
+            "Comments": null
+        },
+        {
+            "Counterparty": "Petrofina Gas Pipeline",
+            "Base Deal": 131348,
+            "Swing Sale": "Tiered",
+            "Buyback": 131356,
+            "Term": "2000-03-31",
+            "Meter": 1484,
+            "Comments": null
+        },
+        {
+            "Counterparty": "Rohm & Haas Texas, Inc.",
+            "Base Deal": 144244,
+            "Swing Sale": "Tiered",
+            "Buyback": 144247,
+            "Term": "2000-01-31",
+            "Meter": 1506,
+            "Comments": null
+        },
+        {
+            "Counterparty": "Shell Oil Co.",
+            "Base Deal": 130133,
+            "Swing Sale": null,
+            "Buyback": null,
+            "Term": "2000-06-30",
+            "Meter": "1060/1061/1095/1581",
+            "Comments": null
+        },
+        {
+            "Counterparty": "Shell Oil Co.",
+            "Base Deal": null,
+            "Swing Sale": 93180,
+            "Buyback": null,
+            "Term": "2000-07-31",
+            "Meter": "1060/1061/1095/1581",
+            "Comments": null
+        },
+        {
+            "Counterparty": "Shell Oil Co.",
+            "Base Deal": null,
+            "Swing Sale": null,
+            "Buyback": 138086,
+            "Term": "1999-12-31",
+            "Meter": "1060/1061/1095/1581",
+            "Comments": null
+        },
+        {
+            "Counterparty": "Union Carbide",
+            "Base Deal": null,
+            "Swing Sale": null,
+            "Buyback": null,
+            "Term": null,
+            "Meter": null,
+            "Comments": null
+        },
+        {
+            "Counterparty": "Valero",
+            "Base Deal": 119065,
+            "Swing Sale": "Tiered",
+            "Buyback": 127304,
+            "Term": "2000-09-30",
+            "Meter": "1233/1394/8018",
+            "Comments": null
+        }
+    ],
+    "BUYBACK/DEFICIENCY DEALS > Dec99": [
+        {
+            "Counterparty": "Air Products, Inc.",
+            "Base Deal": 120265,
+            "Swing Sale": 122216,
+            "Buyback": 132976,
+            "Term": "2000-09-30",
+            "Meter": 1418
+        },
+        {
+            "Counterparty": "Air Liquide America",
+            "Base Deal": 131603,
+            "Swing Sale": "Tiered",
+            "Buyback": 131605,
+            "Term": "2000-01-31",
+            "Meter": 8001
+        },
+        {
+            "Counterparty": "BASF Corp.",
+            "Base Deal": 120266,
+            "Swing Sale": 122310,
+            "Buyback": 133000,
+            "Term": "2001-10-31",
+            "Meter": 1437
+        },
+        {
+            "Counterparty": "Bayer Corp.",
+            "Base Deal": 131305,
+            "Swing Sale": "Tiered",
+            "Buyback": 131309,
+            "Term": "1999-12-31",
+            "Meter": "8056/1550"
+        },
+        {
+            "Counterparty": "BMC Limited Ptr.",
+            "Base Deal": 93199,
+            "Swing Sale": null,
+            "Buyback": null,
+            "Term": "2000-06-30",
+            "Meter": 1428
+        },
+        {
+            "Counterparty": "BMC Limited Ptr.",
+            "Base Deal": null,
+            "Swing Sale": 93208,
+            "Buyback": 93202,
+            "Term": "1999-12-31",
+            "Meter": 1428
+        },
+        {
+            "Counterparty": "Chevron Chemical Co.",
+            "Base Deal": 116494,
+            "Swing Sale": 119166,
+            "Buyback": null,
+            "Term": "2000-03-31",
+            "Meter": 1024
+        },
+        {
+            "Counterparty": "Chevron Chemical Co.",
+            "Base Deal": null,
+            "Swing Sale": null,
+            "Buyback": 119167,
+            "Term": "1999-12-31",
+            "Meter": 1024,
+            "Comments": "138614 for Jan Buyback"
+        },
+        {
+            "Counterparty": "EGP Fuels",
+            "Base Deal": 92787,
+            "Swing Sale": 92786,
+            "Buyback": 92790,
+            "Term": "1999-12-31",
+            "Meter": 8216
+        },
+        {
+            "Counterparty": "EGP Fuels",
+            "Base Deal": "-",
+            "Swing Sale": "-",
+            "Buyback": 139681,
+            "Term": "1999-12-31",
+            "Meter": 8216,
+            "Comments": "Spot Deal as of 12/17/99"
+        },
+        {
+            "Counterparty": "Enron Methanol",
+            "Base Deal": 92803,
+            "Swing Sale": 92800,
+            "Buyback": 92806,
+            "Term": "1999-12-31",
+            "Meter": 8291
+        },
+        {
+            "Counterparty": "Equistar",
+            "Base Deal": null,
+            "Swing Sale": null,
+            "Buyback": null,
+            "Term": null,
+            "Meter": null
+        },
+        {
+            "Counterparty": "Formosa Hydrocarbons",
+            "Base Deal": 92872,
+            "Swing Sale": null,
+            "Buyback": 92881,
+            "Term": "2000-07-31",
+            "Meter": 1000
+        },
+        {
+            "Counterparty": "Formosa Hydrocarbons",
+            "Base Deal": 92880,
+            "Swing Sale": 92876,
+            "Buyback": null,
+            "Term": "2000-04-30",
+            "Meter": 1000
+        },
+        {
+            "Counterparty": "Global Octanes",
+            "Base Deal": null,
+            "Swing Sale": null,
+            "Buyback": 92885,
+            "Term": "1999-12-31",
+            "Meter": 1528,
+            "Comments": "137991 for Jan Buyback"
+        },
+        {
+            "Counterparty": "Global Octanes",
+            "Base Deal": 92886,
+            "Swing Sale": 92887,
+            "Buyback": null,
+            "Term": "2000-08-31",
+            "Meter": 1528
+        },
+        {
+            "Counterparty": "Lyondell-Citgo",
+            "Base Deal": 92932,
+            "Swing Sale": 92905,
+            "Buyback": 92899,
+            "Term": "1999-12-31",
+            "Meter": 1063
+        },
+        {
+            "Counterparty": "Marathon Ashland Petroleum",
+            "Base Deal": 119068,
+            "Swing Sale": "Tiered",
+            "Buyback": 93371,
+            "Term": "2000-09-30",
+            "Meter": 1431
+        },
+        {
+            "Counterparty": "Petrofina Gas Pipeline",
+            "Base Deal": 131348,
+            "Swing Sale": "Tiered",
+            "Buyback": 131356,
+            "Term": "2000-03-31",
+            "Meter": 1484
+        },
+        {
+            "Counterparty": "Rohm & Haas Texas, Inc.",
+            "Base Deal": 132065,
+            "Swing Sale": "Tiered",
+            "Buyback": 132066,
+            "Term": "1999-12-31",
+            "Meter": 1506
+        },
+        {
+            "Counterparty": "Shell Oil Co.",
+            "Base Deal": 130133,
+            "Swing Sale": null,
+            "Buyback": null,
+            "Term": "2000-06-30",
+            "Meter": "1060/1061/1095/1581"
+        },
+        {
+            "Counterparty": "Shell Oil Co.",
+            "Base Deal": null,
+            "Swing Sale": 93180,
+            "Buyback": null,
+            "Term": "2000-07-31",
+            "Meter": "1060/1061/1095/1581"
+        },
+        {
+            "Counterparty": "Shell Oil Co.",
+            "Base Deal": null,
+            "Swing Sale": null,
+            "Buyback": 93190,
+            "Term": "1999-12-31",
+            "Meter": "1060/1061/1095/1581"
+        },
+        {
+            "Counterparty": "Union Carbide",
+            "Base Deal": null,
+            "Swing Sale": null,
+            "Buyback": null,
+            "Term": null,
+            "Meter": null
+        },
+        {
+            "Counterparty": "Valero",
+            "Base Deal": 119065,
+            "Swing Sale": "Tiered",
+            "Buyback": 127304,
+            "Term": "2000-09-30",
+            "Meter": "1233/1394/8018"
+        }
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "GreenPower - 10-2001": [
+      {
+        "rate_schedule_type": "O",
+        "credit_month": "2001-10-01",
+        "CUSTOMER_COUNT": 1959,
+        "USAGE": 28743457,
+        "CREDIT_AMOUNT": 287434.57
+      },
+      {
+        "rate_schedule_type": "R",
+        "credit_month": "2001-10-01",
+        "CUSTOMER_COUNT": 23,
+        "USAGE": 13109,
+        "CREDIT_AMOUNT": 131.09
+      },
+      {
+        "rate_schedule_type": "RC",
+        "credit_month": "2001-10-01",
+        "CUSTOMER_COUNT": 989,
+        "USAGE": 618636,
+        "CREDIT_AMOUNT": 6186.36
+      },
+      {
+        "rate_schedule_type": "S",
+        "credit_month": "2001-10-01",
+        "CUSTOMER_COUNT": 5225,
+        "USAGE": 7467267,
+        "CREDIT_AMOUNT": 74672.6700000003
+      }
+    ]
+  }

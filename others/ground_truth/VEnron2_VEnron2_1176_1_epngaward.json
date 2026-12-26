@@ -1,0 +1,49 @@
+{
+    "Summary of El Paso Capacity Award": [
+        {
+            "Offer No.": 18789,
+            "Mmbtu": 10795,
+            "Max Rate": 0.3593925049309664,
+            "DP": "DPG&ETOP",
+            "Recall": "no",
+            "Primary R P's.": "Anadarko/Permian",
+            "Block": "I"
+        },
+        {
+            "Offer No.": 18790,
+            "Mmbtu": 3975,
+            "Max Rate": 0.3593925049309664,
+            "DP": "DSCALTOP",
+            "Recall": "no",
+            "Primary R P's.": "Anadarko/Permian",
+            "Block": "I"
+        },
+        {
+            "Offer No.": 18791,
+            "Mmbtu": 22836,
+            "Max Rate": 0.3593925049309664,
+            "DP": "DSCALEHR",
+            "Recall": "no",
+            "Primary R P's.": "Anadarko/Permian",
+            "Block": "I"
+        },
+        {
+            "Offer No.": 18793,
+            "Mmbtu": 200000,
+            "Max Rate": 0.3593925049309664,
+            "DP": "DPG&ETOP",
+            "Recall": "yes",
+            "Primary R P's.": "SJ/Anadarko/Permian",
+            "Block": "II"
+        },
+        {
+            "Offer No.": 18794,
+            "Mmbtu": 16450,
+            "Max Rate": 0.3593925049309664,
+            "DP": "DPG&ETOP",
+            "Recall": "no",
+            "Primary R P's.": "SJ/Anadarko/Permian",
+            "Block": "III"
+        }
+    ]
+}

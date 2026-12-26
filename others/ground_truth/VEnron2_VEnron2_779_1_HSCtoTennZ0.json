@@ -1,0 +1,28 @@
+{
+    "Sheet1": [
+        {
+            "Date": "Jul 01-Oct 01",
+            "HSC": -0.015,
+            "Tenn Zone 0": 0.0025,
+            "Spread": -0.0175
+        },
+        {
+            "Date": "Jul 01-Mar 02",
+            "HSC": -0.0194,
+            "Tenn Zone 0": 0.0039,
+            "Spread": -0.0233
+        },
+        {
+            "Date": "Jul 01-Jun 02",
+            "HSC": -0.0183,
+            "Tenn Zone 0": 0.0042,
+            "Spread": -0.0225
+        },
+        {
+            "Date": "Jul 01-Oct 02",
+            "HSC": -0.0166,
+            "Tenn Zone 0": 0.0044,
+            "Spread": -0.021
+        }
+    ]
+}

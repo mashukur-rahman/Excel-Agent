@@ -1,0 +1,81 @@
+{
+  "products": [
+    {
+      "Pipeline": "Columbia Gas",
+      "Location": "IPP Pool",
+      "Product": "physical/financial",
+      "Term": "day, bal mo, prompt, apr-oct, nov-mar",
+      "Timeline": "day 1"
+    },
+    {
+      "Pipeline": "Columbia Gulf",
+      "Location": "Onshore Pool",
+      "Product": "\"",
+      "Term": "\"",
+      "Timeline": "\""
+    },
+    {
+      "Pipeline": "Dominion",
+      "Location": "South Point",
+      "Product": "\"",
+      "Term": "\"",
+      "Timeline": "\""
+    },
+    {
+      "Pipeline": "Florida Gas Transmission",
+      "Location": "Zone 2",
+      "Product": "\"",
+      "Term": "\"",
+      "Timeline": "\""
+    },
+    {
+      "Pipeline": "Sabine",
+      "Location": "Henry Hub",
+      "Product": "\"",
+      "Term": "\"",
+      "Timeline": "\""
+    },
+    {
+      "Pipeline": "SONAT",
+      "Location": "Tier 2",
+      "Product": "\"",
+      "Term": "\"",
+      "Timeline": "\""
+    },
+    {
+      "Pipeline": "TETCO",
+      "Location": "ELA, WLA, STX, M3",
+      "Product": "\"",
+      "Term": "\"",
+      "Timeline": "\""
+    },
+    {
+      "Pipeline": "Tennessee",
+      "Location": "LA (500,800), Zone 0",
+      "Product": "\"",
+      "Term": "\"",
+      "Timeline": "\""
+    },
+    {
+      "Pipeline": "Texas Gas",
+      "Location": "Zone SL",
+      "Product": "\"",
+      "Term": "\"",
+      "Timeline": "\""
+    },
+    {
+      "Pipeline": "Transco",
+      "Location": "Zone 3, Zone 6 New York",
+      "Product": "\"",
+      "Term": "\"",
+      "Timeline": "\""
+    },
+    {
+      "Pipeline": "Transco",
+      "Location": "Zone 6 Non New York",
+      "Product": "physical",
+      "Term": "day, bal mo, prompt",
+      "Timeline": "\""
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+    "Natural Gas Straddles": [
+        {
+            "Month": "F",
+            "Strke": 285,
+            "Bid": null,
+            "Offer": null,
+            "Volatility": null,
+            "Net Change": null
+        },
+        {
+            "Month": "G",
+            "Strke": 290,
+            "Bid": 63,
+            "Offer": 64,
+            "Volatility": 0.849600000000006,
+            "Net Change": 0.0149999999999983
+        },
+        {
+            "Month": "H",
+            "Strke": 290,
+            "Bid": 74,
+            "Offer": 76,
+            "Volatility": 0.760200000000006,
+            "Net Change": 0.0152999999999983
+        },
+        {
+            "Month": "J",
+            "Strke": 280,
+            "Bid": 71,
+            "Offer": 72,
+            "Volatility": 0.637749999999989,
+            "Net Change": 0.036599999999996
+        },
+        {
+            "Month": "K",
+            "Strke": 285,
+            "Bid": 73,
+            "Offer": 76,
+            "Volatility": 0.57149999999999,
+            "Net Change": 0.0215999999999976
+        },
+        {
+            "Month": "M",
+            "Strke": 290,
+            "Bid": 78,
+            "Offer": 81,
+            "Volatility": 0.537399999999992,
+            "Net Change": 0.0194999999999979
+        },
+        {
+            "Month": "N",
+            "Strke": 290,
+            "Bid": 84,
+            "Offer": 87,
+            "Volatility": 0.529499999999976,
+            "Net Change": 0.0044999999999995
+        },
+        {
+            "Month": "Q",
+            "Strke": 295,
+            "Bid": 91,
+            "Offer": 95,
+            "Volatility": 0.529099999999977,
+            "Net Change": -0.0044999999999995
+        },
+        {
+            "Month": "U",
+            "Strke": 295,
+            "Bid": 97,
+            "Offer": 101,
+            "Volatility": 0.532399999999977,
+            "Net Change": 0.0125999999999986
+        },
+        {
+            "Month": "V",
+            "Strke": 295,
+            "Bid": 103,
+            "Offer": 107,
+            "Volatility": 0.535699999999976,
+            "Net Change": 0.0119999999999987
+        },
+        {
+            "Month": "X",
+            "Strke": 315,
+            "Bid": 115,
+            "Offer": 120,
+            "Volatility": 0.536299999999976,
+            "Net Change": 0.00659999999999927
+        },
+        {
+            "Month": "Z",
+            "Strke": 335,
+            "Bid": 127,
+            "Offer": 132,
+            "Volatility": 0.534799999999976,
+            "Net Change": -0.00689999999999924
+        },
+        {
+            "Month": "H03",
+            "Strke": 325,
+            "Bid": null,
+            "Offer": null,
+            "Volatility": null,
+            "Net Change": 0
+        },
+        {
+            "Month": "M03",
+            "Strke": 315,
+            "Bid": null,
+            "Offer": null,
+            "Volatility": null,
+            "Net Change": null
+        }
+    ],
+    "Crude Oil Straddles": [
+        {
+            "Month": "F",
+            "Strke": null,
+            "Bid": null,
+            "Offer": null,
+            "Volatility": null,
+            "Net Change": null
+        },
+        {
+            "Month": "G",
+            "Strke": 1950,
+            "Bid": 215,
+            "Offer": 225,
+            "Volatility": 0.541449999999996,
+            "Net Change": -0.0230999999999975
+        },
+        {
+            "Month": "H",
+            "Strke": 1950,
+            "Bid": 345,
+            "Offer": 355,
+            "Volatility": 0.570999999999991,
+            "Net Change": -0.0356999999999961
+        },
+        {
+            "Month": "J",
+            "Strke": 2000,
+            "Bid": 415,
+            "Offer": 425,
+            "Volatility": 0.551699999999991,
+            "Net Change": -0.035999999999996
+        },
+        {
+            "Month": "K",
+            "Strke": 2000,
+            "Bid": 470,
+            "Offer": 490,
+            "Volatility": 0.53859999999999,
+            "Net Change": -0.017999999999998
+        },
+        {
+            "Month": "M",
+            "Strke": 2000,
+            "Bid": 500,
+            "Offer": 520,
+            "Volatility": 0.514049999999991,
+            "Net Change": -0.0164999999999982
+        },
+        {
+            "Month": "N",
+            "Strke": 2000,
+            "Bid": 525,
+            "Offer": 540,
+            "Volatility": 0.487899999999991,
+            "Net Change": -0.0223499999999975
+        },
+        {
+            "Month": "Q",
+            "Strke": 2050,
+            "Bid": 545,
+            "Offer": 565,
+            "Volatility": 0.465699999999992,
+            "Net Change": -0.0206999999999977
+        },
+        {
+            "Month": "U",
+            "Strke": 2050,
+            "Bid": 545,
+            "Offer": 565,
+            "Volatility": null,
+            "Net Change": null
+        },
+        {
+            "Month": "V",
+            "Strke": 2050,
+            "Bid": 550,
+            "Offer": 570,
+            "Volatility": 0.415449999999994,
+            "Net Change": -0.0121499999999987
+        },
+        {
+            "Month": "X",
+            "Strke": 2050,
+            "Bid": 550,
+            "Offer": 570,
+            "Volatility": 0.395999999999985,
+            "Net Change": -0.0107999999999988
+        },
+        {
+            "Month": "Z",
+            "Strke": 2100,
+            "Bid": 550,
+            "Offer": 570,
+            "Volatility": 0.314999999999994,
+            "Net Change": 0
+        },
+        {
+            "Month": "F03",
+            "Strke": null,
+            "Bid": null,
+            "Offer": null,
+            "Volatility": null,
+            "Net Change": null
+        }
+    ]
+}

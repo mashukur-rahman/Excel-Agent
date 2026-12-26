@@ -13,7 +13,7 @@ class Save2File():
     def __init__(self, root_dir=None):
        
         # current_file = Path(__file__).resolve()
-        self.root_dir = Path(root_dir) if root_dir is not None else (ROOT_DIR / 'runs')
+        self.root_dir = Path(root_dir) if root_dir is not None else (ROOT_DIR / 'results' / 'runs')
         self.root_dir.mkdir(parents= True, exist_ok= True)
         
         

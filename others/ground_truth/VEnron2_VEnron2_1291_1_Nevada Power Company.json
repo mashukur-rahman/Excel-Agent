@@ -1,0 +1,19 @@
+{
+  "tagg1": [
+    {
+      "Buyer": "NPC",
+      "Seller": "ENA",
+      "Deal No.": "V31150.1",
+      "Type": "Swap",
+      "Deal Date": "2001-04-11",
+      "Status": "Executed",
+      "Quantity": "10000 MMBtu/day",
+      "Comm": "NG",
+      "Delivery Ref": "NGI-SOCAL",
+      "Index": "NX3",
+      "Beg Date": "2001-11-01",
+      "End Date": "2002-10-31",
+      "Price": "US 5.30000"
+    }
+  ]
+}

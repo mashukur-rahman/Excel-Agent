@@ -1,0 +1,154 @@
+{
+  "Midwest Energy Hub L.L.C. > Business Items": [
+    {
+      "Lead": null,
+      "Project": "Hub Agency Agreement",
+      "Description": "MEH - PGL. MEH agent for existing PGL Hub. $50,000/month admin fee, 20% of profits. LLC termination at either Member's election after June 25 if no executed agreement. Needs to be submitted to ICC for approval.",
+      "Status": "Met 6/14. Made significant progress on legal and commercial issues. Enron counsel turning next draft on behalf of MEH week of 6/19."
+    },
+    {
+      "Lead": null,
+      "Project": "PERC Peaking Agency Agreement",
+      "Description": "MEH - PERC. MEH agent for PERC Peaking facility. Share profits equally (Enron/Peoples Energy) beyond transfer price.",
+      "Status": "No draft yet. Peoples will prepare first draft."
+    },
+    {
+      "Lead": null,
+      "Project": "Transfer Price Side Letter",
+      "Description": "MEH - PEC. Transfer price arrangement for Enhanced Hub Services.",
+      "Status": "Evaluating multiple alternatives for documenting transfer price."
+    },
+    {
+      "Lead": null,
+      "Project": "Third Party Master Purchase and Sale Agreement",
+      "Description": "MEH - Third Parties. Preferred agreement for physical transactions.",
+      "Status": "Peoples and Enron counsel working on form of agreement. Need MEH financial statements and parent guarantee information."
+    },
+    {
+      "Lead": null,
+      "Project": "GISB Agreement",
+      "Description": "MEH - Third Parties. Agreement for physical transactions with third parties that won't execute Master Purchase and Sale Agreement",
+      "Status": null
+    },
+    {
+      "Lead": null,
+      "Project": "ISDA Agreements",
+      "Description": "MEH - Third Parties. Agreement for financial transactions.",
+      "Status": "No draft yet. Peoples and Enron counsel will work on form of agreement."
+    },
+    {
+      "Lead": null,
+      "Project": "Affiliate Master Purchase and Sale Agreement",
+      "Description": "MEH - PGL. Blanket filing with ICC for physical transactions. Individual transactions will be attached as confirmations.",
+      "Status": "Draft agreement prepared by Peoples."
+    },
+    {
+      "Lead": null,
+      "Project": "Confidentiality Agreements",
+      "Description": "CA's for employees working in the LLC.",
+      "Status": "Enron counsel presented draft CA to Peoples."
+    },
+    {
+      "Lead": null,
+      "Project": "Risk Management Policy",
+      "Description": "Overriding risk policy establishing limits, notifications, approved traders, etc. LLC termination option at either Member's election until approved.",
+      "Status": "Turned draft to Peoples. Conference call with Peoples on Wednesday, 6/21. Peoples to turn redraft this week."
+    },
+    {
+      "Lead": null,
+      "Project": "Risk Procedures and Control Guidelines",
+      "Description": "Transaction process from deal inception to collection of receivable. LLC termination option at either Member's election until approved.",
+      "Status": "Preparing document for presentation to Peoples. Working with Peoples and Enron support teams to document process."
+    },
+    {
+      "Lead": null,
+      "Project": "Credit Policy",
+      "Description": "Approved counterparties, credit limits and ongoing credit process management. LLC termination option at either Member's election until approved.",
+      "Status": "Exchanged drafts with Peoples. Credit meeting set for 6/29 in Houston to discuss procedure and methodology."
+    },
+    {
+      "Lead": null,
+      "Project": "Setup and fund bank account",
+      "Description": "Establish LLC bank account and make initial funding of $100,000 each.",
+      "Status": "LLC account has been setup at Citibank. Expect funding to occur closer to operational date."
+    },
+    {
+      "Lead": null,
+      "Project": "Cash management",
+      "Description": "Establish cash management procedure for LLC. Enron to manage working capital needs under revolver arrangement.",
+      "Status": "Enron cash management proposal being finalized this week to present to Peoples."
+    },
+    {
+      "Lead": null,
+      "Project": "Accounting",
+      "Description": "Establish financial reporting, including variance explanation, process, resolve any MTM issues, document audit procedures, etc.",
+      "Status": "Several meetings have been held. Audit process needs clarification. Other items need confirmation."
+    },
+    {
+      "Lead": null,
+      "Project": "Tax",
+      "Description": "Confirm tax treatment of LLC given anticipated business processes.",
+      "Status": "Need final tax review once business processes have been established."
+    },
+    {
+      "Lead": null,
+      "Project": "Qualify MEH",
+      "Description": "Qualify MEH to conduct business in Midwest states.",
+      "Status": "Completed in Illinois. Need to verify status of Indiana and other any states."
+    },
+    {
+      "Lead": null,
+      "Project": "Marketing materials",
+      "Description": "Prepare LLC marketing materials describing business, products and potential contracts.",
+      "Status": "Obtained and reviewing competitor materials. Lynn Pikofsky to coordinate effort with MEH marketing representatives."
+    },
+    {
+      "Lead": null,
+      "Project": "Final name of LLC",
+      "Description": "Decide if LLC will retain MEH name or change before contracts, marketing materials, etc are prepared.",
+      "Status": "Evaluating potential options for marketing value and legal availability."
+    },
+    {
+      "Lead": null,
+      "Project": "Marketing representative handout",
+      "Description": "Section 6.7.2 (c) of MEH Operating Agreement. Restricted activities for marketing reps.",
+      "Status": "Need to prepare."
+    },
+    {
+      "Lead": "SR-CC",
+      "Project": "Prepare schedules A & B",
+      "Description": "Section 6.7.2 (d) of MEH Operating Agreement. Grandfathered transations.",
+      "Status": "Schedule B (Peoples) - accumulating and summarizing deals on PEC side for initial draft. Waiting for PGL response on certain transactions. Schedule A (Enron) - Need to prepare."
+    },
+    {
+      "Lead": null,
+      "Project": "Appoint officers, Commercial Development Manager, Business Development Manager, alternate Board Members.",
+      "Description": "Need to put names with titles in MEH Operating Agreement. Determine need for officers and appointment of alternate board members.",
+      "Status": "Need to complete."
+    },
+    {
+      "Lead": "RT-SR",
+      "Project": "Audit existing book of business",
+      "Description": "Enron review of PGL hub and PERC transactions outstanding to date. Peoples review of Enron MW transactions (NSS).",
+      "Status": "Summarizing details of existing PERC and Hub deals and proceeding with Enron personel via Houston to input into Enron risk management system."
+    },
+    {
+      "Lead": null,
+      "Project": "Assess value of underlying assets",
+      "Description": "Examine rights and associated value of underlying assets, MTM issues, limits, etc.",
+      "Status": null
+    },
+    {
+      "Lead": null,
+      "Project": "Initial Budget",
+      "Description": "Prepare operating budget and related marketing and operating plans by August 1st per MEH Operating Agreement. Determine cash flow requirements of LLC.",
+      "Status": null
+    },
+    {
+      "Lead": "KR-PB",
+      "Project": "Back Office/Booking",
+      "Description": "Confirm readiness of back office functions to support transaction processes.",
+      "Status": "Deals are in Enron systems for NSS, ITS and EMW hub activity. Ready to work with the accountants to recognize P&L from our books."
+    }
+  ]
+}
