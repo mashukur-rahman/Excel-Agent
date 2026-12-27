@@ -181,8 +181,10 @@ The printed extraction fields are:
 
 - `micro`: precision, recall, and F1 pooled over successfully matched tables
 - `macro`: unweighted mean of per-table precision, recall, and F1
-- `end_to_end_f1`: macro F1 over workbooks, with a failed workbook scored as 0
-- `total_token_efficiency`: micro F1 per 1,000 average tokens
+- `end_to_end_f1`: mean of per-workbook F1 over all workbooks, with a failed workbook scored as 0
+- `avg_tokens`: average input plus output tokens per workbook
+- `micro_token_efficiency`: micro F1 per 1,000 average tokens
+- `e2e_token_efficiency`: end-to-end F1 per 1,000 average tokens
 
 Evaluation method names:
 

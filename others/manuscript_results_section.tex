@@ -531,20 +531,22 @@ Gemini \texttt{XY\_MMCG} obtains a micro F1 of 0.8567, a macro F1 of 0.7879, and
 
 \subsubsection{Token Efficiency}
 \label{sec:results-comparison-cost}
-Table~\ref{tab:results-eff-compare} compares Gemini token efficiency for \texttt{XY\_MMCG}, \texttt{DET}, MD, and PYXL on all 200 workbooks. Average tokens cover the full pipeline, including table detection and content extraction. Efficiency is micro F1 divided by the average tokens per workbook, expressed per 1{,}000 tokens. Gemini \texttt{DET} uses 6{,}416 tokens and obtains a micro F1 of 0.8693, for an efficiency of 0.1355. Gemini \texttt{XY\_MMCG} uses 16{,}428 tokens and obtains a micro F1 of 0.8567, for an efficiency of 0.0522. PYXL uses 13{,}944 tokens with a micro F1 of 0.6513 and an efficiency of 0.0467. MD uses 15{,}915 tokens with a micro F1 of 0.3984 and an efficiency of 0.0250. Both agent configurations obtain more micro F1 per 1{,}000 tokens than the two baselines. Gemini \texttt{DET} is the most efficient of the four systems.
+Table~\ref{tab:results-eff-compare} compares Gemini token efficiency for \texttt{XY\_MMCG}, \texttt{DET}, MD, and PYXL on all 200 workbooks. Average tokens cover the full pipeline, including table detection and content extraction. Efficiency follows Equation~\eqref{eq:token-eff}. Gemini \texttt{DET} uses 6{,}416 tokens and obtains a micro F1 of 0.8693 and an end-to-end F1 of 0.7386, for efficiencies of 0.1355 and 0.1151. Gemini \texttt{XY\_MMCG} uses 16{,}428 tokens and obtains a micro F1 of 0.8567 and an end-to-end F1 of 0.7278, for efficiencies of 0.0522 and 0.0443. PYXL uses 13{,}944 tokens, with a micro F1 of 0.6513 and an end-to-end F1 of 0.5759, for efficiencies of 0.0467 and 0.0413. MD uses 15{,}915 tokens, with a micro F1 of 0.3984 and an end-to-end F1 of 0.3527, for efficiencies of 0.0250 and 0.0222. Both agent configurations obtain more micro and end-to-end F1 per 1{,}000 tokens than the two baselines. Gemini \texttt{DET} is the most efficient of the four systems under both measures.
 
 \begin{table}[t]
-  \caption{Gemini token efficiency for \texttt{XY\_MMCG}, \texttt{DET}, MD, and PYXL on the 200 ExtraBench workbooks. Average tokens cover the full pipeline. Micro efficiency is micro F1 per 1{,}000 average tokens. Bold marks the best value in each column.}
+  \caption{Gemini token efficiency for \texttt{XY\_MMCG}, \texttt{DET}, MD, and PYXL on the 200 ExtraBench workbooks. Average tokens cover the full pipeline. Efficiency $\eta$ is the corresponding F1 score per 1{,}000 average tokens. Bold marks the best value in each column.}
   \label{tab:results-eff-compare}
-  \begin{tabular}{lccc}
+  \small
+  \setlength{\tabcolsep}{3.5pt}
+  \begin{tabular}{lccccc}
     \toprule
-    System & Avg.\ tokens & Micro F1 & Micro efficiency \\
+    System & Avg.\ tokens & Micro F1 & Micro $\eta$ & E2E F1 & E2E $\eta$ \\
     \midrule
-    Gemini MD & 15{,}915 & 0.3984 & 0.0250 \\
-    Gemini PYXL & 13{,}944 & 0.6513 & 0.0467 \\
+    Gemini MD & 15{,}915 & 0.3984 & 0.0250 & 0.3527 & 0.0222 \\
+    Gemini PYXL & 13{,}944 & 0.6513 & 0.0467 & 0.5759 & 0.0413 \\
     \midrule
-    Gemini \texttt{XY\_MMCG} & 16{,}428 & 0.8567 & 0.0522 \\
-    Gemini \texttt{DET} & \textbf{6{,}416} & \textbf{0.8693} & \textbf{0.1355} \\
+    Gemini \texttt{XY\_MMCG} & 16{,}428 & 0.8567 & 0.0522 & 0.7278 & 0.0443 \\
+    Gemini \texttt{DET} & \textbf{6{,}416} & \textbf{0.8693} & \textbf{0.1355} & \textbf{0.7386} & \textbf{0.1151} \\
     \bottomrule
   \end{tabular}
 \end{table}

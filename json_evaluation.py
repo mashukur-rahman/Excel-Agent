@@ -159,10 +159,13 @@ def reported_metrics(responses: list) -> dict[str, Any]:
     n = scores.pop("n_responses")
     total_tokens = sum(_workbook_tokens(resp) for resp in responses)
     avg_tokens = (total_tokens / n) if n else 0.0
-    micro_f1 = scores["micro"]["f1"]
-    # eta = micro F1 per 1,000 average tokens.
-    efficiency = (micro_f1 / (avg_tokens / 1000.0)) if avg_tokens else 0.0
-    scores["total_token_efficiency"] = round(efficiency, 4)
+    # eta = F1 per 1,000 average tokens.
+    def token_efficiency(f1):
+        return round(f1 / (avg_tokens / 1000.0), 4) if avg_tokens else 0.0
+
+    scores["avg_tokens"] = round(avg_tokens, 1)
+    scores["micro_token_efficiency"] = token_efficiency(scores["micro"]["f1"])
+    scores["e2e_token_efficiency"] = token_efficiency(scores["end_to_end_f1"])
     return scores
 
 def total_performance_metric(method):
