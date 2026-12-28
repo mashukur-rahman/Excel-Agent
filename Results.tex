@@ -1,0 +1,444 @@
+\section{Results}
+\label{sec:results}
+
+
+
+\subsection{Table Detection}
+\label{sec:results-detection}
+% Table~\ref{tab:results-det-xymmcg} presents the table-region detection performance of the full \texttt{XY\_MMCG} configuration across the three backbone models. The configuration achieves its best results with a precision of 0.7224, recall of 0.8852, and F1-score of 0.7956. These results indicate that the agent identifies approximately 89\% of the annotated table regions, demonstrating a strong ability to locate existing tables. However, its precision of 0.7224 indicates that approximately 28\% of its predicted regions do not correspond to annotated tables. This suggests that although the full pipeline captures most actual table regions, it also produces a noticeable number of false-positive detections.
+
+% To investigate how individual components influence the agent's detection behavior, we evaluated the pipeline using the remaining seven ablation configurations. Among all eight configurations, \texttt{MMCG} with Qwen achieves the best detection performance, with a precision of 0.8471, recall of 0.8852, and F1-score of 0.8657, as reported in Table~\ref{tab:results-det-best}. These results indicate that the agent correctly identifies approximately 85\% of its predicted table regions while successfully detecting nearly 89\% of the annotated regions. The high recall suggests that the agent misses relatively few actual tables, while the high precision indicates that it produces comparatively few false-positive detections. The F1-score of 0.8657 reflects the strong balance between these two aspects. Examining the results across the ablation configurations further shows that vision and code generation contribute positively to table-region identification. Enabling XY-cut reduces precision from 0.8471 to 0.7224 without changing recall (0.8852), suggesting that spatial partitioning introduces additional false-positive regions without helping the agent identify more actual tables. Figure~\ref{fig:det-ablation-corr} shows the Pearson correlation between the three ablation components and the detection scores over all 24 backbone-configuration runs. XY-cut is negatively correlated with precision ($-0.65$) and F1 ($-0.49$), while vision and code generation have correlations near zero. Enabling XY-cut is therefore associated with lower detection precision and F1, whereas vision and code generation have little linear association with detection performance when all backbones are pooled. The complete table detection results for all eight configurations across the three backbones are provided in Appendix~\ref{app:ablation}.
+
+Table~\ref{tab:results-det-xymmcg} shows that the full \texttt{XY\_MMCG} configuration achieves its best detection performance with Qwen (P: 0.7224, R: 0.8852, F1: 0.7956). However, the best overall result is achieved by \texttt{MMCG} with Qwen, reaching 0.8471 precision, 0.8852 recall, and 0.8657 F1 (Table~\ref{tab:results-det-best}). This indicates that removing XY-cut improves precision without affecting recall, reducing false-positive detections while retaining the same coverage of actual tables. The Pearson correlation analysis across all 24 backbone-configuration runs (Figure~\ref{fig:det-ablation-corr}) supports this observation, showing negative correlations between XY-cut and precision ($r=-0.65$) and F1 ($r=-0.49$). In contrast, vision and code generation exhibit negligible correlations with detection scores. Complete results across all configurations and backbones are provided in Appendix~\ref{app:ablation}.
+
+
+\begin{table}[t]
+  \caption{Table detection precision, recall, and F1 for the \texttt{XY\_MMCG} configuration with $EoB\leq 2$}
+  \label{tab:results-det-xymmcg}
+  \begin{tabular}{lccc}
+    \toprule
+    Backbone & Precision & Recall & F1 \\
+    \midrule
+    Qwen & \textbf{0.7224} & \textbf{0.8852} & \textbf{0.7956} \\
+    Gemini & 0.6101 & 0.8402 & 0.7069 \\
+    OpenAI & 0.3051 & 0.6926 & 0.4236 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{table}[t]
+  \caption{Table detection precision, recall, and F1 for the best ablation configuration, Qwen \texttt{MMCG}}
+  \label{tab:results-det-best}
+  \begin{tabular}{lccc}
+    \toprule
+    Configuration & Precision & Recall & F1 \\
+    \midrule
+    Qwen \texttt{MMCG} & \textbf{0.8471} & \textbf{0.8852} & \textbf{0.8657} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+% \begin{figure}
+%     \centering
+%     \includegraphics[width=1.0\linewidth]{section/images/table-det.png}
+%     \caption{Caption}
+%     \label{fig:table-det}
+% \end{figure}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1.0\linewidth]{section/images/fig_detection_ablation_corr.png}
+    \caption{Pearson correlation between ablation components and table-detection scores over all 24 LLM-configuration runs.}
+    \label{fig:det-ablation-corr}
+\end{figure}
+
+\subsection{Data Extraction}
+\label{sec:results-extraction}
+For the full \texttt{XY\_MMCG} configuration, Gemini achieves the highest micro F1 (0.8567), while Qwen achieves the highest macro F1 (0.7911), as shown in Table~\ref{tab:results-ext-xymmcg}. Across all ablations, Gemini \texttt{XY\_DET} achieves the best micro F1 of 0.8768, whereas Qwen \texttt{XY\_MM} achieves the best macro F1 of 0.8179 (Table~\ref{tab:results-ext-best}). The Pearson correlations across the 24 backbone-configuration runs (Figures~\ref{fig:data-ext} and~\ref{fig:data-ext-macro}) show that code generation has the strongest negative association with extraction F1 in both micro ($-0.20$) and macro ($-0.32$) evaluations. XY-cut and vision exhibit negligible correlations with F1 in both evaluations. Complete extraction results are provided in Appendix~\ref{app:ablation}.
+
+\begin{table}[t]
+  \caption{Content extraction precision, recall, and F1 for the \texttt{XY\_MMCG} configuration.}
+  \label{tab:results-ext-xymmcg}
+  \small
+  \setlength{\tabcolsep}{3.5pt}
+  \begin{tabular}{lcccccc}
+    \toprule
+    & \multicolumn{3}{c}{Micro} & \multicolumn{3}{c}{Macro} \\
+    \cmidrule(lr){2-4}\cmidrule(lr){5-7}
+    Backbone & Precision & Recall & F1 & Precision & Recall & F1 \\
+    \midrule
+    Qwen & 0.8253 & \textbf{0.8479} & 0.8365 & 0.8036 & \textbf{0.7957} & \textbf{0.7911} \\
+    Gemini & \textbf{0.8933} & 0.8229 & \textbf{0.8567} & \textbf{0.8222} & 0.7798 & 0.7879 \\
+    OpenAI & 0.7582 & 0.4654 & 0.5768 & 0.8075 & 0.7183 & 0.7390 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{table}[t]
+  \caption{Content extraction precision, recall, and F1 for the best ablation configurations.}
+  \label{tab:results-ext-best}
+  \small
+  \setlength{\tabcolsep}{3.5pt}
+  \begin{tabular}{lcccccc}
+    \toprule
+    & \multicolumn{3}{c}{Micro} & \multicolumn{3}{c}{Macro} \\
+    \cmidrule(lr){2-4}\cmidrule(lr){5-7}
+    Configuration & Precision & Recall & F1 & Precision & Recall & F1 \\
+    \midrule
+    Gemini \texttt{XY\_DET} & \textbf{0.9004} & 0.8545 & \textbf{0.8768} & \textbf{0.8355} & 0.7953 & 0.8054 \\
+    Qwen \texttt{XY\_MM} & 0.8675 & \textbf{0.8651} & 0.8663 & 0.8325 & \textbf{0.8166} & \textbf{0.8179} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{table}[t]
+  \caption{End-to-end F1 and match rate for the \texttt{XY\_MMCG} configuration.}
+  \label{tab:results-e2e-xymmcg}
+  \begin{tabular}{lcc}
+    \toprule
+    Backbone & End-to-end F1 & Match rate \\
+    \midrule
+    Qwen & 0.6487 & 0.8350 \\
+    Gemini & \textbf{0.7278} & \textbf{0.9350} \\
+    OpenAI & 0.4342 & 0.6200 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{table}[t]
+  \caption{End-to-end F1 and match rate for the best ablation configurations.}
+  \label{tab:results-e2e-best}
+  \begin{tabular}{lcc}
+    \toprule
+    Configuration & End-to-end F1 & Match rate \\
+    \midrule
+    Qwen \texttt{XY\_MM} & \textbf{0.7585} & 0.9400 \\
+    Qwen \texttt{MM} & 0.7413 & \textbf{0.9450} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=1.0\linewidth]{section/images/fig_extraction_micro_ablation_corr.png}
+    \caption{Pearson correlation between ablation components and micro extraction scores over all 24 LLM-configuration runs.}
+    \label{fig:data-ext}
+\end{figure}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1.0\linewidth]{section/images/fig_extraction_macro_ablation_corr.png}
+    \caption{Pearson correlation between ablation components and macro extraction scores over all 24 LLM-configuration runs.}
+    \label{fig:data-ext-macro}
+\end{figure}
+
+% \begin{figure}[h]
+%     \centering
+%     \begin{minipage}{0.49\linewidth}
+%         \centering
+%         \includegraphics[width=\linewidth]{section/images/fig_extraction_micro_ablation_corr.png}
+%         \caption{Micro}
+%         \label{fig:data-ext}
+%     \end{minipage}
+%     \hfill
+%     \begin{minipage}{0.49\linewidth}
+%         \centering
+%         \includegraphics[width=\linewidth]{section/images/fig_extraction_macro_ablation_corr.png}
+%         \caption{Macro}
+%         \label{fig:data-ext-macro}
+%     \end{minipage}
+% \end{figure}
+
+% \subsection{Token Cost and Efficiency}
+% \label{sec:results-cost}
+% Token usage is recorded for the complete pipeline. Each workbook total includes the LLM calls used for table detection and for content extraction. Table~\ref{tab:results-cost-xymmcg} reports the token cost of the full \texttt{XY\_MMCG} configuration. Gemini \texttt{XY\_MMCG} uses 15{,}414 input tokens and 1{,}014 output tokens per workbook. Qwen \texttt{XY\_MMCG} uses 16{,}320 input tokens and 18{,}443 output tokens. OpenAI \texttt{XY\_MMCG} uses 192{,}265 input tokens and 4{,}099 output tokens. Among the three full configurations, Gemini has the lowest input cost, the lowest output cost, and the highest efficiency: 0.0430 detection F1, 0.0522 micro F1, and 0.0480 macro F1 per 1{,}000 average tokens.
+
+% We also compare token cost with detection F1, micro F1, and macro F1 for all eight ablation configurations. The ratio is the corresponding F1 score divided by the average tokens per workbook, expressed per 1{,}000 tokens. Among all 24 runs, Gemini \texttt{DET} achieves the best ratio on all three scores, as reported in Table~\ref{tab:results-cost-best}. It uses an average of 6{,}416 tokens per workbook and obtains 0.1290 detection F1, 0.1355 micro F1, and 0.1255 macro F1 per 1{,}000 tokens. The complete token-cost results for all eight configurations across the three backbones are provided in Appendix~\ref{app:ablation}.
+
+% \begin{table}[t]
+%   \caption{Token cost and efficiency for the \texttt{XY\_MMCG} configuration. Averages are tokens per workbook. Efficiency $\eta$ is the corresponding F1 score per 1{,}000 average tokens. Bold marks the best value in each column.}
+%   \label{tab:results-cost-xymmcg}
+%   \small
+%   \setlength{\tabcolsep}{3.5pt}
+%   \begin{tabular}{lrrrrr}
+%     \toprule
+%     Backbone & Avg.\ in & Avg.\ out & Det.\ $\eta$ & Micro $\eta$ & Macro $\eta$ \\
+%     \midrule
+%     Qwen & 16{,}320 & 18{,}443 & 0.0229 & 0.0241 & 0.0228 \\
+%     Gemini & \textbf{15{,}414} & \textbf{1{,}014} &  \textbf{0.0430} & \textbf{0.0522} & \textbf{0.0480} \\
+%     OpenAI & 192{,}265 & 4{,}099 & 0.0022 & 0.0029 & 0.0038 \\
+%     \bottomrule
+%   \end{tabular}
+% \end{table}
+
+% \begin{table}[t]
+%   \caption{Best token-to-score ratios among all ablation configurations. Efficiency is the corresponding F1 score per 1{,}000 average tokens. Gemini \texttt{DET} has the highest ratio for detection F1, micro F1, and macro F1.}
+%   \label{tab:results-cost-best}
+%   \begin{tabular}{lcccc}
+%     \toprule
+%     Configuration & Avg.\ total & Det.\ $\eta$ & Micro $\eta$ & Macro $\eta$ \\
+%     \midrule
+%     Gemini \texttt{DET} & \textbf{6{,}416} & \textbf{0.1290} & \textbf{0.1355} & \textbf{0.1255} \\
+%     \bottomrule
+%   \end{tabular}
+% \end{table}
+
+% \subsection{Token Cost and Efficiency}
+% \label{sec:results-cost}
+% Token usage is recorded for the complete pipeline. Each workbook total includes the LLM calls used for table detection and for content extraction. Token efficiency follows Equation~\eqref{eq:token-eff}. Table~\ref{tab:results-cost-xymmcg} reports the token cost of the full \texttt{XY\_MMCG} configuration. Gemini \texttt{XY\_MMCG} uses 15{,}414 input tokens and 1{,}014 output tokens per workbook, for a total of 16{,}428. Qwen \texttt{XY\_MMCG} uses 16{,}320 input tokens and 18{,}443 output tokens, for a total of 34{,}762. OpenAI \texttt{XY\_MMCG} uses 192{,}265 input tokens and 4{,}099 output tokens, for a total of 196{,}363. Among the three full configurations, Gemini has the lowest input, output, and total cost, and the highest efficiency: 0.0522 micro F1 and 0.0443 end-to-end F1 per 1{,}000 average tokens.
+
+% We also compare token efficiency for all eight ablation configurations. Among all 24 runs, Gemini \texttt{DET} achieves the best micro and end-to-end token efficiency, as reported in Table~\ref{tab:results-cost-best}. It uses an average of 6{,}416 tokens per workbook and obtains 0.1355 micro F1 and 0.1151 end-to-end F1 per 1{,}000 average tokens. The complete token-cost results for all eight configurations across the three backbones, including total corpus usage, are provided in Appendix~\ref{app:ablation}.
+
+% \begin{table}[H]
+%   \caption{Token cost and efficiency for the \texttt{XY\_MMCG} configuration. }
+%   \label{tab:results-cost-xymmcg}
+%   \small
+%   \setlength{\tabcolsep}{3.5pt}
+%   \begin{tabular}{lrrrrr}
+%     \toprule
+%     Backbone & Avg.\ in & Avg.\ out & Avg.\ total & Micro $\eta$ & E2E $\eta$ \\
+%     \midrule
+%     Qwen & 16{,}320 & 18{,}443 & 34{,}762 & 0.0241 & 0.0187 \\
+%     Gemini & \textbf{15{,}414} & \textbf{1{,}014} & \textbf{16{,}428} & \textbf{0.0522} & \textbf{0.0443} \\
+%     OpenAI & 192{,}265 & 4{,}099 & 196{,}363 & 0.0029 & 0.0022 \\
+%     \bottomrule
+%   \end{tabular}
+% \end{table}
+
+% \begin{table}[H]
+%   \caption{Best token efficiency among all ablation configurations.}
+%   \label{tab:results-cost-best}
+%   \small
+%   \setlength{\tabcolsep}{3.5pt}
+%   \begin{tabular}{lrrrrr}
+%     \toprule
+%     Configuration & Avg.\ in & Avg.\ out & Avg.\ total & Micro $\eta$ & E2E $\eta$ \\
+%     \midrule
+%     Gemini \texttt{DET} & 6{,}223 & 192 & 6{,}416 & 0.1355 & 0.1151 \\
+%     \bottomrule
+%   \end{tabular}
+% \end{table}
+
+\subsection{Token Cost and Efficiency}
+\label{sec:results-cost}
+% Token usage is recorded for the complete pipeline. Each workbook total includes the LLM calls used for table detection and for content extraction. Token efficiency follows Equation~\eqref{eq:token-eff}. Table~\ref{tab:results-cost-xymmcg} reports the token cost of the full \texttt{XY\_MMCG} configuration. Gemini \texttt{XY\_MMCG} uses 15{,}414 input tokens and 1{,}014 output tokens per workbook, for a total of 16{,}428. Qwen \texttt{XY\_MMCG} uses 16{,}320 input tokens and 18{,}443 output tokens, for a total of 34{,}762. OpenAI \texttt{XY\_MMCG} uses 192{,}265 input tokens and 4{,}099 output tokens, for a total of 196{,}363. Among the three full configurations, Gemini has the lowest input, output, and total cost, and the highest efficiency: 0.0522 micro F1 and 0.0443 end-to-end F1 per 1{,}000 average tokens.
+
+% We also compare token efficiency for all eight ablation configurations. Among all 24 runs, Gemini \texttt{DET} achieves the best micro and end-to-end token efficiency, as reported in Table~\ref{tab:results-cost-best}. It uses an average of 6{,}416 tokens per workbook and obtains 0.1355 micro F1 and 0.1151 end-to-end F1 per 1{,}000 average tokens. The complete token-cost results for all eight configurations across the three backbones, including total corpus usage, are provided in Appendix~\ref{app:ablation}.
+
+Token usage is measured across the complete pipeline, including LLM calls for table detection and content extraction. Token efficiency is calculated using Equation~\eqref{eq:token-eff}. Table~\ref{tab:results-cost-xymmcg} reports the cost of the full \texttt{XY\_MMCG} configuration. Gemini achieves the lowest average cost (16,428 tokens per workbook), compared with Qwen (34,762) and OpenAI (196,363), while also achieving the highest token efficiency (0.0522 micro F1 and 0.0443 end-to-end F1 per 1,000 tokens).
+
+Across all 24 backbone-configuration combinations, Gemini \texttt{DET} achieves the highest token efficiency for both metrics (Table~\ref{tab:results-cost-best}), requiring only 6,416 tokens per workbook and yielding 0.1355 micro F1 and 0.1151 end-to-end F1 per 1,000 tokens. Complete token-cost results, including total corpus usage for all configurations and backbones, are provided in Appendix~\ref{app:ablation}.
+
+\begin{table}[t]
+  \caption{Token cost and efficiency for the \texttt{XY\_MMCG} configuration.}
+  \label{tab:results-cost-xymmcg}
+  \small
+  \setlength{\tabcolsep}{3.5pt}
+  \begin{tabular}{lrrrrr}
+    \toprule
+    Backbone & Avg.\ in & Avg.\ out & Avg.\ total & Micro $\eta$ & E2E $\eta$ \\
+    \midrule
+    Qwen & 16{,}320 & 18{,}443 & 34{,}762 & 0.0241 & 0.0187 \\
+    Gemini & \textbf{15{,}414} & \textbf{1{,}014} & \textbf{16{,}428} & \textbf{0.0522} & \textbf{0.0443} \\
+    OpenAI & 192{,}265 & 4{,}099 & 196{,}363 & 0.0029 & 0.0022 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{table}[t]
+  \caption{Best token efficiency among all ablation configurations.}
+  \label{tab:results-cost-best}
+  \small
+  \setlength{\tabcolsep}{3.5pt}
+  \begin{tabular}{lrrrrr}
+    \toprule
+    Configuration & Avg.\ in & Avg.\ out & Avg.\ total & Micro $\eta$ & E2E $\eta$ \\
+    \midrule
+    Gemini \texttt{DET} & 6{,}223 & 192 & 6{,}416 & 0.1355 & 0.1151 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+
+\subsection{Comparison with Baselines and Prior Works}
+\label{sec:results-comparison}
+
+\subsubsection{Table Detection}
+\label{sec:results-comparison-detection}
+
+Figure~\ref{fig:det-compare} compares our table detection results with TableSense, VLM, SheetEncoder, and our single-shot baselines, MD and PYXL. All methods are evaluated using exact-boundary matching (EoB$=0$) to ensure comparability with published results. 
+% For our architecture, we report the full \texttt{XY\_MMCG} configuration and the best-performing ablation. The main results use EoB$\le 2$, under which Qwen \texttt{MMCG} achieves the highest F1; under EoB$=0$, Qwen \texttt{MM} performs best.
+
+As shown in Table~\ref{tab:results-det-compare}, Qwen \texttt{MM} achieves an F1 of 0.7644, outperforming both single-shot baselines, MD (0.6692) and PYXL (0.6925), and approaching SheetEncoder (0.7890) and TableSense (0.7943). However, these two strongest prior methods rely on task-specific model training or LLM fine-tuning, whereas our agent requires neither. Without Model fine-tuning, sheetEncoder achieves an F1 score of only 0.410 with in context learning (ICL).
+% In contrast, the full \texttt{XY\_MMCG} configuration scores 0.6556, indicating that XY-cut can negatively affect exact-boundary detection. This is consistent with our ablation results, where XY-cut reduces detection F1 across all twelve one-flag configuration pairs.
+
+For a fair baseline comparison, we report Gemini's MD and PYXL results because Gemini is the only backbone to complete all 200 workbooks for both methods. Qwen produced no output for 16 workbooks in the MD run and 31 in the PYXL run, and OpenAI produced no output for 41 workbooks in the MD run and 44 in the PYXL run which lowers their scores. 
+% Finally, Qwen \texttt{MM} represents the best exact-boundary result among our 24 agent configurations.
+
+% \begin{table}[t]
+%   \caption{Table detection F1 comparison at EoB$=0$. TableSense and VLM F1 scores are converted from percentages. Bold marks the highest F1.}
+%   \label{tab:results-det-compare}
+%   \begin{tabular}{llc}
+%     \toprule
+%     Group & System & F1 \\
+%     \midrule
+%     Prior works & SheetEncoder & 0.7890 \\
+%     & VLM & 0.2584 \\
+%     & TableSense & \textbf{0.7943} \\
+%     \midrule
+%     Our baselines & MD & 0.6692 \\
+%     & PYXL & 0.6925 \\
+%     \midrule
+%     Our Agent & Qwen \texttt{XY\_MMCG} & 0.6556 \\
+%     & Qwen \texttt{MM} & 0.7644 \\
+%     \bottomrule
+%   \end{tabular}
+% \end{table}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=1.0\linewidth]{section/images/fig_detection_compare.png}
+    \caption{Table detection F1 comparison at EoB$=0$. TableSense and VLM F1 scores are converted from percentages.}
+    \label{fig:det-compare}
+\end{figure}
+
+\subsubsection{Content Extraction}
+\label{sec:results-comparison-extraction}
+% Figure~\ref{fig:ext-compare} compares content extraction with the two single-shot baselines, MD and PYXL. The scores are micro F1 on matched tables, per-table macro F1, and end-to-end F1. MD and PYXL are the completed Gemini baseline runs on all 200 workbooks. For our agent, the figure reports Gemini \texttt{XY\_MMCG}, the full configuration with the highest micro F1, together with Gemini \texttt{XY\_DET} and Qwen \texttt{XY\_MM}. Gemini \texttt{XY\_DET} has the highest micro F1. Qwen \texttt{XY\_MM} has the highest macro F1 and the highest end-to-end F1.
+
+% Gemini \texttt{XY\_MMCG} obtains a micro F1 of 0.8567, a macro F1 of 0.7879, and an end-to-end F1 of 0.7278. Gemini \texttt{XY\_DET} obtains a micro F1 of 0.8768. Qwen \texttt{XY\_MM} obtains a macro F1 of 0.8179 and an end-to-end F1 of 0.7585. PYXL is the stronger single-shot baseline, with a micro F1 of 0.6513, a macro F1 of 0.6372, and an end-to-end F1 of 0.5759. MD obtains 0.3984, 0.4126, and 0.3527 on the same three scores. All three agent rows stay above both baselines on micro F1, macro F1, and end-to-end F1.
+
+Figure~\ref{fig:ext-compare} compares content extraction using micro F1, per-table macro F1, and end-to-end F1. We compare the Gemini MD and PYXL baselines with three representative agent configurations: Gemini \texttt{XY\_MMCG} (full architecture), Gemini \texttt{XY\_DET}, and Qwen \texttt{XY\_MM}.
+
+All three agent configurations outperform both baselines across all metrics. Gemini \texttt{XY\_DET} achieves the highest micro F1 (0.8768), while Qwen \texttt{XY\_MM} achieves the highest macro F1 (0.8179) and end-to-end F1 (0.7585). The full \texttt{XY\_MMCG} configuration achieves 0.8567 micro F1, 0.7879 macro F1, and 0.7278 end-to-end F1. 
+
+% \begin{table}[t]
+%   \caption{Content extraction F1 comparison with MD and PYXL. Micro F1 pools rows across matched tables. Macro F1 averages each matched table with equal weight. End-to-end F1 assigns zero to a workbook with no matched table. Bold marks the highest value in each column.}
+%   \label{tab:results-ext-compare}
+%   \small
+%   \setlength{\tabcolsep}{3.5pt}
+%   \begin{tabular}{llccc}
+%     \toprule
+%     Group & System & Micro F1 & Macro F1 & End-to-end F1 \\
+%     \midrule
+%     Our baselines & MD & 0.3984 & 0.4126 & 0.3527 \\
+%     & PYXL & 0.6513 & 0.6372 & 0.5759 \\
+%     \midrule
+%     Our Agent & Gemini \texttt{XY\_MMCG} & 0.8567 & 0.7879 & 0.7278 \\
+%     & Gemini \texttt{XY\_DET} & \textbf{0.8768} & 0.8054 & 0.7211 \\
+%     & Qwen \texttt{XY\_MM} & 0.8663 & \textbf{0.8179} & \textbf{0.7585} \\
+%     \bottomrule
+%   \end{tabular}
+% \end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1.0\linewidth]{section/images/fig_extraction_compare.png}
+    \caption{Content extraction F1 comparison with Gemini MD and PYXL.}
+    \label{fig:ext-compare}
+\end{figure}
+
+
+\subsubsection{Token Efficiency}
+\label{sec:results-comparison-cost}
+Table~\ref{tab:results-eff-compare} compares Gemini token efficiency for \texttt{XY\_MMCG}, \texttt{DET}, MD, and PYXL on all 200 workbooks. Average tokens cover the full pipeline, including table detection and content extraction. Efficiency follows Equation~\eqref{eq:token-eff}. Gemini \texttt{DET} uses 6{,}416 tokens and obtains a micro F1 of 0.8693 and an end-to-end F1 of 0.7386, for efficiencies of 0.1355 and 0.1151. Gemini \texttt{XY\_MMCG} uses 16{,}428 tokens and obtains a micro F1 of 0.8567 and an end-to-end F1 of 0.7278, for efficiencies of 0.0522 and 0.0443. PYXL uses 13{,}944 tokens, with a micro F1 of 0.6513 and an end-to-end F1 of 0.5759, for efficiencies of 0.0467 and 0.0413. MD uses 15{,}915 tokens, with a micro F1 of 0.3984 and an end-to-end F1 of 0.3527, for efficiencies of 0.0250 and 0.0222. Both agent configurations obtain more micro and end-to-end F1 per 1{,}000 tokens than the two baselines. Gemini \texttt{DET} is the most efficient of the four systems under both measures.
+
+\begin{table}[t]
+  \caption{Gemini token efficiency for \texttt{XY\_MMCG}, \texttt{DET}, MD, and PYXL.}
+  \label{tab:results-eff-compare}
+  \small
+  \setlength{\tabcolsep}{3.5pt}
+  \begin{tabular}{lccccc}
+    \toprule
+    System & Avg.\ tokens & Micro F1 & Micro $\eta$ & E2E F1 & E2E $\eta$ \\
+    \midrule
+    Gemini MD & 15{,}915 & 0.3984 & 0.0250 & 0.3527 & 0.0222 \\
+    Gemini PYXL & 13{,}944 & 0.6513 & 0.0467 & 0.5759 & 0.0413 \\
+    \midrule
+    Gemini \texttt{XY\_MMCG} & 16{,}428 & 0.8567 & 0.0522 & 0.7278 & 0.0443 \\
+    Gemini \texttt{DET} & \textbf{6{,}416} & \textbf{0.8693} & \textbf{0.1355} & \textbf{0.7386} & \textbf{0.1151} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+% \begin{figure}[t]
+%     \centering
+%     \includegraphics[width=1.0\linewidth]{section/images/fig_efficiency_compare.png}
+%     \caption{Token}
+%     \label{fig:placeholder}
+% \end{figure}
+
+% \subsection{Error Analysis}
+% \label{sec:results-errors}
+% We inspected the 200 workbooks to locate the remaining errors of the full agent and the two Gemini baselines. The benchmark contains 244 ground-truth tables. A detection error is a missed table or an extra predicted region under EoB$\le 2$. An extraction error is an unmatched table, a header mismatch with no overlapping columns, or a matched table with at least one incorrect or missing row. Table~\ref{tab:results-errors} summarizes these counts. The appendix reports the detailed case analysis.
+
+% \begin{table}[t]
+%   \caption{Error counts on the 200 ExtraBench workbooks. Missed tables and extra regions use EoB$\le 2$. Unmatched tables have no extracted counterpart. Header mismatches share no column name with the ground truth. A workbook failure produces no matched table.}
+%   \label{tab:results-errors}
+%   \small
+%   \setlength{\tabcolsep}{3.5pt}
+%   \begin{tabular}{lrrrrr}
+%     \toprule
+%     System & Missed & Extra & Unmatched & Header & Workbook \\
+%     & tables & regions & tables & mismatches & failures \\
+%     \midrule
+%     Gemini MD & 33 & 65 & 30 & 8 & 18 \\
+%     Gemini PYXL & 31 & 60 & 19 & 10 & 13 \\
+%     \midrule
+%     Gemini \texttt{XY\_MMCG} & 39 & 131 & 14 & 13 & 13 \\
+%     Qwen \texttt{XY\_MMCG} & 28 & 83 & 43 & 12 & 33 \\
+%     OpenAI \texttt{XY\_MMCG} & 75 & 385 & 98 & 11 & 76 \\
+%     \bottomrule
+%   \end{tabular}
+% \end{table}
+
+% Gemini \texttt{XY\_MMCG} detects 205 of the 244 tables and misses 39. It also predicts 131 extra regions, and 59 workbooks contain at least one extra region. Of the 205 matched tables, 161 have exact boundaries. The main detection cost of the full pipeline is therefore extra predicted regions. On extraction, 13 workbooks produce no matched table. Fourteen tables remain unmatched, and 13 matched tables fail because the extracted headers share no column name with the ground truth. Nine of those 13 header failures occur in workbooks where every ground-truth table is detected, so correct localization does not guarantee a usable header. Among the 229 successfully matched tables, 139 recover every row. The other 90 tables contain at least one incorrect or missing row, and 61 of those 90 have a different row count from the ground truth.
+
+% The same counts separate the baselines from the agent. Gemini MD misses 33 tables and Gemini PYXL misses 31, close to the 39 misses of Gemini \texttt{XY\_MMCG}. The extraction gap is larger. MD produces 96 matched tables with no completely correct row, and PYXL produces 44. Gemini \texttt{XY\_MMCG} produces 31 such tables. Qwen \texttt{XY\_MMCG} detects more tables than the Gemini full configuration, with 28 misses and 83 extra regions, but 33 of its workbooks produce no matched table. OpenAI \texttt{XY\_MMCG} has the largest error counts: 75 missed tables, 385 extra regions, and 76 workbooks with no matched table.
+
+% The ablation runs show that each component helps a different task. We compare the 12 configuration pairs that differ by one flag. XY-cut lowers detection F1 in all 12 pairs, with a mean change of $-0.1363$. The same flag raises micro F1 in all four Gemini pairs and in three of the four Qwen pairs. On Gemini, \texttt{XY\_DET} reaches a micro F1 of 0.8768, above \texttt{DET} at 0.8693, while its detection F1 falls from 0.8273 to 0.7051. XY-cut therefore helps row extraction on matched tables for Gemini and Qwen, and it hurts table localization. The end-to-end scores are less consistent. Enabling XY-cut lowers Gemini end-to-end F1 in all four pairs and raises Qwen end-to-end F1 in three of the four pairs. Qwen \texttt{XY\_MM} has the best end-to-end F1, 0.7585.
+
+% Vision has a smaller and backbone-dependent effect. It raises Qwen detection F1 in all four pairs and lowers OpenAI detection F1 in all four pairs. Code generation helps detection slightly, raising detection F1 in 11 of the 12 pairs, and Qwen \texttt{MMCG} is the best detector. The same flag lowers micro F1 in 11 of the 12 pairs and lowers end-to-end F1 in 11 of the 12 pairs. The deterministic extractor is therefore the more reliable content path, while code generation is useful mainly when the target task is table detection.
+
+\subsection{Error Analysis}
+\label{sec:results-errors}
+
+We inspected the 200 workbooks to characterize the remaining detection and extraction errors. The benchmark contains 244 annotated table regions and 256 annotated tables. Detection errors include missed tables and extra predicted regions under EoB$\le 2$, while extraction errors include unmatched tables, incompatible headers, and incorrect, missing, or extra rows. Table~\ref{tab:results-errors} summarizes the error counts, with detailed case analysis provided in the appendix.
+
+For the full Gemini \texttt{XY\_MMCG} configuration, 39 of the 244 table regions are missed, while 131 extra regions are predicted, making over-detection the main localization error. On extraction, 14 tables remain unmatched and 13 have incompatible headers. Among the 229 comparable tables, 139 are extracted with all rows correct, while 90 contain at least one row-level error. These errors more commonly involve missing rows than extra rows, indicating a tendency toward incomplete extraction.
+
+Compared with the Gemini single-shot baselines, the full agent produces more extra detection regions but fewer completely incorrect comparable tables. Across backbones, Qwen \texttt{XY\_MMCG} makes fewer detection errors than Gemini but has more workbooks with no comparable extraction output. OpenAI performs worst across most error categories, with particularly high missed-table, extra-region, and workbook-failure counts. Empty extraction outputs account for many of the Qwen and OpenAI workbook failures, whereas Gemini produces no such failures.
+
+The ablation analysis reveals different effects across architectural components. XY-cut consistently reduces detection F1 across all 12 configuration pairs, with a mean decrease of 0.1363, while providing only small and inconsistent extraction gains. Code generation generally reduces extraction performance, with micro and end-to-end F1 decreasing in 11 of 12 pairs, indicating that the deterministic extractor is more reliable. Vision has mixed effects across backbones and evaluation metrics, without a consistent overall improvement. These findings suggest that XY-cut can hinder table localization, code generation does not improve extraction reliability, and the contribution of vision depends on the backbone.
+
+\begin{table}[t]
+  \caption{Error counts on the 200 ExtraBench workbooks. Missed tables and extra regions use EoB$\le 2$. Unmatched tables have no extracted counterpart. Header mismatches share no column name with the ground truth. A workbook failure produces no comparable table, meaning no matched table that shares a column name with the ground truth.}
+  \label{tab:results-errors}
+  \small
+  \setlength{\tabcolsep}{3.5pt}
+  \begin{tabular}{lrrrrr}
+    \toprule
+    System & Missed & Extra & Unmatched & Header & Workbook \\
+    & tables & regions & tables & mismatches & failures \\
+    \midrule
+    Gemini MD & 33 & 65 & 30 & 8 & 18 \\
+    Gemini PYXL & 31 & 60 & 19 & 10 & 13 \\
+    \midrule
+    Gemini \texttt{XY\_MMCG} & 39 & 131 & 14 & 13 & 13 \\
+    Qwen \texttt{XY\_MMCG} & 28 & 83 & 43 & 12 & 33 \\
+    OpenAI \texttt{XY\_MMCG} & 75 & 385 & 98 & 11 & 76 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsection{Summary of Findings}
+\label{sec:results-summary}
+
+No single configuration is best across all tasks. The suitable choice depends on whether the priority is table localization, row extraction, or token cost.
+
+\paragraph{Which components help, and when.}
+XY-cut should be disabled when accurate table boundaries matter, since it lowers detection F1 in all 12 configuration pairs. It is worth considering when row extraction is the priority on Gemini or Qwen: the best micro F1 (Gemini \texttt{XY\_DET}, 0.8768) and the best macro and end-to-end F1 (Qwen \texttt{XY\_MM}, 0.8179 and 0.7585) both use it, although the gains are small. Vision is most useful with Qwen, where it appears in the best exact-boundary detector (\texttt{MM}) and the best end-to-end configuration (\texttt{XY\_MM}), but it shows no consistent benefit across backbones. Code generation increases token usage in all 12 pairs and lowers micro and end-to-end F1 in 11 of them, so deterministic extraction is the better default. When token cost is the main constraint, Gemini \texttt{DET}, which uses none of the three components, is the most efficient of all 24 runs. The choice of backbone also matters: OpenAI obtains the lowest detection and extraction F1 in every configuration.
+
+\paragraph{Comparison with existing methods and baselines.}
+For exact-boundary detection, Qwen \texttt{MM} (0.7644) remains below TableSense (0.7943) and SheetEncoder (0.7890), but it comes within 0.03 F1 of both without task-specific training or fine-tuning. The single-shot baselines are competitive at locating tables: PYXL reaches 0.6925, above the full Qwen \texttt{XY\_MMCG} configuration at 0.6556. The advantage of the agent is clearer in content extraction. All 16 Gemini and Qwen configurations outperform both Gemini baselines on micro, macro, and end-to-end F1. Of the eight OpenAI configurations, only the four without code generation do so. The agent can also be more economical, as Gemini \texttt{DET} achieves nearly three times the token efficiency of PYXL, the stronger baseline, on both measures.
+
+Overall, locating a table and extracting its contents are distinct challenges, and a component that helps one can hurt the other. This supports evaluating them separately, as ExtraBench does. It also shows that adding components does not guarantee better results: the full \texttt{XY\_MMCG} configuration does not obtain the highest F1 on any task, and simpler configurations often match or exceed it at lower token cost.
+
+
+
