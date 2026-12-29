@@ -9,7 +9,9 @@
 
 % To investigate how individual components influence the agent's detection behavior, we evaluated the pipeline using the remaining seven ablation configurations. Among all eight configurations, \texttt{MMCG} with Qwen achieves the best detection performance, with a precision of 0.8471, recall of 0.8852, and F1-score of 0.8657, as reported in Table~\ref{tab:results-det-best}. These results indicate that the agent correctly identifies approximately 85\% of its predicted table regions while successfully detecting nearly 89\% of the annotated regions. The high recall suggests that the agent misses relatively few actual tables, while the high precision indicates that it produces comparatively few false-positive detections. The F1-score of 0.8657 reflects the strong balance between these two aspects. Examining the results across the ablation configurations further shows that vision and code generation contribute positively to table-region identification. Enabling XY-cut reduces precision from 0.8471 to 0.7224 without changing recall (0.8852), suggesting that spatial partitioning introduces additional false-positive regions without helping the agent identify more actual tables. Figure~\ref{fig:det-ablation-corr} shows the Pearson correlation between the three ablation components and the detection scores over all 24 backbone-configuration runs. XY-cut is negatively correlated with precision ($-0.65$) and F1 ($-0.49$), while vision and code generation have correlations near zero. Enabling XY-cut is therefore associated with lower detection precision and F1, whereas vision and code generation have little linear association with detection performance when all backbones are pooled. The complete table detection results for all eight configurations across the three backbones are provided in Appendix~\ref{app:ablation}.
 
-Table~\ref{tab:results-det-xymmcg} shows that the full \texttt{XY\_MMCG} configuration achieves its best detection performance with Qwen (P: 0.7224, R: 0.8852, F1: 0.7956). However, the best overall result is achieved by \texttt{MMCG} with Qwen, reaching 0.8471 precision, 0.8852 recall, and 0.8657 F1 (Table~\ref{tab:results-det-best}). This indicates that removing XY-cut improves precision without affecting recall, reducing false-positive detections while retaining the same coverage of actual tables. The Pearson correlation analysis across all 24 backbone-configuration runs (Figure~\ref{fig:det-ablation-corr}) supports this observation, showing negative correlations between XY-cut and precision ($r=-0.65$) and F1 ($r=-0.49$). In contrast, vision and code generation exhibit negligible correlations with detection scores. Complete results across all configurations and backbones are provided in Appendix~\ref{app:ablation}.
+Table~\ref{tab:results-det-xymmcg} shows that the full \texttt{XY\_MMCG} configuration achieves its best detection performance with Qwen (P: 0.7224, R: 0.8852, F1: 0.7956). However, the best overall result is achieved by \texttt{MMCG} with Qwen, reaching 0.8471 precision, 0.8852 recall, and 0.8657 F1 (Table~\ref{tab:results-det-best}). This indicates that removing XY-cut improves precision without affecting recall, reducing false-positive detections while retaining the same coverage of actual tables. The Pearson correlation analysis across all 24 backbone-configuration runs (Figure~\ref{fig:det-ablation-corr}) supports this observation, showing negative correlations between XY-cut and precision ($r=-0.65$) and F1 ($r=-0.49$). 
+% In contrast, vision and code generation exhibit negligible correlations with detection scores. Complete results across all configurations and backbones are provided in Appendix~\ref{app:ablation}.
+In contrast, vision shows negligible correlation with detection scores. Code generation runs after detection and cannot change the detected regions, so its near-zero correlations ($|r|\leq 0.09$) reflect only variation between separate runs.
 
 
 \begin{table}[t]
@@ -50,7 +52,7 @@ Table~\ref{tab:results-det-xymmcg} shows that the full \texttt{XY\_MMCG} configu
     \label{fig:det-ablation-corr}
 \end{figure}
 
-\subsection{Data Extraction}
+\subsection{Content Extraction}
 \label{sec:results-extraction}
 For the full \texttt{XY\_MMCG} configuration, Gemini achieves the highest micro F1 (0.8567), while Qwen achieves the highest macro F1 (0.7911), as shown in Table~\ref{tab:results-ext-xymmcg}. Across all ablations, Gemini \texttt{XY\_DET} achieves the best micro F1 of 0.8768, whereas Qwen \texttt{XY\_MM} achieves the best macro F1 of 0.8179 (Table~\ref{tab:results-ext-best}). The Pearson correlations across the 24 backbone-configuration runs (Figures~\ref{fig:data-ext} and~\ref{fig:data-ext-macro}) show that code generation has the strongest negative association with extraction F1 in both micro ($-0.20$) and macro ($-0.32$) evaluations. XY-cut and vision exhibit negligible correlations with F1 in both evaluations. Complete extraction results are provided in Appendix~\ref{app:ablation}.
 
@@ -90,28 +92,27 @@ For the full \texttt{XY\_MMCG} configuration, Gemini achieves the highest micro 
 \end{table}
 
 \begin{table}[t]
-  \caption{End-to-end F1 and match rate for the \texttt{XY\_MMCG} configuration.}
+  \caption{End-to-end F1 for the \texttt{XY\_MMCG} configuration.}
   \label{tab:results-e2e-xymmcg}
   \begin{tabular}{lcc}
     \toprule
-    Backbone & End-to-end F1 & Match rate \\
+    Backbone & End-to-end F1 \\
     \midrule
-    Qwen & 0.6487 & 0.8350 \\
-    Gemini & \textbf{0.7278} & \textbf{0.9350} \\
-    OpenAI & 0.4342 & 0.6200 \\
+    Qwen & 0.6487 \\
+    Gemini & \textbf{0.7278} \\
+    OpenAI & 0.4342 \\
     \bottomrule
   \end{tabular}
 \end{table}
 
 \begin{table}[t]
-  \caption{End-to-end F1 and match rate for the best ablation configurations.}
+  \caption{End-to-end F1 for the best ablation configurations.}
   \label{tab:results-e2e-best}
   \begin{tabular}{lcc}
     \toprule
-    Configuration & End-to-end F1 & Match rate \\
+    Configuration & End-to-end F1 \\
     \midrule
-    Qwen \texttt{XY\_MM} & \textbf{0.7585} & 0.9400 \\
-    Qwen \texttt{MM} & 0.7413 & \textbf{0.9450} \\
+    Qwen \texttt{XY\_MM} & \textbf{0.7585} \\
     \bottomrule
   \end{tabular}
 \end{table}
@@ -396,49 +397,50 @@ Table~\ref{tab:results-eff-compare} compares Gemini token efficiency for \texttt
 
 % Vision has a smaller and backbone-dependent effect. It raises Qwen detection F1 in all four pairs and lowers OpenAI detection F1 in all four pairs. Code generation helps detection slightly, raising detection F1 in 11 of the 12 pairs, and Qwen \texttt{MMCG} is the best detector. The same flag lowers micro F1 in 11 of the 12 pairs and lowers end-to-end F1 in 11 of the 12 pairs. The deterministic extractor is therefore the more reliable content path, while code generation is useful mainly when the target task is table detection.
 
-\subsection{Error Analysis}
-\label{sec:results-errors}
+% \subsection{Error Analysis}
+% \label{sec:results-errors}
 
-We inspected the 200 workbooks to characterize the remaining detection and extraction errors. The benchmark contains 244 annotated table regions and 256 annotated tables. Detection errors include missed tables and extra predicted regions under EoB$\le 2$, while extraction errors include unmatched tables, incompatible headers, and incorrect, missing, or extra rows. Table~\ref{tab:results-errors} summarizes the error counts, with detailed case analysis provided in the appendix.
+% We inspected the 200 workbooks to characterize the remaining detection and extraction errors. The benchmark contains 244 annotated table regions and 256 annotated tables. Detection errors include missed tables and extra predicted regions under EoB$\le 2$, while extraction errors include unmatched tables, incompatible headers, and incorrect, missing, or extra rows. Table~\ref{tab:results-errors} summarizes the error counts, with detailed case analysis provided in the appendix.
 
-For the full Gemini \texttt{XY\_MMCG} configuration, 39 of the 244 table regions are missed, while 131 extra regions are predicted, making over-detection the main localization error. On extraction, 14 tables remain unmatched and 13 have incompatible headers. Among the 229 comparable tables, 139 are extracted with all rows correct, while 90 contain at least one row-level error. These errors more commonly involve missing rows than extra rows, indicating a tendency toward incomplete extraction.
+% For the full Gemini \texttt{XY\_MMCG} configuration, 39 of the 244 table regions are missed, while 131 extra regions are predicted, making over-detection the main localization error. On extraction, 14 tables remain unmatched and 13 have incompatible headers. Among the 229 comparable tables, 139 are extracted with all rows correct, while 90 contain at least one row-level error. These errors more commonly involve missing rows than extra rows, indicating a tendency toward incomplete extraction.
 
-Compared with the Gemini single-shot baselines, the full agent produces more extra detection regions but fewer completely incorrect comparable tables. Across backbones, Qwen \texttt{XY\_MMCG} makes fewer detection errors than Gemini but has more workbooks with no comparable extraction output. OpenAI performs worst across most error categories, with particularly high missed-table, extra-region, and workbook-failure counts. Empty extraction outputs account for many of the Qwen and OpenAI workbook failures, whereas Gemini produces no such failures.
+% Compared with the Gemini single-shot baselines, the full agent produces more extra detection regions but fewer completely incorrect comparable tables. Across backbones, Qwen \texttt{XY\_MMCG} makes fewer detection errors than Gemini but has more workbooks with no comparable extraction output. OpenAI performs worst across most error categories, with particularly high missed-table, extra-region, and workbook-failure counts. Empty extraction outputs account for many of the Qwen and OpenAI workbook failures, whereas Gemini produces no such failures.
 
-The ablation analysis reveals different effects across architectural components. XY-cut consistently reduces detection F1 across all 12 configuration pairs, with a mean decrease of 0.1363, while providing only small and inconsistent extraction gains. Code generation generally reduces extraction performance, with micro and end-to-end F1 decreasing in 11 of 12 pairs, indicating that the deterministic extractor is more reliable. Vision has mixed effects across backbones and evaluation metrics, without a consistent overall improvement. These findings suggest that XY-cut can hinder table localization, code generation does not improve extraction reliability, and the contribution of vision depends on the backbone.
+% The ablation analysis reveals different effects across architectural components. XY-cut consistently reduces detection F1 across all 12 configuration pairs, with a mean decrease of 0.1363, while providing only small and inconsistent extraction gains. Code generation generally reduces extraction performance, with micro and end-to-end F1 decreasing in 11 of 12 pairs, indicating that the deterministic extractor is more reliable. Vision has mixed effects across backbones and evaluation metrics, without a consistent overall improvement. These findings suggest that XY-cut can hinder table localization, code generation does not improve extraction reliability, and the contribution of vision depends on the backbone.
 
-\begin{table}[t]
-  \caption{Error counts on the 200 ExtraBench workbooks. Missed tables and extra regions use EoB$\le 2$. Unmatched tables have no extracted counterpart. Header mismatches share no column name with the ground truth. A workbook failure produces no comparable table, meaning no matched table that shares a column name with the ground truth.}
-  \label{tab:results-errors}
-  \small
-  \setlength{\tabcolsep}{3.5pt}
-  \begin{tabular}{lrrrrr}
-    \toprule
-    System & Missed & Extra & Unmatched & Header & Workbook \\
-    & tables & regions & tables & mismatches & failures \\
-    \midrule
-    Gemini MD & 33 & 65 & 30 & 8 & 18 \\
-    Gemini PYXL & 31 & 60 & 19 & 10 & 13 \\
-    \midrule
-    Gemini \texttt{XY\_MMCG} & 39 & 131 & 14 & 13 & 13 \\
-    Qwen \texttt{XY\_MMCG} & 28 & 83 & 43 & 12 & 33 \\
-    OpenAI \texttt{XY\_MMCG} & 75 & 385 & 98 & 11 & 76 \\
-    \bottomrule
-  \end{tabular}
-\end{table}
+% \begin{table}[t]
+%   \caption{Error counts on the 200 workbooks.}
+%   \label{tab:results-errors}
+%   \small
+%   \setlength{\tabcolsep}{3.5pt}
+%   \begin{tabular}{lrrrrr}
+%     \toprule
+%     System & Missed & Extra & Unmatched & Header & Workbook \\
+%     & tables & regions & tables & mismatches & failures \\
+%     \midrule
+%     Gemini MD & 33 & 65 & 30 & 8 & 18 \\
+%     Gemini PYXL & 31 & 60 & 19 & 10 & 13 \\
+%     \midrule
+%     Gemini \texttt{XY\_MMCG} & 39 & 131 & 14 & 13 & 13 \\
+%     Qwen \texttt{XY\_MMCG} & 28 & 83 & 43 & 12 & 33 \\
+%     OpenAI \texttt{XY\_MMCG} & 75 & 385 & 98 & 11 & 76 \\
+%     \bottomrule
+%   \end{tabular}
+% \end{table}
 
-\subsection{Summary of Findings}
-\label{sec:results-summary}
+% \subsection{Summary of Findings}
+% \label{sec:results-summary}
 
-No single configuration is best across all tasks. The suitable choice depends on whether the priority is table localization, row extraction, or token cost.
+% No single configuration is best across all tasks. The suitable choice depends on whether the priority is table localization, row extraction, or token cost.
 
-\paragraph{Which components help, and when.}
-XY-cut should be disabled when accurate table boundaries matter, since it lowers detection F1 in all 12 configuration pairs. It is worth considering when row extraction is the priority on Gemini or Qwen: the best micro F1 (Gemini \texttt{XY\_DET}, 0.8768) and the best macro and end-to-end F1 (Qwen \texttt{XY\_MM}, 0.8179 and 0.7585) both use it, although the gains are small. Vision is most useful with Qwen, where it appears in the best exact-boundary detector (\texttt{MM}) and the best end-to-end configuration (\texttt{XY\_MM}), but it shows no consistent benefit across backbones. Code generation increases token usage in all 12 pairs and lowers micro and end-to-end F1 in 11 of them, so deterministic extraction is the better default. When token cost is the main constraint, Gemini \texttt{DET}, which uses none of the three components, is the most efficient of all 24 runs. The choice of backbone also matters: OpenAI obtains the lowest detection and extraction F1 in every configuration.
+% XY-cut should be disabled when accurate table boundaries matter, since it lowers detection F1 in all 12 configuration pairs. It is worth considering when row extraction is the priority on Gemini or Qwen: the best micro F1 (Gemini \texttt{XY\_DET}, 0.8768) and the best macro and end-to-end F1 (Qwen \texttt{XY\_MM}, 0.8179 and 0.7585) both use it, although the gains are small. Vision is most useful with Qwen, where it appears in the best exact-boundary detector (\texttt{MM}) and the best end-to-end configuration (\texttt{XY\_MM}), but it shows no consistent benefit across backbones. Code generation increases token usage in all 12 pairs and lowers micro and end-to-end F1 in 11 of them, so deterministic extraction is the better default. When token cost is the main constraint, Gemini \texttt{DET}, which uses none of the three components, is the most efficient of all 24 runs. The choice of backbone also matters: OpenAI obtains the lowest detection and extraction F1 in every configuration.
 
-\paragraph{Comparison with existing methods and baselines.}
-For exact-boundary detection, Qwen \texttt{MM} (0.7644) remains below TableSense (0.7943) and SheetEncoder (0.7890), but it comes within 0.03 F1 of both without task-specific training or fine-tuning. The single-shot baselines are competitive at locating tables: PYXL reaches 0.6925, above the full Qwen \texttt{XY\_MMCG} configuration at 0.6556. The advantage of the agent is clearer in content extraction. All 16 Gemini and Qwen configurations outperform both Gemini baselines on micro, macro, and end-to-end F1. Of the eight OpenAI configurations, only the four without code generation do so. The agent can also be more economical, as Gemini \texttt{DET} achieves nearly three times the token efficiency of PYXL, the stronger baseline, on both measures.
+% For exact-boundary detection, Qwen \texttt{MM} (0.7644) remains below TableSense (0.7943) and SheetEncoder (0.7890), but it comes within 0.03 F1 of both without task-specific training or fine-tuning. The single-shot baselines are competitive at locating tables: PYXL reaches 0.6925, above the full Qwen \texttt{XY\_MMCG} configuration at 0.6556. The advantage of the agent is clearer in content extraction. All 16 Gemini and Qwen configurations outperform both Gemini baselines on micro, macro, and end-to-end F1. Of the eight OpenAI configurations, only the four without code generation do so. The agent can also be more economical, as Gemini \texttt{DET} achieves nearly three times the token efficiency of PYXL, the stronger baseline, on both measures.
 
-Overall, locating a table and extracting its contents are distinct challenges, and a component that helps one can hurt the other. This supports evaluating them separately, as ExtraBench does. It also shows that adding components does not guarantee better results: the full \texttt{XY\_MMCG} configuration does not obtain the highest F1 on any task, and simpler configurations often match or exceed it at lower token cost.
+% Overall, locating a table and extracting its contents are distinct challenges, and a component that helps one can hurt the other. This supports evaluating them separately, as ExtraBench does. It also shows that adding components does not guarantee better results: the full \texttt{XY\_MMCG} configuration does not obtain the highest F1 on any task, and simpler configurations often match or exceed it at lower token cost.
+
+
+
 
 
 
